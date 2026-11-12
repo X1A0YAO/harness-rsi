@@ -21,7 +21,7 @@
 1. **C³A + 归因质量实验（E1/E2）**——风险最低、证据链最短：不依赖训练成功，measurement+方法双贡献即可成文；directedness 指标有 He 2026 先例可循，gold 标准可用离线全预算测得。
 2. **CI-GRPO λ-ablation（E3）**——上限最高的主张（"credit 信号让 learning-to-improve 更快"），但也是最大风险点（λ=0 打平即否证）；用同样的基础设施跑，与 1 共享代码。
 
-**防御性对比锚点（写 Related Work 时逐一对话，不可漏）**：Evo²（advantage 构造差异）、RRSI（簿记 vs 实验）、SBCO（贪心 vs 归因）、AHE（观察性预测验证 vs 干预性测量）、ModularRSI（对比启发式 vs 反事实）、SkillSV（静态 skill 单元 vs 回路内修改）、CCI（子集选择 vs bundle 信用分解）、HiveMind（agent 节点粒度+prompt 重写 vs 组件粒度+参数化 proposer）、CHILL-Harness（运行时编排 vs 离线 patch 优化）、HDA（事后 vs 过程内）、HUINHB（冻结能力比较 vs 训练前后比较）。
+**防御性对比锚点（写 Related Work 时逐一对话，不可漏）**：Evo²（advantage 构造差异）、RRSI（簿记 vs 实验）、SBCO（贪心 vs 归因）、AHE（观察性预测验证 vs 干预性测量）、ModularRSI（对比启发式 vs 反事实）、SkillSV（静态 skill 单元 vs 回路内修改）、CCI（子集选择 vs bundle 信用分解）、HiveMind（agent 节点粒度+prompt 重写 vs 组件粒度+参数化 proposer）、CHILL-Harness（运行时编排 vs 离线 patch 优化）、HDA（事后 vs 过程内）、HUINHB（冻结能力比较 vs 训练前后比较）、**Harness²（2610.14224：单次 contrastive probe vs 统计化 EB-CS 判据；上下文 library 累积 vs 权重累积——E3 新增 library 臂做受控对比；其 Fig.7 是相关性观察 vs 我们的 learning-to-improve 受控曲线）**、SciMARS（2611.12552：多智能体域 task-local 适应、同样单次 probe 无统计——证明组件分解+probe 是社区共识而统计层仍空白）。
 
 ## 3. 最小可行实验（MVP，2–3 周、单卡+API ~$500 内）
 

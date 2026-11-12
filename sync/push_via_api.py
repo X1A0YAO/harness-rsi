@@ -26,16 +26,22 @@ def gh(*args, input_bytes: bytes | None = None) -> str:
     return r.stdout.decode()
 
 
-def gh_json(endpoint: str, method: str = "GET", body: dict | None = None) -> dict:
+def gh_json(endpoint: str, method: str = "GET", body: dict | None = None,
+            retries: int = 4) -> dict:
     args = [endpoint, "--method", method]
     data = None
     if body is not None:
         data = json.dumps(body).encode()
         args += ["--input", "-"]
-    r = subprocess.run(["gh", "api", *args], capture_output=True, input=data)
-    if r.returncode != 0:
-        raise RuntimeError(f"gh api {endpoint} failed: {r.stderr.decode()}")
-    return json.loads(r.stdout) if r.stdout.strip() else {}
+    import time
+    last = None
+    for attempt in range(retries):
+        r = subprocess.run(["gh", "api", *args], capture_output=True, input=data)
+        if r.returncode == 0:
+            return json.loads(r.stdout) if r.stdout.strip() else {}
+        last = r.stderr.decode()
+        time.sleep(2 * (attempt + 1))   # network resets happen; back off
+    raise RuntimeError(f"gh api {endpoint} failed after {retries}: {last}")
 
 
 def local_commits() -> list[str]:
@@ -65,44 +71,92 @@ def main():
     if max_commits:
         commits = commits[-max_commits:]
 
+    # bootstrap commit exists on remote main (contents API); force-sync our
+    # master history on top of it by using its sha as the first parent's
+    # base is impossible (unrelated histories) -- instead we create our own
+    # root chain and force-update the ref at the end.
     parent_sha: str | None = None
-    # existing remote master?
+    # resume support: if remote master already exists, skip local commits
+    # already present (match by commit message of HEAD chain).
     try:
         ref = gh_json(f"repos/{REPO}/git/ref/heads/master")
-        parent_sha = ref["object"]["sha"]
-        print(f"remote master exists at {parent_sha}")
-    except Exception:
-        print("remote master absent; will create")
+        remote_head = ref["object"]["sha"]
+        remote_msg = gh_json(
+            f"repos/{REPO}/git/commits/{remote_head}")["commit"]["message"]
+        # find how many of our commits (tail) are already pushed by matching
+        # messages from the end
+        msgs = subprocess.run(
+            ["git", "log", "--reverse", "--format=%s", "HEAD"],
+            capture_output=True, text=True, check=True).stdout.splitlines()
+        done = 0
+        for m in msgs:
+            if m.strip() == remote_msg.strip():
+                done = msgs.index(m) + 1
+                break
+        if done:
+            # fetch remote commits as parents chain: simplest correct resume
+            # is to continue appending after remote head using it as parent.
+            parent_sha = remote_head
+            commits = commits[done:]
+            print(f"resuming after '{remote_msg[:40]}' ({done} done, "
+                  f"{len(commits)} to go)")
+    except Exception as e:
+        print(f"fresh start ({e.__class__.__name__})")
 
     for i, c in enumerate(commits):
         entries = files_in(c)
-        # build tree via base-tree of parent commit (empty for first)
+        # On an empty repo the blobs endpoint 409s; the trees endpoint with
+        # inline `content` works. So we put file contents inline in the tree
+        # items (base64 not supported inline; use raw text, files are small).
         tree_items = []
         for path, mode, typ, sha in entries:
             if typ != "blob":
                 continue
             content = subprocess.run(["git", "show", f"{c}:{path}"],
                                      capture_output=True, check=True).stdout
-            blob = gh_json(f"repos/{REPO}/git/blobs", "POST", {
-                "content": base64.b64encode(content).decode(),
-                "encoding": "base64",
-            })
-            tree_items.append({
-                "path": path,
-                "mode": "100644" if mode != "120000" else "120000",
-                "type": "blob",
-                "sha": blob["sha"],
-            })
-        # chunk to avoid huge payloads: use nested tree creation per top dir
-        tree = gh_json(f"repos/{REPO}/git/trees", "POST", {
-            **({"base_tree": parent_sha} if parent_sha else {}),
-            "tree": tree_items,
-        })
+            try:
+                text = content.decode("utf-8")
+                is_text = True
+            except UnicodeDecodeError:
+                is_text = False
+            if is_text:
+                tree_items.append({
+                    "path": path,
+                    "mode": "100644" if mode != "120000" else "120000",
+                    "type": "blob",
+                    "content": text,
+                })
+            else:
+                blob = gh_json(f"repos/{REPO}/git/blobs", "POST", {
+                    "content": base64.b64encode(content).decode(),
+                    "encoding": "base64",
+                }, retries=8)
+                tree_items.append({
+                    "path": path,
+                    "mode": "100644",
+                    "type": "blob",
+                    "sha": blob["sha"],
+                })
+        # GitHub tree API rejects entries whose content exceeds ~
+        # manageable size in one request; chunk into multiple tree POSTs
+        # using base_tree chaining.
+        CHUNK = 40
+        tree_sha: str | None = None
+        for s in range(0, len(tree_items), CHUNK):
+            body = {
+                "tree": tree_items[s:s + CHUNK],
+            }
+            if tree_sha is not None:
+                body["base_tree"] = tree_sha
+            elif parent_sha:
+                body["base_tree"] = parent_sha
+            tree = gh_json(f"repos/{REPO}/git/trees", "POST", body)
+            tree_sha = tree["sha"]
         msg = subprocess.run(["git", "log", "-1", "--format=%B", c],
                              capture_output=True, text=True, check=True).stdout
         commit_body = {
             "message": msg.strip(),
-            "tree": tree["sha"],
+            "tree": tree_sha,
         }
         if parent_sha:
             commit_body["parents"] = [parent_sha]
@@ -110,15 +164,17 @@ def main():
         parent_sha = new_commit["sha"]
         print(f"[{i+1}/{len(commits)}] {c[:7]} -> remote {parent_sha[:7]}")
 
-    # fast-forward master
+    # create/force-update master to our root chain (bootstrap commit on
+    # main becomes an unrelated orphan; default branch set to master)
     try:
-        ref = gh_json(f"repos/{REPO}/git/ref/heads/master")
-        gh_json(f"repos/{REPO}/git/refs/heads/master", "PATCH",
-                {"sha": parent_sha, "force": False})
+        gh_json(f"repos/{REPO}/git/ref/heads/master", "PATCH",
+                {"sha": parent_sha, "force": True})
     except Exception:
         gh_json(f"repos/{REPO}/git/refs", "POST",
                 {"ref": "refs/heads/master", "sha": parent_sha})
     print(f"master -> {parent_sha}")
+    gh_json(f"repos/{REPO}", "PATCH", {"default_branch": "master"})
+    print("default branch set to master")
 
 
 if __name__ == "__main__":

@@ -124,6 +124,24 @@
 
 ---
 
+## 2.7 【2026-11-12 增补】Harness² (2610.14224) 对 E4 的部分占位
+
+SciMARS (2611.12552) 的引用链暴露了 Harness²（Google/RRSI 同组，v1 2026-10-09），精读后必须更新判定：
+
+**已占位**：
+- "改进过程本身作为学习来源"的问题表述（"Can RSI improve both the current harness and how future harnesses are improved?"——与 E4 的问题句几乎相同）；
+- 跨任务经验库（harness + EXPERIENCE.md + 索引）及其跨 benchmark 迁移证据（JobBench→WorkBench）与"预算→库质量→后续编辑强度"正相关观察（Fig.7）——**E4 的上下文累积弱版本已被占**；
+- propose-probe-compose 范式命名 + 无 verifier 场景的单任务 contrastive probe 工程化（被 SciMARS 引用为原则）。
+
+**仍然空白（E4 剩余空间的收窄定义）**：
+1. **受控评测协议**：Harness² 的 Fig.7 是相关性观察，没有"训练/累积后的改进器 vs 冻结改进器"的同预算对照、没有 learning-to-improve 曲线、没有 HUINHB 式能力分解；
+2. **权重路线 vs 上下文路线的对比**：library 是纯上下文资产；CI-GRPO 的 proposer 权重更新与 library 累积是可对照的两条累积通道（E3 新增 Harness² 式 library 臂）；
+3. **probe 的统计化**：其 probe=每候选单次执行对照（作者三重自认证据局限）——C³A 的分层配对+EB-CS 判据是其直接升级，且实验上可直接复现其 pipeline 换统计层。
+
+**结论**：H1'（统计归因×credit 转化）的空白判定不变；E4 从"无人做"降级为"无人做受控版"，防御话术改为"we provide the first controlled comparison between context-based accumulation (Harness²-style library) and weight-based accumulation (credit-informed GRPO)"。
+
+---
+
 ## 3. H1×H2 是否应该结合？——应该，且是唯一存活的论文形态
 
 **结合点的精确表述**：H1 产出组件级贡献估计 Δ̂_i（带不确定性）；H2 的 GRPO 训练中，把 outcome reward r = V̂(H′)−V̂(H) 替换/增强为 credit-informed 版本：
