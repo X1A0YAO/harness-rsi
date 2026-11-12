@@ -1,0 +1,129 @@
+{
+  "source_sha256": "0af043c0fb9c0bc0b4380b96702f502b68bd59bd41f819cb692da03d31f28f98",
+  "run_checks": [
+    {
+      "name": "outcome_smoke",
+      "seed": 42,
+      "status": "PASS",
+      "lora_B_matrices": 56,
+      "nonzero_lora_B_matrices": 56,
+      "nonzero_gradient_steps": 4,
+      "sdpa_nondeterminism_warning": true,
+      "checkpoint_no_input_grad_warning": true,
+      "offline_peft_config_warning": true
+    },
+    {
+      "name": "scloo_smoke",
+      "seed": 42,
+      "status": "PASS",
+      "lora_B_matrices": 56,
+      "nonzero_lora_B_matrices": 56,
+      "nonzero_gradient_steps": 4,
+      "sdpa_nondeterminism_warning": true,
+      "checkpoint_no_input_grad_warning": true,
+      "offline_peft_config_warning": true
+    },
+    {
+      "name": "outcome_24",
+      "seed": 42,
+      "status": "PASS",
+      "lora_B_matrices": 56,
+      "nonzero_lora_B_matrices": 56,
+      "nonzero_gradient_steps": 23,
+      "sdpa_nondeterminism_warning": true,
+      "checkpoint_no_input_grad_warning": true,
+      "offline_peft_config_warning": true
+    },
+    {
+      "name": "scloo_24",
+      "seed": 42,
+      "status": "PASS",
+      "lora_B_matrices": 56,
+      "nonzero_lora_B_matrices": 56,
+      "nonzero_gradient_steps": 24,
+      "sdpa_nondeterminism_warning": true,
+      "checkpoint_no_input_grad_warning": true,
+      "offline_peft_config_warning": true
+    },
+    {
+      "name": "outcome_48_budget_matched",
+      "seed": 42,
+      "status": "PASS",
+      "lora_B_matrices": 56,
+      "nonzero_lora_B_matrices": 56,
+      "nonzero_gradient_steps": 45,
+      "sdpa_nondeterminism_warning": true,
+      "checkpoint_no_input_grad_warning": true,
+      "offline_peft_config_warning": true
+    },
+    {
+      "name": "outcome_24",
+      "seed": 43,
+      "status": "PASS",
+      "lora_B_matrices": 56,
+      "nonzero_lora_B_matrices": 56,
+      "nonzero_gradient_steps": 23,
+      "sdpa_nondeterminism_warning": true,
+      "checkpoint_no_input_grad_warning": true,
+      "offline_peft_config_warning": true
+    },
+    {
+      "name": "scloo_24",
+      "seed": 43,
+      "status": "PASS",
+      "lora_B_matrices": 56,
+      "nonzero_lora_B_matrices": 56,
+      "nonzero_gradient_steps": 24,
+      "sdpa_nondeterminism_warning": true,
+      "checkpoint_no_input_grad_warning": true,
+      "offline_peft_config_warning": true
+    },
+    {
+      "name": "outcome_48_budget_matched",
+      "seed": 43,
+      "status": "PASS",
+      "lora_B_matrices": 56,
+      "nonzero_lora_B_matrices": 56,
+      "nonzero_gradient_steps": 47,
+      "sdpa_nondeterminism_warning": true,
+      "checkpoint_no_input_grad_warning": true,
+      "offline_peft_config_warning": true
+    },
+    {
+      "name": "outcome_24",
+      "seed": 44,
+      "status": "PASS",
+      "lora_B_matrices": 56,
+      "nonzero_lora_B_matrices": 56,
+      "nonzero_gradient_steps": 21,
+      "sdpa_nondeterminism_warning": true,
+      "checkpoint_no_input_grad_warning": true,
+      "offline_peft_config_warning": true
+    },
+    {
+      "name": "scloo_24",
+      "seed": 44,
+      "status": "PASS",
+      "lora_B_matrices": 56,
+      "nonzero_lora_B_matrices": 56,
+      "nonzero_gradient_steps": 24,
+      "sdpa_nondeterminism_warning": true,
+      "checkpoint_no_input_grad_warning": true,
+      "offline_peft_config_warning": true
+    },
+    {
+      "name": "outcome_48_budget_matched",
+      "seed": 44,
+      "status": "PASS",
+      "lora_B_matrices": 56,
+      "nonzero_lora_B_matrices": 56,
+      "nonzero_gradient_steps": 43,
+      "sdpa_nondeterminism_warning": true,
+      "checkpoint_no_input_grad_warning": true,
+      "offline_peft_config_warning": true
+    }
+  ],
+  "all_recorded_runs_pass": true,
+  "total_passed_updates": 296,
+  "total_passed_training_conditions": 1488
+}

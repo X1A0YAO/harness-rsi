@@ -1,0 +1,79 @@
+COMMAND: nvidia-smi
+EXIT: 0
+Thu Nov 12 22:38:06 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 621.14                 KMD Version: 621.14        CUDA UMD Version: 13.5     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 4060 Ti   WDDM  |   00000000:01:00.0  On |                  N/A |
+| 31%   34C    P8              7W /  160W |    2071MiB /   8188MiB |     26%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A            1164    C+G   ...t\Edge\Application\msedge.exe      N/A      |
+|    0   N/A  N/A            1556    C+G   ...ogram Files\Zotero\zotero.exe      N/A      |
+|    0   N/A  N/A            2428    C+G   ...am Files\DeepSeek Harness.exe      N/A      |
+|    0   N/A  N/A            4664    C+G   ...y\StartMenuExperienceHost.exe      N/A      |
+|    0   N/A  N/A            6500    C+G   C:\Windows\explorer.exe               N/A      |
+|    0   N/A  N/A            6704    C+G   ..._8wekyb3d8bbwe\XboxPcTray.exe      N/A      |
+|    0   N/A  N/A           10828    C+G   ..._cw5n1h2txyewy\SearchHost.exe      N/A      |
+|    0   N/A  N/A           11496    C+G   ...2txyewy\CrossDeviceResume.exe      N/A      |
+|    0   N/A  N/A           11684    C+G   ...indows\System32\ShellHost.exe      N/A      |
+|    0   N/A  N/A           12384    C+G   ...4__w2gh52qy24etm\Nahimic3.exe      N/A      |
+|    0   N/A  N/A           16080    C+G   ...2p2nqsd0c76g0\app\ChatGPT.exe      N/A      |
+|    0   N/A  N/A           16816    C+G   ....0.4341.42\msedgewebview2.exe      N/A      |
+|    0   N/A  N/A           17100    C+G   ...Chrome\Application\chrome.exe      N/A      |
+|    0   N/A  N/A           17396    C+G   ...t\Edge\Application\msedge.exe      N/A      |
+|    0   N/A  N/A           17708    C+G   ...IA app\CEF\NVIDIA Overlay.exe      N/A      |
+|    0   N/A  N/A           19004    C+G   ...ows\System32\NahimicSvc64.exe      N/A      |
+|    0   N/A  N/A           19596    C+G   ...IA app\CEF\NVIDIA Overlay.exe      N/A      |
+|    0   N/A  N/A           22036    C+G   ...cw5n1h2txyewy\WidgetBoard.exe      N/A      |
+|    0   N/A  N/A           23780    C+G   ...5n1h2txyewy\TextInputHost.exe      N/A      |
+|    0   N/A  N/A           24024    C+G   ...Chrome\Application\chrome.exe      N/A      |
+|    0   N/A  N/A           24044    C+G   ...ntrolPanel\SystemSettings.exe      N/A      |
+|    0   N/A  N/A           24076    C+G   ...t\Edge\Application\msedge.exe      N/A      |
+|    0   N/A  N/A           25064    C+G   ...2p2nqsd0c76g0\app\ChatGPT.exe      N/A      |
+|    0   N/A  N/A           26528    C+G   ...8bbwe\PhoneExperienceHost.exe      N/A      |
+|    0   N/A  N/A           26708    C+G   ...2p2nqsd0c76g0\app\ChatGPT.exe      N/A      |
+|    0   N/A  N/A           27968    C+G   ...2p2nqsd0c76g0\app\ChatGPT.exe      N/A      |
+|    0   N/A  N/A           29620    C+G   ...em32\ApplicationFrameHost.exe      N/A      |
+|    0   N/A  N/A           30400    C+G   ...les\Tencent\Weixin\Weixin.exe      N/A      |
+|    0   N/A  N/A           30536    C+G   ...\codex-computer-use-swift.exe      N/A      |
+|    0   N/A  N/A           30944    C+G   ...ns\RadiumWMPF\WeChatAppEx.exe      N/A      |
+|    0   N/A  N/A           32512    C+G   ...xyewy\ShellExperienceHost.exe      N/A      |
+|    0   N/A  N/A           32852    C+G   ...am Files\DeepSeek Harness.exe      N/A      |
+|    0   N/A  N/A           32988    C+G   ...Chrome\Application\chrome.exe      N/A      |
+|    0   N/A  N/A           33912    C+G   ...yb3d8bbwe\WindowsTerminal.exe      N/A      |
+|    0   N/A  N/A           34524    C+G   ...es\maoxiong-vpn\flwebsite.exe      N/A      |
+|    0   N/A  N/A           36232    C+G   ...ogram Files\Zotero\zotero.exe      N/A      |
+|    0   N/A  N/A           37788    C+G   ...yb3d8bbwe\Notepad\Notepad.exe      N/A      |
+|    0   N/A  N/A           38776    C+G   ...ogram Files\Zotero\zotero.exe      N/A      |
++-----------------------------------------------------------------------------------------+
+
+COMMAND: nvidia-smi --query-gpu=name,memory.total,memory.free,driver_version --format=csv
+EXIT: 0
+name, memory.total [MiB], memory.free [MiB], driver_version
+NVIDIA GeForce RTX 4060 Ti, 8188 MiB, 5879 MiB, 621.14
+
+COMMAND: python --version
+EXIT: 9009
+
+COMMAND: wsl --list --verbose
+EXIT: 0
+  NAME      STATE           VERSION
+
+* Ubuntu    Stopped         2
+
+
+
+COMMAND: python -c <selected-package metadata probe; see collect_environment.ps1>
+EXIT: 9009
+

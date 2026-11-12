@@ -1,0 +1,6 @@
+.venv-round1/
+.cache-round1/
+__pycache__/
+**/__pycache__/
+runs/**/adapter/
+round1_results/.sync-tmp/

@@ -1,0 +1,9 @@
+{
+  "original_install": "Official PyTorch cu128 index; slow CUDA dependency downloads, still progressing, no exception observed. Intentionally stopped after about 26 minutes for one source-routing repair.",
+  "pypi_probe_64k": {"bytes": 65536, "seconds": 1.243512217999978, "http_status": 206},
+  "pypi_probe_1m": {"bytes": 1048576, "seconds": 3.6469733030000953, "http_status": 206},
+  "official_torch_wheel_head_status": 200,
+  "repair": "Keep torch 2.9.1+cu128 from official direct wheel URL; obtain NVIDIA dependency packages via PyPI. Keep all other version pins.",
+  "repair_limits_seconds": {"torch_and_cuda_dependencies": 1200, "remaining_packages": 600},
+  "paid_api_calls": 0
+}

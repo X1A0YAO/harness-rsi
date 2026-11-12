@@ -1,0 +1,10 @@
+{
+  "reason": "Original fixed-revision model download hit 1200-second timeout, before GPU runs",
+  "model_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "repair": "HF_HUB_DISABLE_XET=1; HTTP resume; verify SHA256 of every weight shard",
+  "download_timeout_seconds": 1800,
+  "maximum_download_repairs": 1,
+  "training_changes": false,
+  "gpu_training_previously_started": false,
+  "expected_gpu_arms": "2 four-update smoke runs then 3 prescribed arms for seeds 42,43,44 if gates pass"
+}

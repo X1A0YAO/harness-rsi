@@ -1,0 +1,79 @@
+{
+  "timestamp": "2026-11-12T22:38:09.1192932+08:00",
+  "os": {
+    "Caption": "Microsoft Windows 11 家庭版 中文版",
+    "Version": "10.0.26200",
+    "OSArchitecture": "64 位"
+  },
+  "disks": [
+    {
+      "Name": "C",
+      "Used": 298085609472,
+      "Free": 24036933632
+    },
+    {
+      "Name": "D",
+      "Used": 133108789248,
+      "Free": 566590242816
+    },
+    {
+      "Name": "Temp",
+      "Used": 298085609472,
+      "Free": 24036933632
+    }
+  ],
+  "executables": [
+    {
+      "Name": "python.exe",
+      "Source": "C:\\Users\\64313\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+    },
+    {
+      "Name": "python3.exe",
+      "Source": "C:\\Users\\64313\\AppData\\Local\\Microsoft\\WindowsApps\\python3.exe"
+    },
+    {
+      "Name": "wsl.exe",
+      "Source": "C:\\WINDOWS\\system32\\wsl.exe"
+    },
+    {
+      "Name": "gh.exe",
+      "Source": "C:\\Program Files\\GitHub CLI\\gh.exe"
+    },
+    {
+      "Name": "uv.exe",
+      "Source": "C:\\Users\\64313\\.local\\bin\\uv.exe"
+    }
+  ],
+  "script_missing": true,
+  "native_checks": [
+    {
+      "command": "nvidia-smi",
+      "exit_code": 0,
+      "output": "Thu Nov 12 22:38:06 2026       \r\n+-----------------------------------------------------------------------------------------+\r\n| NVIDIA-SMI 621.14                 KMD Version: 621.14        CUDA UMD Version: 13.5     |\r\n+-----------------------------------------+------------------------+----------------------+\r\n| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |\r\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\r\n|                                         |                        |               MIG M. |\r\n|=========================================+========================+======================|\r\n|   0  NVIDIA GeForce RTX 4060 Ti   WDDM  |   00000000:01:00.0  On |                  N/A |\r\n| 31%   34C    P8              7W /  160W |    2071MiB /   8188MiB |     26%      Default |\r\n|                                         |                        |                  N/A |\r\n+-----------------------------------------+------------------------+----------------------+\r\n\r\n+-----------------------------------------------------------------------------------------+\r\n| Processes:                                                                              |\r\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\r\n|        ID   ID                                                               Usage      |\r\n|=========================================================================================|\r\n|    0   N/A  N/A            1164    C+G   ...t\\Edge\\Application\\msedge.exe      N/A      |\r\n|    0   N/A  N/A            1556    C+G   ...ogram Files\\Zotero\\zotero.exe      N/A      |\r\n|    0   N/A  N/A            2428    C+G   ...am Files\\DeepSeek Harness.exe      N/A      |\r\n|    0   N/A  N/A            4664    C+G   ...y\\StartMenuExperienceHost.exe      N/A      |\r\n|    0   N/A  N/A            6500    C+G   C:\\Windows\\explorer.exe               N/A      |\r\n|    0   N/A  N/A            6704    C+G   ..._8wekyb3d8bbwe\\XboxPcTray.exe      N/A      |\r\n|    0   N/A  N/A           10828    C+G   ..._cw5n1h2txyewy\\SearchHost.exe      N/A      |\r\n|    0   N/A  N/A           11496    C+G   ...2txyewy\\CrossDeviceResume.exe      N/A      |\r\n|    0   N/A  N/A           11684    C+G   ...indows\\System32\\ShellHost.exe      N/A      |\r\n|    0   N/A  N/A           12384    C+G   ...4__w2gh52qy24etm\\Nahimic3.exe      N/A      |\r\n|    0   N/A  N/A           16080    C+G   ...2p2nqsd0c76g0\\app\\ChatGPT.exe      N/A      |\r\n|    0   N/A  N/A           16816    C+G   ....0.4341.42\\msedgewebview2.exe      N/A      |\r\n|    0   N/A  N/A           17100    C+G   ...Chrome\\Application\\chrome.exe      N/A      |\r\n|    0   N/A  N/A           17396    C+G   ...t\\Edge\\Application\\msedge.exe      N/A      |\r\n|    0   N/A  N/A           17708    C+G   ...IA app\\CEF\\NVIDIA Overlay.exe      N/A      |\r\n|    0   N/A  N/A           19004    C+G   ...ows\\System32\\NahimicSvc64.exe      N/A      |\r\n|    0   N/A  N/A           19596    C+G   ...IA app\\CEF\\NVIDIA Overlay.exe      N/A      |\r\n|    0   N/A  N/A           22036    C+G   ...cw5n1h2txyewy\\WidgetBoard.exe      N/A      |\r\n|    0   N/A  N/A           23780    C+G   ...5n1h2txyewy\\TextInputHost.exe      N/A      |\r\n|    0   N/A  N/A           24024    C+G   ...Chrome\\Application\\chrome.exe      N/A      |\r\n|    0   N/A  N/A           24044    C+G   ...ntrolPanel\\SystemSettings.exe      N/A      |\r\n|    0   N/A  N/A           24076    C+G   ...t\\Edge\\Application\\msedge.exe      N/A      |\r\n|    0   N/A  N/A           25064    C+G   ...2p2nqsd0c76g0\\app\\ChatGPT.exe      N/A      |\r\n|    0   N/A  N/A           26528    C+G   ...8bbwe\\PhoneExperienceHost.exe      N/A      |\r\n|    0   N/A  N/A           26708    C+G   ...2p2nqsd0c76g0\\app\\ChatGPT.exe      N/A      |\r\n|    0   N/A  N/A           27968    C+G   ...2p2nqsd0c76g0\\app\\ChatGPT.exe      N/A      |\r\n|    0   N/A  N/A           29620    C+G   ...em32\\ApplicationFrameHost.exe      N/A      |\r\n|    0   N/A  N/A           30400    C+G   ...les\\Tencent\\Weixin\\Weixin.exe      N/A      |\r\n|    0   N/A  N/A           30536    C+G   ...\\codex-computer-use-swift.exe      N/A      |\r\n|    0   N/A  N/A           30944    C+G   ...ns\\RadiumWMPF\\WeChatAppEx.exe      N/A      |\r\n|    0   N/A  N/A           32512    C+G   ...xyewy\\ShellExperienceHost.exe      N/A      |\r\n|    0   N/A  N/A           32852    C+G   ...am Files\\DeepSeek Harness.exe      N/A      |\r\n|    0   N/A  N/A           32988    C+G   ...Chrome\\Application\\chrome.exe      N/A      |\r\n|    0   N/A  N/A           33912    C+G   ...yb3d8bbwe\\WindowsTerminal.exe      N/A      |\r\n|    0   N/A  N/A           34524    C+G   ...es\\maoxiong-vpn\\flwebsite.exe      N/A      |\r\n|    0   N/A  N/A           36232    C+G   ...ogram Files\\Zotero\\zotero.exe      N/A      |\r\n|    0   N/A  N/A           37788    C+G   ...yb3d8bbwe\\Notepad\\Notepad.exe      N/A      |\r\n|    0   N/A  N/A           38776    C+G   ...ogram Files\\Zotero\\zotero.exe      N/A      |\r\n+-----------------------------------------------------------------------------------------+\r\n"
+    },
+    {
+      "command": "nvidia-smi --query-gpu=name,memory.total,memory.free,driver_version --format=csv",
+      "exit_code": 0,
+      "output": "name, memory.total [MiB], memory.free [MiB], driver_version\r\nNVIDIA GeForce RTX 4060 Ti, 8188 MiB, 5879 MiB, 621.14\r\n"
+    },
+    {
+      "command": "python --version",
+      "exit_code": 9009,
+      "output": ""
+    },
+    {
+      "command": "wsl --list --verbose",
+      "exit_code": 0,
+      "output": "  NAME      STATE           VERSION\r\n\r\n* Ubuntu    Stopped         2\r\n\r\n\r\n"
+    },
+    {
+      "command": "python -c <selected-package metadata probe; see collect_environment.ps1>",
+      "exit_code": 9009,
+      "output": ""
+    }
+  ],
+  "wsl_runtime_inspected": false,
+  "packages_installed": false,
+  "model_downloaded": false,
+  "training_started": false
+}
