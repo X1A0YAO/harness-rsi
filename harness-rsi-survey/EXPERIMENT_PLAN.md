@@ -7,15 +7,15 @@
 
 ## 1. 基础设施
 
-### 1.1 Harness 载体与组件划分（固定）
+### 1.1 Harness 载体与组件划分（固定；阶段 0 T3.2 修订版）
 - **载体：mini-SWE-agent v2**（选它的理由：~100 行主循环、线性 history（trajectory==messages，失败分析零解析成本）、YAML config 即组件参数面、subprocess.run 独立执行利于快照复现、社区已用作 FT/RL 基线）。
-- **组件集 n=5**（对齐 ModularRSI 五模块以便可比，映射到 mini 的 config/代码面）：
+- **组件集 n=5（修订版，砍掉平凡组件 env_execution 与 budget_control——理由与权衡论证见 BUDGET_AND_SURFACE.md T3.2；与 ModularRSI 五模块/CCI 五组件仍可对话）**：
   1. `system_prompt`（YAML system_template + instance_template）
   2. `action_interface`（actions_text vs actions_toolcall vs response 模式）
-  3. `context_management`（history 截断/压缩策略；mini 的线性 history 处理钩子）
-  4. `env_execution`（local/docker/swerex 切换 + 安装模板）
-  5. `budget_control`（step_limit/cost_limit 及超限行为）
-- 每 proposal 强制 (component, hypothesis, diff) 三元组（RRSI 式，代码校验 diff 属于该组件的文件/config 键——`rrsi/components.py` 的 signals 思路）。
+  3. `context_compression`（截断 vs 摘要 vs 分层保留——真权衡：token 预算 vs 信息保真）
+  4. `error_recovery`（失败命令的重试/回滚/换策略——需加钩子 [估算 ~150 行]）
+  5. `verification`（提交前自测/检查——需加钩子 [估算 ~120 行]；继承 budget 类权衡的非平凡版本）
+- 每 proposal 强制 (component, hypothesis, diff) 三元组（RRSI 式，代码校验 diff 属于该组件的文件/config 键——`rrsi/components.py` 的 signals 思路；逐组件校验规则见 BUDGET_AND_SURFACE.md 表）。
 
 ### 1.2 模型配置（固定，除非消融声明）
 | 角色 | 模型 | 理由 |
@@ -57,6 +57,7 @@
 - **设置**：B2（ledger 选择）vs B2+C³A 门控（噪声带外才接受）vs B5（贪心分块），同预算。
 - **指标**：ID held-out / OOD 三套的 RelLift95(B)（Beyond Prompts 协议）+ 平均 lift + worst-condition lift；regression rate（接受后 held-out 反而掉的轮数占比）；token 成本。
 - **成功标准**：同预算下 OOD 平均与 worst-case 均优于 B2/B5；regression rate 显著下降（归因门控的直接预测）。
+- **【主图·升格】归因质量 vs 端到端增益相关性（阶段 0 T4.9：从风险监控升格为论文主图）**：横轴 = 该 (组件, 轮次) 的 directedness 提升（E1 实测），纵轴 = 对应 OOD lift，每点一个 (组件, 轮次) 样本；Spearman ρ + 置信带。**相关性弱也必须画**——弱相关本身是可发表的发现（提示"归因准 ≠ 端到端好"，直接对话 He 2026 的"target repair ⇏ held-out improvement"警示），不得因结果难看而撤图。
 
 ### E3：H2 kill test — 训练是否必要、归因是否有用
 - **臂**（同 proposer 底座、同总评估预算）：
@@ -72,13 +73,16 @@
 - **指标**：learning-to-improve 曲线（每轮 Δ vs 冻结臂）、样本效率（达到冻结臂最终分所需 run 数）、以及 HUINHB 两能力分解（updating vs benefit 分别度量）。
 - 这是 Evo² 未做的评测（其 §4.3 只测 harness 迁移；§4.6 未确认有此协议——投稿前须复查新版）。
 
-### E5：消融
+### E5：消融（阶段 0 T4.8 修订版）
 1. 归因预算 |D_cf|/k_cf 扫描（10/20/40 题 × 1/2 trials）→ 归因质量-开销曲线。
 2. λ ∈ {0, 0.25, 0.5, 1}（CI-GRPO）。
 3. Shapley 段级分配 vs bundle 平分（token credit 广播方式）。
-4. S²IC 的 factorial 预筛开关（交互项何时值得测）。
-5. seed 配对开关（CRN vs 独立采样）→ 方差缩减实证。
+4. S²IC 的 factorial 预筛开关（交互项何时值得测；预筛判据已改为 TOST 等价性检验，见 THEORY_APPENDIX T1.4）。
+5. **配对方式三档：CUPED（协变量=基线通过率/轨迹长度/失败类型）/ CRN（seed 配对）/ 无配对** → 方差缩减实证（合成基准已实测：CUPED 相对无配对降方差 17–18%，CRN 视 ρ 而定 7–48%，见 sim_results/variance_reduction.csv）。
 6. proposer 尺寸 8B vs 14B（vs 冻结 72B 的效率对比）。
+7. **归因频率**（新增）：每轮 / 每 3 轮 / 自适应（CI 宽度触发）——归因开销与信号新鲜度的权衡。
+8. **ledger 摘要算子**（新增）：state 中历史 (Δ,CI) 的压缩方式——top-k 组件 × 最近 m 轮 × 失败簇质心 的组合消融（设计缺口补全，见 ALGORITHM_DESIGN 末节）。
+9. **SFT 数据来源**（新增）：API 蒸馏 vs 混入 8B 自采样 rejection-sampling 成功轨迹（比例 100/50/0%）——off-support 分布偏移的缓解验证（Evo² 同模型双角色无此问题，我们解耦了必须处理）。
 
 ## 4. 统计与复现规范
 - 所有主表：≥3 随机种子（搜索/训练/评估各维度），task-level paired bootstrap 95% CI（RRSI E.2 协议），报 exact p。
@@ -96,10 +100,15 @@
 | Proposer 学习性 | learning-to-improve 曲线斜率、样本效率比、updating/benefit 分解分数 |
 | 接受质量 | patch acceptance rate（通过噪声带比例）、负贡献剔除率 |
 
-## 6. 预算估算（设计期，不运行）
-- E1/E2（黑盒为主）：~15k~25k executor runs ≈ SWE-bench Lite 级任务 × 平均 3~5 min → 单卡 API 预算约 $2k~5k 量级。
-- E3（GRPO）：4 臂 × 20~30 步 × ~1e4 runs/步过大——必须用 E5.1 的最小可行归因预算（|D_cf|=15, k=1）+ 组内复用（同 state 的 G bundle 共享父评估）；目标压到每臂 ≤4e4 runs。开源 8B LoRA 训练本身 <$200 GPU。
-- 总体：设计为"单实验室可负担"，明确低于 RRSI/DGM 级别（DGM 系 8000 plans/次，SBCO 以此为对照）。
+## 6. 预算估算（阶段 0 T3.1 修订版——原数字作废，以 BUDGET_AND_SURFACE.md 为准）
+- **原估计（已废弃）**：E1/E2 15k–25k runs / $2k–5k；E3 每臂 ≤4e4——与 ALGORITHM_DESIGN 方案四自算（2e5–3e5 runs/臂）矛盾 1–2 个数量级，阶段 0 工作令确认其为空中楼阁。
+- **修订后（全部 [估算]，推导与单价假设见 BUDGET_AND_SURFACE.md T3.1）**：
+  - 载体改为自建脚本任务（30s–2min/run，成本降 5–10×）；SWE-bench 只做里程碑与最终 ID/OOD 评测。
+  - R_out 用 |D|=30 探针集 + 轮换，全集仅每 5 步跑；G=4、N_state=2；异步 off-policy GRPO（staleness≤2 + importance 截断）。
+  - E1+E2（MVP）≈ **1.05e4 runs，$10–30**（门 A 第 3 条：MVP ≤$500 有 10 倍余量）。
+  - E3 四臂合计 ≈ **1.5e4 runs，$20–50**（每臂 ≤2e4 ✓）；E4 + 最终评测 ≈ 2.6e3 runs。
+  - **与 T2 模拟的对接警示**：|D|=30×k=1 的探针在 α=0.05/30 下对任何现实效应 power≈0（sim_results 实测）——探针只承担 GRPO 组内相对排序职责，单点归因判据只在 E1/E2 的全额预算处发生；若采纳 OBJECTIONS 第 1 条的 α-spending + ε_eq 修正，门控判定力才能在小预算下成立。
+  - 全阶段总计 ≈ 2.8e4 runs / $40–100，仍低于 RRSI/DGM 级（DGM 系 8000 plans/次）。
 
 ## 7. 任务书四个"重点回答"的对应
 

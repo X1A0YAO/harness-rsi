@@ -52,7 +52,7 @@
 | **DSPy** (2310.03714) | pipeline 模块参数编译 | 程序化 harness 表示先例 |
 | **COMA** (1705.08926, AAMAS 2018——注意 rl-credit 团队勘误：任务书给的 1707.04395 有误，正确为 1705.08926) | 反事实 multi-agent credit（marginalized Q 基线） | 思想迁移：marginalized-S 反事实基线（去掉组件 i） |
 | **GRPO** (2402.03300 §2.2.1) / **PPO** (1707.06347) / **DPO** (2305.18290, NeurIPS 2023) | 组内相对优势 / token-level on-policy / 偏好对离线 | H2 算法基座；GRPO 组内对比=粗粒度反事实 |
-| **Shapley/SHAP、RUDDER (1806.07857)、HCA (1912.02503)、CheckList (2005.04118)** | 博弈论归因 / 时间信用回溯 / 后见之明信用 / 行为测试 | H1 方法论工具箱（Shapley 用于 prompt/agent 组件的先例：未发现——空白证据） |
+| **Shapley/SHAP、RUDDER (1806.07857)、HCA (1912.02503)、CheckList (2005.04118)** | 博弈论归因 / 时间信用回溯 / 后见之明信用 / 行为测试 | H1 方法论工具箱（Shapley 用于 agent 组件的先例见第二梯队 SkillSV/HiveMind/CCI 条目） |
 | **ToolRL (2504.13958) / ToolFormer (2302.04761)** | RL 训工具使用（改 Executor 权重） | 问题设定正交（我们 Executor 冻结） |
 | **FunSearch (Nature 625:468 2024) / AlphaEvolve（编号未确认） / EoH (2401.02051) / LLaMEA (2405.20132)** | 程序/元启发式进化 | 搜索范式参考 |
 

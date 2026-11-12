@@ -36,7 +36,7 @@
 |---|---|
 | 工程难度 | 中（RRSI 的 Domain-adapter 模式开源可抄；mini-SWE-agent 组件面窄是优点）；快照复现与 seed 配对是主要工程风险点 |
 | E1/E2 预算 | ~15k–25k executor runs ≈ $2k–5k API + 少量本地 |
-| E3（GRPO）预算 | 必须用最小归因预算（|D_cf|=15,k=1）+ 组内父评估共享，目标每臂 ≤4e4 runs；8B LoRA 训练 <$200 |
+| E3（GRPO）预算 | 已按 BUDGET_AND_SURFACE.md T3.1 压缩对齐：脚本任务载体 + 探针集（|D|=30 轮换）+ G=4/N_state=2 + 异步 off-policy（staleness≤2）→ 每臂 ≤2e4 runs，四臂合计 ≈1.5e4 runs、$20–50 [估算]；8B LoRA 训练 <$200。原"每臂≤4e4"与方案四自算 2e5–3e5 的矛盾已在 T3.1 解决 |
 | 主要风险 | ①λ=0 打平（→转 measurement paper，E1/E2 已自洽）；②CI 过宽（→sign-only credit 缩窗）；③Evo²/RRSI 团队出 v2 抢占（投稿前复查 arXiv；我们的差异点在"回路内+credit 转化"，短期难被覆盖）；④He 2026 式风险：归因准≠端到端好（必须报告相关性分析，负相关也诚实写） |
 
 ## 5. 模型与工程配置推荐（任务书第 5 节的答案）

@@ -109,8 +109,13 @@ S2IC(H, D_evolve, M, B_int):
 3. 交互真实存在但高阶 → factorial 预筛漏检（报告检测功效；限定声明到二阶）。
 
 ### 与现有方法的区别
-- 无人对 harness 组件修改做 Shapley/交互分解（检索记录见 notes/rl-credit/）；DyLAN 的重要性分数是观察性的 agent 角色分数；SHAP 是特征归因（输入维）非修改归因（结构维）。
+- vs SkillSV（2608.04562）：统计机器（paired deletion、rollout 预算化估计）继承自它并诚实标注；增量是回路内（进化每轮在线）、修改级（对 proposer 的 patch 而非 skill 静态单元）、credit 外传（供选择器与训练器消费）。
+- vs CCI（2605.05716）：factorial+Shapley 的分析设计与它对话；增量是用于 bundle 信用分解与训练信号，而非静态子集选择。
+- vs HiveMind（2512.06432）：粒度（harness 组件 vs agent 节点）× 动作（参数化 proposer 训练 vs prompt 重写）。
+- vs CHILL-Harness（2607.25825）：离线 patch 优化 vs 运行时编排选择。
+- DyLAN 的重要性分数是观察性的 agent 角色分数；SHAP 是特征归因（输入维）非修改归因（结构维）。
 - 与 Co-Evolving (2609.09134) 的关系：他们报告 model×harness 交互现象，我们估计 component×component 交互并用于分解。
+- （更早版本"无人对 harness 组件修改做 Shapley/交互分解"的表述已删除——与 NOVELTY_ANALYSIS §1.6 冲突，以 §1.6 口径为准。）
 
 ---
 
@@ -207,7 +212,7 @@ CI-GRPO(proposer π_θ (开源小模型), executor E (冻结), SFT 数据warm st
 
 ### 与现有方法的区别
 - vs Evo²：同 GRPO 底座，但 advantage 构造从 outcome-diff → 组件 credit（含不确定性）；段级 token 分配；executor/evolver 解耦（小 proposer + 强 executor）。
-- vs Agent Lightning：它训练 agent 内 policy LLM（temporal credit 分摊到调用）；我们训练元级 proposer（structural credit 分配到组件修改）。
+- vs Agent Lightning（2508.03680，v1.0 = 2608.17528）：它训练 agent 内 policy LLM（temporal credit 分摊到 LLM 调用，harnessed agentic RL 范式下 trainer 只见请求-响应对）；我们训练元级 proposer（structural credit 分配到组件修改），且其 in-context（APO）/parameter 双模式共享数据接口的思路被我们的 CCB-HO→CI-GRPO 两级路线继承。
 - vs RLPrompt/FlowReasoner：单组件/一次性 workflow → 多组件持久 harness。
 
 ---
@@ -218,3 +223,17 @@ CI-GRPO(proposer π_θ (开源小模型), executor E (冻结), SFT 数据warm st
 2. **论文最小闭环**：C³A（归因协议）→ 证明归因质量（directedness 复刻 He 2026 指标）→ CI-GRPO λ-ablation（λ=0 vs λ>0）证明 credit-informed 训练增益 → S²IC 交互消融（何时必要）。
 3. **优先级**：C³A > CI-GRPO(λ) > CCB-HO(kill test) > S²IC（若时间紧，S²IC 可降级为 C³A 的 leave-one-out 复核）。
 4. **风险对冲**：若 credit-informed 无增益 → 论文转为"归因质量诊断"（He 2026 路线的组件版，measurement paper 仍有价值）；若 GRPO 预算超限 → CCB-HO 承载 H2 黑盒结论。
+
+## 5. 两个设计缺口的补全（阶段 0 补写，本阶段不实现）
+
+### 5.1 ledger 摘要算子（state 溢出问题）
+state 里塞全部历史 (Δ, CI) 会撑爆 8B proposer 的 context。摘要算子 Ψ 的固定结构：
+- **top-k 组件**（k=5）：按 |Δ̂_i| 的 CI 下界绝对值排序，保留最大的 k 个组件的 (Δ̂_i, CI_i, 簇分解 top-2)；
+- **最近 m 轮**（m=3）：时间近因窗口，防止 stale 信号主导；
+- **失败簇质心**：每簇的代表性失败摘要（1–2 句），由 analyst 生成、按簇聚合去重。
+- Ψ 输出 ≤1.5k token 的结构化摘要（JSON→NL 模板化）。消融：E5.8 对比 {top-k, 时间窗, 质心} 的组合贡献。
+
+### 5.2 SFT 分布偏移（off-support 问题）
+API proposer（DeepSeek-V3/GPT-5-mini）蒸馏的 SFT 语料会让 8B 初始 policy 落在**off-support 区域**：8B 自己 rollout 时到达的 (state, action) 分布与 API 高质量轨迹的分布不重叠，GRPO 初期 importance ratio 失控。Evo² 无此问题（executor=evolver 同模型，SFT 数据自产自销）；我们解耦了角色，必须处理：
+- **方案（冻结）**：SFT 语料 = 70% API 蒸馏（质量）+ 30% 8B 自采样 rejection-sampling 成功轨迹（支撑集覆盖）。8B 自采样在 CCB-HO 阶段顺带产出（bandit 已在采样），无额外评估成本——只有被接受（通过噪声带）的 8B 轨迹入库。
+- 验证：消融 E5.9（100/50/0% 混合比）观察 GRPO 前 5 步的 importance ratio 漂移与策略熵崩塌。

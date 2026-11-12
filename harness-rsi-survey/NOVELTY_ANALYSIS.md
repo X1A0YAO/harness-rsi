@@ -43,7 +43,7 @@
 **Ranked**：
 1. **把组件级因果估计转化为可学习的 advantage/reward shaping**（credit-informed training）——没有任何工作做这一步（Evo² 是 outcome-diff，Agent Lightning 是 temporal 分摊）。
 2. **有限预算下的序贯反事实归因协议**（置信序列 + 自适应分配 trial 到不确定度高的组件）——把 best-arm identification / bandit 实验设计引入 harness 优化。
-3. **交互项的廉价估计**（2^k factorial 的分数阶设计 / Shapley 的 permutation 采样在 harness 语境的实例化）。
+3. ~~交互项的廉价估计~~（**降级为工具而非贡献**：CCI 2605.05716 已做 2^k 全因子+精确 Shapley+交互项；我们仅将其实例化为 bundle 信用分解的内部工具）。
 4. 归因质量的评测协议本身（directedness for components）可成为次贡献。
 
 ### 1.5 哪些想法应该直接放弃？
@@ -139,6 +139,6 @@
 
 ## 4. 最终定位建议（一句话版本）
 
-> **主贡献**：首个把 harness 组件修改的因果贡献做统计估计（反事实干预+不确定性量化+交互项）并证明该信号能改进 harness improvement policy 训练（credit-informed GRPO）的工作；在 RRSI 协议 + RelLift95 + He 三分协议的并集上评测，以 Evo²/RRSI/SBCO/ModularRSIA 为 baseline。
+> **主贡献**（四要素乘积口径，见 §1.6）：harness 组件粒度的**修改级**归因（proposer patch 为对象），在**离线改进回路内**在线进行（预算受控、序贯、带不确定性量化），并将 credit **转化为参数化 proposer 的训练信号**（credit-informed GRPO）——该四要素乘积经系统检索确认无人占位；在 RRSI 协议 + RelLift95 + He 三分协议的并集上评测，以 Evo²/RRSI/SBCO/ModularRSI 为 baseline。（不再使用"首个把组件修改因果贡献做统计估计"的宽口径表述——SkillSV/CCI/HiveMind 已分别占据统计机器/静态因子分解/agent 节点闭环。）
 > **次贡献**：evolver learning-to-improve 评测协议（回应 HUINHB）。
 > **明确不做**：再提"训练 proposer"作为首创；再提"模块化进化"作为首创。
