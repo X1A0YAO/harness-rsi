@@ -56,6 +56,7 @@
 | **GRPO** (2402.03300 §2.2.1) / **PPO** (1707.06347) / **DPO** (2305.18290, NeurIPS 2023) | 组内相对优势 / token-level on-policy / 偏好对离线 | H2 算法基座；GRPO 组内对比=粗粒度反事实 |
 | **Shapley/SHAP、RUDDER (1806.07857)、HCA (1912.02503)、CheckList (2005.04118)** | 博弈论归因 / 时间信用回溯 / 后见之明信用 / 行为测试 | H1 方法论工具箱（Shapley 用于 agent 组件的先例见第二梯队 SkillSV/HiveMind/CCI 条目） |
 | **ToolRL (2504.13958) / ToolFormer (2302.04761)** | RL 训工具使用（改 Executor 权重） | 问题设定正交（我们 Executor 冻结） |
+| **Harness Scaling for Agentic RL** (2610.29458) / **Mid-Harness** (2609.39982) / **StateM** (2608.15089)（open-world 子家族补查 2026-11-12，notes/lead/open-world-family-search.md） | harness 多样性作 RL 训练维度（改权重）/ 动作级 test-time 采样+验证 / 人工 runbook 工程极致（$15 达 95.3% TB2.1 raw） | 仅方法论借鉴（三篇均无组件统计归因、无 credit 转化；Mid-Harness=CCB-HO 的动作级亲戚，"弱 verifier 下采样无益"与 He 2026 互证；StateM 是 harness 层性价比的动机证据与高 bar 反例） |
 | **FunSearch (Nature 625:468 2024) / AlphaEvolve（编号未确认） / EoH (2401.02051) / LLaMEA (2405.20132)** | 程序/元启发式进化 | 搜索范式参考 |
 
 ## 关键横向结论

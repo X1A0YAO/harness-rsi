@@ -35,13 +35,15 @@ def gh_json(endpoint: str, method: str = "GET", body: dict | None = None,
         args += ["--input", "-"]
     import time
     last = None
-    for attempt in range(retries):
+    total_tries = retries
+    for attempt in range(total_tries):
         r = subprocess.run(["gh", "api", *args], capture_output=True, input=data)
         if r.returncode == 0:
             return json.loads(r.stdout) if r.stdout.strip() else {}
         last = r.stderr.decode()
-        time.sleep(2 * (attempt + 1))   # network resets happen; back off
-    raise RuntimeError(f"gh api {endpoint} failed after {retries}: {last}")
+        # connection-reset storms: exponential backoff up to 60s
+        time.sleep(min(60, 3 * (2 ** attempt)))
+    raise RuntimeError(f"gh api {endpoint} failed after {total_tries}: {last}")
 
 
 def local_commits() -> list[str]:
@@ -79,8 +81,10 @@ def main():
     # resume support: if remote master already exists, skip local commits
     # already present (match by commit message of HEAD chain).
     try:
-        ref = gh_json(f"repos/{REPO}/git/ref/heads/master")
-        remote_head = ref["object"]["sha"]
+        refs = gh_json(f"repos/{REPO}/git/matching-refs/heads/master")
+        remote_head = refs[0]["object"]["sha"] if refs else None
+        if remote_head is None:
+            raise RuntimeError("no master ref")
         remote_msg = gh_json(
             f"repos/{REPO}/git/commits/{remote_head}")["commit"]["message"]
         # find how many of our commits (tail) are already pushed by matching
@@ -151,7 +155,8 @@ def main():
                 body["base_tree"] = tree_sha
             elif parent_sha:
                 body["base_tree"] = parent_sha
-            tree = gh_json(f"repos/{REPO}/git/trees", "POST", body)
+            tree = gh_json(f"repos/{REPO}/git/trees", "POST", body,
+                           retries=10)
             tree_sha = tree["sha"]
         msg = subprocess.run(["git", "log", "-1", "--format=%B", c],
                              capture_output=True, text=True,
@@ -168,13 +173,26 @@ def main():
 
     # create/force-update master to our root chain (bootstrap commit on
     # main becomes an unrelated orphan; default branch set to master)
+    updated = False
+    # NOTE: use the matching-refs endpoint for reads (singular ref path can
+    # 404 intermittently behind flaky networks) and PATCH via /git/refs/heads
     try:
-        gh_json(f"repos/{REPO}/git/ref/heads/master", "PATCH",
-                {"sha": parent_sha, "force": True})
-    except Exception:
-        gh_json(f"repos/{REPO}/git/refs", "POST",
-                {"ref": "refs/heads/master", "sha": parent_sha})
-    print(f"master -> {parent_sha}")
+        gh_json(f"repos/{REPO}/git/refs/heads/master", "PATCH",
+                {"sha": parent_sha, "force": True}, retries=10)
+        updated = True
+    except Exception as e1:
+        try:
+            gh_json(f"repos/{REPO}/git/refs", "POST",
+                    {"ref": "refs/heads/master", "sha": parent_sha})
+            updated = True
+        except Exception as e2:
+            if "already exists" in str(e2):
+                gh_json(f"repos/{REPO}/git/refs/heads/master", "PATCH",
+                        {"sha": parent_sha, "force": True}, retries=10)
+                updated = True
+            else:
+                raise
+    print(f"master -> {parent_sha} (updated={updated})")
     gh_json(f"repos/{REPO}", "PATCH", {"default_branch": "master"})
     print("default branch set to master")
 
