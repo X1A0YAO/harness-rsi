@@ -54,3 +54,5 @@ results/**/*.bin
 Thumbs.db
 .DS_Store
 sim_results/__pycache__/
+
+weight-space-rsi/
