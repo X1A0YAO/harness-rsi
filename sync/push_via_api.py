@@ -87,7 +87,8 @@ def main():
         # messages from the end
         msgs = subprocess.run(
             ["git", "log", "--reverse", "--format=%s", "HEAD"],
-            capture_output=True, text=True, check=True).stdout.splitlines()
+            capture_output=True, text=True, encoding="utf-8",
+            check=True).stdout.splitlines()
         done = 0
         for m in msgs:
             if m.strip() == remote_msg.strip():
@@ -153,7 +154,8 @@ def main():
             tree = gh_json(f"repos/{REPO}/git/trees", "POST", body)
             tree_sha = tree["sha"]
         msg = subprocess.run(["git", "log", "-1", "--format=%B", c],
-                             capture_output=True, text=True, check=True).stdout
+                             capture_output=True, text=True,
+                             encoding="utf-8", check=True).stdout or ""
         commit_body = {
             "message": msg.strip(),
             "tree": tree_sha,
