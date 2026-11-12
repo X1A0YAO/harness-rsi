@@ -56,3 +56,5 @@ Thumbs.db
 sim_results/__pycache__/
 
 weight-space-rsi/
+
+_remote-snapshot/
