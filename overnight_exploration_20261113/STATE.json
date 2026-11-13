@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-13T23:37:22.5744934+08:00",
+  "phase": "OFFLINE_ONLY_ORIGINAL_EXPERIMENT_FAILED",
+  "original_execution_status": "STOP_NO_RETRY",
+  "original_updates_completed": 16,
+  "completed_paired_seeds": 0,
+  "original_summary_sha256": "b2a0aee1510e1426c086756adb42d389d89060c8953ca91b388f16fd858167e9",
+  "effective_GPU_allowed": false,
+  "conditional_ceiling": {
+    "GPU_probes": 2,
+    "GPU_seconds": 3600,
+    "parameter_updates": 96,
+    "new_artifact_bytes": 2147483648
+  },
+  "consumed": {
+    "GPU_probes": 0,
+    "GPU_seconds": 0,
+    "GPU_model_loads": 0,
+    "training_updates": 0,
+    "paid_API_calls": 0,
+    "CPU_optimizer_map_attempts": 1,
+    "CPU_optimizer_map_retries": 0
+  },
+  "terminal_attempts": [
+    {
+      "scope": "optimizer_maps_cpu_v1",
+      "status": "STOP_NO_RETRY_CPU_GATE",
+      "log": "bottleneck_diagnostics/optimizer_maps_cpu_v1/cpu.log",
+      "session_id": 86430
+    }
+  ],
+  "live_handles": [],
+  "next_actions": [
+    "Preserve CPU failure; do not generate targets or run a model probe",
+    "Prepare offline actual-Harness protocol and cost/search baselines",
+    "Accumulate evidence and final morning report"
+  ],
+  "new_experiment_cutoff": "2026-11-14T08:00:00+08:00",
+  "report_deadline": "2026-11-14T08:30:00+08:00",
+  "automation_id": "harness-rsi",
+  "automation_status": "ACTIVE",
+  "morning_report_final": false,
+  "artifact_accounting": {
+    "registered_roots": [
+      "bottleneck_diagnostics/optimizer_maps_cpu_v1",
+      "bottleneck_diagnostics/finite_response_v1",
+      "overnight_exploration_20261113"
+    ],
+    "also_counted_full_documents": [
+      "README.md",
+      "paper/MECHANISM_STATUS_20261113.md"
+    ],
+    "tracked_bytes_before_state_refresh": 69272.0,
+    "conservative_reserved_bytes": 1117848.0,
+    "limit_bytes": 2147483648,
+    "note": "Full file sizes counted conservatively; 1MiB reserved for mutable records."
+  },
+  "last_live_process_snapshot": "overnight_exploration_20261113/RUNTIME_SNAPSHOT_233632.json"
+}

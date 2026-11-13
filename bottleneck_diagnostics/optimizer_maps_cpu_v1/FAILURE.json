@@ -1,0 +1,30 @@
+{
+  "status": "STOP_NO_RETRY_CPU_GATE",
+  "observed_at": "2026-11-13T23:26:31.1706411+08:00",
+  "exit_code": 1,
+  "terminal_exec_session": 86430,
+  "failed_source_line": 76,
+  "failed_map": null,
+  "coordinate_error": null,
+  "relative_error": null,
+  "counts": {
+    "tiny_CPU_reference_steps_completed": 3,
+    "full_vector_CPU_reference_steps_lower_bound": 1,
+    "full_vector_CPU_reference_steps_upper_bound": 5,
+    "model_instances": 0,
+    "model_forwards": 0,
+    "model_backwards": 0,
+    "GPU_calls": 0,
+    "training_updates": 0
+  },
+  "accepted_targets_exist": false,
+  "retry_count": 0,
+  "source_and_log_sha256": {
+    "analyze.py": "a94a2bfd4393810c61ba690a096b2a13469008890b9504c289cd1c7a756e7a99",
+    "exit_code": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "run.sh": "e84eb05390fd49f1110b94437f00c90b3b663397ccc6228f1d8d212b9d14d9c3",
+    "PLAN.md": "6271bfad5f00459ca3b054df66ee1af23c4d2bfbe3ee9cf7f047054279dc1d46",
+    "cpu.log": "06cc5a45d0df0b69ae60e161a34c4c8067982dcdb075f52aa6c98fdbf794233a"
+  },
+  "note": "Map name, exact step count and error magnitudes were not persisted before the failed assertion."
+}

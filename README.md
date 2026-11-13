@@ -228,3 +228,13 @@ This is explicitly a fixed-map proxy, because the single measured reconstruction
 error does not bound arbitrary sampled weights. No actual neural covariance, new
 training or transfer result is claimed. The manuscript and current mechanism ledger
 include these limits; the stopped long experiment remains stopped.
+
+The [overnight work record](overnight_exploration_20261113/WORK_LOG.md) follows the
+new single-night authorization. Because the original long experiment failed, work
+is restricted to offline analysis and preparation. A separate
+[CPU optimizer-reference check stopped](bottleneck_diagnostics/optimizer_maps_cpu_v1/FAILURE_REVIEW.md)
+at its strict agreement gate; no targets or model probes were produced or retried.
+The [direct finite-response proposal](bottleneck_diagnostics/finite_response_v1/REVIEW.md)
+is NOT_READY. An [actual language-task design](overnight_exploration_20261113/NEXT_REAL_TASK_DESIGN.md)
+now specifies a candidate IFEval-based harness, independent edits, budget accounting
+and search/transfer controls; no real-task or GPU execution has occurred.

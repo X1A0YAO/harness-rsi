@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/optimizer_maps_cpu_v1/analyze.py", line 76, in <module>
+    assert np.all(error<=allowance) and relative<=.01
+AssertionError

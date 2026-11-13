@@ -19,3 +19,11 @@
 来源：[正对照](../bottleneck_diagnostics/resume_seed42_v1/REPORT.md)、[端点诊断](../bottleneck_diagnostics/endpoint_geometry_v1/REPORT.md)、[中断长实验](../bottleneck_diagnostics/optimizer_history_execution_v2/REPORT.md)、[已有数组CPU定位](../bottleneck_diagnostics/gradient_mismatch_cpu_v1/REPORT.md)、[待审核路径协议](../bottleneck_diagnostics/gradient_mismatch_cpu_v1/PATH_REVIEW.md)。
 
 后续完成的来源：[路径检查](../bottleneck_diagnostics/backward_scaling_probe_v1/REPORT.md)、[固定向量符号](../bottleneck_diagnostics/response_robustness_cpu_v1/REPORT.md)、[信用/几何线性代理](../bottleneck_diagnostics/credit_geometry_proxy_cpu_v1/REPORT.md)。
+
+夜间补充：使用原联合梯度与保存AdamW状态的独立CPU参考检查在严格数值门槛停止，
+没有产生可用目标或模型响应。缺失逐映射失败指标，不能宣称已经区分历史影响。
+见[失败审阅](../bottleneck_diagnostics/optimizer_maps_cpu_v1/FAILURE_REVIEW.md)。
+新的[有限响应设计](../bottleneck_diagnostics/finite_response_v1/REVIEW.md)仍NOT_READY；
+原长实验失败后的夜间范围只有离线工作。真实语言任务的
+[候选协议](../overnight_exploration_20261113/NEXT_REAL_TASK_DESIGN.md)已具体化，但
+尚无数据划分、模型能力检查、RL或迁移结果，不进入论文已完成证据。

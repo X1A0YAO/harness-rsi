@@ -1,0 +1,14 @@
+{
+  "review_date": "2026-11-13",
+  "status": "PRIMARY_SOURCE_READING_ONLY_NOT_A_FROZEN_DATASET",
+  "sources": [
+    {"url": "https://arxiv.org/abs/2311.07911", "used_for": "Verifiable instruction-following benchmark motivation and scope"},
+    {"url": "https://raw.githubusercontent.com/google-research/google-research/master/instruction_following_eval/README.md", "used_for": "Existing prompt/response evaluation entry point"},
+    {"url": "https://raw.githubusercontent.com/google-research/google-research/master/instruction_following_eval/requirements.txt", "used_for": "Dependency audit still needed; versions not frozen"},
+    {"url": "https://raw.githubusercontent.com/google-research/google-research/master/instruction_following_eval/evaluation_lib.py", "used_for": "Strict per-instruction and whole-prompt outcomes; not general factual quality"},
+    {"url": "https://huggingface.co/datasets/google/IFEval/raw/main/README.md", "used_for": "541 records in a split named train, schema and licensing metadata"}
+  ],
+  "model_or_dataset_execution": false,
+  "dataset_IDs_or_upstream_commit_frozen": false,
+  "limitations": "Active master/main references were read; no local dataset/verifier install or correctness validation. Proposed task protocol remains unexecuted."
+}
