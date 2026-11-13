@@ -85,3 +85,10 @@ watchdog、RNG/KV仍未验证。下一步仅做有界CPU输入检查，不能直
 换行/tab压力夹具中变成3503tokens，调用前拒绝。故父反馈合同需MODIFY，当前
 不能进入GPU。预设Unicode字符均单token，相应截断控制未覆盖，未用空占位冒充
 通过。未修改旧编排代码或缩短反馈后重试；下一版应另存有证明的反馈输入预算。
+
+03:38附注：[反馈v2修正](../gsm8k_feedback_v2/REPORT.md)另存后一次CPU检查通过53
+控制；固定布局最大229+payload704给出933-token上界。换行/tab夹具3503→627，
+UTF8原始字节控制补齐。旧实现/证据未改，28episode/60模拟调用仍不扩大。
+Proposer系统角色与反馈表示已明确改变，不作单因素学习归因或统一省token声明。
+当前仍NOT_READY/NOT_AUTHORIZED_TONIGHT：真实backend、mask概率、RNG/KV、准入/
+watchdog与完整shared元数据持久化尚缺；下一项只准备这些代码与CPU验证。

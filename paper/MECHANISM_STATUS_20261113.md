@@ -74,3 +74,7 @@ GPU和训练均0；CPU日志不补足真实任务学习、训练必要性或迁�
 03:18更新：[真实tokenizer检查](../overnight_exploration_20261113/gsm8k_tokenizer_v1/REPORT.md)
 发现父反馈JSON重分词的预算边界：Executor764内，换行/tab人工反馈可达3503并被
 guard拒绝。反馈合同需修改；这不是模型失败率、训练机制或迁移结果，也不授权GPU。
+
+03:38更新：[反馈v2](../overnight_exploration_20261113/gsm8k_feedback_v2/REPORT.md)补齐
+可加933-token上界及UTF8边界。53控制和60调用完整模拟通过，仍为CPU准备。任务
+收益、真实序列概率、训练必要性和改进能力迁移没有新证据，原长期研究问题不变。

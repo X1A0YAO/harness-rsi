@@ -1,0 +1,80 @@
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+{
+  "status": "PASS_CPU_FEEDBACK_V2_BOUND_AND_MOCK_FLOW_ONLY",
+  "controls_passed": 53,
+  "actor_bound": 933,
+  "fixed_layouts": 32,
+  "feedback_fixtures": 8,
+  "feedback_checks": 16,
+  "old_overflow_fixture_tokens": 3503,
+  "new_max_fixed_feedback_tokens": 627,
+  "raw_UTF8_byte_IDs": [
+    172,
+    253,
+    247,
+    224
+  ],
+  "old_source_anchors": {
+    "gsm8k_pilot_cpu_v1/protocol.py": "5b8eb42252b07199f307e1d7aa817a05811e7ca60dcc2c8b013adc94efcdabb5",
+    "gsm8k_pilot_cpu_v1/runner.py": "f4eb33d27f85a2a8a410350e8dae543f4584784e42539cc0c392ca985a6bf9d6",
+    "gsm8k_tokenizer_v1/codec.py": "46959bb011b734d913b0b55a4894f1dbbc1af86ace7d4c72c47f72fa5dac6609"
+  },
+  "asset_sha256": {
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "config.json": "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197"
+  },
+  "codec_identity": "967805d3b21212e08d8cc7f4a4534e61e04d38cb61bf0a9ae91dfd2ea27210d1",
+  "counts": {
+    "tokenizer_loads": 1,
+    "mock_generation_calls": 60,
+    "synthetic_score_calls": 28,
+    "model_loads": 0,
+    "real_Executor_calls": 0,
+    "GPU_calls": 0,
+    "forwards": 0,
+    "backwards": 0,
+    "updates": 0,
+    "paid_API_calls": 0
+  },
+  "resources": {
+    "limits": {
+      "episodes": 28,
+      "calls": 60,
+      "input_tokens": 122880,
+      "output_tokens": 28928
+    },
+    "charged_upper_bound_resources": {
+      "episodes": 28,
+      "calls": 60,
+      "input_tokens": 6464,
+      "output_tokens": 660
+    },
+    "call_attempts": 60,
+    "completed_measured_calls": 60,
+    "failed_unknown_usage_calls": 0,
+    "pending_or_unstarted_reservations": 0,
+    "completed_measured_input_tokens": 6464,
+    "completed_measured_output_tokens": 660,
+    "cache_hits": 0,
+    "completed_episodes": 28,
+    "note": "Call attempts here are mock-only in CPU tests; no inference runner is implemented."
+  },
+  "journal_last_hash": "93885c487589b7a29738cbc3bfe467928d87b191a0281de575940e98d20abd0d",
+  "journal_records": 209,
+  "elapsed_seconds": 29.834453072000002,
+  "peak_RSS_KiB": 210820,
+  "prepared_sha256": "a33b82829243b053b591613111404c0032841e077c0fdb176da3a49ae5b38778",
+  "source_sha256": {
+    "PLAN.md": "622961c3c69601628d76a86b4ddde2bb4e88d89c280a1fa8167f320b6bcedd3a",
+    "feedback.py": "3dc3afe9be6f5877332f92983facafde5e380a69f518856b8d06d5f7eadf0359",
+    "verify.py": "242a7ad84774f2fa4e939e9cd089c24b826a11f33d15acebb4fc3efe4f24dc12",
+    "run.sh": "f3b5a3b01c667bdafc9837e6c11ac9019dcc797f32898d1e736d3b5497e291f2"
+  },
+  "versions": {
+    "transformers": "4.57.1",
+    "tokenizers": "0.22.2",
+    "jinja2": "3.1.6"
+  },
+  "limits": "No actual model, probabilities, RNG/KV isolation, throughput, learning, benchmark score or transfer evidence."
+}

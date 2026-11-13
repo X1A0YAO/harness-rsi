@@ -9,15 +9,22 @@ validated real-Harness method. The recommendation remains **MODIFY**.
 
 The current [research route v2](RESEARCH_ROUTE.md) asks **when component attribution
 is worth its cost, and whether the Proposer learns transferable harness improvement**.
-It does not presume S-CLOO must win. The approved
-[same-model/interface bottleneck diagnosis](paper/BOTTLENECK_DIAGNOSTICS_PREREG.md)
-stopped during loading before any of its 98 planned updates. Subsequent bounded
-loading diagnostics also failed; Windows commit pressure is recorded below.
-CPU checks are not successful model positive controls. Bounded small work follows
-the [updated authorization](paper/AUTHORIZATION_UPDATE_20261113.md); large experiments
+Later [same-model positive controls](bottleneck_diagnostics/resume_seed42_v1/REPORT.md)
+completed CE48 and Exact-J48 after the preserved resource/loading failures. Exact-J
+improved average return while three state-component probabilities regressed.
+The subsequent [six-hour comparison](bottleneck_diagnostics/optimizer_history_execution_v2/REPORT.md)
+stopped after 16 Exact-J updates at its frozen numerical gate, with no complete
+paired long-training seed; it has not been resumed.
+
+As of 2026-11-14 03:38, overnight work remains CPU-only. The
+[feedback-v2 input contract](overnight_exploration_20261113/gsm8k_feedback_v2/REPORT.md)
+has a 933-token actor envelope and preserves the earlier overflow evidence.
+Real Harness inference, model probability/backend validation, RL and transfer
+remain incomplete. Bounded small work follows the
+[updated authorization](paper/AUTHORIZATION_UPDATE_20261113.md); large experiments
 require approval, and specifically stopped runs are not automatically resumed.
 
-The latest [CPU allocation-bound diagnostic](credit_allocation_diagnostic_v1/REPORT.md)
+An earlier [CPU allocation-bound diagnostic](credit_allocation_diagnostic_v1/REPORT.md)
 finds that even oracle component sampling reduces uniform Sparse conditional
 logit variance by only 1.92–24.50% at the seven frozen policies. Its remaining
 variance is 4.36–16.07 times Full's. Oracle acquisition costs are excluded, so these

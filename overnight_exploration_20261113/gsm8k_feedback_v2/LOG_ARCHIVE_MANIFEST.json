@@ -1,0 +1,28 @@
+{
+  "archive": "execution.tar.gz",
+  "bytes": 39199,
+  "sha256": "6e0adffe295a6cad6de501edc5fab8db3a661ba6ea4ba22d8050c63c9b601b0b",
+  "all_member_hashes_match": true,
+  "files": [
+    {
+      "path": "execution/events.jsonl",
+      "bytes": 48351,
+      "sha256": "02b67ae197f676dd93624cc7ef1b50968f53de0eb259e8e30f8e0199045e1004"
+    },
+    {
+      "path": "execution/ledger.jsonl",
+      "bytes": 1975442,
+      "sha256": "985f429cc2bee78893436624dafdcbc8e444f8b2e05b97a227d34fbc67876713"
+    },
+    {
+      "path": "execution/requests.jsonl",
+      "bytes": 170700,
+      "sha256": "ccf85eedb26f3ef3b15bfc905c994ce1b8d3d11fd744522ec763b65ff224a1e1"
+    },
+    {
+      "path": "execution/summary.json",
+      "bytes": 18536,
+      "sha256": "c22bb40680660683c37ad8a80d14a3a2f063604c9d23c6bc85aa698c4ddefb32"
+    }
+  ]
+}
