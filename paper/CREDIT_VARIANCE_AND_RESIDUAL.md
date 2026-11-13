@@ -159,3 +159,24 @@ panels. These are fixed logit moments, not learned predictor or training results
 The result requires keeping cheap controls, not promoting every successful
 conditional-mean check to a cost-efficient method. It also does not imply that
 RLOO is universally inferior, or explain the old clipped/AdamW learning trajectory.
+
+## 7. A control coefficient is a bound, not a learned method
+
+For a cheap unbiased estimate Y and its residual R, let Z=R-Y with E[Z]=0.
+An independent group query Q of fixed probability q gives Y+lambda*Q*Z/q.
+For a coefficient fixed before current data, the mean stays correct even when
+the conditional Full-matching identity is intentionally relaxed. With V0=trCovY,
+K=trCov(Y,Z), L=E||Z||², its trace is V0+2lambda K+lambda²L/q. The unconstrained
+oracle coefficient is -qK/L. Under linear cost C0+C1q, the optimized moment-cost
+product is concave in constant q and has an endpoint minimum. This limited result
+does not extend automatically to coefficient bounds, adaptive query selection,
+variable costs, nonlinear optimization or hard-budget stopping.
+
+The [saved-array oracle check](../overnight_exploration_20261113/deletion_control_cpu_v1/REPORT.md)
+validates these formulas and gives a bounded-coefficient interior counterexample.
+At H64, free oracle coefficients leave factual/state queries unattractive versus
+their own cheap controls. RLOO has a small conditional-cost improvement, yet its
+oracle result still loses to the fixed factual no-query control. No coefficient
+was trained, and its population calibration/inference cost is excluded. Classic
+control-variate adaptation is prior art; this is a diagnostic bound for the
+current family, not a novel or deployable Harness-learning result.

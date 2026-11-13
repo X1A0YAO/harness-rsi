@@ -485,6 +485,25 @@ controls and calibrated query value, rather than establishing a learned residual
 method or actual Harness improvement. See the
 [complete residual gate](../overnight_exploration_20261113/residual_credit_cpu_v1/REPORT.md).
 
+### 6.6 A fixed deletion-control coefficient and query value
+
+Reading the same saved distributions, a further oracle check treats R-Y as a
+zero-mean control for a cheap unbiased estimate Y. For fixed lambda and an
+independent constant-rate query coin Q, Y+lambda*Q*(R-Y)/q preserves the population
+gradient. Writing V0=trCov(Y), K=trCov(Y,R-Y), L=E||R-Y||² gives variance
+V0+2lambda K+lambda²L/q. The unconstrained oracle coefficient -qK/L makes a
+linear-cost variance product concave in q, with an endpoint minimum. A scalar
+analytic counterexample shows that this endpoint conclusion fails with bounded
+coefficients. Adaptive queries and hard-budget stopping are outside that result.
+
+Even free oracle coefficients do not make factual/state queries worthwhile
+against their cheap controls in the H64 conditional panel. RLOO can gain
+1.30–7.02% against its own baseline, yet remains 1.77–2.29 times the cost product
+of a fixed factual-return control. These optimistic bounds exclude calibration
+cost and do not establish model learning or novelty. Complete limits and saved
+quadratic plots are in the
+[query-value report](../overnight_exploration_20261113/deletion_control_cpu_v1/REPORT.md).
+
 ## 7. Limitations, reproducibility and completion gaps
 
 The action space, task distribution and reward are synthetic and tiny. Training has

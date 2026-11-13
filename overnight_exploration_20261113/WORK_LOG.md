@@ -249,3 +249,20 @@ GitHub连接器两次提交传输失败，远端分支未移动。改用隔离ba
   平均四状态，不冒充任意n下的完整均衡8D估计。IID8D列另记，共享状态噪声非旧根因。
 - 论文/证据表将残差更新为CPU gate已做、低成本学习与surrogate仍未执行；MODIFY，
   不增加toy训练。真实模型/Executor/GPU/updates/付费API均0，当前REAL批准仍false。
+
+## 2026-11-14 07:30 Asia/Shanghai
+
+- deletion_control_cpu_v1只读前一NPZ，三cheap/residual对*7策略*4状态共84记录。
+  一次界计算0.8818秒、39.43MiB、4545控制，2193408既有分支向量只作混合矩核对。
+  没有重做policy/删除枚举、reward/Executor/模型/tokenizer/ML fitting/GPU/更新/API。
+- Y与Z=R-Y的零均值控制说明人口梯度不必逐bundle复现Full；固定系数lambda和
+  独立q时，方差V0+2lambdaK+lambda²L/q。oracle lambda=-qK/L与线性成本给限定
+  端点最优；系数限制[0,1]的预设非policy解析反例有中间q更好，保留适用边界。
+- H64事实/状态类连免费oracle都不回本；RLOO对自身乐观改进1.30%–7.02%，却仍
+  比固定事实no-CF对照高1.77–2.29倍。校准成本排除，仅作界，未实施新算法。
+- Q-Prop PDF§3.2/MuProp主源摘要核对为系数控制的既有先例；OpenReview挑战未绕过，
+  无本地PDF下载。3次web工具请求，2个search条目/4个open条目，未用二手解释作证。
+- 独立只读K/L替代恒等式84组与504协方差审计通过；完整日志zip113971字节SHA通过。
+  初版图两个长纵轴标签重叠，保留原图，另存v2并目视核对；两次只是已存曲线渲染。
+- 旧失败/REAL批准false保持。主范围8MiB内，累计远低2GiB。当前收束晨报与证据缺口，
+  不再用这些限定toy界替代真实Harness/迁移与论文完成条件。

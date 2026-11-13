@@ -1,0 +1,1 @@
+{"status": "PASS_SAVED_DELETION_CONTROL_ORACLE_BOUND_NOT_LEARNING", "record_count": 84, "controls": 4545, "direct_branch_vectors": 2193408, "max_direct_mean_error": 7.716050021144838e-15, "max_direct_covariance_error": 7.979727989493313e-17, "elapsed_seconds": 0.8818382570000001, "peak_RSS_KiB": 40372}

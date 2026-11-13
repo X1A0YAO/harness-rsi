@@ -1,0 +1,14 @@
+{
+  "status": "FROZEN_BEFORE_ONE_READONLY_BOUND",
+  "source_sha256": {
+    "overnight_exploration_20261113/deletion_control_cpu_v1/PLAN.md": "f45223f8136fa78e1f0da8fc956aa4b793066a5962fb028f68eb0559cfa21961",
+    "overnight_exploration_20261113/deletion_control_cpu_v1/prepare.py": "9de5562b1ce9d60a1b2bb7ffee3f4abc337f021b025b5c8563231672e9a82883",
+    "overnight_exploration_20261113/deletion_control_cpu_v1/verify.py": "c480374cf9ad0c842f7caebe01c29f5b74bb664349c14b3a4b6d80ce9d5a510f",
+    "overnight_exploration_20261113/deletion_control_cpu_v1/run.sh": "7b1e83e8cdfd38288696f1e6bed19f310c44e8ba304a7e63948461db1ae29b62",
+    "overnight_exploration_20261113/residual_credit_cpu_v1/DISTRIBUTIONS.npz": "5910d9042283f796a022d3ee31c5f405d4e205bc5cb7ef710b9286fde6b9dc88",
+    "overnight_exploration_20261113/residual_credit_cpu_v1/RESULTS.json": "734428c5bc18a768dcb3438bcb0c0f573555bdc6cf1f09688b713c3e860c7ae8",
+    "overnight_exploration_20261113/residual_credit_cpu_v1/AUDIT.json": "07a2c08fc319916e6470d64202b96b07c29b16c6e90099d6bc21479a2c657a1f",
+    "overnight_exploration_20261113/residual_credit_cpu_v1/PREPARED.json": "0c027abf46f5c21cfc86decec1384168f3772179be634f70f0f953ec0aed162a"
+  },
+  "numpy_version": "2.2.6"
+}

@@ -1,0 +1,1141 @@
+{
+  "status": "ORACLE_BOUNDS_NOT_DEPLOYABLE_RESULTS",
+  "horizon64": [
+    {
+      "policy": "initial",
+      "family": "factual",
+      "lambda_global_q1": 0.6019999044555204,
+      "lambda_states_q1": [
+        0.6376396986457454,
+        0.597668562223795,
+        0.5892410990046415,
+        0.5890953659550449
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 1.081417262242216,
+        "extra_cost_allowance": -0.6023004446842668,
+        "best_endpoint_over_best_tested_cheap": 1.0323021283131981,
+        "always_query_better_with_free_oracle": false
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7400955610368798,
+        "extra_cost_allowance": -3.4025513430808374,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 1.0804700155352247,
+        "extra_cost_allowance": -0.5958148907657588,
+        "best_endpoint_over_best_tested_cheap": 1.0323021283131981,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7398275463945174,
+        "extra_cost_allowance": -3.401843121418227,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "initial",
+      "family": "rloo",
+      "lambda_global_q1": 0.5981495702788983,
+      "lambda_states_q1": [
+        0.6075008538180361,
+        0.6182583462307241,
+        0.5873416984424757,
+        0.5845651339472204
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 0.9540398657101109,
+        "extra_cost_allowance": 0.38539382633181773,
+        "best_endpoint_over_best_tested_cheap": 1.8264864092749977,
+        "always_query_better_with_free_oracle": true
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.5580179559679772,
+        "extra_cost_allowance": -2.8652709878239495,
+        "best_endpoint_over_best_tested_cheap": 1.2417924726436127,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 0.9534707199516388,
+        "extra_cost_allowance": 0.39039923575814584,
+        "best_endpoint_over_best_tested_cheap": 1.825396793389846,
+        "always_query_better_with_free_oracle": true
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.5577774571215728,
+        "extra_cost_allowance": -2.864478258157474,
+        "best_endpoint_over_best_tested_cheap": 1.2417924726436127,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "initial",
+      "family": "state",
+      "lambda_global_q1": 0.5889165430825298,
+      "lambda_states_q1": [
+        0.5688012268636031,
+        0.6042986502043594,
+        0.5908439844482902,
+        0.5873748678114963
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 1.0653705462527683,
+        "extra_cost_allowance": -0.506215427563907,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7094624078128453,
+        "extra_cost_allowance": -3.4239213671534436,
+        "best_endpoint_over_best_tested_cheap": 1.0359626098674413,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 1.0650277314522523,
+        "extra_cost_allowance": -0.5037228314698892,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7093717084832336,
+        "extra_cost_allowance": -3.423665295232702,
+        "best_endpoint_over_best_tested_cheap": 1.0359626098674413,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S0_seed42",
+      "family": "factual",
+      "lambda_global_q1": 0.5288787471823854,
+      "lambda_states_q1": [
+        0.5169479264178238,
+        0.6256757192841649,
+        0.48536058699282447,
+        0.48094915444275127
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 1.2088490123667177,
+        "extra_cost_allowance": -1.38213464364968,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.766879030335979,
+        "extra_cost_allowance": -3.4722423761638233,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 1.198855879739792,
+        "extra_cost_allowance": -1.3269710436450657,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7639344485754997,
+        "extra_cost_allowance": -3.46468407232448,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S0_seed42",
+      "family": "rloo",
+      "lambda_global_q1": 0.6387688344505761,
+      "lambda_states_q1": [
+        0.6123692815696585,
+        0.663608486622568,
+        0.681997347595699,
+        0.6152418316598752
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 0.9869784676425428,
+        "extra_cost_allowance": 0.10554663781924134,
+        "best_endpoint_over_best_tested_cheap": 2.2192660511178803,
+        "always_query_better_with_free_oracle": true
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.5093306766635664,
+        "extra_cost_allowance": -2.6996373136175116,
+        "best_endpoint_over_best_tested_cheap": 1.367897096937676,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 0.984813781593412,
+        "extra_cost_allowance": 0.12336316725395058,
+        "best_endpoint_over_best_tested_cheap": 2.2143986559135667,
+        "always_query_better_with_free_oracle": true
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.5082821845979624,
+        "extra_cost_allowance": -2.6959527323911034,
+        "best_endpoint_over_best_tested_cheap": 1.367897096937676,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S0_seed42",
+      "family": "state",
+      "lambda_global_q1": 0.5612929992327826,
+      "lambda_states_q1": [
+        0.5709100539135515,
+        0.6736490765954555,
+        0.488502453264574,
+        0.4823181622375066
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 1.1405470148294505,
+        "extra_cost_allowance": -1.0166287380238783,
+        "best_endpoint_over_best_tested_cheap": 1.213375624808166,
+        "always_query_better_with_free_oracle": false
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.6825827291419022,
+        "extra_cost_allowance": -3.3468235575510725,
+        "best_endpoint_over_best_tested_cheap": 1.1069570916345084,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 1.1247533395120053,
+        "extra_cost_allowance": -0.915058453101004,
+        "best_endpoint_over_best_tested_cheap": 1.213375624808166,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.6774815608521894,
+        "extra_cost_allowance": -3.3319131533053286,
+        "best_endpoint_over_best_tested_cheap": 1.1069570916345084,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S3_seed42",
+      "family": "factual",
+      "lambda_global_q1": 0.529570201764653,
+      "lambda_states_q1": [
+        0.5080413665718667,
+        0.5945065831146803,
+        0.5181563443524773,
+        0.4912777757659348
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 1.1824471753844699,
+        "extra_cost_allowance": -1.2343700703595335,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.771450933917894,
+        "extra_cost_allowance": -3.4839279785714936,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 1.1777199950554262,
+        "extra_cost_allowance": -1.207213910277968,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7701294380868293,
+        "extra_cost_allowance": -3.480556490464072,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S3_seed42",
+      "family": "rloo",
+      "lambda_global_q1": 0.6253894184329428,
+      "lambda_states_q1": [
+        0.6073845122410219,
+        0.6391441587188131,
+        0.6578151361830512,
+        0.6068422182559726
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 0.9767347444206045,
+        "extra_cost_allowance": 0.19055536387780592,
+        "best_endpoint_over_best_tested_cheap": 2.2859386496671465,
+        "always_query_better_with_free_oracle": true
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.5129999896581143,
+        "extra_cost_allowance": -2.712491702126367,
+        "best_endpoint_over_best_tested_cheap": 1.3747091368626165,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 0.9755516913117119,
+        "extra_cost_allowance": 0.2004880635728501,
+        "best_endpoint_over_best_tested_cheap": 2.283169845913953,
+        "always_query_better_with_free_oracle": true
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.5124369422242998,
+        "extra_cost_allowance": -2.7105232775955486,
+        "best_endpoint_over_best_tested_cheap": 1.3747091368626165,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S3_seed42",
+      "family": "state",
+      "lambda_global_q1": 0.5599194226147011,
+      "lambda_states_q1": [
+        0.5616104368650009,
+        0.6439864255172599,
+        0.5217507380514873,
+        0.49304323694123064
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 1.1202443325581315,
+        "extra_cost_allowance": -0.885535159405153,
+        "best_endpoint_over_best_tested_cheap": 1.1994240005788201,
+        "always_query_better_with_free_oracle": false
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.6911165500565157,
+        "extra_cost_allowance": -3.3715662813279828,
+        "best_endpoint_over_best_tested_cheap": 1.1007774684574436,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 1.1114553966720422,
+        "extra_cost_allowance": -0.8272999755973727,
+        "best_endpoint_over_best_tested_cheap": 1.1994240005788201,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.6884393974547092,
+        "extra_cost_allowance": -3.3638311434590307,
+        "best_endpoint_over_best_tested_cheap": 1.1007774684574436,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S0_seed43",
+      "family": "factual",
+      "lambda_global_q1": 0.5542180569707118,
+      "lambda_states_q1": [
+        0.5271438233859298,
+        0.5860011573907723,
+        0.559600647951255,
+        0.5411368693368115
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 1.0911860736125656,
+        "extra_cost_allowance": -0.6685281333232398,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.768766009229002,
+        "extra_cost_allowance": -3.477072739832236,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 1.0897396811629874,
+        "extra_cost_allowance": -0.6587971987380756,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7683979964943526,
+        "extra_cost_allowance": -3.476131495365247,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S0_seed43",
+      "family": "rloo",
+      "lambda_global_q1": 0.5976761824642074,
+      "lambda_states_q1": [
+        0.5904232199103323,
+        0.6006445455942968,
+        0.6155721103513687,
+        0.5868530341731295
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 0.943608463835777,
+        "extra_cost_allowance": 0.4780926693683174,
+        "best_endpoint_over_best_tested_cheap": 2.1067398200752705,
+        "always_query_better_with_free_oracle": true
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.5431763515184493,
+        "extra_cost_allowance": -2.8158873792174255,
+        "best_endpoint_over_best_tested_cheap": 1.313627139672653,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 0.9432541318346882,
+        "extra_cost_allowance": 0.48127745217452755,
+        "best_endpoint_over_best_tested_cheap": 2.10594872359317,
+        "always_query_better_with_free_oracle": true
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.5430231249618462,
+        "extra_cost_allowance": -2.8153725821848496,
+        "best_endpoint_over_best_tested_cheap": 1.313627139672653,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S0_seed43",
+      "family": "state",
+      "lambda_global_q1": 0.5698430673415568,
+      "lambda_states_q1": [
+        0.5513086194193392,
+        0.6153951135223782,
+        0.5632817657514301,
+        0.5427710142988357
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 1.0477696886235548,
+        "extra_cost_allowance": -0.37613221247319384,
+        "best_endpoint_over_best_tested_cheap": 1.136890476503863,
+        "always_query_better_with_free_oracle": false
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7022043972286267,
+        "extra_cost_allowance": -3.4033435036169015,
+        "best_endpoint_over_best_tested_cheap": 1.0814275342926591,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 1.0454647407007311,
+        "extra_cost_allowance": -0.35877260722310833,
+        "best_endpoint_over_best_tested_cheap": 1.136890476503863,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7015878603999142,
+        "extra_cost_allowance": -3.401587413146535,
+        "best_endpoint_over_best_tested_cheap": 1.0814275342926591,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S3_seed43",
+      "family": "factual",
+      "lambda_global_q1": 0.5600463160596255,
+      "lambda_states_q1": [
+        0.5272249951112069,
+        0.5874416075303879,
+        0.5697375262331243,
+        0.5525671070335457
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 1.077791199121064,
+        "extra_cost_allowance": -0.5774120195785795,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.766830841793293,
+        "extra_cost_allowance": -3.4721188861067303,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 1.0763540198205193,
+        "extra_cost_allowance": -0.567501163479661,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7664674686749917,
+        "extra_cost_allowance": -3.4711874733811463,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S3_seed43",
+      "family": "rloo",
+      "lambda_global_q1": 0.594335283443007,
+      "lambda_states_q1": [
+        0.5900016828298312,
+        0.5956756391832365,
+        0.6091829342572369,
+        0.5843940629144864
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 0.9387327582743394,
+        "extra_cost_allowance": 0.5221272289531029,
+        "best_endpoint_over_best_tested_cheap": 2.0601366808255275,
+        "always_query_better_with_free_oracle": true
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.5477308952993687,
+        "extra_cost_allowance": -2.831142788260613,
+        "best_endpoint_over_best_tested_cheap": 1.302038246171838,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 0.9384858013807226,
+        "extra_cost_allowance": 0.5243697754725858,
+        "best_endpoint_over_best_tested_cheap": 2.059594710865879,
+        "always_query_better_with_free_oracle": true
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.5476256522759486,
+        "extra_cost_allowance": -2.830791291010751,
+        "best_endpoint_over_best_tested_cheap": 1.302038246171838,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S3_seed43",
+      "family": "state",
+      "lambda_global_q1": 0.572340919293036,
+      "lambda_states_q1": [
+        0.5449372692837483,
+        0.6113930469881539,
+        0.5729641830956367,
+        0.5538235730815485
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 1.0375021143453995,
+        "extra_cost_allowance": -0.29820897622435627,
+        "best_endpoint_over_best_tested_cheap": 1.120515024516697,
+        "always_query_better_with_free_oracle": false
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.703499071539472,
+        "extra_cost_allowance": -3.4070270052778024,
+        "best_endpoint_over_best_tested_cheap": 1.0771683857462724,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 1.0356247508641507,
+        "extra_cost_allowance": -0.2837941005021385,
+        "best_endpoint_over_best_tested_cheap": 1.120515024516697,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7030053020015736,
+        "extra_cost_allowance": -3.4056228331740233,
+        "best_endpoint_over_best_tested_cheap": 1.0771683857462724,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S0_seed44",
+      "family": "factual",
+      "lambda_global_q1": 0.5909437411980749,
+      "lambda_states_q1": [
+        0.5869381033314184,
+        0.5994875177114151,
+        0.58942087771525,
+        0.5876353554833516
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 1.0525618012098525,
+        "extra_cost_allowance": -0.39949617133691273,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7512567403751231,
+        "extra_cost_allowance": -3.4318519863133368,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 1.0524922669858692,
+        "extra_cost_allowance": -0.3989940345020999,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.751238484651899,
+        "extra_cost_allowance": -3.4318043658170323,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S0_seed44",
+      "family": "rloo",
+      "lambda_global_q1": 0.5886878946915088,
+      "lambda_states_q1": [
+        0.593397854012101,
+        0.5938071062671832,
+        0.5855351987334159,
+        0.5826823391573669
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 0.9345250525501252,
+        "extra_cost_allowance": 0.5604981676731491,
+        "best_endpoint_over_best_tested_cheap": 1.8342948513158406,
+        "always_query_better_with_free_oracle": true
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.561724265037033,
+        "extra_cost_allowance": -2.877456809054384,
+        "best_endpoint_over_best_tested_cheap": 1.2527789432770846,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 0.9344523547345228,
+        "extra_cost_allowance": 0.5611641508172927,
+        "best_endpoint_over_best_tested_cheap": 1.8341521593371748,
+        "always_query_better_with_free_oracle": true
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.5616943612944443,
+        "extra_cost_allowance": -2.8773587212231293,
+        "best_endpoint_over_best_tested_cheap": 1.2527789432770846,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S0_seed44",
+      "family": "state",
+      "lambda_global_q1": 0.5820886626996429,
+      "lambda_states_q1": [
+        0.5464003221815615,
+        0.5968858591184439,
+        0.5909737838043352,
+        0.5869136537663533
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 1.0287343485923055,
+        "extra_cost_allowance": -0.23043692106801394,
+        "best_endpoint_over_best_tested_cheap": 1.01378875709147,
+        "always_query_better_with_free_oracle": false
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7098190710547747,
+        "extra_cost_allowance": -3.4249280729974334,
+        "best_endpoint_over_best_tested_cheap": 1.0497112045335313,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 1.0277870839517966,
+        "extra_cost_allowance": -0.2230456542817123,
+        "best_endpoint_over_best_tested_cheap": 1.01378875709147,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7095788841118278,
+        "extra_cost_allowance": -3.4242501754833636,
+        "best_endpoint_over_best_tested_cheap": 1.0497112045335313,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S3_seed44",
+      "family": "factual",
+      "lambda_global_q1": 0.5811717287397754,
+      "lambda_states_q1": [
+        0.5681534122699092,
+        0.5896635309003794,
+        0.5858000887459444,
+        0.5803550292032581
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 1.0491164992388493,
+        "extra_cost_allowance": -0.3745360922222387,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7574382903020875,
+        "extra_cost_allowance": -3.447919825039847,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 1.0489337362707951,
+        "extra_cost_allowance": -0.37320745498960584,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7573916691355986,
+        "extra_cost_allowance": -3.4477990646587457,
+        "best_endpoint_over_best_tested_cheap": 1.0,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S3_seed44",
+      "family": "rloo",
+      "lambda_global_q1": 0.5872905016433801,
+      "lambda_states_q1": [
+        0.5846177888233932,
+        0.5878121196746084,
+        0.5952367912508378,
+        0.58201399073921
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 0.9297983743668431,
+        "extra_cost_allowance": 0.6040159033916268,
+        "best_endpoint_over_best_tested_cheap": 1.8885078565869289,
+        "always_query_better_with_free_oracle": true
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.5609849496812953,
+        "extra_cost_allowance": -2.8750306646881176,
+        "best_endpoint_over_best_tested_cheap": 1.2630226648519627,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 0.9297233231519664,
+        "extra_cost_allowance": 0.6047104560937999,
+        "best_endpoint_over_best_tested_cheap": 1.8883554205181545,
+        "always_query_better_with_free_oracle": true
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.560954162386559,
+        "extra_cost_allowance": -2.874929582961798,
+        "best_endpoint_over_best_tested_cheap": 1.2630226648519627,
+        "always_query_better_with_free_oracle": false
+      }
+    },
+    {
+      "policy": "round2_S3_seed44",
+      "family": "state",
+      "lambda_global_q1": 0.5795521269137013,
+      "lambda_states_q1": [
+        0.5497739046088834,
+        0.5962857471714909,
+        0.5887319025943432,
+        0.5808460591512481
+      ],
+      "global_coefficient_conditional_state_average": {
+        "always_query_over_own_cheap": 1.0184510701383198,
+        "extra_cost_allowance": -0.14946356590353105,
+        "best_endpoint_over_best_tested_cheap": 1.0694557677706866,
+        "always_query_better_with_free_oracle": false
+      },
+      "global_coefficient_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7046516947114676,
+        "extra_cost_allowance": -3.410301646609157,
+        "best_endpoint_over_best_tested_cheap": 1.0642743529269032,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_conditional_state_average": {
+        "always_query_over_own_cheap": 1.017608216415113,
+        "extra_cost_allowance": -0.14275413963975225,
+        "best_endpoint_over_best_tested_cheap": 1.0694557677706866,
+        "always_query_better_with_free_oracle": false
+      },
+      "state_specific_coefficients_IID_state_8D": {
+        "always_query_over_own_cheap": 1.7044356436654233,
+        "extra_cost_allowance": -3.409688175578042,
+        "best_endpoint_over_best_tested_cheap": 1.0642743529269032,
+        "always_query_better_with_free_oracle": false
+      }
+    }
+  ],
+  "all_horizon_counts": [
+    {
+      "horizon": 1,
+      "mode": "global_coefficient",
+      "variance_panel": "conditional_state_average",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 7,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 7,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 1,
+      "mode": "global_coefficient",
+      "variance_panel": "IID_state_8D",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 1,
+      "mode": "state_specific_coefficients",
+      "variance_panel": "conditional_state_average",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 7,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 7,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 1,
+      "mode": "state_specific_coefficients",
+      "variance_panel": "IID_state_8D",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 4,
+      "mode": "global_coefficient",
+      "variance_panel": "conditional_state_average",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 7,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 7,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 4,
+      "mode": "global_coefficient",
+      "variance_panel": "IID_state_8D",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 4,
+      "mode": "state_specific_coefficients",
+      "variance_panel": "conditional_state_average",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 7,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 7,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 4,
+      "mode": "state_specific_coefficients",
+      "variance_panel": "IID_state_8D",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 16,
+      "mode": "global_coefficient",
+      "variance_panel": "conditional_state_average",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 7,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 5,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 16,
+      "mode": "global_coefficient",
+      "variance_panel": "IID_state_8D",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 16,
+      "mode": "state_specific_coefficients",
+      "variance_panel": "conditional_state_average",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 7,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 5,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 16,
+      "mode": "state_specific_coefficients",
+      "variance_panel": "IID_state_8D",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 64,
+      "mode": "global_coefficient",
+      "variance_panel": "conditional_state_average",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 7,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 64,
+      "mode": "global_coefficient",
+      "variance_panel": "IID_state_8D",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 64,
+      "mode": "state_specific_coefficients",
+      "variance_panel": "conditional_state_average",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 7,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 64,
+      "mode": "state_specific_coefficients",
+      "variance_panel": "IID_state_8D",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 256,
+      "mode": "global_coefficient",
+      "variance_panel": "conditional_state_average",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 7,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 256,
+      "mode": "global_coefficient",
+      "variance_panel": "IID_state_8D",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 256,
+      "mode": "state_specific_coefficients",
+      "variance_panel": "conditional_state_average",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 7,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        }
+      }
+    },
+    {
+      "horizon": 256,
+      "mode": "state_specific_coefficients",
+      "variance_panel": "IID_state_8D",
+      "families": {
+        "factual": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "rloo": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        },
+        "state": {
+          "free_oracle_query_all_better_than_own_cheap_points": 0,
+          "finite_policies": 7
+        }
+      }
+    }
+  ],
+  "coefficient_calibration_cost": "excluded/unmeasured; gains are optimistic bounds",
+  "input_data_parent": "residual_credit_cpu_v1",
+  "bounded_counterfixture": {
+    "V0": 1.0,
+    "K": -0.4,
+    "L": 0.16,
+    "C0": 1.0,
+    "C1": 1.0,
+    "coefficient_constraint": [
+      0,
+      1
+    ],
+    "lambda": 1.0,
+    "interior_q": 0.8944271909999159,
+    "interior_product": 0.7177708763999664,
+    "q1_product": 0.72,
+    "q0_product": 1.0,
+    "interpretation": "Analytic non-policy counterfixture; not a task/model measurement."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "status": "RENDERED_FROM_SAVED_QUADRATICS_ONLY",
+  "new_policy_reward_model_training": 0,
+  "elapsed_seconds": 5.370179075,
+  "matplotlib": "3.10.7",
+  "files": {
+    "oracle_query_bounds.png": "3cb7efea345ebbdabfe3120761fcd0465e282c630859fd6ae82e52b587151e7c",
+    "oracle_query_bounds.svg": "9715062c12937e732a740f0697d88d65f7be29f0ab23ae091c5a078829ac0b6e"
+  }
+}

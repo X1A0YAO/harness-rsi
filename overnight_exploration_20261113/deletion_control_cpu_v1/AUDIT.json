@@ -1,0 +1,21 @@
+{
+  "status": "PASS_SAVED_MOMENT_AND_QUADRATIC_AUDIT",
+  "sources_unchanged": true,
+  "new_reward_model_GPU_training": 0,
+  "policy_or_query_enumeration_repeated": false,
+  "alternative_K_L_records": 84,
+  "direct_covariances_checked": 504,
+  "max_alternative_scalar_error": 1.2073675392798577e-15,
+  "max_formula_matrix_error": 7.979727989493313e-17,
+  "archive": "COMPLETE_BOUND_LOGS.zip",
+  "archive_bytes": 113971,
+  "archive_sha256": "e260c20fad2e10a7189033e63a253164398ff1fa4e811ee3866096d13118a829",
+  "member_sha256": {
+    "RESULTS.json": "b5ee463a1f6b83d6ece38bc74197a76cfae2e8772352c3d1e3888e7c9305b4fa",
+    "PREPARED.json": "56f8af10a0239cec0fb429edc5068959ac8175fd63de7062b3b4517ebce32bf9",
+    "ATTEMPT.json": "ec3a54f3ae3b466ea8e4613b3b3be52b974899fdd5f7dba2141d42c9bef67e6b",
+    "cpu.log": "de459eeac3cbc83c8814b81f41fec59b035513547f9a596097ff17fb87fb166e",
+    "exit_code": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  "elapsed_seconds": 0.90679723
+}

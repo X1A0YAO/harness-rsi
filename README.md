@@ -16,7 +16,7 @@ The subsequent [six-hour comparison](bottleneck_diagnostics/optimizer_history_ex
 stopped after 16 Exact-J updates at its frozen numerical gate, with no complete
 paired long-training seed; it has not been resumed.
 
-As of 2026-11-14 06:40, overnight work remains CPU-only. The
+As of 2026-11-14 07:30, overnight work remains CPU-only. The
 [feedback-v2 input contract](overnight_exploration_20261113/gsm8k_feedback_v2/REPORT.md)
 has a 933-token actor envelope and preserves the earlier overflow evidence. The
 [generation core](overnight_exploration_20261113/generation_backend_cpu_v1/REPORT.md)
@@ -37,6 +37,9 @@ policies; Full/Sparse agreement can also hold for a biased score implementation.
 The [residual-credit cost gate](overnight_exploration_20261113/residual_credit_cpu_v1/REPORT.md)
 reuses seven archived policies. Simple residual predictors can beat Sparse while
 losing to cheaper no-deletion controls; no learned predictor or training was run.
+The [fixed-coefficient query bound](overnight_exploration_20261113/deletion_control_cpu_v1/REPORT.md)
+reads those saved arrays: free oracle coefficients do not remove the main cheap-
+baseline gap. Its endpoint result has explicit limits and a constrained counterexample.
 Real Qwen inference and probability/KV validation, RL and transfer
 remain incomplete. Bounded small work follows the
 [updated authorization](paper/AUTHORIZATION_UPDATE_20261113.md); large experiments
