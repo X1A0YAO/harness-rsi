@@ -1,0 +1,9 @@
+{
+  "status": "FROZEN_BEFORE_ONE_CPU_EXACT_SEQUENCE_GATE",
+  "source_sha256": {
+    "PLAN.md": "7dc38c6d867ff6e22eb8f94a209ba01d3736d40a47bf700224881f51fa4aadae",
+    "verify.py": "9e944b78fd3b4d4421f07d0f6d1991511e39062ed5b42f427e96269848a8111e",
+    "run.sh": "ef099c80e6e71b18d2313c7e1947e50bd9a679032f29c3155b71befaab90c86a"
+  },
+  "model_tokenizer_imports": 0
+}

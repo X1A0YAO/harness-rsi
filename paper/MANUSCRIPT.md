@@ -440,6 +440,29 @@ diagnostic does not explain its numerical reconstruction failure. No novelty or
 empirical model evidence is claimed. See the
 [exact boundary report](../overnight_exploration_20261113/budget_stopping_cpu_v1/REPORT.md).
 
+### 6.4 Raw sequence scores and effective-action mapping
+
+A separate exact finite gate extends the factorized action interface to variable
+length, learned EOS, many-to-one canonical actions and independent parent fallback.
+Two slots share five parameters while sampling independently. Across 27 policies
+and 675 raw action pairs, outcome raw-score sums, Full and Sparse equal the analytic
+gradient of the unconditioned fallback objective. Token-average scores, omitted
+learned EOS scores and scores of canonical representatives fail at every point.
+For one artificial length parameter whose true derivative is zero, these variants
+have systematic nonzero expected gradients. Dropping invalid bundles also changes
+the target, while zeroing an already-zero invalid component credit with a fixed
+denominator leaves Full unchanged.
+
+Sparse conditional mean and covariance identities hold toward both the correct
+raw-sum Full and the biased token-average Full. They are therefore insufficient
+implementation checks on their own. The induced effective-policy score is the
+conditional expectation of raw score over all preimages, giving a Rao-Blackwell
+identity in this finite example; canonical text replay is not that marginalization.
+No implementable free LM marginal, Qwen numeric validation, novel estimator or
+learning improvement is claimed. Full exact atoms and independent centered-moment
+checks are released with the
+[sequence report](../overnight_exploration_20261113/sequence_credit_cpu_v1/REPORT.md).
+
 ## 7. Limitations, reproducibility and completion gaps
 
 The action space, task distribution and reward are synthetic and tiny. Training has

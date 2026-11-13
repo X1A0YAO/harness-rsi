@@ -216,3 +216,19 @@ GitHub连接器两次提交传输失败，远端分支未移动。改用隔离ba
   新颖算法/实际学习偏差，不把变成本例解释为旧固定成本toy的6%数值根因。
 - worker组装前一提交3d7e754已34文件远端SHA验证；首批tree上传422后分批成功，
   只是同步修复，实验没有重试。所有REAL批准仍false、原失败终态保持。
+
+## 2026-11-14 06:05 Asia/Shanghai
+
+- 先读取已存在的credit_validity_boundary_v1；不重复自回归跨编辑的9点反例。
+  新增sequence_credit_cpu_v1，固定27策略点、5raw路径/槽位、共享5参数、两独立槽位。
+- 一次精确Fraction枚举0.5609秒，675原始对、7668带权结果、2843控制；无MC/
+  model/tokenizer/Torch/GPU/真实reward/backward/updates/API或重试。人工utility仅新目录。
+- raw整段含学习EOS的Outcome/Full/Sparse、invalid组件零信用固定分母、oracle诱导
+  score均与目标相等27/27；平均token、遗漏EOS、canonical代表score和丢整个invalid
+  bundle均0/27。q_A有效分布不变，错误score却可有系统梯度，非抽样噪声。
+- Sparse向正确或错误Full都满足条件均值/5x5协方差身份，故该关系不单独验证
+  真实策略梯度。诱导score的条件期望/Rao-Blackwell只作oracle身份，不宣称免费可用。
+- 独立只读审计从已存atom以中心公式重算270张协方差并核闭式，1.0163秒；没有
+  重跑政策/奖励。完整atom/数值/控制/attempt保留，56,868字节zip成员SHA逐项通过。
+- 新SCORE_CONTRACT与主协议、论文证据表补充raw概率/固定分母/纳入限制；不改旧
+  reward、训练参数或失败门槛。Qwen数值/吞吐/能力、RL与迁移仍缺，REAL批准false。

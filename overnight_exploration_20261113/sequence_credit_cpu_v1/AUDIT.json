@@ -1,0 +1,66 @@
+{
+  "status": "PASS_SAVED_CENTERED_MOMENTS_AND_CLOSED_FORMS",
+  "source_unchanged": true,
+  "enumeration_repeated": false,
+  "heavy_imports_new_model_tokenizer_API_training": 0,
+  "policy_points": 27,
+  "raw_pairs": 675,
+  "weighted_estimator_outcomes": 7668,
+  "moment_tables_recomputed": 270,
+  "classification": {
+    "OUTCOME_RAW_SUM": {
+      "exact_target_mean": 27,
+      "nonzero_q_A_mean": 0
+    },
+    "FULL_RAW_SUM": {
+      "exact_target_mean": 27,
+      "nonzero_q_A_mean": 0
+    },
+    "SPARSE_RAW_HT": {
+      "exact_target_mean": 27,
+      "nonzero_q_A_mean": 0
+    },
+    "FULL_TOKEN_MEAN": {
+      "exact_target_mean": 0,
+      "nonzero_q_A_mean": 27
+    },
+    "SPARSE_TOKEN_MEAN_HT": {
+      "exact_target_mean": 0,
+      "nonzero_q_A_mean": 27
+    },
+    "FULL_OMIT_EOS": {
+      "exact_target_mean": 0,
+      "nonzero_q_A_mean": 27
+    },
+    "FULL_CANONICAL_REPLAY_SCORE": {
+      "exact_target_mean": 0,
+      "nonzero_q_A_mean": 27
+    },
+    "FULL_MASK_INVALID_COMPONENT_FIXED_DENOM": {
+      "exact_target_mean": 27,
+      "nonzero_q_A_mean": 0
+    },
+    "FULL_DROP_INVALID_BUNDLE_NORMALIZED": {
+      "exact_target_mean": 0,
+      "nonzero_q_A_mean": 0
+    },
+    "FULL_INDUCED_EFFECTIVE_SCORE_ORACLE": {
+      "exact_target_mean": 27,
+      "nonzero_q_A_mean": 0
+    }
+  },
+  "enumeration_seconds": 0.5608753469999996,
+  "saved_audit_seconds": 1.0163038430000002,
+  "archive": "COMPLETE_EXACT_LOGS.zip",
+  "archive_bytes": 56868,
+  "archive_sha256": "dc6580d241bd4c37c79458589517e012d974d95fb47842aeb4e1dccf7240c760",
+  "member_sha256": {
+    "RESULTS.json": "51b18fae20667e30e0d1256b13b771a6a5b8d8ebf61a46b14c434e091dc70002",
+    "estimator_atoms.jsonl": "01c413426889a9c506f22d6909aa6684531048e7fc90f5d5b76de56a7b1f37f8",
+    "ATTEMPT.json": "71731fa28509e5e3d88d98f6efd047550053b6bb848ae1ccca9076d57cd0ea8e",
+    "cpu.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit_code": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "PREPARED.json": "8de0f3dc45812de38fae25058c29c2d8c63db3a8d49adfc861ad444057aecd82"
+  },
+  "limitations": "Artificial exact policy, not Qwen/KL/PPO implementation, task performance, learned length effect or transfer."
+}

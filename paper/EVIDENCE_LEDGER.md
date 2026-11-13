@@ -24,6 +24,8 @@ No new training or reward queries were run to prepare this ledger.
 | Shared saved-gradient geometry preserves Full's idealized cost advantage at theta16 | CPU finite-support proxy: balanced variance×nominal cost O 245.906 / F 33.374 / S 287.079 | Fixed saved linear map only; not measured finite-precision neural covariance, not a historical F48 endpoint or learning advantage |
 | Correct gradients imply better AdamW/clipped learning | No such theorem; actual budget pilot contradicts the naive implication | Not supported |
 | Proposed residual-credit estimator works empirically | Algebraic identity only; no learned surrogate experiment | Unexecuted hypothesis |
+| Full/Sparse identity validates any sequence-score implementation | 27 finite sequence policies: HT identity holds for both raw-sum and biased token-average Full | False in general; same estimator mean does not identify the correct policy-gradient target |
+| Whole-component credit survives variable length and independent fallback | Exact raw-sum/EOS/effective-mapping gate, 675 artificial pairs; shared five-dimensional parameter scores | Supported for stated finite policy; no actual Qwen/KL/PPO validation or training evidence |
 | Method improves real Harness / coding tasks / OOD generalization | No real Harness evaluation | Missing |
 | Novel ACL-level method or publishable empirical result | Prior baselines overlap; synthetic-only evidence, one complete round3 seed | Not established |
 

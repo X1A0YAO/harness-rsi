@@ -86,3 +86,9 @@ CUDA/训练，不能将小词表数值误差当实际模型梯度/学习瓶颈�
 04:52更新：[CPU监督](../overnight_exploration_20261113/pilot_supervision_cpu_v1/REPORT.md)
 完成45工程控制和一次只读内存观测，无模型/GPU。只补准入/进程/加载门闩接口，
 对组件归因学习效率、训练必要性和可迁移改进能力仍没有新增实证结论。
+
+06:05更新：[预算边界](../overnight_exploration_20261113/budget_stopping_cpu_v1/REPORT.md)
+与[序列score检查](../overnight_exploration_20261113/sequence_credit_cpu_v1/REPORT.md)
+新增固定人工策略的精确反例/有效控制。前者区分动作删失和随机分母，后者表明
+Full/Sparse身份可在错误目标上成立；raw整段score/EOS、逐组件回退与固定分母是
+独立要求。均非实际Qwen训练/能力证据，不能解释旧数值失配或恢复旧失败。

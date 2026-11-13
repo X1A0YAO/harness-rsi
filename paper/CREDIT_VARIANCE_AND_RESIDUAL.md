@@ -112,3 +112,29 @@ conditional variance after accounting for data acquisition, and whether any bene
 survives norm clipping/optimizer dynamics. Oracle predictions may verify identities
 but cannot be used as free information in a deployable method comparison. No training
 or additional reward queries have been run for this proposal.
+
+## 5. Sequence actions and deterministic fallback
+
+Autoregression inside one component does not itself invalidate a whole-component
+baseline. Given fixed shared context, independent component sequences can use
+u_j=grad log pi(raw_j)=sum_t grad log pi(token_jt|prefix), including learned EOS
+choices. The baseline must remain independent of that whole sampled sequence.
+Cross-component autoregressive dependence is a separate issue, illustrated by the
+preserved credit_validity_boundary_v1 counterexample.
+
+A new [exact sequence diagnostic](../overnight_exploration_20261113/sequence_credit_cpu_v1/REPORT.md)
+checks 27 finite policies with variable lengths, many-to-one effective actions,
+per-component fallback and shared parameters. Raw sum scores make Outcome, Full
+and Sparse unbiased for the unconditioned fallback objective. Token-average scores,
+omitted learned EOS scores, or replacing raw score by a canonical representative
+score do not. Sparse conditional expectation and its covariance decomposition
+still hold toward the corresponding *biased* Full estimator. Thus those identities
+do not establish that the Full target is the policy gradient.
+
+The exact score of the induced effective distribution is instead the conditional
+expectation of raw score given the effective action; this gives a Rao-Blackwell
+identity in the finite example. Computing a canonical sequence's likelihood is not
+the required sum over all raw preimages. The induced-score result is an oracle
+identity, not a free language-model marginalization method or novelty claim.
+See the [proposed score contract](../overnight_exploration_20261113/sequence_credit_cpu_v1/SCORE_CONTRACT.md).
+No Qwen score/gradient implementation, PPO/KL, surrogate or learning result is added.

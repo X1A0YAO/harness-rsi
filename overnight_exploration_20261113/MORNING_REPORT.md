@@ -1,6 +1,6 @@
 # Harness-RSI 夜间报告（阶段版，尚非最终晨报）
 
-**截至2026-11-14 05:44 Asia/Shanghai。** 此文件先行保存当前证据，后续只追加真实
+**截至2026-11-14 06:05 Asia/Shanghai。** 此文件先行保存当前证据，后续只追加真实
 完成内容。最终晨报截止为11月14日08:30；当前夜间任务尚未标记完成或暂停。
 
 ## 结论先行
@@ -172,6 +172,18 @@ score保存仍待实现。这次通过不解决IFEval内容效用缺口，下一
 - 权威状态见[STATE.json](STATE.json)；后续触发不能重置额度或把旧批准当成新批准。
 
 ## 候选方向与建议
+
+[序列score/回退检查](sequence_credit_cpu_v1/REPORT.md)把数学边界落实到变长动作：
+27策略、675原始序列对、7668带权结果一次精确枚举，0.5609秒、2843控制。正确
+raw整段sum/EOS的Outcome、Full、Sparse均等于解析梯度；token平均、遗漏EOS、
+canonical代表score代换或丢invalid bundle在全部27点偏离目标。HT向Full的均值/
+协方差身份在正确与错误score两边都成立，因此不能单凭它验证训练梯度。
+
+只mask已为零的无效组件、固定分母仍正确；精确诱导有效动作score亦正确且满足
+Rao-Blackwell身份，但后者是人工小树oracle，不是免费LM边际化方法。已存atom
+独立中心矩审计270张完整协方差通过，56,868字节无损完整日志含逐项SHA。未加载
+模型/tokenizer/训练，不解释旧6%数值问题。新增[SCORE_CONTRACT](sequence_credit_cpu_v1/SCORE_CONTRACT.md)
+规定raw概率/终止/分母/纳入；不修改旧训练参数，真实KL/PPO仍未验证。
 
 [等预算边界的解析诊断](budget_stopping_cpu_v1/REPORT.md)补齐两项不同要求：当前
 动作/所抽组件决定是否被保留，会破坏原信用估计的纳入机制；预留整组最坏成本
