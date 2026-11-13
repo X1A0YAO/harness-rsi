@@ -1,0 +1,25 @@
+{
+  "status": "PASS_ADMISSION_FAILURE_ACCOUNTING_NOT_MODEL_SUCCESS",
+  "frozen_plan_and_sources_unchanged": true,
+  "prior_preparation_artifacts_unchanged": true,
+  "headroom_gib": 11.01198959350586,
+  "preflight_exit_code": 2,
+  "model_load_attempts": 0,
+  "model_forwards": 0,
+  "training_updates": 0,
+  "new_gpu_calls_in_audit": 0,
+  "confirmed_absent": [
+    "execution",
+    "launcher.log",
+    "launcher.exit_code"
+  ],
+  "input_sha256": {
+    "EXECUTION_AUTHORIZATION.md": "961561963665228a8da01dfa78e1d291d0b3a7f48cb593a2abc702677f9de41c",
+    "PREFLIGHT_AUTHORIZED.json": "7cb6de6e635f5dc91a5bbae417a36bef0f672eaa3332ceeb96e83cc38a1091cf",
+    "PREFLIGHT_AUTHORIZED.exit.json": "427c7c5115cb470e851e81b00bbd150ca95e1c2ad15885dfa8893ac576989063",
+    "PREFLIGHT_AUTHORIZED.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "REPORT.md": "036148ee94ae8068812f662ffda920cbee7182857e49f88c3eacff075979b122",
+    "audit_authorized_attempt.py": "b28769af13a1b3bdff38fb1c1a747c849a5df2132839a00f50cc02751adb588f"
+  },
+  "interpretation": "The authorized attempt stopped before launch. No inference about current CUDA model-load viability."
+}

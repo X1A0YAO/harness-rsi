@@ -105,3 +105,7 @@ The [resource-gated original-loader implementation](bottleneck_diagnostics/resou
 passed nine CPU-only supervision checks, including timeout, missing counters,
 low headroom and orphan-worker prevention. Its real read-only preflight was denied
 at 6.49 GiB commit headroom; no model/GPU execution or training was started.
+
+A subsequently [explicitly authorized single-load attempt](bottleneck_diagnostics/resource_load_v1/REPORT.md)
+stopped at its fresh admission check: 11.012 GiB headroom, below the frozen 12 GiB
+gate. Zero model loads or forwards occurred; no retry, threshold change or training.
