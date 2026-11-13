@@ -1,0 +1,21 @@
+{
+  "status": "PASS_CPU_ONLY",
+  "max_margin_fd_error": 1.9178131305253032e-12,
+  "finite_difference_coordinates": 8,
+  "objectives_per_coordinate": 2,
+  "known_conflict_responses": [
+    -1.0,
+    3.0
+  ],
+  "known_gram": [
+    [
+      1.0,
+      -2.0
+    ],
+    [
+      -2.0,
+      5.0
+    ]
+  ],
+  "no_torch_import": true
+}

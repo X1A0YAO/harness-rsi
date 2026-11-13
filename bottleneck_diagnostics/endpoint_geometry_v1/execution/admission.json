@@ -1,0 +1,12 @@
+{
+  "authorization_sha256": "a88903e97b3b964f17419dc6c8cd85b01e9be15bbdcc7650600885ba036490f0",
+  "snapshot": {
+    "observed_utc": "2026-11-13T12:28:31.0996205Z",
+    "committed_bytes": 19045466112,
+    "commit_limit_bytes": 85241937920,
+    "available_physical_mib": 19569,
+    "headroom_gib": 61.6502685546875
+  },
+  "deadline_monotonic": 615.912452984,
+  "started_unix": 1794572911.2650602
+}

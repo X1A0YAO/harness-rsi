@@ -1,0 +1,18 @@
+{
+  "approved": true,
+  "recorded_unix": 1794572895.0444539,
+  "plan_sha256": "5b776438998e2d21cb707297655d2f47dc588383954b79f574f911dc46b6f23e",
+  "human_message_reference": "\u6279\u51c6\u6267\u884c\u8fd9\u4efd\u6700\u5c0f\u7aef\u70b9\u8bca\u65ad\uff1a\u4ec5 seed 42\uff0c\u52a0\u8f7d\u4e00\u6b21 Exact-J48\uff0c\u6700\u591a16\u6b21\u524d\u5411\u30018\u6b21\u53cd\u5411\u6c42\u68af\u5ea6\u30010\u6b21\u53c2\u6570\u66f4\u65b0\uff0c10\u5206\u949f\u4e0a\u9650\u3002\u5148\u68c0\u67e5\u5185\u5b58\u51c6\u5165\uff0c\u4e25\u683c\u6309\u65b9\u6848\u505c\u6b62\u6761\u4ef6\u6267\u884c\uff0c\u5931\u8d25\u4e0d\u91cd\u8bd5\uff0c\u4fdd\u7559\u65e7\u6570\u636e\uff0c\u4fdd\u5b58\u5b8c\u6574\u65e5\u5fd7\u548c\u62a5\u544a\u5e76\u540c\u6b65 GitHub\u3002",
+  "source_sha256": {
+    "bottleneck_diagnostics/endpoint_geometry_v1/common.py": "34178cd85717e53c034d959fdb8defd21490fa871ed51afa81dcc89f83cbe16f",
+    "bottleneck_diagnostics/endpoint_geometry_v1/controller.py": "8e69ae03ea6c612f4033daf4927241189c4288857597c0190a886707f6930e0b",
+    "bottleneck_diagnostics/endpoint_geometry_v1/geometry.py": "faff97a39eec0f42db5b23a3cdb35a8b164d33f6f5185ab0a235a358f92d06aa",
+    "bottleneck_diagnostics/endpoint_geometry_v1/prepare.py": "723ac8453efb658ea4e6f85b5835541abcb6b16c9719f61c8ba13f94632ec643",
+    "bottleneck_diagnostics/endpoint_geometry_v1/worker.py": "0314e1dd9ed389272e9a6efd79e9fb2ae33794ce1aead76bfa70f7fbc682a6fd",
+    "bottleneck_diagnostics/endpoint_geometry_v1/launch.sh": "1e1dce8f29b369a49cd338c111f1c8f1c329a6d1efb79bd00791b0e50ce32a12",
+    "bottleneck_diagnostics/resource_load_v1/controller.py": "773eb32b14d9e5505dd02da93c91278bfc9bfd7db8ec2029088ecbac6c137eb3",
+    "bottleneck_diagnostics/resource_load_v1/host_snapshot.ps1": "1954d9e32d3e1537a0b4507e406a88417a33bf0e4efc59f9ff5cfd11368874ab"
+  },
+  "supervisor_validation": "Original nine-case CPU supervision validation and artifacts unchanged; reused without edits.",
+  "scope": "One worker only; 16 pair forward calls and 8 margin backward calls, no optimizer or parameter update; 600 seconds plus 10-second cleanup."
+}

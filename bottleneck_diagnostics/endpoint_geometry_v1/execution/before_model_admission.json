@@ -1,0 +1,7 @@
+{
+  "observed_utc": "2026-11-13T12:28:36.6886522Z",
+  "committed_bytes": 23224422400,
+  "commit_limit_bytes": 85241937920,
+  "available_physical_mib": 15589,
+  "headroom_gib": 57.7583122253418
+}

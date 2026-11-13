@@ -146,3 +146,12 @@ parameter-gradient interference and AdamW history. The [next minimal proposal](b
 is pending user review: one saved Exact-J48 endpoint, at most 16 forwards and eight
 gradient-only backwards, zero optimizer updates, a ten-minute execution cap, and
 no automatic retry. No model was loaded for this follow-up analysis.
+
+The separately approved [fixed Exact-J48 endpoint diagnostic completed](bottleneck_diagnostics/endpoint_geometry_v1/REPORT.md)
+in 98.85 seconds: one base/adapter load, 16 pair forwards, eight margin backwards,
+zero parameter updates, exact probability reproduction and unchanged adapter hash.
+At this endpoint the raw J direction reduces the two degraded XOR margins through
+negative cross-gradient contributions; CE and NoQ weights reverse those two signs
+but introduce other local tradeoffs. The third prespecified degraded pair has a
+positive J response. This is local gradient geometry, not historical AdamW replay
+or a verified training intervention. Raw gradients remain local with a published hash.

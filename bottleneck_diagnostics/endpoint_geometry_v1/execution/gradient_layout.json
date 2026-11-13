@@ -1,0 +1,988 @@
+{
+  "parameters": [
+    {
+      "name": "base_model.model.model.layers.0.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.0.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.0.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.0.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.1.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.1.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.1.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.1.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.2.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.2.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.2.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.2.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.3.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.3.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.3.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.3.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.4.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.4.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.4.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.4.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.5.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.5.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.5.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.5.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.6.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.6.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.6.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.6.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.7.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.7.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.7.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.7.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.8.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.8.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.8.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.8.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.9.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.9.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.9.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.9.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.10.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.10.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.10.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.10.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.11.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.11.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.11.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.11.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.12.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.12.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.12.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.12.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.13.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.13.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.13.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.13.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.14.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.14.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.14.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.14.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.15.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.15.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.15.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.15.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.16.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.16.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.16.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.16.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.17.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.17.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.17.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.17.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.18.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.18.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.18.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.18.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.19.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.19.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.19.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.19.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.20.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.20.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.20.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.20.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.21.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.21.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.21.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.21.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.22.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.22.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.22.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.22.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.23.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.23.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.23.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.23.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.24.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.24.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.24.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.24.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.25.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.25.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.25.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.25.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.26.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.26.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.26.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.26.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    },
+    {
+      "name": "base_model.model.model.layers.27.self_attn.q_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.27.self_attn.q_proj.lora_B.default.weight",
+      "shape": [
+        2048,
+        8
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.27.self_attn.v_proj.lora_A.default.weight",
+      "shape": [
+        8,
+        2048
+      ],
+      "numel": 16384
+    },
+    {
+      "name": "base_model.model.model.layers.27.self_attn.v_proj.lora_B.default.weight",
+      "shape": [
+        1024,
+        8
+      ],
+      "numel": 8192
+    }
+  ],
+  "pairs": [
+    {
+      "pair": 0,
+      "state": [
+        0,
+        0
+      ],
+      "component": 0,
+      "margin": 1.8868694305419922,
+      "missing_gradients": []
+    },
+    {
+      "pair": 1,
+      "state": [
+        0,
+        0
+      ],
+      "component": 1,
+      "margin": 3.2913875579833984,
+      "missing_gradients": []
+    },
+    {
+      "pair": 2,
+      "state": [
+        0,
+        1
+      ],
+      "component": 0,
+      "margin": -1.0202693939208984,
+      "missing_gradients": []
+    },
+    {
+      "pair": 3,
+      "state": [
+        0,
+        1
+      ],
+      "component": 1,
+      "margin": 1.002197265625,
+      "missing_gradients": []
+    },
+    {
+      "pair": 4,
+      "state": [
+        1,
+        0
+      ],
+      "component": 0,
+      "margin": -1.2469139099121094,
+      "missing_gradients": []
+    },
+    {
+      "pair": 5,
+      "state": [
+        1,
+        0
+      ],
+      "component": 1,
+      "margin": -0.3564891815185547,
+      "missing_gradients": []
+    },
+    {
+      "pair": 6,
+      "state": [
+        1,
+        1
+      ],
+      "component": 0,
+      "margin": 1.4641475677490234,
+      "missing_gradients": []
+    },
+    {
+      "pair": 7,
+      "state": [
+        1,
+        1
+      ],
+      "component": 1,
+      "margin": 2.1507205963134766,
+      "missing_gradients": []
+    }
+  ],
+  "dtype": "float32",
+  "shape": [
+    8,
+    1605632
+  ],
+  "sha256": "048ecb610da237f861b53c60d88ba829e9af8d701dec37efd186e5816fb60e2d"
+}

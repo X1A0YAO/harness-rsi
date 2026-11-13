@@ -1,0 +1,11 @@
+# Authorized endpoint diagnostic implementation
+
+Implements the separately approved `exact_return_review_v1/REVIEW.md` without modifying it or any previous experiment. `AUTHORIZATION.json` records the actual user approval, review hash, and this implementation's source hashes. The old proposal remains `approved:false` as a historical review artifact.
+
+`launch.sh` imposes the 600-second overall timeout plus 10 seconds for termination only. The parent starts its deadline before fresh memory admission and CPU arithmetic tests. After these pass, it invokes exactly one owned worker through the original hash-verified, nine-case CPU-validated supervisor. No retry branch exists. All new execution outputs use an exclusive directory.
+
+The worker verifies native snapshot, saved adapter, source and package hashes. Adapter state is installed once into the original QLoRA model; its exact parameter hash must match the saved Exact-J48 endpoint. Reproduction uses 8 eval/no-grad pair forwards; 8 train-mode pair forwards retain the original checkpointing behavior, and each margin receives one backward. There is no optimizer construction, step, parameter perturbation, warmup override or attention-kernel change. Forward counters refer to top-level state/component queries; checkpoint-internal layer recomputation is part of the explicitly budgeted backwards.
+
+The 8 float32 CPU gradient rows occupy 51,380,224 bytes. Float64 Gram accumulation and independent direction norms use blocks of at most 65,536 coordinates. Explicit managed NumPy arrays are bounded below 256 MiB; this bound describes additional gradient-analysis working arrays, not the full model's host memory or the framework's import baseline. Host commit monitoring covers total host pressure. The full gradient array stays local; its SHA-256, layout and small Gram/projection outputs are published.
+
+Every attempted/completed operation is recorded separately, so a failed operation cannot be silently counted as completed. Four CPU-only weight projections and parameter-hash invariance must pass before a success result is written. `failure.json`, supervisor status and exit code remain authoritative on failure; no result is synthesized from an interrupted operation. Reports are derived from saved artifacts after worker exit.

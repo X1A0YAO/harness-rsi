@@ -1,0 +1,73 @@
+{
+  "status": "PASS_SAVED_ARRAY_AUDIT",
+  "no_model_operations_in_analysis": true,
+  "original_training_records_and_approved_plan_unchanged": true,
+  "parameter_hash_unchanged": true,
+  "owned_group_absent": true,
+  "accounting": {
+    "model_load_attempts": 1,
+    "model_loads": 1,
+    "adapter_load_attempts": 1,
+    "adapter_loads": 1,
+    "no_grad_forward_attempts": 8,
+    "no_grad_forwards": 8,
+    "grad_forward_attempts": 8,
+    "grad_forwards": 8,
+    "top_level_forward_calls": 16,
+    "backward_attempts": 8,
+    "backwards": 8,
+    "input_tokens": 1176,
+    "optimizer_creations": 0,
+    "optimizer_updates": 0,
+    "parameter_perturbations": 0,
+    "evaluator_calls": 0,
+    "paid_api_calls": 0
+  },
+  "focus_signs": {
+    "J": {
+      "2": "negative",
+      "4": "negative",
+      "5": "positive"
+    },
+    "negative_CE": {
+      "2": "positive",
+      "4": "positive",
+      "5": "positive"
+    },
+    "J_without_bonus": {
+      "2": "positive",
+      "4": "negative",
+      "5": "positive"
+    },
+    "J_without_extra_q": {
+      "2": "positive",
+      "4": "positive",
+      "5": "positive"
+    }
+  },
+  "minimum_sampled_commit_headroom_gib": 52.90578079223633,
+  "telemetry_samples": 15,
+  "audit_source_sha256": "d7585a08b93b6a22cc65c4b8c6326d66a748f36701d05d972d1524bb8ed776fc",
+  "input_sha256": {
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/admission.json": "fd359fb8a987c619e3619c7bf3ede3a354ccaabba0db6676bbacf017d397dbce",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/before_model_admission.json": "e74363c12197318d9553be4d68934f84991b9672b3026e21765b87351f0377a3",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/CPU_GATE.json": "ad4cf1dca7c57ee6d88672d0a441cc0c6a851e275c290e6934606484c5a5fcc2",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/environment.json": "c189425836b912122151726f422d3e982a8eed6fbd84adca3ffbb62a9dcb5c2e",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/events.jsonl": "d45da4745475cf3ac397ff6a82523efe934649fcce1043ee70ebd18d6543dc92",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/existing_workers.json": "99e608ebe80e908e305366dd93a35274cdc42f5724d50a877e15bdcaa388ac6c",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/first_admission.json": "975254961cc823a69c23edc60819b3c24097014dad247526bbd1e2193a489321",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/gradients.npy": "048ecb610da237f861b53c60d88ba829e9af8d701dec37efd186e5816fb60e2d",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/gradient_layout.json": "92ed704b48245060bb791f172e4e55a5876a6c82eae6ad5f77d35cf908bba666",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/host_telemetry.jsonl": "16a518b752c70297d53c5f20629110aac8d84a62f489bc9ae042a41d29c65eb1",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/native_verified.json": "7d3502d84865d48187747c2557a103dd85c0138296b8ed86bc9f515df250fb22",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/owned_worker.json": "c49edbeb03ef723e71987acb6f0361332975499a40ccf1b1a6517a4c66f048b7",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/parameter_invariance.json": "cf54d19894f22fc2c283ebae94bc47b8c3ca507bd7832721daf8ca6a817fb257",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/reproduction.json": "471ba8507891fdeba9ef9696b1b1e8ffd79a3ebce82f741f8c86f04b7bfc7ef3",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/result.json": "f6ac9e759f924f733b8d0096a433299dc5d89a938fa9a735e07916dc35417e57",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/summary.json": "a0cf43210edb0f63da846b854af4bac479ae863124cded000fb4ca1bb07e55b9",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/supervisor.json": "7c799d752ea6afd3baf875d89095197fe3e17330eb4e866c2eb6d053298f569b",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/windows_event2004.json": "d1a95eea90d4ece47b497c2051a8b8ca473db83adfb56634378136d495f9e9e1",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/worker.log": "cc2bca4f9ca470e177da2da296ad78051360ad4a3ce256fe461d3e4725d2e285",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/worker_invocation.json": "64230354077e8910c7376d4d4660b61fd1a27910062740b3ee9e906fbc745914"
+  }
+}
