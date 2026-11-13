@@ -1,0 +1,20 @@
+{
+  "status": "PASS_RESOURCE_AND_PRESERVATION_AUDIT",
+  "original_failed_run_unchanged": true,
+  "previous_successful_load_records_unchanged": true,
+  "frozen_resume_sources_unchanged": true,
+  "process_group_absent": true,
+  "sample_count": 71,
+  "sampled_min_headroom_gib": 53.19259262084961,
+  "preflight_headroom_gib": 61.102691650390625,
+  "elapsed_seconds": 463.0647085190001,
+  "windows_event_query": {
+    "status": "PASS_QUERY",
+    "end_utc": "2026-11-13T12:07:35.4903359Z",
+    "error": null,
+    "start_utc": "2026-11-13T11:59:32.2330000Z",
+    "events": [],
+    "event_count": 0
+  },
+  "source_sha256": "1efb0e64e78083bf1e83db935785254d6873ef8c184f93a7c52b2c357650848b"
+}

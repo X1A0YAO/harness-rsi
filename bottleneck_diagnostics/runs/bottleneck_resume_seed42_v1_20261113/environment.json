@@ -1,0 +1,29 @@
+{
+  "python": "3.10.22 (main, Oct  9 2026, 15:21:30) [Clang 22.1.3 ]",
+  "packages": {
+    "torch": "2.9.1+cu128",
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "accelerate": "1.11.0",
+    "bitsandbytes": "0.48.2"
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "cuda_runtime": "12.8",
+  "gpu_free_total_bytes": [
+    4715446272,
+    8585216000
+  ],
+  "source_hashes": {
+    "harness_rsi_bottleneck_diagnostics.py": "2df7d552f15eab0d92bbb9e9234c46a13928f68e298d96135708f95d85a844d7",
+    "bottleneck_diagnostics/contract.py": "f68d7e211cf0b3fe22adfcecf1045c204cd8b06de1e5d482f774cd2a66f43442",
+    "bottleneck_diagnostics/objectives.py": "1f665a661fdc874bb4e6ad40866d3c6250b1208b92c27cd8885cd9e2cbb5fc76",
+    "bottleneck_diagnostics/runtime.py": "f77af1746bd1ed280b2326845e7dcf25d3939608a30690578d06a6e052f118b5",
+    "bottleneck_diagnostics/test_cpu.py": "bd580241c5ff55b4e3d5998629540f5929823c8d9ef48f06dc06eab677860e64",
+    "bottleneck_diagnostics/launch_approved.sh": "ee5208150456ec3b9baba055328c26c1b150684b30524f6562295c62ca48ef50",
+    "bottleneck_diagnostics/prepare_contract.py": "052fe11dc136c72ca693a3b65bca17d785dd9dff055b40a4859e4bb55f5638df",
+    "bottleneck_diagnostics/validate_cpu.sh": "a6f2b46d51267b843f304618d94f684c57681485397042adca7b83252b71faf6",
+    "harness_rsi_4060_smoke.py": "0af043c0fb9c0bc0b4380b96702f502b68bd59bd41f819cb692da03d31f28f98",
+    "paper/BOTTLENECK_DIAGNOSTICS_PREREG.md": "24815b20c2d5307a3a607335ee6e2682fff87e1769b0c500a4e3a2a8a4644d1a"
+  },
+  "nondeterminism": "SDPA backward deterministic warn_only; not bitwise reproducible"
+}

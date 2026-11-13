@@ -1,0 +1,31 @@
+--- original/runtime.py
++++ resume/runtime.py
+@@ -1,6 +1,6 @@
+ """Unexecuted CUDA runtime for the reviewed98-update diagnostic contract."""
+ import os
+-from .contract import ROOT
++from bottleneck_diagnostics.contract import ROOT
+ os.environ.update(HF_HOME=str(ROOT / ".cache-round1/huggingface"), HF_HUB_OFFLINE="1",
+                   TRANSFORMERS_OFFLINE="1", HF_HUB_DISABLE_IMPLICIT_TOKEN="1",
+                   HF_HUB_DISABLE_TELEMETRY="1", CUBLAS_WORKSPACE_CONFIG=":4096:8",
+@@ -14,8 +14,9 @@
+ import traceback
+ import torch
+ import harness_rsi_4060_smoke as original
+-from .contract import ORDER, PLAN, REVISION, RUN_ID, new_output, sha
+-from .objectives import STATES, TARGETS, analytic_gradient, objective, summarize
++from bottleneck_diagnostics.contract import ORDER, PLAN, REVISION, new_output, sha
++RUN_ID = 'bottleneck_resume_seed42_v1_20261113'
++from bottleneck_diagnostics.objectives import STATES, TARGETS, analytic_gradient, objective, summarize
+ 
+ 
+ def dump(path, value):
+@@ -164,7 +165,7 @@
+         torch.backends.cudnn.benchmark = False
+         torch.backends.cuda.matmul.allow_tf32 = False
+         torch.use_deterministic_algorithms(True, warn_only=True)
+-        model, tokenizer = original.init_model("Qwen/Qwen3-1.7B", 8, REVISION)
++        model, tokenizer = original.init_model('/home/lxy/harness-rsi-load-probe-v1/model', 8, None)
+         ids = original.action_ids(tokenizer)
+         if ids != [15, 16]:
+             raise AssertionError("Action token IDs changed")

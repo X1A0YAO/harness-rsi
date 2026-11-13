@@ -1,0 +1,535 @@
+{
+  "status": "PASS_COMPLETE_98_UPDATES",
+  "supervisor": {
+    "status": "WORKER_EXITED_OK",
+    "worker_started": true,
+    "pid": 439,
+    "pgid": 439,
+    "returncode": 0,
+    "cleanup": {
+      "signals": [],
+      "returncode": 0,
+      "owned_group_present_after_cleanup": false
+    }
+  },
+  "elapsed_seconds": 463.0647085190001,
+  "manifest": {
+    "state": "COMPLETE_DIAGNOSTIC_NOT_ALGORITHM_COMPARISON",
+    "completed": [
+      {
+        "name": "CE_gate",
+        "method": "CE",
+        "updates": 1,
+        "status": "PASS_IMPLEMENTATION",
+        "first_positive_control_checkpoint": null,
+        "final": {
+          "J": 0.06847215302262766,
+          "states": [
+            {
+              "state": [
+                0,
+                0
+              ],
+              "q0": 0.4669182313430928,
+              "q1": 0.7345593433063458,
+              "probabilities": [
+                [
+                  0.4669182313430928,
+                  0.5330817686569073
+                ],
+                [
+                  0.2654406566936543,
+                  0.7345593433063458
+                ]
+              ],
+              "expected_reward": 0.2267790896028926,
+              "entropy_bits": [
+                0.9968399112659667,
+                0.8348459142995059
+              ]
+            },
+            {
+              "state": [
+                0,
+                1
+              ],
+              "q0": 0.5073294157433089,
+              "q1": 0.3371643160445891,
+              "probabilities": [
+                [
+                  0.4926705842566911,
+                  0.5073294157433089
+                ],
+                [
+                  0.3371643160445891,
+                  0.6628356839554109
+                ]
+              ],
+              "expected_reward": -0.06609104388137296,
+              "entropy_bits": [
+                0.999844990326076,
+                0.9220792666148439
+              ]
+            },
+            {
+              "state": [
+                1,
+                0
+              ],
+              "q0": 0.4529839322752104,
+              "q1": 0.47365865351310926,
+              "probabilities": [
+                [
+                  0.5470160677247896,
+                  0.4529839322752104
+                ],
+                [
+                  0.5263413464868908,
+                  0.47365865351310926
+                ]
+              ],
+              "expected_reward": 0.002289749907961186,
+              "entropy_bits": [
+                0.9936123818023617,
+                0.9979969972373703
+              ]
+            },
+            {
+              "state": [
+                1,
+                1
+              ],
+              "q0": 0.5352630719570697,
+              "q1": 0.5231691254088829,
+              "probabilities": [
+                [
+                  0.5352630719570697,
+                  0.4647369280429304
+                ],
+                [
+                  0.5231691254088829,
+                  0.47683087459111706
+                ]
+              ],
+              "expected_reward": 0.11091081646102985,
+              "entropy_bits": [
+                0.996409082600245,
+                0.998450543661481
+              ]
+            }
+          ],
+          "min_correct_probability": 0.3371643160445891,
+          "discrimination": [
+            -0.018752674340659192,
+            0.034275719136463545
+          ],
+          "mean_entropy_bits": 0.9675098859759813,
+          "positive_control_checkpoint": false
+        },
+        "accounting": {
+          "optimization_forward_pairs": 8,
+          "optimization_input_tokens": 588,
+          "monitor_forward_pairs": 16,
+          "monitor_input_tokens": 1176,
+          "monitor_reward_enumerations": 32,
+          "backward_calls": 1,
+          "optimizer_updates": 1,
+          "oracle_information": true,
+          "sampled_training_evaluator_conditions": null
+        },
+        "initial_adapter_hash": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+        "final_adapter_hash": "2bf55133dc0c4b7f5594953f16164b443c1d909ef774a46da1bb42a5e0ab7c1d",
+        "wall_seconds_including_save": 7.469122534999997,
+        "peak_allocated_bytes": 2265237504,
+        "peak_reserved_bytes": 2357198848
+      },
+      {
+        "name": "CE_main",
+        "method": "CE",
+        "updates": 48,
+        "status": "PASS_IMPLEMENTATION",
+        "first_positive_control_checkpoint": null,
+        "final": {
+          "J": 0.2793334096006397,
+          "states": [
+            {
+              "state": [
+                0,
+                0
+              ],
+              "q0": 0.6535455140304206,
+              "q1": 0.8602859508805567,
+              "probabilities": [
+                [
+                  0.6535455140304206,
+                  0.3464544859695793
+                ],
+                [
+                  0.13971404911944324,
+                  0.8602859508805567
+                ]
+              ],
+              "expected_reward": 0.5002410314330298,
+              "entropy_bits": [
+                0.9308616895117692,
+                0.5834894418979178
+              ]
+            },
+            {
+              "state": [
+                0,
+                1
+              ],
+              "q0": 0.5574105583248884,
+              "q1": 0.6025623200790599,
+              "probabilities": [
+                [
+                  0.44258944167511155,
+                  0.5574105583248884
+                ],
+                [
+                  0.6025623200790599,
+                  0.39743767992094003
+                ]
+              ],
+              "expected_reward": 0.19594966469796604,
+              "entropy_bits": [
+                0.990468826670768,
+                0.9694319858274785
+              ]
+            },
+            {
+              "state": [
+                1,
+                0
+              ],
+              "q0": 0.5304137042997288,
+              "q1": 0.561272108618862,
+              "probabilities": [
+                [
+                  0.4695862957002711,
+                  0.5304137042997288
+                ],
+                [
+                  0.43872789138113794,
+                  0.561272108618862
+                ]
+              ],
+              "expected_reward": 0.1386066736061762,
+              "entropy_bits": [
+                0.997329384899474,
+                0.9891401864724237
+              ]
+            },
+            {
+              "state": [
+                1,
+                1
+              ],
+              "q0": 0.551424177637779,
+              "q1": 0.7119831005568585,
+              "probabilities": [
+                [
+                  0.551424177637779,
+                  0.4485758223622211
+                ],
+                [
+                  0.7119831005568585,
+                  0.2880168994431415
+                ]
+              ],
+              "expected_reward": 0.28253626866538667,
+              "entropy_bits": [
+                0.9923562324957285,
+                0.8661457478292911
+              ]
+            }
+          ],
+          "min_correct_probability": 0.5304137042997288,
+          "discrimination": [
+            0.1463969771464083,
+            0.3680517400676686
+          ],
+          "mean_entropy_bits": 0.9149029369506064,
+          "positive_control_checkpoint": false
+        },
+        "accounting": {
+          "optimization_forward_pairs": 384,
+          "optimization_input_tokens": 28224,
+          "monitor_forward_pairs": 104,
+          "monitor_input_tokens": 7644,
+          "monitor_reward_enumerations": 208,
+          "backward_calls": 48,
+          "optimizer_updates": 48,
+          "oracle_information": true,
+          "sampled_training_evaluator_conditions": null
+        },
+        "initial_adapter_hash": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+        "final_adapter_hash": "4dd0f416fea285ae195ff0d3a023518dfbcf142df87928ec8132741e9f47b542",
+        "wall_seconds_including_save": 167.897006045,
+        "peak_allocated_bytes": 2289245184,
+        "peak_reserved_bytes": 2382364672
+      },
+      {
+        "name": "EXACT_J_gate",
+        "method": "EXACT_J",
+        "updates": 1,
+        "status": "PASS_IMPLEMENTATION",
+        "first_positive_control_checkpoint": null,
+        "final": {
+          "J": 0.07035030323330795,
+          "states": [
+            {
+              "state": [
+                0,
+                0
+              ],
+              "q0": 0.46547147642774883,
+              "q1": 0.7760562805994432,
+              "probabilities": [
+                [
+                  0.46547147642774883,
+                  0.5345285235722512
+                ],
+                [
+                  0.22394371940055677,
+                  0.7760562805994432
+                ]
+              ],
+              "expected_reward": 0.259377445599447,
+              "entropy_bits": [
+                0.9965572438973449,
+                0.7673035172041608
+              ]
+            },
+            {
+              "state": [
+                0,
+                1
+              ],
+              "q0": 0.5193018313495099,
+              "q1": 0.3244933046589995,
+              "probabilities": [
+                [
+                  0.48069816865049003,
+                  0.5193018313495099
+                ],
+                [
+                  0.3244933046589995,
+                  0.6755066953410005
+                ]
+              ],
+              "expected_reward": -0.06721591295152513,
+              "entropy_bits": [
+                0.9989247499133997,
+                0.9092009943124921
+              ]
+            },
+            {
+              "state": [
+                1,
+                0
+              ],
+              "q0": 0.44130710643537946,
+              "q1": 0.4577772066804536,
+              "probabilities": [
+                [
+                  0.5586928935646206,
+                  0.44130710643537946
+                ],
+                [
+                  0.5422227933195465,
+                  0.4577772066804536
+                ]
+              ],
+              "expected_reward": -0.020135897200861508,
+              "entropy_bits": [
+                0.9900372932728465,
+                0.9948498984773508
+              ]
+            },
+            {
+              "state": [
+                1,
+                1
+              ],
+              "q0": 0.5379749952647781,
+              "q1": 0.518629506110481,
+              "probabilities": [
+                [
+                  0.5379749952647781,
+                  0.4620250047352219
+                ],
+                [
+                  0.518629506110481,
+                  0.48137049388951897
+                ]
+              ],
+              "expected_reward": 0.10937557748617144,
+              "entropy_bits": [
+                0.9958349685312964,
+                0.9989983690274925
+              ]
+            }
+          ],
+          "min_correct_probability": 0.3244933046589995,
+          "discrimination": [
+            -0.01797229526129185,
+            0.03847814902468871
+          ],
+          "mean_entropy_bits": 0.956463379329548,
+          "positive_control_checkpoint": false
+        },
+        "accounting": {
+          "optimization_forward_pairs": 8,
+          "optimization_input_tokens": 588,
+          "monitor_forward_pairs": 16,
+          "monitor_input_tokens": 1176,
+          "monitor_reward_enumerations": 32,
+          "backward_calls": 1,
+          "optimizer_updates": 1,
+          "oracle_information": true,
+          "sampled_training_evaluator_conditions": null
+        },
+        "initial_adapter_hash": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+        "final_adapter_hash": "ba9a96558e0797e8480a4fcb7382280bd0ae59aa182dd9ac23d962099429afb6",
+        "wall_seconds_including_save": 6.690261269000018,
+        "peak_allocated_bytes": 2276399104,
+        "peak_reserved_bytes": 2359296000
+      },
+      {
+        "name": "EXACT_J_main",
+        "method": "EXACT_J",
+        "updates": 48,
+        "status": "PASS_IMPLEMENTATION",
+        "first_positive_control_checkpoint": null,
+        "final": {
+          "J": 0.3207458106790493,
+          "states": [
+            {
+              "state": [
+                0,
+                0
+              ],
+              "q0": 0.8683981727923283,
+              "q1": 0.9641321686319514,
+              "probabilities": [
+                [
+                  0.8683981727923283,
+                  0.13160182720767175
+                ],
+                [
+                  0.035867831368048546,
+                  0.9641321686319514
+                ]
+              ],
+              "expected_reward": 0.7920838923895686,
+              "entropy_bits": [
+                0.5618148941117832,
+                0.2230144298521333
+              ]
+            },
+            {
+              "state": [
+                0,
+                1
+              ],
+              "q0": 0.2649749291851817,
+              "q1": 0.7314903678805205,
+              "probabilities": [
+                [
+                  0.7350250708148184,
+                  0.2649749291851817
+                ],
+                [
+                  0.7314903678805205,
+                  0.2685096321194794
+                ]
+              ],
+              "expected_reward": 0.0459823600531874,
+              "entropy_bits": [
+                0.8341611955137886,
+                0.8393179135061136
+              ]
+            },
+            {
+              "state": [
+                1,
+                0
+              ],
+              "q0": 0.22323481292757658,
+              "q1": 0.4118097009775577,
+              "probabilities": [
+                [
+                  0.7767651870724234,
+                  0.22323481292757658
+                ],
+                [
+                  0.5881902990224422,
+                  0.4118097009775577
+                ]
+              ],
+              "expected_reward": -0.23248627487653434,
+              "entropy_bits": [
+                0.7660303426677244,
+                0.9774409647677305
+              ]
+            },
+            {
+              "state": [
+                1,
+                1
+              ],
+              "q0": 0.8121662149515138,
+              "q1": 0.895736094685525,
+              "probabilities": [
+                [
+                  0.8121662149515138,
+                  0.1878337850484862
+                ],
+                [
+                  0.895736094685525,
+                  0.10426390531447502
+                ]
+              ],
+              "expected_reward": 0.6774032651499755,
+              "entropy_bits": [
+                0.6969178474934118,
+                0.48236793651090804
+              ]
+            }
+          ],
+          "min_correct_probability": 0.22323481292757658,
+          "discrimination": [
+            0.08438706492830017,
+            0.5015841660877773
+          ],
+          "mean_entropy_bits": 0.6726331905529492,
+          "positive_control_checkpoint": false
+        },
+        "accounting": {
+          "optimization_forward_pairs": 384,
+          "optimization_input_tokens": 28224,
+          "monitor_forward_pairs": 104,
+          "monitor_input_tokens": 7644,
+          "monitor_reward_enumerations": 208,
+          "backward_calls": 48,
+          "optimizer_updates": 48,
+          "oracle_information": true,
+          "sampled_training_evaluator_conditions": null
+        },
+        "initial_adapter_hash": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+        "final_adapter_hash": "a1108f5251afdc0e55c01cb0282350a07c45bf732e417ea75c535fe3fc6ef40c",
+        "wall_seconds_including_save": 166.10573083000003,
+        "peak_allocated_bytes": 2289245184,
+        "peak_reserved_bytes": 2382364672
+      }
+    ],
+    "total": {
+      "optimizer_updates": 98
+    },
+    "contract_sha256": "64de40de4863e58ab43091c747635269626e2b3a6f58fc0dc7f1920cffed7903",
+    "approval_record_sha256": "57cf0ddcfb182408dac93314c17dce89cd1b6e26a93f6078157d0286ab59be7b"
+  },
+  "partial_accounting_note": "If interrupted inside an arm, inspect steps.jsonl; manifest is flushed at arm boundaries."
+}

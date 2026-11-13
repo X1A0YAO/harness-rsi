@@ -1,0 +1,12 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.44s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.27s/it]
+trainable params: 1,605,632 || all params: 1,722,180,608 || trainable%: 0.0932
+/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/_dynamo/eval_frame.py:1044: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/autograd/graph.py:841: UserWarning: Memory Efficient attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/attention_backward.cu:897.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+CE_gate IMPLEMENTATION PASS; final J 0.06847215302262766 min_q 0.3371643160445891
+CE_main IMPLEMENTATION PASS; final J 0.2793334096006397 min_q 0.5304137042997288
+EXACT_J_gate IMPLEMENTATION PASS; final J 0.07035030323330795 min_q 0.3244933046589995
+EXACT_J_main IMPLEMENTATION PASS; final J 0.3207458106790493 min_q 0.22323481292757658
+[W1113 20:07:10.521063309 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

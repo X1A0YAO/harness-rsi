@@ -1,0 +1,11 @@
+{
+  "pid": 439,
+  "pgid": 439,
+  "command": [
+    "/mnt/d/Proj/harness-rsi/.venv-round1/bin/python",
+    "-u",
+    "-m",
+    "bottleneck_diagnostics.resume_seed42_v1.worker"
+  ],
+  "started_unix": 1794571172.23279
+}

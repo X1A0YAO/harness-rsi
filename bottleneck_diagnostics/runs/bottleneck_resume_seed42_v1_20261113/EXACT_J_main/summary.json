@@ -1,0 +1,127 @@
+{
+  "name": "EXACT_J_main",
+  "method": "EXACT_J",
+  "updates": 48,
+  "status": "PASS_IMPLEMENTATION",
+  "first_positive_control_checkpoint": null,
+  "final": {
+    "J": 0.3207458106790493,
+    "states": [
+      {
+        "state": [
+          0,
+          0
+        ],
+        "q0": 0.8683981727923283,
+        "q1": 0.9641321686319514,
+        "probabilities": [
+          [
+            0.8683981727923283,
+            0.13160182720767175
+          ],
+          [
+            0.035867831368048546,
+            0.9641321686319514
+          ]
+        ],
+        "expected_reward": 0.7920838923895686,
+        "entropy_bits": [
+          0.5618148941117832,
+          0.2230144298521333
+        ]
+      },
+      {
+        "state": [
+          0,
+          1
+        ],
+        "q0": 0.2649749291851817,
+        "q1": 0.7314903678805205,
+        "probabilities": [
+          [
+            0.7350250708148184,
+            0.2649749291851817
+          ],
+          [
+            0.7314903678805205,
+            0.2685096321194794
+          ]
+        ],
+        "expected_reward": 0.0459823600531874,
+        "entropy_bits": [
+          0.8341611955137886,
+          0.8393179135061136
+        ]
+      },
+      {
+        "state": [
+          1,
+          0
+        ],
+        "q0": 0.22323481292757658,
+        "q1": 0.4118097009775577,
+        "probabilities": [
+          [
+            0.7767651870724234,
+            0.22323481292757658
+          ],
+          [
+            0.5881902990224422,
+            0.4118097009775577
+          ]
+        ],
+        "expected_reward": -0.23248627487653434,
+        "entropy_bits": [
+          0.7660303426677244,
+          0.9774409647677305
+        ]
+      },
+      {
+        "state": [
+          1,
+          1
+        ],
+        "q0": 0.8121662149515138,
+        "q1": 0.895736094685525,
+        "probabilities": [
+          [
+            0.8121662149515138,
+            0.1878337850484862
+          ],
+          [
+            0.895736094685525,
+            0.10426390531447502
+          ]
+        ],
+        "expected_reward": 0.6774032651499755,
+        "entropy_bits": [
+          0.6969178474934118,
+          0.48236793651090804
+        ]
+      }
+    ],
+    "min_correct_probability": 0.22323481292757658,
+    "discrimination": [
+      0.08438706492830017,
+      0.5015841660877773
+    ],
+    "mean_entropy_bits": 0.6726331905529492,
+    "positive_control_checkpoint": false
+  },
+  "accounting": {
+    "optimization_forward_pairs": 384,
+    "optimization_input_tokens": 28224,
+    "monitor_forward_pairs": 104,
+    "monitor_input_tokens": 7644,
+    "monitor_reward_enumerations": 208,
+    "backward_calls": 48,
+    "optimizer_updates": 48,
+    "oracle_information": true,
+    "sampled_training_evaluator_conditions": null
+  },
+  "initial_adapter_hash": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+  "final_adapter_hash": "a1108f5251afdc0e55c01cb0282350a07c45bf732e417ea75c535fe3fc6ef40c",
+  "wall_seconds_including_save": 166.10573083000003,
+  "peak_allocated_bytes": 2289245184,
+  "peak_reserved_bytes": 2382364672
+}

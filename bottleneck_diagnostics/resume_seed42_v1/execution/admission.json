@@ -1,0 +1,11 @@
+{
+  "snapshot": {
+    "observed_utc": "2026-11-13T11:59:32.0915449Z",
+    "committed_bytes": 19633422336,
+    "commit_limit_bytes": 85241937920,
+    "available_physical_mib": 18738,
+    "headroom_gib": 61.102691650390625
+  },
+  "authorization_sha256": "57cf0ddcfb182408dac93314c17dce89cd1b6e26a93f6078157d0286ab59be7b",
+  "started_unix": 1794571172.2154834
+}

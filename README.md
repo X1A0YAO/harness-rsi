@@ -130,3 +130,11 @@ zero training updates. All initial action probabilities matched the archived bas
 exactly (J = 0.07467462021197377). Minimum sampled commit headroom was 54.29 GiB;
 the worker exited normally and its process group was absent. This verifies loading
 and initial inference only; training viability and sole-cause attribution remain untested.
+
+The newly authorized [seed42 positive-control diagnostic completed all 98 updates](bottleneck_diagnostics/resume_seed42_v1/REPORT.md)
+in 463 seconds with no retry or scale increase. CE48 raised exact J from 0.07467 to
+0.27933 and improved all eight correct-action probabilities; Exact-J48 reached
+0.32075 but worsened three probabilities, with a minimum of 0.22323. Neither reached
+the preregistered all-eight >=0.80 success criterion. Implementation, accounting and
+resource audits passed; scientific recommendation is MODIFY after reviewing the
+saved curves and state-level results. Prior logs and weights remain intact.

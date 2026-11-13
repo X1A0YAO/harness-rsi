@@ -1,0 +1,45 @@
+{
+  "approved": true,
+  "human_message_reference": "Current explicit user request: 现在可以恢复之前批准的小规模正对照诊断：同一1.7B、仅seed 42，监督与精确收益各48次主更新、各1次gate，最多98次更新、30分钟上限。先重新检查内存准入，失败就停止，保留旧数据，保存日志并同步GitHub，不扩大规模。",
+  "original_contract_sha256": "64de40de4863e58ab43091c747635269626e2b3a6f58fc0dc7f1920cffed7903",
+  "run_id": "bottleneck_resume_seed42_v1_20261113",
+  "seed": 42,
+  "max_total_updates": 98,
+  "wall_timeout_seconds": 1800,
+  "max_model_loads": 1,
+  "admission_headroom_gib": 12,
+  "stop_headroom_gib": 2,
+  "no_retry": true,
+  "run_order": [
+    [
+      "CE_gate",
+      "CE",
+      1
+    ],
+    [
+      "CE_main",
+      "CE",
+      48
+    ],
+    [
+      "EXACT_J_gate",
+      "EXACT_J",
+      1
+    ],
+    [
+      "EXACT_J_main",
+      "EXACT_J",
+      48
+    ]
+  ],
+  "native_model_path": "/home/lxy/harness-rsi-load-probe-v1/model",
+  "source_sha256": {
+    "bottleneck_diagnostics/resume_seed42_v1/controller.py": "cba88f24294f46355cd1ac53ba15a590ae855417cd62f876df6bfeb7793b373a",
+    "bottleneck_diagnostics/resume_seed42_v1/prepare.py": "b8231f66fd2e7f13df392344adc22ea05fa1f4015c2e258251794f26abfb0029",
+    "bottleneck_diagnostics/resume_seed42_v1/runtime.py": "cb82e0725b5d97ca10527119e4306764cc794f0025f0b8ccf368554adc44331a",
+    "bottleneck_diagnostics/resume_seed42_v1/worker.py": "ad2bffa5c07b08798416ae2efddbe9e15d348555b7d74586459bbee8bcf5a60f",
+    "bottleneck_diagnostics/resource_load_v1/controller.py": "773eb32b14d9e5505dd02da93c91278bfc9bfd7db8ec2029088ecbac6c137eb3"
+  },
+  "adaptation": "Only import qualification, exclusive run ID, and verified identical native model path; original training loop and objectives unchanged.",
+  "original_cpu_gate_sha256": "521d3b8df8bdfd733916b54b5391e4c7f32bba2df9223cac5186852af067c725"
+}
