@@ -273,6 +273,38 @@ not independently isolated. The 17-backward, 24-forward measurement includes no
 optimizer update, repetition or kernel change; it does not restore the stopped
 long-run comparison. See the [audited path report](../bottleneck_diagnostics/backward_scaling_probe_v1/REPORT.md).
 
+The saved t=16 vectors also permit a CPU-only sign check without another backward.
+All eight response intervals `G_i^T d_reconstructed +/- ||G_i|| ||e||` exclude zero
+and agree with direct saved-vector products against the joint-gradient ascent
+vector. The two XOR entries remain negative. This is robust fixed-vector geometry
+at t=16, not a validation of finite parameter responses or of the different
+Exact-J48 endpoint. The saved raw and unit-row Gram spectra put 96.18% and 96.10% of
+trace in their first two directions, with all eight eigenvalues positive; this is
+local energy concentration, not a model-capacity bound. See the
+[saved-vector audit](../bottleneck_diagnostics/response_robustness_cpu_v1/REPORT.md).
+
+### 5.2 Credit cost under a fixed saved-gradient map
+
+A CPU enumeration applies the O/F/S coefficient distributions to that same saved
+t=16 margin-gradient Gram. This is explicitly a fixed-linear-map proxy: the measured
+joint-gradient mismatch does not provide a uniform error bound for arbitrary sampled
+credit weights. It is therefore not a measurement of actual QLoRA gradient covariance.
+
+For balanced four-state groups, proxy variance times nominal evaluator conditions
+is 245.906 for Outcome, 33.374 for Full and 287.079 for uniform Sparse. Full retains a
+strong idealized cost advantage even after accounting for shared directions; the
+proxy does not support explaining its learning gap simply by asserting that geometry
+must reverse the logit-trace ordering. This endpoint is not a historical F48 policy.
+
+An optimistic parent-oracle Sparse design, selecting in proportion to each saved
+contribution norm, gives 238.080, just 3.18% below Outcome, before paying for its
+additional information. In contrast, IID state selection adds substantial between-
+state variation and makes Outcome the cheapest of these designs. Historical training
+used balanced cycling, so the IID calculation is a different sampling design, not a
+measured cause of the old learning gap. All 34,816 finite-support estimates agree with
+the analytic mean within 2.03e-15; no new model operations accompany this enumeration.
+Full matrices and limits are in the [CPU proxy report](../bottleneck_diagnostics/credit_geometry_proxy_cpu_v1/REPORT.md).
+
 ## 6. Interpretation and prospective method
 
 The observed pattern separates three propositions: component baselines can improve

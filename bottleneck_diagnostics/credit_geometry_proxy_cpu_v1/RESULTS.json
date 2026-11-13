@@ -1,0 +1,770 @@
+{
+  "status": "PASS_FIXED_LINEAR_MAP_PROXY",
+  "endpoint": "seed42 Exact-J theta16, not round3 endpoints",
+  "probabilities": [
+    [
+      [
+        0.6942087429829668,
+        0.30579125701703336
+      ],
+      [
+        0.31288316449648057,
+        0.6871168355035193
+      ]
+    ],
+    [
+      [
+        0.6481993425778271,
+        0.35180065742217287
+      ],
+      [
+        0.5032143150027132,
+        0.49678568499728676
+      ]
+    ],
+    [
+      [
+        0.6678711254086205,
+        0.33212887459137946
+      ],
+      [
+        0.6110220919477312,
+        0.3889779080522689
+      ]
+    ],
+    [
+      [
+        0.7084167010267097,
+        0.2915832989732902
+      ],
+      [
+        0.6579016913437881,
+        0.3420983086562118
+      ]
+    ]
+  ],
+  "per_state": [
+    {
+      "state": [
+        0,
+        0
+      ],
+      "method": "O",
+      "correct_probabilities": [
+        0.6942087429829668,
+        0.6871168355035193
+      ],
+      "mean_correct_margin_coefficients": [
+        0.18506387454362097,
+        0.18780261697449538
+      ],
+      "coefficient_covariance": [
+        [
+          0.021775675974204767,
+          0.007892138493257574
+        ],
+        [
+          0.007892138493257574,
+          0.02162707706655327
+        ]
+      ],
+      "logit_trace": 0.04340275304075804,
+      "saved_map_trace": 89.34949570996599,
+      "diagonal_map_trace": 101.37744071201448,
+      "parent_oracle_rho": null
+    },
+    {
+      "state": [
+        0,
+        0
+      ],
+      "method": "F",
+      "correct_probabilities": [
+        0.6942087429829668,
+        0.6871168355035193
+      ],
+      "mean_correct_margin_coefficients": [
+        0.18506387454362083,
+        0.1878026169744952
+      ],
+      "coefficient_covariance": [
+        [
+          0.0005873505053761571,
+          -0.00038843342910358696
+        ],
+        [
+          -0.00038843342910358696,
+          0.0005391393574566127
+        ]
+      ],
+      "logit_trace": 0.0011264898628327697,
+      "saved_map_trace": 3.1588436721006397,
+      "diagonal_map_trace": 2.5668550841904696,
+      "parent_oracle_rho": null
+    },
+    {
+      "state": [
+        0,
+        0
+      ],
+      "method": "S",
+      "correct_probabilities": [
+        0.6942087429829668,
+        0.6871168355035193
+      ],
+      "mean_correct_margin_coefficients": [
+        0.18506387454362103,
+        0.18780261697449493
+      ],
+      "coefficient_covariance": [
+        [
+          0.009736860426026584,
+          -0.008688869986682928
+        ],
+        [
+          -0.008688869986682928,
+          0.009895734450530482
+        ]
+      ],
+      "logit_trace": 0.019632594876557066,
+      "saved_map_trace": 59.42669779727759,
+      "diagonal_map_trace": 46.184501094944416,
+      "parent_oracle_rho": null
+    },
+    {
+      "state": [
+        0,
+        0
+      ],
+      "method": "P",
+      "correct_probabilities": [
+        0.6942087429829668,
+        0.6871168355035193
+      ],
+      "mean_correct_margin_coefficients": [
+        0.18506387454362047,
+        0.18780261697449532
+      ],
+      "coefficient_covariance": [
+        [
+          0.017715145845504075,
+          -0.008688869986682933
+        ],
+        [
+          -0.008688869986682933,
+          0.004561679659826032
+        ]
+      ],
+      "logit_trace": 0.022276825505330108,
+      "saved_map_trace": 46.3084269040251,
+      "diagonal_map_trace": 33.066230201691916,
+      "parent_oracle_rho": [
+        [
+          0.17740975599353734,
+          0.8225902440064627
+        ],
+        [
+          0.3214051833196548,
+          0.6785948166803453
+        ],
+        [
+          0.32868775640613895,
+          0.671312243593861
+        ],
+        [
+          0.5181291395442932,
+          0.4818708604557068
+        ]
+      ]
+    },
+    {
+      "state": [
+        0,
+        1
+      ],
+      "method": "O",
+      "correct_probabilities": [
+        0.35180065742217287,
+        0.5032143150027132
+      ],
+      "mean_correct_margin_coefficients": [
+        0.18831373341038166,
+        0.19697940012888063
+      ],
+      "coefficient_covariance": [
+        [
+          0.02313699390621219,
+          0.014071025360501158
+        ],
+        [
+          0.014071025360501158,
+          0.01968616735088796
+        ]
+      ],
+      "logit_trace": 0.042823161257100145,
+      "saved_map_trace": 49.59790771354501,
+      "diagonal_map_trace": 57.56954588857017,
+      "parent_oracle_rho": null
+    },
+    {
+      "state": [
+        0,
+        1
+      ],
+      "method": "F",
+      "correct_probabilities": [
+        0.35180065742217287,
+        0.5032143150027132
+      ],
+      "mean_correct_margin_coefficients": [
+        0.18831373341038182,
+        0.1969794001288806
+      ],
+      "coefficient_covariance": [
+        [
+          0.002534536814005702,
+          0.0010946452262395744
+        ],
+        [
+          0.0010946452262395746,
+          0.0005498405760518029
+        ]
+      ],
+      "logit_trace": 0.0030843773900575047,
+      "saved_map_trace": 2.3833163400893853,
+      "diagonal_map_trace": 3.003464158037007,
+      "parent_oracle_rho": null
+    },
+    {
+      "state": [
+        0,
+        1
+      ],
+      "method": "S",
+      "correct_probabilities": [
+        0.35180065742217287,
+        0.5032143150027132
+      ],
+      "mean_correct_margin_coefficients": [
+        0.18831373341038216,
+        0.19697940012888202
+      ],
+      "coefficient_covariance": [
+        [
+          0.01393458917575048,
+          -0.00927348156080174
+        ],
+        [
+          -0.009273481560801742,
+          0.010799902170887015
+        ]
+      ],
+      "logit_trace": 0.024734491346637494,
+      "saved_map_trace": 37.754101728013296,
+      "diagonal_map_trace": 32.500409283325226,
+      "parent_oracle_rho": null
+    },
+    {
+      "state": [
+        0,
+        1
+      ],
+      "method": "P",
+      "correct_probabilities": [
+        0.35180065742217287,
+        0.5032143150027132
+      ],
+      "mean_correct_margin_coefficients": [
+        0.1883137334103819,
+        0.19697940012888088
+      ],
+      "coefficient_covariance": [
+        [
+          0.019826988724535453,
+          -0.009273481560801744
+        ],
+        [
+          -0.009273481560801742,
+          0.006766313151968335
+        ]
+      ],
+      "logit_trace": 0.026593301876503786,
+      "saved_map_trace": 33.81660315154635,
+      "diagonal_map_trace": 28.562910706858293,
+      "parent_oracle_rho": [
+        [
+          0.29804438711221665,
+          0.7019556128877833
+        ],
+        [
+          0.2953614357511784,
+          0.7046385642488217
+        ],
+        [
+          0.43893284596146526,
+          0.5610671540385347
+        ],
+        [
+          0.43576896236117074,
+          0.5642310376388293
+        ]
+      ]
+    },
+    {
+      "state": [
+        1,
+        0
+      ],
+      "method": "O",
+      "correct_probabilities": [
+        0.33212887459137946,
+        0.3889779080522689
+      ],
+      "mean_correct_margin_coefficients": [
+        0.17684420006377202,
+        0.18610647400091918
+      ],
+      "coefficient_covariance": [
+        [
+          0.02202950845383241,
+          0.01394179132616615
+        ],
+        [
+          0.01394179132616615,
+          0.020206825125949218
+        ]
+      ],
+      "logit_trace": 0.042236333579781626,
+      "saved_map_trace": 53.322895578410055,
+      "diagonal_map_trace": 49.162401477011926,
+      "parent_oracle_rho": null
+    },
+    {
+      "state": [
+        1,
+        0
+      ],
+      "method": "F",
+      "correct_probabilities": [
+        0.33212887459137946,
+        0.3889779080522689
+      ],
+      "mean_correct_margin_coefficients": [
+        0.17684420006377197,
+        0.18610647400091904
+      ],
+      "coefficient_covariance": [
+        [
+          0.0023962792232263552,
+          0.0013606142999230784
+        ],
+        [
+          0.0013606142999230784,
+          0.0014837060113050368
+        ]
+      ],
+      "logit_trace": 0.003879985234531392,
+      "saved_map_trace": 4.553873338073019,
+      "diagonal_map_trace": 4.147840308552373,
+      "parent_oracle_rho": null
+    },
+    {
+      "state": [
+        1,
+        0
+      ],
+      "method": "S",
+      "correct_probabilities": [
+        0.33212887459137946,
+        0.3889779080522689
+      ],
+      "mean_correct_margin_coefficients": [
+        0.17684420006377202,
+        0.18610647400091904
+      ],
+      "coefficient_covariance": [
+        [
+          0.012611026220501573,
+          -0.00822796263034543
+        ],
+        [
+          -0.00822796263034543,
+          0.01162631693887378
+        ]
+      ],
+      "logit_trace": 0.024237343159375355,
+      "saved_map_trace": 25.78676811499571,
+      "diagonal_map_trace": 28.24214771358635,
+      "parent_oracle_rho": null
+    },
+    {
+      "state": [
+        1,
+        0
+      ],
+      "method": "P",
+      "correct_probabilities": [
+        0.33212887459137946,
+        0.3889779080522689
+      ],
+      "mean_correct_margin_coefficients": [
+        0.1768442000637717,
+        0.1861064740009194
+      ],
+      "coefficient_covariance": [
+        [
+          0.01734697636108116,
+          -0.008227962630345437
+        ],
+        [
+          -0.008227962630345437,
+          0.007633306039981004
+        ]
+      ],
+      "logit_trace": 0.024980282401062166,
+      "saved_map_trace": 22.351738593873776,
+      "diagonal_map_trace": 24.807118192464422,
+      "parent_oracle_rho": [
+        [
+          0.35384397695373304,
+          0.6461560230462671
+        ],
+        [
+          0.2584969291405473,
+          0.7415030708594527
+        ],
+        [
+          0.5240781702071842,
+          0.4759218297928159
+        ],
+        [
+          0.41211635289480497,
+          0.587883647105195
+        ]
+      ]
+    },
+    {
+      "state": [
+        1,
+        1
+      ],
+      "method": "O",
+      "correct_probabilities": [
+        0.7084167010267097,
+        0.6579016913437881
+      ],
+      "mean_correct_margin_coefficients": [
+        0.17856818614487507,
+        0.19740725441698112
+      ],
+      "coefficient_covariance": [
+        [
+          0.022143292164155597,
+          0.00814209768398449
+        ],
+        [
+          0.008142097683984491,
+          0.021096956245513263
+        ]
+      ],
+      "logit_trace": 0.04324024840966886,
+      "saved_map_trace": 53.635774543665356,
+      "diagonal_map_trace": 50.54559644841357,
+      "parent_oracle_rho": null
+    },
+    {
+      "state": [
+        1,
+        1
+      ],
+      "method": "F",
+      "correct_probabilities": [
+        0.7084167010267097,
+        0.6579016913437881
+      ],
+      "mean_correct_margin_coefficients": [
+        0.1785681861448751,
+        0.19740725441698115
+      ],
+      "coefficient_covariance": [
+        [
+          0.0007070924821826072,
+          -0.00035722071197340287
+        ],
+        [
+          -0.00035722071197340287,
+          0.00038885734360969814
+        ]
+      ],
+      "logit_trace": 0.0010959498257923053,
+      "saved_map_trace": 1.0285848203818917,
+      "diagonal_map_trace": 1.1641611377087866,
+      "parent_oracle_rho": null
+    },
+    {
+      "state": [
+        1,
+        1
+      ],
+      "method": "S",
+      "correct_probabilities": [
+        0.7084167010267097,
+        0.6579016913437881
+      ],
+      "mean_correct_margin_coefficients": [
+        0.17856818614487538,
+        0.19740725441697918
+      ],
+      "coefficient_covariance": [
+        [
+          0.009385834240132906,
+          -0.008812663838270049
+        ],
+        [
+          -0.008812663838270049,
+          0.010520120711332072
+        ]
+      ],
+      "logit_trace": 0.01990595495146498,
+      "saved_map_trace": 20.57218084793663,
+      "diagonal_map_trace": 23.916859554924677,
+      "parent_oracle_rho": null
+    },
+    {
+      "state": [
+        1,
+        1
+      ],
+      "method": "P",
+      "correct_probabilities": [
+        0.7084167010267097,
+        0.6579016913437881
+      ],
+      "mean_correct_margin_coefficients": [
+        0.17856818614487405,
+        0.19740725441698076
+      ],
+      "coefficient_covariance": [
+        [
+          0.012756926280306736,
+          -0.008812663838270049
+        ],
+        [
+          -0.008812663838270049,
+          0.0063220942379780855
+        ]
+      ],
+      "logit_trace": 0.01907902051828482,
+      "saved_map_trace": 16.563095273199643,
+      "diagonal_map_trace": 19.90777398018769,
+      "parent_oracle_rho": [
+        [
+          0.3742532803974526,
+          0.6257467196025475
+        ],
+        [
+          0.23722206410303953,
+          0.7627779358969604
+        ],
+        [
+          0.5923512420961624,
+          0.4076487579038376
+        ],
+        [
+          0.4303891743102812,
+          0.5696108256897189
+        ]
+      ]
+    }
+  ],
+  "aggregates": [
+    {
+      "metric": "identity_logit",
+      "method": "O",
+      "conditional_trace_mean": 0.042925624071827165,
+      "balanced_four_group_average_trace": 0.010731406017956791,
+      "balanced_cycle_conditions": 16,
+      "balanced_variance_times_conditions": 0.17170249628730866,
+      "state_selection_trace": 0.052602584780705244,
+      "IID_state_trace": 0.09552820885253241,
+      "IID_variance_times_conditions": 0.38211283541012964,
+      "uniform_state_mean_squared_norm": 0.017534194926901746,
+      "nominal_conditions_per_group": 4
+    },
+    {
+      "metric": "identity_logit",
+      "method": "F",
+      "conditional_trace_mean": 0.0022967005783034932,
+      "balanced_four_group_average_trace": 0.0005741751445758733,
+      "balanced_cycle_conditions": 48,
+      "balanced_variance_times_conditions": 0.02756040693964192,
+      "state_selection_trace": 0.052602584780705244,
+      "IID_state_trace": 0.05489928535900874,
+      "IID_variance_times_conditions": 0.6587914243081049,
+      "uniform_state_mean_squared_norm": 0.017534194926901746,
+      "nominal_conditions_per_group": 12
+    },
+    {
+      "metric": "identity_logit",
+      "method": "S",
+      "conditional_trace_mean": 0.022127596083508724,
+      "balanced_four_group_average_trace": 0.005531899020877181,
+      "balanced_cycle_conditions": 32,
+      "balanced_variance_times_conditions": 0.1770207686680698,
+      "state_selection_trace": 0.052602584780705244,
+      "IID_state_trace": 0.07473018086421397,
+      "IID_variance_times_conditions": 0.5978414469137118,
+      "uniform_state_mean_squared_norm": 0.017534194926901746,
+      "nominal_conditions_per_group": 8
+    },
+    {
+      "metric": "identity_logit",
+      "method": "P",
+      "conditional_trace_mean": 0.02323235757529522,
+      "balanced_four_group_average_trace": 0.005808089393823805,
+      "balanced_cycle_conditions": 32,
+      "balanced_variance_times_conditions": 0.18585886060236176,
+      "state_selection_trace": 0.052602584780705244,
+      "IID_state_trace": 0.07583494235600047,
+      "IID_variance_times_conditions": 0.6066795388480037,
+      "uniform_state_mean_squared_norm": 0.017534194926901746,
+      "nominal_conditions_per_group": 8
+    },
+    {
+      "metric": "diagonal_saved_map",
+      "method": "O",
+      "conditional_trace_mean": 64.66374613150253,
+      "balanced_four_group_average_trace": 16.165936532875634,
+      "balanced_cycle_conditions": 16,
+      "balanced_variance_times_conditions": 258.65498452601014,
+      "state_selection_trace": 81.8094572023526,
+      "IID_state_trace": 146.47320333385514,
+      "IID_variance_times_conditions": 585.8928133354206,
+      "uniform_state_mean_squared_norm": 27.269819067450868,
+      "nominal_conditions_per_group": 4
+    },
+    {
+      "metric": "diagonal_saved_map",
+      "method": "F",
+      "conditional_trace_mean": 2.720580172122159,
+      "balanced_four_group_average_trace": 0.6801450430305398,
+      "balanced_cycle_conditions": 48,
+      "balanced_variance_times_conditions": 32.646962065465914,
+      "state_selection_trace": 81.8094572023526,
+      "IID_state_trace": 84.53003737447476,
+      "IID_variance_times_conditions": 1014.360448493697,
+      "uniform_state_mean_squared_norm": 27.269819067450868,
+      "nominal_conditions_per_group": 12
+    },
+    {
+      "metric": "diagonal_saved_map",
+      "method": "S",
+      "conditional_trace_mean": 32.71097941169517,
+      "balanced_four_group_average_trace": 8.177744852923793,
+      "balanced_cycle_conditions": 32,
+      "balanced_variance_times_conditions": 261.68783529356136,
+      "state_selection_trace": 81.8094572023526,
+      "IID_state_trace": 114.52043661404778,
+      "IID_variance_times_conditions": 916.1634929123823,
+      "uniform_state_mean_squared_norm": 27.269819067450868,
+      "nominal_conditions_per_group": 8
+    },
+    {
+      "metric": "diagonal_saved_map",
+      "method": "P",
+      "conditional_trace_mean": 26.58600827030058,
+      "balanced_four_group_average_trace": 6.646502067575145,
+      "balanced_cycle_conditions": 32,
+      "balanced_variance_times_conditions": 212.68806616240465,
+      "state_selection_trace": 81.8094572023526,
+      "IID_state_trace": 108.39546547265319,
+      "IID_variance_times_conditions": 867.1637237812255,
+      "uniform_state_mean_squared_norm": 27.269819067450868,
+      "nominal_conditions_per_group": 8
+    },
+    {
+      "metric": "saved_shared_map",
+      "method": "O",
+      "conditional_trace_mean": 61.4765183863966,
+      "balanced_four_group_average_trace": 15.36912959659915,
+      "balanced_cycle_conditions": 16,
+      "balanced_variance_times_conditions": 245.9060735455864,
+      "state_selection_trace": 95.38771000544669,
+      "IID_state_trace": 156.86422839184328,
+      "IID_variance_times_conditions": 627.4569135673731,
+      "uniform_state_mean_squared_norm": 0.9957354229142084,
+      "nominal_conditions_per_group": 4
+    },
+    {
+      "metric": "saved_shared_map",
+      "method": "F",
+      "conditional_trace_mean": 2.781154542661234,
+      "balanced_four_group_average_trace": 0.6952886356653085,
+      "balanced_cycle_conditions": 48,
+      "balanced_variance_times_conditions": 33.37385451193481,
+      "state_selection_trace": 95.38771000544669,
+      "IID_state_trace": 98.16886454810793,
+      "IID_variance_times_conditions": 1178.0263745772952,
+      "uniform_state_mean_squared_norm": 0.9957354229142084,
+      "nominal_conditions_per_group": 12
+    },
+    {
+      "metric": "saved_shared_map",
+      "method": "S",
+      "conditional_trace_mean": 35.88493712205581,
+      "balanced_four_group_average_trace": 8.971234280513952,
+      "balanced_cycle_conditions": 32,
+      "balanced_variance_times_conditions": 287.0794969764465,
+      "state_selection_trace": 95.38771000544669,
+      "IID_state_trace": 131.2726471275025,
+      "IID_variance_times_conditions": 1050.18117702002,
+      "uniform_state_mean_squared_norm": 0.9957354229142084,
+      "nominal_conditions_per_group": 8
+    },
+    {
+      "metric": "saved_shared_map",
+      "method": "P",
+      "conditional_trace_mean": 29.759965980661214,
+      "balanced_four_group_average_trace": 7.4399914951653034,
+      "balanced_cycle_conditions": 32,
+      "balanced_variance_times_conditions": 238.0797278452897,
+      "state_selection_trace": 95.38771000544669,
+      "IID_state_trace": 125.14767598610791,
+      "IID_variance_times_conditions": 1001.1814078888633,
+      "uniform_state_mean_squared_norm": 0.9957354229142084,
+      "nominal_conditions_per_group": 8
+    }
+  ],
+  "checks": {
+    "max_mean_error": 2.0261570199409107e-15,
+    "max_conditional_sparse_mean_error": 1.3877787807814457e-16,
+    "max_covariance_identity_error": 1.214306433183765e-17,
+    "all_24_saved_probabilities_identical": true
+  },
+  "counts": {
+    "states": 4,
+    "group_estimates": 34816,
+    "CPU_toy_reward_calls": 96,
+    "model_loads": 0,
+    "forwards": 0,
+    "backwards": 0,
+    "GPU_calls": 0,
+    "parameter_updates": 0,
+    "paid_API_calls": 0
+  },
+  "elapsed_seconds": 0.34341009799999966,
+  "input_sha256": {
+    "bottleneck_diagnostics/response_robustness_cpu_v1/RESULTS.json": "1b7ab57f1eb294b3d40c38f53151cfc2cfe84a45a895832e59a92f9d08eb0eb2",
+    "bottleneck_diagnostics/backward_scaling_probe_v1/execution/events.jsonl": "fb9465b6eb2778bffce9e18cd5dc29d581b8564c4a8619e13ec861de520970b7",
+    "harness_rsi_4060_smoke.py": "0af043c0fb9c0bc0b4380b96702f502b68bd59bd41f819cb692da03d31f28f98"
+  },
+  "source_sha256": "962ad8491ea5670ce258360a6c617cea39181e45c8f1bdbe7a9539010275c128",
+  "plan_sha256": "a8fef25d1ba205186c121e5ae70a2ea8e46139b2576a21bdffacdafaeb34d004",
+  "limitations": [
+    "Fixed saved-vector linear map only, not actual finite-precision parameter-gradient covariance.",
+    "The measured 6.04% error for one weight vector is not a uniform error bound for stochastic coefficients.",
+    "Parent-oracle probabilities require information not available for free; nominal P cost is optimistic.",
+    "One endpoint, no seeds, learning, clipping, optimizer history, real Harness or transfer evidence.",
+    "Variance trace depends on metric/parameterization. IID state design differs from historical balanced cycling."
+  ]
+}

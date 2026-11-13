@@ -1,14 +1,11 @@
 # Evidence ledger — 2026-11-13
 
-Current decision framework: [research route v2](../RESEARCH_ROUTE.md), updated at
-the researcher's request without starting another experiment. Bottleneck positive
-controls are the next review proposal; residual credit remains an untested candidate.
-
-Implementation progress: the [positive-control runner](../bottleneck_diagnostics/IMPLEMENTATION_REVIEW.md)
-now has CPU numerical/admission validation (320finite-difference coordinates; no
-model loaded or updated). Its frozen98-update/30-minute contract is still pending
-human approval. This engineering gate is not a positive-control training result
-and does not resolve any empirical capacity or optimization question below.
+Current decision framework: [research route v2](../RESEARCH_ROUTE.md). The historical
+failure chronology below is retained. Current evidence supersedes its earlier
+pending-review status: the separately approved 98-update seed42 positive controls
+completed, the later long run stopped after 16 updates, and the approved zero-update
+path check completed without meeting its halving criterion. No long training has
+resumed. Residual credit remains an untested candidate.
 
 This is the current claim register, not a declaration that an ACL paper is ready.
 The latest empirical evidence is the saved local artifact, not earlier research intent.
@@ -24,6 +21,7 @@ No new training or reward queries were run to prepare this ledger.
 | Full has better learning per training evaluator budget | Seed42 F48 vs O144/S72 at576conditions: final J .091516 vs .154365/.112279, nAUC .079572 vs .103606/.095320 | Negative observed result; only one complete training seed |
 | Better logit trace implies better parameter-gradient variance than Outcome | No measured shared Jacobian; trace order alone insufficient | Not supported |
 | Full raw-gradient covariance is no greater than Sparse at fixed policy | Conditional expectation proof in CREDIT_VARIANCE_AND_RESIDUAL.md | Mathematical refinement; no numerical parameter-variance reduction factor measured |
+| Shared saved-gradient geometry preserves Full's idealized cost advantage at theta16 | CPU finite-support proxy: balanced variance×nominal cost O 245.906 / F 33.374 / S 287.079 | Fixed saved linear map only; not measured finite-precision neural covariance, not a historical F48 endpoint or learning advantage |
 | Correct gradients imply better AdamW/clipped learning | No such theorem; actual budget pilot contradicts the naive implication | Not supported |
 | Proposed residual-credit estimator works empirically | Algebraic identity only; no learned surrogate experiment | Unexecuted hypothesis |
 | Method improves real Harness / coding tasks / OOD generalization | No real Harness evaluation | Missing |
@@ -74,7 +72,33 @@ claim that mutable research documents can never change.
    monitoring and wall time; no oracle labels credited as free method information.
 6. Complete manuscript, reproducibility package and claim-by-claim verification.
 
-Large-scale experiments and paid APIs are not started. The overarching paper goal remains active.
+No additional large-scale experiment has started and the stopped long run has not
+resumed. No paid APIs are used. The overarching paper goal remains active.
+
+## Latest completed mechanism evidence
+
+- [Positive controls](../bottleneck_diagnostics/resume_seed42_v1/REPORT.md): CE48
+  improves all 8 correct probabilities, final J 0.279333; Exact-J48 gives J 0.320746 with
+  only 5 of 8 improved. Neither passes the all-pair high-confidence criterion.
+- [Stopped long run](../bottleneck_diagnostics/optimizer_history_execution_v2/REPORT.md):
+  seed42 Exact-J completes 16 updates and stops at the frozen reconstruction gate;
+  no complete CE/Exact-J pairs or valid nonzero-history comparison.
+- [Approved three-path check](../bottleneck_diagnostics/backward_scaling_probe_v1/REPORT.md):
+  before/after-backward weighting mismatch 3.97%/6.04%; reduction 34.26% does not meet
+  the prespecified halving signal. Zero parameter updates; loading/audit success
+  does not imply scientific criterion success.
+- [Fixed-vector signs](../bottleneck_diagnostics/response_robustness_cpu_v1/REPORT.md):
+  all 8 Cauchy intervals exclude zero, including two negative XOR entries at theta16.
+  This does not validate finite responses or arbitrary-weight Jacobian reuse.
+- [Credit/geometry proxy](../bottleneck_diagnostics/credit_geometry_proxy_cpu_v1/REPORT.md):
+  shared geometry does not remove Full's idealized balanced-state cost advantage
+  at this point. A norm-aware parent oracle is only 3.18% better than Outcome before
+  paying for its information. The single Exact-J mismatch is not a uniform bound
+  for random credit weights. Actual neural estimator covariance remains unmeasured.
+
+The later failure history below records what was known at each stopped attempt;
+statements such as pending approval or no later loading in those entries are
+historical and must not be read as the current execution state.
 
 ## Approved positive-control attempt: loading failure, no learning evidence
 

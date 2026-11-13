@@ -219,3 +219,12 @@ bound, including the two negative XOR entries. It also measures strong concentra
 in common state-gradient directions. These qualify the numerical evidence without
 claiming finite-step responses, model-capacity limits or AdamW causality. No model
 operations or training were run for this analysis.
+
+A [CPU credit/geometry enumeration](bottleneck_diagnostics/credit_geometry_proxy_cpu_v1/REPORT.md)
+now applies the exact credit distributions to that saved linear map. Under balanced
+states, Full retains a strong nominal variance-cost advantage; uniform Sparse remains
+above Outcome. A parent oracle barely beats Outcome before paying for its information.
+This is explicitly a fixed-map proxy, because the single measured reconstruction
+error does not bound arbitrary sampled weights. No actual neural covariance, new
+training or transfer result is claimed. The manuscript and current mechanism ledger
+include these limits; the stopped long experiment remains stopped.
