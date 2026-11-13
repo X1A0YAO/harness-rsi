@@ -1,0 +1,24 @@
+{
+  "purpose": "Replay the traced exact float16 request as the first explicit tensor allocation in fresh standalone processes;compare allocator toggle without loading models.",
+  "authorization": "Verified standing small-scale grant:user message01a1d45f-d4d1-71c0-934e-e5d20c98e3ed,coordination chat01a1d340-7fed-7a21-84ca-544dd438c3f7.See paper/AUTHORIZATION_UPDATE_20261113.md.",
+  "numel": 860287488,
+  "bytes": 1720574976,
+  "dtype": "float16",
+  "max_workers": 2,
+  "max_explicit_tensor_requests": 2,
+  "model_loads": 0,
+  "training_updates": 0,
+  "paid_api_calls": 0,
+  "modes": [
+    "False",
+    "True"
+  ],
+  "worker_timeout": 240,
+  "whole_timeout": 600,
+  "kill_grace": 30,
+  "stop": "One request perworker;no retry.Any signal/timeout stops remainder;ordinary exception permits other fixed configuration.",
+  "source_sha256": "c6881489f5a73712cf1f4024e3b9c5b2451fac739a4becc0e517baf44dd7eb32",
+  "launcher_sha256": "bdcdb536a3ccfd8aee24f5f5a2bcc511eb4628c30743295271aa9f4a79a4c2bc",
+  "input_trace_sha256": "7862b9f5801fe0fa0e0a0df3cdbea4f16884f92dcaaf67ab3a731fb051e56113",
+  "cpu_validation": "Syntax and exact request extraction only;no Torch imported/no GPU used before execution."
+}

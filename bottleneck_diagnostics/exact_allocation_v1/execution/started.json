@@ -1,0 +1,10 @@
+{
+  "plan_sha256": "9550bce26c67924a9832998e9a976c0e689f70668a0321efd04c882a5b1bb989",
+  "time": 1794564806.2253282,
+  "authorization": "Verified standing small-scale grant:user message01a1d45f-d4d1-71c0-934e-e5d20c98e3ed,coordination chat01a1d340-7fed-7a21-84ca-544dd438c3f7.See paper/AUTHORIZATION_UPDATE_20261113.md.",
+  "inherited_allocator_variables": {
+    "PYTORCH_ALLOC_CONF": null,
+    "PYTORCH_CUDA_ALLOC_CONF": null,
+    "CUDA_VISIBLE_DEVICES": null
+  }
+}

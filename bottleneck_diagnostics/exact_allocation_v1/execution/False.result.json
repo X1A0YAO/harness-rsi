@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "held": {
+    "free_total": [
+      5663358976,
+      8585216000
+    ],
+    "allocated": 1720574976,
+    "reserved": 1721761792,
+    "peak_allocated": 1720574976,
+    "peak_reserved": 1721761792
+  },
+  "released": {
+    "free_total": [
+      7385120768,
+      8585216000
+    ],
+    "allocated": 0,
+    "reserved": 0,
+    "peak_allocated": 1720574976,
+    "peak_reserved": 1721761792
+  }
+}

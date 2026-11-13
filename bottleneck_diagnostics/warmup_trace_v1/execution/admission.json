@@ -1,0 +1,10 @@
+{
+  "plan_sha256": "aa5dc5a844f7c90a92d57493e53d61cff4770bc3af96ebf87617ae5bf8ea0906",
+  "approval_sha256": "c57ed7688d8843308b5c0cd16e93d4ac8d9fc4d7ba8b88134c4f6b2367a04477",
+  "inherited_allocator_settings": {
+    "PYTORCH_ALLOC_CONF": null,
+    "PYTORCH_CUDA_ALLOC_CONF": null,
+    "CUDA_VISIBLE_DEVICES": null
+  },
+  "started_unix_time": 1794564618.2392602
+}

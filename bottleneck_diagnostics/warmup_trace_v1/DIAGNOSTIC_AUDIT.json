@@ -1,0 +1,154 @@
+{
+  "status": "PASS_RECORDED_ACCOUNTING",
+  "warmup_model_load_success": false,
+  "warmup_counts": {
+    "warmup_calls": 1,
+    "empty_calls": 1,
+    "forward_pairs": 0,
+    "model_load_attempts": 1
+  },
+  "request": {
+    "event": "empty_before",
+    "shape": [
+      860287488
+    ],
+    "numel": 860287488,
+    "request_bytes": 1720574976,
+    "dtype": "torch.float16",
+    "device": "cuda:0",
+    "requires_grad": false,
+    "snapshot": {
+      "free_total_bytes": [
+        7406092288,
+        8585216000
+      ],
+      "allocated": 0,
+      "reserved": 0,
+      "peak_allocated": 0,
+      "peak_reserved": 0,
+      "backend": "native"
+    },
+    "unix_time": 1794564707.8329048
+  },
+  "difference_from_previous1640MiB_bytes": 910336,
+  "exact_contrast": [
+    {
+      "mode": "False",
+      "exit_code": 0,
+      "before": {
+        "numel": 860287488,
+        "bytes": 1720574976,
+        "dtype": "float16",
+        "first_explicit_tensor_allocation": true,
+        "gpu": "NVIDIA GeForce RTX 4060 Ti",
+        "backend": "native",
+        "snapshot": {
+          "free_total": [
+            7406092288,
+            8585216000
+          ],
+          "allocated": 0,
+          "reserved": 0,
+          "peak_allocated": 0,
+          "peak_reserved": 0
+        }
+      },
+      "result": {
+        "status": "PASS",
+        "held": {
+          "free_total": [
+            5663358976,
+            8585216000
+          ],
+          "allocated": 1720574976,
+          "reserved": 1721761792,
+          "peak_allocated": 1720574976,
+          "peak_reserved": 1721761792
+        },
+        "released": {
+          "free_total": [
+            7385120768,
+            8585216000
+          ],
+          "allocated": 0,
+          "reserved": 0,
+          "peak_allocated": 1720574976,
+          "peak_reserved": 1721761792
+        }
+      }
+    },
+    {
+      "mode": "True",
+      "exit_code": 0,
+      "before": {
+        "numel": 860287488,
+        "bytes": 1720574976,
+        "dtype": "float16",
+        "first_explicit_tensor_allocation": true,
+        "gpu": "NVIDIA GeForce RTX 4060 Ti",
+        "backend": "native",
+        "snapshot": {
+          "free_total": [
+            7406092288,
+            8585216000
+          ],
+          "allocated": 0,
+          "reserved": 0,
+          "peak_allocated": 0,
+          "peak_reserved": 0
+        }
+      },
+      "result": {
+        "status": "PASS",
+        "held": {
+          "free_total": [
+            5644484608,
+            8585216000
+          ],
+          "allocated": 1720574976,
+          "reserved": 1740636160,
+          "peak_allocated": 1720574976,
+          "peak_reserved": 1740636160
+        },
+        "released": {
+          "free_total": [
+            7385120768,
+            8585216000
+          ],
+          "allocated": 0,
+          "reserved": 0,
+          "peak_allocated": 1720574976,
+          "peak_reserved": 1740636160
+        }
+      }
+    }
+  ],
+  "all_new_training_updates": 0,
+  "model_load_attempts_this_scope": 1,
+  "standalone_exact_requests": 2,
+  "new_gpu_operations_in_audit": 0,
+  "files_sha256": {
+    "bottleneck_diagnostics/warmup_trace_v1/execution/admission.json": "cab266c0414a3d68468ee62c818002a9c4fecb1b767d29907387b5a82865f334",
+    "bottleneck_diagnostics/warmup_trace_v1/execution/environment.json": "f5091a7ff4b74ee30bf0697d6c4312a748ed1725baad2968bfb6f05c156a81c2",
+    "bottleneck_diagnostics/warmup_trace_v1/execution/model_load_started.json": "0ba92d9f020d300cedd405c763a7a207a11cb988bb3ec719a1d159e894d4dfc5",
+    "bottleneck_diagnostics/warmup_trace_v1/execution/native_files_verified.json": "ceba98fa4fbaaa91b372d74a572d84f8360727e40ea27c43e9800cae8fcab480",
+    "bottleneck_diagnostics/warmup_trace_v1/execution/summary.json": "235396357a0e7dd1bf464dd04cb9b61ecad4bc28cf0c8fab20e7b61f7b2a6146",
+    "bottleneck_diagnostics/warmup_trace_v1/execution/warmup.jsonl": "7862b9f5801fe0fa0e0a0df3cdbea4f16884f92dcaaf67ab3a731fb051e56113",
+    "bottleneck_diagnostics/warmup_trace_v1/launcher/driver.log": "0c10ee94bc629bcf9982c13c64dda8f3c65bdd4d592d87a72aaa4d444d32a48f",
+    "bottleneck_diagnostics/warmup_trace_v1/launcher/exit_code": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "bottleneck_diagnostics/exact_allocation_v1/execution/False.before.json": "51124e9f86e20c9e130c0e11b74a4dc63b3bc345b6c778106af15233321b0dbe",
+    "bottleneck_diagnostics/exact_allocation_v1/execution/False.exit.json": "27a7750025a6084f0ad3cda4d12c5c2388266199114aab39f9cf4dfb060a8f46",
+    "bottleneck_diagnostics/exact_allocation_v1/execution/False.log": "ec14abec28f3ec97cda382ee93bbe860e0ee59ee58b3cd31dc2ed9f046b0cd62",
+    "bottleneck_diagnostics/exact_allocation_v1/execution/False.result.json": "e345c2ef6fff08703fbc78116c6d776babbc53e0e7b37ad8a39583c7f9903fb6",
+    "bottleneck_diagnostics/exact_allocation_v1/execution/False.started.json": "5344685ed5f78807da04c14d0074bea53b79485080c68170b059a3b3f61c8222",
+    "bottleneck_diagnostics/exact_allocation_v1/execution/True.before.json": "51124e9f86e20c9e130c0e11b74a4dc63b3bc345b6c778106af15233321b0dbe",
+    "bottleneck_diagnostics/exact_allocation_v1/execution/True.exit.json": "7fbf8d016233a1e23e9020d2d0a4f1e1d6d4809d93d7b8f53732c14c9b7d13b4",
+    "bottleneck_diagnostics/exact_allocation_v1/execution/True.log": "f86e2a1ae6c890704378cb6ba86d8e79acd4eac7e442d14d784867f6254ab502",
+    "bottleneck_diagnostics/exact_allocation_v1/execution/True.result.json": "8b63969202b6c33d4a8b4bb5901bca18946e61eed9d4e421084d91241c5fa5a9",
+    "bottleneck_diagnostics/exact_allocation_v1/execution/True.started.json": "77355697f16e9c6ca7628146066d4bce30b1fbf5446d159f8a1f9944af319fcb",
+    "bottleneck_diagnostics/exact_allocation_v1/execution/started.json": "e544adf203668420bebde3def05ac3f66003c12192ee713e299dcd304ec2f348",
+    "bottleneck_diagnostics/exact_allocation_v1/execution/summary.json": "265051c84533fc4466ea1f2c63bad79bc549e06c54ea2df36ca6e5a960c02d06",
+    "bottleneck_diagnostics/exact_allocation_v1/launcher/driver.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bottleneck_diagnostics/exact_allocation_v1/launcher/exit_code": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  }
+}

@@ -78,3 +78,9 @@ Latest: an approved minimal CUDA allocation contrast passed all6requests across
 expandable_segments False/True, with no model loading or training.
 [Results and limits](bottleneck_diagnostics/allocator_probe_v1/REPORT.md): the earlier
 model-loading OOM was not reproduced by this simpler test and remains unresolved.
+
+The subsequent [instrumented warmup and exact-request contrast](bottleneck_diagnostics/warmup_trace_v1/REPORT.md)
+captured the failed1720574976-byte model-context allocation; the same float16request
+succeeded as a standalone first allocation in both configurations. Root cause remains
+unresolved, with no training updates. [Updated authorization](paper/AUTHORIZATION_UPDATE_20261113.md)
+allows bounded small experiments directly; large-scale work still requires review.

@@ -1,0 +1,14 @@
+{
+  "rows": [
+    {
+      "mode": "False",
+      "exit_code": 0
+    },
+    {
+      "mode": "True",
+      "exit_code": 0
+    }
+  ],
+  "model_loads": 0,
+  "training_updates": 0
+}

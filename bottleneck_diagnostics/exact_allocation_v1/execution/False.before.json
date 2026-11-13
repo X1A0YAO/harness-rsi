@@ -1,0 +1,18 @@
+{
+  "numel": 860287488,
+  "bytes": 1720574976,
+  "dtype": "float16",
+  "first_explicit_tensor_allocation": true,
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "backend": "native",
+  "snapshot": {
+    "free_total": [
+      7406092288,
+      8585216000
+    ],
+    "allocated": 0,
+    "reserved": 0,
+    "peak_allocated": 0,
+    "peak_reserved": 0
+  }
+}

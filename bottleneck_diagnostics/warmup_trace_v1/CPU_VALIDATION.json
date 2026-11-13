@@ -1,0 +1,15 @@
+{
+  "status": "PASS_PROXY_CPU_AND_ADMISSION_ONLY",
+  "torch_imported": false,
+  "model_loads": 0,
+  "actual_gpu_operations": 0,
+  "synthetic_delegate_calls": 3,
+  "preserves_return_and_exception_identity": true,
+  "preserves_positional_and_keyword_arguments": true,
+  "original_function_globals_unchanged": true,
+  "real_warmup_static_torch_empty_calls": 1,
+  "false_approval_rejected": true,
+  "plan_sha256": "aa5dc5a844f7c90a92d57493e53d61cff4770bc3af96ebf87617ae5bf8ea0906",
+  "negative_test_stderr": "Traceback (most recent call last):\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/warmup_trace_v1/run.py\", line 154, in <module>\n    plan = check(json.loads(Path(args.approval_file).read_text()))\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/warmup_trace_v1/run.py\", line 41, in check\n    raise PermissionError('Explicit approval for this single instrumented load is required')\nPermissionError: Explicit approval for this single instrumented load is required\n",
+  "limitation": "Synthetic proxy/static checks;does not validate real CUDA loading or timing neutrality."
+}

@@ -1,0 +1,18 @@
+[
+    {
+        "checked_utc":  "2026-11-13T10:17:48.5051967Z",
+        "processes":  [
+
+                      ],
+        "experiment":  "warmup_trace_v1",
+        "pgrep_exit_code":  1
+    },
+    {
+        "checked_utc":  "2026-11-13T10:17:48.6756709Z",
+        "processes":  [
+
+                      ],
+        "experiment":  "exact_allocation_v1",
+        "pgrep_exit_code":  1
+    }
+]

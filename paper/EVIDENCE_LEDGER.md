@@ -121,3 +121,14 @@ Thus the minimal test did not reproduce OOM and provides no observed False/True
 failure contrast. It is not a matched replay of the earlier float16 model warmup:
 dtype, prior small allocations and library context differ. The failure root cause
 remains unresolved. See allocator_probe_v1/REPORT.md and its saved execution audit.
+
+After verifying the researcher's new standing small-scale authorization, one
+instrumented native-path load reproducedOOM during the original warmup at exactly
+860287488float16elements (1720574976bytes), with zero preceding tracked CUDA
+allocation/reservation at the observed call. The function's allocation arguments
+were delegated unchanged. A separately frozen two-process exact first-allocation
+contrast passed for both expandable_segments False/True. Thus the isolated request
+can succeed; the observed failure remains specific to the tested model-loading
+context, without an identified causal mechanism. No model forward, reward monitor,
+backward or training update occurred. See warmup_trace_v1/REPORT.md and the joint
+DIAGNOSTIC_AUDIT.json. Authorization policy is in AUTHORIZATION_UPDATE_20261113.md.

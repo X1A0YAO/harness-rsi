@@ -12,6 +12,12 @@ consistent with an unavailable NVML sentinel. The separately approved
 [allocation-only contrast](allocator_probe_v1/REPORT.md) completed all6requests
 successfully in both configurations. It did not reproduce OOM, load a model or train.
 The original model-loading failure remains unresolved.
+
+Latest: [instrumented warmup plus exact request contrast](warmup_trace_v1/REPORT.md)
+reproduced the model-contextOOM at1720574976bytes, while two fresh standalone
+first-allocation requests of the same float16size passed. No training occurred.
+New small-scale work follows the verified [standing authorization](../paper/AUTHORIZATION_UPDATE_20261113.md);
+large experiments still require explicit approval.
 On2026-11-13the researcher explicitly approved the98-update scope. The single attempt
 terminated with Bus error during checkpoint loading, before any gate or update.
 No retry, learning curve or model-performance conclusion is available. Raw manifest
