@@ -1,0 +1,10 @@
+{
+  "pid": 449,
+  "pgid": 449,
+  "command": [
+    "/usr/bin/python3",
+    "-c",
+    "import signal,time;from pathlib import Path;signal.signal(signal.SIGTERM,signal.SIG_IGN);Path('/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/resource_load_v1/cpu_validation/term_ignored/ready').write_text(\"ready\");time.sleep(10)"
+  ],
+  "started_unix": 1794567297.7671769
+}

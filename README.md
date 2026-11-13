@@ -100,3 +100,8 @@ now records the current admission failure and two user-controlled options: relea
 idle applications, or add a bounded 16 GiB D-drive pagefile while retaining C's
 system-managed pagefile. The OS-change option is unapproved and unexecuted; no
 automatic restart, new model load or training follows this read-only review.
+
+The [resource-gated original-loader implementation](bottleneck_diagnostics/resource_load_v1/STATUS.md)
+passed nine CPU-only supervision checks, including timeout, missing counters,
+low headroom and orphan-worker prevention. Its real read-only preflight was denied
+at 6.49 GiB commit headroom; no model/GPU execution or training was started.

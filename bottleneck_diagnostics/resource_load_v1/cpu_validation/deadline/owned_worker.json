@@ -1,0 +1,10 @@
+{
+  "pid": 447,
+  "pgid": 447,
+  "command": [
+    "/usr/bin/python3",
+    "-c",
+    "import time;time.sleep(10)"
+  ],
+  "started_unix": 1794567297.5854523
+}

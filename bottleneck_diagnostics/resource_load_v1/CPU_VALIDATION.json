@@ -1,0 +1,129 @@
+{
+  "status": "PASS_CPU_SUPERVISION_ONLY",
+  "cases": [
+    {
+      "case": "invalid_and_boundary_admission",
+      "status": "PASS",
+      "invalid_inputs": 5
+    },
+    {
+      "case": "success",
+      "status": "PASS",
+      "observed": {
+        "status": "WORKER_EXITED_OK",
+        "worker_started": true,
+        "pid": 444,
+        "pgid": 444,
+        "returncode": 0,
+        "cleanup": {
+          "signals": [],
+          "returncode": 0,
+          "owned_group_present_after_cleanup": false
+        }
+      }
+    },
+    {
+      "case": "failed_exit",
+      "status": "PASS",
+      "observed": {
+        "status": "STOP_WORKER_FAILURE",
+        "worker_started": true,
+        "pid": 445,
+        "pgid": 445,
+        "returncode": 7,
+        "cleanup": {
+          "signals": [],
+          "returncode": 7,
+          "owned_group_present_after_cleanup": false
+        }
+      }
+    },
+    {
+      "case": "low_headroom",
+      "status": "PASS",
+      "observed": {
+        "status": "STOP_HOST_COMMIT_PRESSURE",
+        "worker_started": true,
+        "pid": 446,
+        "pgid": 446,
+        "cleanup": {
+          "signals": [
+            "SIGTERM"
+          ],
+          "returncode": -15,
+          "owned_group_present_after_cleanup": false
+        }
+      }
+    },
+    {
+      "case": "deadline",
+      "status": "PASS",
+      "observed": {
+        "status": "STOP_DEADLINE",
+        "worker_started": true,
+        "pid": 447,
+        "pgid": 447,
+        "cleanup": {
+          "signals": [
+            "SIGTERM"
+          ],
+          "returncode": -15,
+          "owned_group_present_after_cleanup": false
+        }
+      }
+    },
+    {
+      "case": "missing_counters",
+      "status": "PASS",
+      "observed": {
+        "status": "STOP_TELEMETRY_UNAVAILABLE",
+        "worker_started": true,
+        "pid": 448,
+        "pgid": 448,
+        "error": "ValueError('simulated missing counters')",
+        "cleanup": {
+          "signals": [
+            "SIGTERM"
+          ],
+          "returncode": -15,
+          "owned_group_present_after_cleanup": false
+        }
+      }
+    },
+    {
+      "case": "term_ignored_kill_escalation",
+      "status": "PASS",
+      "observed": {
+        "status": "STOP_HOST_COMMIT_PRESSURE",
+        "worker_started": true,
+        "pid": 449,
+        "pgid": 449,
+        "cleanup": {
+          "signals": [
+            "SIGTERM",
+            "SIGKILL"
+          ],
+          "returncode": -9,
+          "owned_group_present_after_cleanup": false
+        }
+      }
+    },
+    {
+      "case": "abrupt_parent_death",
+      "status": "PASS",
+      "reaped_pid": 451,
+      "wait_status": 9
+    },
+    {
+      "case": "worker_without_receipt",
+      "status": "PASS",
+      "returncode": 1
+    }
+  ],
+  "elapsed_seconds": 0.7414253530000003,
+  "gpu_calls": 0,
+  "model_loads": 0,
+  "training_updates": 0,
+  "plan_sha256": "64c49809266293e1d3160ffc6c4477308cef87a6457e2829eb8116dc83e12f80",
+  "limitation": "Fake Python workers only; no CUDA failure, model capacity or real-load performance validated."
+}

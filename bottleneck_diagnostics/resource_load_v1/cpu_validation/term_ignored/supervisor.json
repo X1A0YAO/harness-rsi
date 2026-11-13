@@ -1,0 +1,14 @@
+{
+  "status": "STOP_HOST_COMMIT_PRESSURE",
+  "worker_started": true,
+  "pid": 449,
+  "pgid": 449,
+  "cleanup": {
+    "signals": [
+      "SIGTERM",
+      "SIGKILL"
+    ],
+    "returncode": -9,
+    "owned_group_present_after_cleanup": false
+  }
+}

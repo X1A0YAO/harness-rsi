@@ -1,0 +1,3 @@
+{"time": 1794567297.7700994, "snapshot": {"committed_bytes": 51539607552, "commit_limit_bytes": 68719476736}, "headroom_gib": 16.0}
+{"time": 1794567297.790987, "snapshot": {"committed_bytes": 51539607552, "commit_limit_bytes": 68719476736}, "headroom_gib": 16.0}
+{"time": 1794567297.8128104, "snapshot": {"committed_bytes": 67645734912, "commit_limit_bytes": 68719476736}, "headroom_gib": 1.0}

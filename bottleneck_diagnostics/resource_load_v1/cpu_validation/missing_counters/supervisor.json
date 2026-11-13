@@ -1,0 +1,14 @@
+{
+  "status": "STOP_TELEMETRY_UNAVAILABLE",
+  "worker_started": true,
+  "pid": 448,
+  "pgid": 448,
+  "error": "ValueError('simulated missing counters')",
+  "cleanup": {
+    "signals": [
+      "SIGTERM"
+    ],
+    "returncode": -15,
+    "owned_group_present_after_cleanup": false
+  }
+}
