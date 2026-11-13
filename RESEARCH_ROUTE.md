@@ -111,3 +111,8 @@ canonical全文重分词或模型能力验证。下一优先级是预先明确�
 评分不是真实模型实验。下一项是专用Qwen输入检查；真实后端与能力/迁移仍未证实，
 今夜GPU停止不变，不用工程PASS授权后续训练。
 
+03:18补充：[GSM8K真实tokenizer预检](overnight_exploration_20261113/gsm8k_tokenizer_v1/REPORT.md)
+使下一项更明确：Executor包络764，但原父反馈JSON重分词在固定换行/tab案例达3503，
+保护拒绝后应MODIFY反馈输入合同。先另存可加/显式预算的反馈修正，不重跑v1或
+恢复GPU；未覆盖Unicode截断、真实输出概率与任务收益均保留为缺口。
+

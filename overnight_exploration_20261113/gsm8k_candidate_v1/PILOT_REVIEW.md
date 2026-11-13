@@ -79,3 +79,9 @@ query仅4题，逐题报告，不能作可靠效应量/显著性或新父/跨族
 本候选继续NOT_READY/NOT_AUTHORIZED_TONIGHT。手写byte codec不证明Qwen长度，
 模拟logprob不证明实际概率正确；GSM8K专用Qwen长度、实际backend及GPU准入/全局
 watchdog、RNG/KV仍未验证。下一步仅做有界CPU输入检查，不能直接执行GPU。
+
+03:18附注：[实际Qwen预检](../gsm8k_tokenizer_v1/REPORT.md)已完成一次tokenizer-only
+加载：176候选、Executor包络最大764通过，但原48-token父反馈经JSON重分词在
+换行/tab压力夹具中变成3503tokens，调用前拒绝。故父反馈合同需MODIFY，当前
+不能进入GPU。预设Unicode字符均单token，相应截断控制未覆盖，未用空占位冒充
+通过。未修改旧编排代码或缩短反馈后重试；下一版应另存有证明的反馈输入预算。

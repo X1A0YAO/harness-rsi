@@ -1,0 +1,26 @@
+{
+  "prepared_at": "2026-11-14T03:12:58.3578985+08:00",
+  "files": [
+    {
+      "file": "PLAN.md",
+      "sha256": "f7480f2a5c31f01cd1dc98b392f2cbd5ca17833f5d39f4af6a850a3359e48521"
+    },
+    {
+      "file": "codec.py",
+      "sha256": "46959bb011b734d913b0b55a4894f1dbbc1af86ace7d4c72c47f72fa5dac6609"
+    },
+    {
+      "file": "preflight.py",
+      "sha256": "459cc4f574b7a77eab357c8eb9bcd3efd4273ae8f83a0be83e05ed9232da7b78"
+    },
+    {
+      "file": "run.sh",
+      "sha256": "07fe003223524363bd516f19db2df56b7186ca407a843ebe512f65fcd55815ec"
+    }
+  ],
+  "tokenizer_loads_allowed": 1,
+  "CPU_processes": 1,
+  "retries": 0,
+  "GPU_model_forward_training_allowed": false,
+  "expected_diagnostic_rejections_recorded_not_resized": true
+}

@@ -70,3 +70,7 @@ venv/ensurepip阶段停止，未下载依赖、未执行checker、无动态风�
 03:02更新：[预检CPU编排](../overnight_exploration_20261113/gsm8k_pilot_cpu_v1/REPORT.md)
 完成42项数据流/持久计费控制，194模拟生成与91合成评分。模型、实际tokenizer、
 GPU和训练均0；CPU日志不补足真实任务学习、训练必要性或迁移证据。
+
+03:18更新：[真实tokenizer检查](../overnight_exploration_20261113/gsm8k_tokenizer_v1/REPORT.md)
+发现父反馈JSON重分词的预算边界：Executor764内，换行/tab人工反馈可达3503并被
+guard拒绝。反馈合同需修改；这不是模型失败率、训练机制或迁移结果，也不授权GPU。

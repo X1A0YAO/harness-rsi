@@ -1,0 +1,102 @@
+{
+  "status": "COMPLETE_SAVED_AUDIT_FEEDBACK_REQUIRES_MODIFY",
+  "source_unchanged": true,
+  "all_candidate_ids_unchanged": true,
+  "task_rows": 176,
+  "actor_fixture_rows": 14,
+  "active_feedback_fixtures": 6,
+  "unavailable_controls": [
+    "multibyte_prefix"
+  ],
+  "feedback_summary": [
+    {
+      "fixture": "short_numeric",
+      "min_actor_input": 463,
+      "max_actor_input": 463,
+      "rejected": false,
+      "unavailable": false,
+      "choice": null
+    },
+    {
+      "fixture": "ASCII_512",
+      "min_actor_input": 451,
+      "max_actor_input": 451,
+      "rejected": false,
+      "unavailable": false,
+      "choice": null
+    },
+    {
+      "fixture": "newlines",
+      "min_actor_input": 3503,
+      "max_actor_input": 3503,
+      "rejected": true,
+      "unavailable": false,
+      "choice": {
+        "character": "\n",
+        "run_length": 16,
+        "single_token_id": 24616
+      }
+    },
+    {
+      "fixture": "tabs",
+      "min_actor_input": 3503,
+      "max_actor_input": 3503,
+      "rejected": true,
+      "unavailable": false,
+      "choice": {
+        "character": "\t",
+        "run_length": 16,
+        "single_token_id": 26921
+      }
+    },
+    {
+      "fixture": "quotes",
+      "min_actor_input": 619,
+      "max_actor_input": 619,
+      "rejected": false,
+      "unavailable": false,
+      "choice": {
+        "character": "\"",
+        "run_length": 1,
+        "single_token_id": 1
+      }
+    },
+    {
+      "fixture": "backslashes",
+      "min_actor_input": 811,
+      "max_actor_input": 811,
+      "rejected": false,
+      "unavailable": false,
+      "choice": {
+        "character": "\\",
+        "run_length": 4,
+        "single_token_id": 51007
+      }
+    },
+    {
+      "fixture": "multibyte_prefix",
+      "min_actor_input": 423,
+      "max_actor_input": 423,
+      "rejected": false,
+      "unavailable": true,
+      "choice": {
+        "unavailable": true
+      }
+    }
+  ],
+  "max_executor_bound": 764,
+  "overflow_fixture_types": [
+    "newlines",
+    "tabs"
+  ],
+  "scoring_tokenizer_model_reloads": 0,
+  "source_sha256": "4c84733ad9755de52ad4a368b0867921458ea5a4956274fecb4f6d87dc3d8114",
+  "input_sha256": {
+    "RESULTS.json": "6248f1b4af452dd64b1df4c82cae73e8f249f894d3be9813733eabb0464c90c0",
+    "PREPARED.json": "b0a9d1a89b108d2a261cd7af5aeaf365239d2535a697a6e67f6efd6648a45a45",
+    "task_progress.jsonl": "43378c545fdfd5532e285bdb8ac1fe654d7a4dc195800a385f248324eae77f6d",
+    "feedback_progress.jsonl": "8c8c3516429bb6d56fc5834119469c3513304a8a396008e3ecd8c06585272adb",
+    "cpu.log": "f3b04f10bec3c0ee96621a7a5a34d271938667661e68c202a07a90ea95ad18fc",
+    "exit_code": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  }
+}

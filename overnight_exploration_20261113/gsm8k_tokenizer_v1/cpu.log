@@ -1,0 +1,55 @@
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+{
+  "status": "EXECUTOR_INPUT_PASS_FEEDBACK_MODIFY",
+  "candidate_tasks": 176,
+  "fixture_executor_inputs": 2112,
+  "restoration_checks": 352,
+  "canonical_ID_difference_fixtures": 2112,
+  "max_executor_bound": 764,
+  "NFC_changed_questions": 0,
+  "feedback_fixtures": 7,
+  "actor_input_checks": 14,
+  "feedback_overflow_fixtures": [
+    "newlines",
+    "tabs"
+  ],
+  "feedback_replacement_fixtures": [],
+  "max_actor_fixture_input": 3503,
+  "codec_identity": "967805d3b21212e08d8cc7f4a4534e61e04d38cb61bf0a9ae91dfd2ea27210d1",
+  "eos_id": 151645,
+  "tokenizer_vocabulary_IDs": 151669,
+  "embedding_vocabulary_size": 151936,
+  "padding_IDs_absent_from_tokenizer": 267,
+  "added_control_IDs": 26,
+  "asset_sha256": {
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "config.json": "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197"
+  },
+  "old_protocol_sha256": "5b8eb42252b07199f307e1d7aa817a05811e7ca60dcc2c8b013adc94efcdabb5",
+  "split_sha256": "06c038d25416cfeb596f2f69013a601d9731a6862ee6cbbda4b70ac535079a19",
+  "source_sha256": {
+    "PLAN.md": "f7480f2a5c31f01cd1dc98b392f2cbd5ca17833f5d39f4af6a850a3359e48521",
+    "codec.py": "46959bb011b734d913b0b55a4894f1dbbc1af86ace7d4c72c47f72fa5dac6609",
+    "preflight.py": "459cc4f574b7a77eab357c8eb9bcd3efd4273ae8f83a0be83e05ed9232da7b78",
+    "run.sh": "07fe003223524363bd516f19db2df56b7186ca407a843ebe512f65fcd55815ec"
+  },
+  "versions": {
+    "transformers": "4.57.1",
+    "tokenizers": "0.22.2",
+    "jinja2": "3.1.6"
+  },
+  "counts": {
+    "tokenizer_loads": 1,
+    "model_loads": 0,
+    "forwards": 0,
+    "backwards": 0,
+    "GPU_calls": 0,
+    "updates": 0,
+    "scoring_calls": 0,
+    "paid_API_calls": 0
+  },
+  "elapsed_seconds": 28.113318970999998,
+  "peak_RSS_KiB": 200972,
+  "limits": "Fixed tokenizer diagnostics, not observed model output frequency, behavior, real probabilities, training or transfer."
+}

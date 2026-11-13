@@ -288,3 +288,9 @@ now implements support selection, sealed queries, independent slot requests and
 durable EOS/token accounting. All 42 controls pass on scripted mocks; no real
 Qwen tokenizer, model generation, task performance or transfer was tested here.
 
+The subsequent [real-tokenizer GSM8K preflight](overnight_exploration_20261113/gsm8k_tokenizer_v1/REPORT.md)
+finds an Executor input envelope of 764 tokens, but synthetic newline/tab parent
+feedback expands to 3,503 tokens after JSON serialization and exceeds the actor
+cap. The guard rejects it correctly; the feedback contract needs modification.
+This remains CPU-only evidence, with no model inference or training.
+

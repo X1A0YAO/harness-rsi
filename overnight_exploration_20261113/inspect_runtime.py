@@ -25,7 +25,8 @@ for p in Path('/proc').iterdir():
                           '/bootstrap_readonly_v1/probe.py','/stage_cache_v1/run_audit.py',
                           '/input_contract_v1/run_preflight.py','/gsm8k_candidate_v1/acquire.py',
                           '/gsm8k_candidate_v1/audit.py','/gsm8k_candidate_v1/analyze_completed.py',
-                          '/gsm8k_pilot_cpu_v1/test_runner.py','/gsm8k_pilot_cpu_v1/analyze_completed.py')) or
+                          '/gsm8k_pilot_cpu_v1/test_runner.py','/gsm8k_pilot_cpu_v1/analyze_completed.py',
+                          '/gsm8k_tokenizer_v1/preflight.py','/gsm8k_tokenizer_v1/analyze_completed.py')) or
               x.startswith(str(B/'verifier_semantics_v1/.venv/bin/python')) or
               x.startswith(str(B/'verifier_repair_v2/.venv/bin/python')) for x in args)
     if found:matches.append({'pid':int(p.name),'argv':args})

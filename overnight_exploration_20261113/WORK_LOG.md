@@ -129,3 +129,17 @@ GitHub连接器两次提交传输失败，远端分支未移动。改用隔离ba
 - 实际GSM8K8条公开question仅用于字段/ID检查；工作流评分都是明确手写夹具。
   没有实际tokenizer、模型、GPU、Executor或训练。下一项只做Qwen输入预检，
   不把这个CPU PASS当真实backend/概率、能力或迁移通过。
+
+## 2026-11-14 03:18 Asia/Shanghai
+
+- gsm8k_tokenizer_v1一次真实Qwen tokenizer-only CPU加载，28.11秒、峰值196.26MiB，
+  exit0；无权重/模型/GPU/评分。176ID、2112夹具输入与352恢复检查，Executor包络
+  最大764，原题NFC变化0。分段IDs与canonical全文重分词不同，不声明行为等价。
+- 固定7反馈列名中6类实际有效；预设🙂/汉/€均单token，Unicode截断控制不可构造，
+  其空占位明确记未覆盖。没有另找字符补测，无模型输出发生率/UTF8普遍安全证据。
+- 换行/tab的单token16字符，48个原始token经四反馈JSON重分词变成3503token。
+  原2048guard正确拒绝两个槽位。整体建议MODIFY反馈合同，不改前缀后重试v1。
+- 本地词表151669、embedding151936，267paddingID；新增HFCodec显式列292个未来
+  屏蔽ID，EOS保留。这不是已运行logits/mask/logprob证明，不修改历史解码/reward。
+- 已存日志只读审计与绘图无第二次tokenizer加载/评分。下一项离线修正应在子提议
+  之前固定可加预算的父反馈输入，保留旧证据；当前不加载模型或恢复原长实验。
