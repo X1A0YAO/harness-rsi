@@ -1,0 +1,9 @@
+{
+  "source_sha256": {
+    "PLAN.md": "ddf0b6547de5da179d832dbde0be6985c1d46d106cec5c81d6068870bd715ea0",
+    "verify.py": "0e27a8a8aaffd67cc581b2bf4e32844001afbd02202d26ab8776f6632d42abbb",
+    "run.sh": "8a416039c7abd3a02a05eff22305bd246b063e3302897262ccbbe7b7cfe1d816"
+  },
+  "status": "FROZEN_BEFORE_ONE_CPU_ENUMERATION",
+  "model_tokenizer_imports": 0
+}

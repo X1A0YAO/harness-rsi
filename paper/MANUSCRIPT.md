@@ -411,6 +411,35 @@ advantage. Shared random numbers can alter noise dependence, and the old synthet
 learning runs did not execute this graph. Their budgets or rankings are not revised.
 See the [cost contract and complete traces](../overnight_exploration_20261113/stage_cache_v1/REPORT.md).
 
+### 6.3 Budget eligibility and the normalization estimand
+
+Correct request accounting alone does not establish valid estimator inclusion.
+An exact finite CPU diagnostic uses a fixed Bernoulli policy, R(a)=a, score a-p,
+target mu=p(1-p) and artificial evaluation cost 1+a. It does not model proposal
+costs or empirical GPU runtime. Across 216 predeclared cases (nine p values, budgets
+1 to 8, three stopping rules), each probability/cost calculation uses rational
+arithmetic. A budget 1 accept-if-affordable rule discards every positive-gradient
+action. A two-component HT example similarly loses the expensive component; simply
+renormalizing over an affordable subset cannot restore zero inclusion probability.
+
+Reserving the maximum whole-group cost before the current draw makes eligibility
+predictable. For fixed mu and finite maximum group count, conditioning each term
+gives E[sum h]=mu E[N]. This does not make the random-N sample mean unbiased:
+budget 3 gives E[mean h]=mu(3-p)/2, or 5/16 rather than 1/4 at p=1/2. Fixed-N=floor(B/2)
+has exact mean mu in all 63 nonempty grid cases. Conversely, accept-if-affordable
+also has exact sample mean mu in 63 cases with budget>=2 in this particular toy,
+despite a nonzero aggregate residual in every case; the cancellation is retained.
+These examples do not prove a generic ranking of stopping rules or a learning
+advantage. The identity concerns a fixed policy; changing RL policies require
+history-conditional targets, not a single constant mu.
+
+Future learning protocols must predefine whole-group eligibility and normalization,
+log incomplete groups and all costs, and distinguish cost-endpoint performance
+from a raw gradient estimand. The existing toy has fixed evaluation costs, so this
+diagnostic does not explain its numerical reconstruction failure. No novelty or
+empirical model evidence is claimed. See the
+[exact boundary report](../overnight_exploration_20261113/budget_stopping_cpu_v1/REPORT.md).
+
 ## 7. Limitations, reproducibility and completion gaps
 
 The action space, task distribution and reward are synthetic and tiny. Training has

@@ -1,0 +1,48 @@
+{
+  "status": "PASS_SAVED_ROWS_CLOSED_FORM_AUDIT_NOT_PATH_RERUN",
+  "classification": {
+    "POST_DRAW_ACCEPT_IF_FITS": {
+      "cases": 72,
+      "undefined_means": 0,
+      "exact_sample_means": 63,
+      "biased_sample_means": 9,
+      "exact_aggregate_identities": 0
+    },
+    "PREDICTABLE_MAX_RESERVE": {
+      "cases": 72,
+      "undefined_means": 9,
+      "exact_sample_means": 9,
+      "biased_sample_means": 54,
+      "exact_aggregate_identities": 72
+    },
+    "FIXED_N": {
+      "cases": 72,
+      "undefined_means": 9,
+      "exact_sample_means": 63,
+      "biased_sample_means": 0,
+      "exact_aggregate_identities": 72
+    }
+  },
+  "largest_absolute_reserve_mean_bias_in_grid": {
+    "p": "3/10",
+    "B": 3,
+    "mode": "PREDICTABLE_MAX_RESERVE",
+    "target_gradient": "21/100",
+    "terminal_paths": 3,
+    "P_zero_completed": 0,
+    "E_N": "17/10",
+    "E_sum_h": "357/1000",
+    "E_cost": "221/100",
+    "E_proposal_attempts_unpriced": "17/10",
+    "E_sample_mean_given_nonempty": "567/2000",
+    "sample_mean_bias_given_nonempty": "147/2000",
+    "ratio_E_sum_over_E_N": "21/100",
+    "aggregate_residual": "0"
+  },
+  "saved_source_unchanged": true,
+  "enumeration_repeated": false,
+  "model_tokenizer_API_GPU_training": 0,
+  "results_sha256": "7756f3de86e1441bac482dacbdc90f631c155bb8b2204aae52f242202e4ac39e",
+  "artifact_bytes_before_audit": 142057,
+  "limitations": "Does not independently rerun every terminal path or establish novelty, empirical runtime or model learning."
+}

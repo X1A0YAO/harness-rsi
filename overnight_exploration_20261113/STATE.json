@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-14T05:31:55.4662679+08:00",
+  "updated_at": "2026-11-14T05:44:46.0162875+08:00",
   "phase": "OFFLINE_ONLY_ORIGINAL_EXPERIMENT_FAILED",
   "original_execution_status": "STOP_NO_RETRY",
   "original_updates_completed": 16,
@@ -76,7 +76,11 @@
     "frozen_pilot_assembly_scripted_root_forwards": 630,
     "frozen_pilot_assembly_mock_generations": 52,
     "frozen_pilot_assembly_score_replays": 4,
-    "frozen_pilot_assembly_synthetic_scores": 28
+    "frozen_pilot_assembly_synthetic_scores": 28,
+    "budget_stopping_CPU_attempts": 1,
+    "budget_stopping_retries": 0,
+    "budget_stopping_exact_cases": 216,
+    "budget_stopping_terminal_paths": 2457
   },
   "terminal_attempts": [
     {
@@ -96,8 +100,8 @@
   "live_handles": [],
   "next_actions": [
     "Keep old failed experiments terminal; no overnight GPU/model/real Harness inference",
-    "Prepared bounded worker and new explicit64-request proposal remain unapproved; no automatic REAL launch",
-    "Use remaining offline time for scientific cost/credit validity checks, not more unbounded engineering",
+    "Prepared64-request worker proposal remains unapproved; no automatic REAL launch",
+    "Use exact stopping findings to freeze group eligibility/normalization, with no claims of model bias or learning",
     "No new experiments after08:00; final morning report by08:30 then pause existing heartbeat"
   ],
   "new_experiment_cutoff": "2026-11-14T08:00:00+08:00",
@@ -118,8 +122,8 @@
       "paper/MECHANISM_STATUS_20261113.md",
       "paper/MANUSCRIPT.md"
     ],
-    "tracked_bytes_before_state_refresh": 198852591,
-    "conservative_reserved_bytes": 199901167,
+    "tracked_bytes_before_state_refresh": 199002071,
+    "conservative_reserved_bytes": 200050647,
     "limit_bytes": 2147483648,
     "note": "Full file sizes counted conservatively; 1MiB reserved for mutable records."
   },
@@ -284,13 +288,24 @@
       "cache_hits": 4,
       "actual_model_GPU_training": 0,
       "real_approval": false
+    },
+    {
+      "scope": "budget_stopping_cpu_v1",
+      "status": "PASS_EXACT_ENUMERATION_AND_SAVED_CLOSED_FORM_AUDIT",
+      "terminal_exit_code": 0,
+      "cases": 216,
+      "terminal_paths": 2457,
+      "controls": 587,
+      "elapsed_seconds": 0.0505557769999996,
+      "model_tokenizer_GPU_training_API": 0,
+      "retries": 0
     }
   ],
   "historical_initial_publication_receipt": "overnight_exploration_20261113/PUBLICATION_RECEIPT_001.json",
   "publication_baseline": {
-    "verified_commit": "d488d5bf37178b538937ee0bd3daf3af03924096",
-    "tree": "05e7b4705817ab0daee185ab54fbc83efc8a13b4",
-    "receipt_local": "sync/PILOT_SUPERVISION_CPU_PUBLICATION_20261114.json",
+    "verified_commit": "3d7e754dc1d0036f64f9ccd1351851e7c7c639c6",
+    "tree": "f9bae87a5372d474d1967b0c2308b5c02d1aaaf2",
+    "receipt_local": "sync/FROZEN_PILOT_ASSEMBLY_CPU_PUBLICATION_20261114.json",
     "recorded_before_current_snapshot_publication": true
   }
 }
