@@ -238,3 +238,12 @@ The [direct finite-response proposal](bottleneck_diagnostics/finite_response_v1/
 is NOT_READY. An [actual language-task design](overnight_exploration_20261113/NEXT_REAL_TASK_DESIGN.md)
 now specifies a candidate IFEval-based harness, independent edits, budget accounting
 and search/transfer controls; no real-task or GPU execution has occurred.
+
+An [immutable-source metadata audit](overnight_exploration_20261113/ifeval_metadata_v1/REPORT.md)
+finds 541 unique IFEval prompts, 513 metadata-eligible items and enough capacity for
+a 176-item candidate split. Original constraint families co-occur in one connected
+graph, so the holdout claim must remain limited. Static checker exception handling
+also requires a degenerate-output audit before any optimization. A
+[CPU contract prototype](overnight_exploration_20261113/contract_v1/REPORT.md) passes
+eight boundary groups but is not an execution-ready runner or persistent ledger.
+No verifier, model, GPU or real Harness was executed in either check.

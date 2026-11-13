@@ -1,0 +1,171 @@
+[
+  {
+    "key": 1000,
+    "reasons": [
+      "URL_in_prompt",
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 1069,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 1072,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 1216,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 1251,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 1258,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 1300,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 1392,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 152,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 1643,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 1781,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 19,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 1980,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 209,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 2246,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 2284,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 2391,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 2751,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 2909,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 30,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 3114,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 3287,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 337,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 3401,
+    "reasons": [
+      "URL_in_prompt"
+    ]
+  },
+  {
+    "key": 3425,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 343,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 3538,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  },
+  {
+    "key": 3569,
+    "reasons": [
+      "minimum_word_requirement_gt_200"
+    ]
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "status": "PASS_SOURCE_ACQUISITION_ONLY",
+  "repository": "google-research/google-research",
+  "revision": "f8d6d14a1fc6eaef606d7d1e1fa4e96ee09afb81",
+  "resolution": "Read-only git ls-remote refs/heads/master, after connector returned branch name without SHA",
+  "files": [
+    {
+      "upstream_path": "instruction_following_eval/README.md",
+      "url": "https://raw.githubusercontent.com/google-research/google-research/f8d6d14a1fc6eaef606d7d1e1fa4e96ee09afb81/instruction_following_eval/README.md",
+      "bytes": 1457,
+      "sha256": "fef3c44408e4b39837af345095ccce7da798853fd60ea94a1de63afa9d3d67b3"
+    },
+    {
+      "upstream_path": "instruction_following_eval/requirements.txt",
+      "url": "https://raw.githubusercontent.com/google-research/google-research/f8d6d14a1fc6eaef606d7d1e1fa4e96ee09afb81/instruction_following_eval/requirements.txt",
+      "bytes": 35,
+      "sha256": "1b1716c9ac21b9cc2bd0d7354ed8f7b6982ccf35598529601a7c08508acec94a"
+    },
+    {
+      "upstream_path": "instruction_following_eval/instructions_registry.py",
+      "url": "https://raw.githubusercontent.com/google-research/google-research/f8d6d14a1fc6eaef606d7d1e1fa4e96ee09afb81/instruction_following_eval/instructions_registry.py",
+      "bytes": 7240,
+      "sha256": "ec92d72c264f6d906978613085db262356174300370a3fffe6fefd5969ce9cfc"
+    },
+    {
+      "upstream_path": "instruction_following_eval/instructions.py",
+      "url": "https://raw.githubusercontent.com/google-research/google-research/f8d6d14a1fc6eaef606d7d1e1fa4e96ee09afb81/instruction_following_eval/instructions.py",
+      "bytes": 55162,
+      "sha256": "60e086f5342a03ce8e18b64bbcccf86308f523c08aa826707a562150a52f3edf"
+    },
+    {
+      "upstream_path": "instruction_following_eval/instructions_util.py",
+      "url": "https://raw.githubusercontent.com/google-research/google-research/f8d6d14a1fc6eaef606d7d1e1fa4e96ee09afb81/instruction_following_eval/instructions_util.py",
+      "bytes": 19538,
+      "sha256": "a73797261eee5bf447e279d82a2b700b1bdd3cb1193412dbab1270a85832bc6b"
+    },
+    {
+      "upstream_path": "instruction_following_eval/evaluation_lib.py",
+      "url": "https://raw.githubusercontent.com/google-research/google-research/f8d6d14a1fc6eaef606d7d1e1fa4e96ee09afb81/instruction_following_eval/evaluation_lib.py",
+      "bytes": 6984,
+      "sha256": "35decc06000718487f44d7deafa6d3f48a8ec0886281edf40162c0265b7d248c"
+    },
+    {
+      "upstream_path": "instruction_following_eval/data/input_data.jsonl",
+      "url": "https://raw.githubusercontent.com/google-research/google-research/f8d6d14a1fc6eaef606d7d1e1fa4e96ee09afb81/instruction_following_eval/data/input_data.jsonl",
+      "bytes": 207111,
+      "sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49"
+    },
+    {
+      "upstream_path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/google-research/google-research/f8d6d14a1fc6eaef606d7d1e1fa4e96ee09afb81/LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  ],
+  "source_file_network_attempts": 8,
+  "revision_metadata_network_attempts": 2,
+  "source_bytes": 308885,
+  "elapsed_seconds": 8.254951079,
+  "model_calls": 0,
+  "source_modules_executed": 0,
+  "dependencies_installed": 0,
+  "source_sha256": "a0230cf45f3b973a3936b98d1bc059c4aac42dcd3de5f16d54b5686eb0ada3b1"
+}

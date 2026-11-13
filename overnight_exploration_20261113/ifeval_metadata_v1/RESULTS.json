@@ -1,0 +1,170 @@
+{
+  "status": "PASS_METADATA_ONLY",
+  "raw_records": 541,
+  "unique_prompt_groups": 541,
+  "duplicate_groups": [],
+  "registered_instruction_types": 25,
+  "observed_instruction_types": 25,
+  "families": {
+    "change_case": 84,
+    "combination": 65,
+    "detectable_content": 52,
+    "detectable_format": 155,
+    "keywords": 148,
+    "language": 31,
+    "length_constraints": 133,
+    "punctuation": 66,
+    "startend": 66
+  },
+  "instruction_counts": {
+    "change_case:capital_word_frequency": 25,
+    "change_case:english_capital": 25,
+    "change_case:english_lowercase": 39,
+    "combination:repeat_prompt": 41,
+    "combination:two_responses": 24,
+    "detectable_content:number_placeholders": 27,
+    "detectable_content:postscript": 26,
+    "detectable_format:constrained_response": 10,
+    "detectable_format:json_format": 17,
+    "detectable_format:multiple_sections": 14,
+    "detectable_format:number_bullet_lists": 31,
+    "detectable_format:number_highlighted_sections": 48,
+    "detectable_format:title": 37,
+    "keywords:existence": 39,
+    "keywords:forbidden_words": 49,
+    "keywords:frequency": 42,
+    "keywords:letter_frequency": 33,
+    "language:response_language": 31,
+    "length_constraints:nth_paragraph_first_word": 12,
+    "length_constraints:number_paragraphs": 27,
+    "length_constraints:number_sentences": 52,
+    "length_constraints:number_words": 52,
+    "punctuation:no_comma": 66,
+    "startend:end_checker": 26,
+    "startend:quotation": 41
+  },
+  "eligible_groups": 513,
+  "excluded_records": 28,
+  "exclusion_reason_counts": {
+    "URL_in_prompt": 2,
+    "minimum_word_requirement_gt_200": 27
+  },
+  "null_argument_fields": [],
+  "missing_required_build_args": [],
+  "unknown_build_args": [],
+  "random_checker_omitted_build_args": [],
+  "family_graph_components": [
+    [
+      "change_case",
+      "combination",
+      "detectable_content",
+      "detectable_format",
+      "keywords",
+      "language",
+      "length_constraints",
+      "punctuation",
+      "startend"
+    ]
+  ],
+  "family_availability": [
+    {
+      "family": "change_case",
+      "eligible_OOD_groups": 81,
+      "eligible_non_OOD_groups": 432,
+      "meets_48_OOD_128_non_OOD": true,
+      "OOD_groups_also_containing_familiar_families": 47
+    },
+    {
+      "family": "combination",
+      "eligible_OOD_groups": 64,
+      "eligible_non_OOD_groups": 449,
+      "meets_48_OOD_128_non_OOD": true,
+      "OOD_groups_also_containing_familiar_families": 37
+    },
+    {
+      "family": "detectable_content",
+      "eligible_OOD_groups": 49,
+      "eligible_non_OOD_groups": 464,
+      "meets_48_OOD_128_non_OOD": true,
+      "OOD_groups_also_containing_familiar_families": 25
+    },
+    {
+      "family": "detectable_format",
+      "eligible_OOD_groups": 148,
+      "eligible_non_OOD_groups": 365,
+      "meets_48_OOD_128_non_OOD": true,
+      "OOD_groups_also_containing_familiar_families": 79
+    },
+    {
+      "family": "keywords",
+      "eligible_OOD_groups": 142,
+      "eligible_non_OOD_groups": 371,
+      "meets_48_OOD_128_non_OOD": true,
+      "OOD_groups_also_containing_familiar_families": 85
+    },
+    {
+      "family": "language",
+      "eligible_OOD_groups": 31,
+      "eligible_non_OOD_groups": 482,
+      "meets_48_OOD_128_non_OOD": false,
+      "OOD_groups_also_containing_familiar_families": 14
+    },
+    {
+      "family": "length_constraints",
+      "eligible_OOD_groups": 106,
+      "eligible_non_OOD_groups": 407,
+      "meets_48_OOD_128_non_OOD": true,
+      "OOD_groups_also_containing_familiar_families": 67
+    },
+    {
+      "family": "punctuation",
+      "eligible_OOD_groups": 62,
+      "eligible_non_OOD_groups": 451,
+      "meets_48_OOD_128_non_OOD": true,
+      "OOD_groups_also_containing_familiar_families": 46
+    },
+    {
+      "family": "startend",
+      "eligible_OOD_groups": 62,
+      "eligible_non_OOD_groups": 451,
+      "meets_48_OOD_128_non_OOD": true,
+      "OOD_groups_also_containing_familiar_families": 31
+    }
+  ],
+  "selected_family": "change_case",
+  "candidate_split_group_counts": {
+    "pilot": 16,
+    "train": 64,
+    "dev": 16,
+    "iid_query": 32,
+    "transfer_support": 16,
+    "ood_query": 32
+  },
+  "retained_unused_eligible_groups": 337,
+  "input_sha256": {
+    "SOURCE_MANIFEST.json": "28b1aeec605491cdc2dafbb2ebc22708928ac9c1022797a3745610e43afadb7f"
+  },
+  "data_sha256": {
+    "CANDIDATE_SPLITS.json": "bd948ed9bdb3f099f06736bec317172afffc8c97ab2175fd6bc5807c2e7cd126",
+    "EXCLUSIONS.json": "8f0547b61c0fb9c7fb923fe9463907a92be6cd4591567c5a477edba6bce7c55e",
+    "metadata_index.csv": "5a7bb7ca8cf4b091f4eada60a1108aaa72358cfbe055665696a7e52e8c31c25f"
+  },
+  "source_sha256": "1e583c8314e64d0e2879092ef181a6d0d46268aec97f99234b26d30fc8d561fe",
+  "plan_sha256": "e25c0c07b696e0e24c53176961401f3e740f69222eac3e1587f693f69a27defe",
+  "elapsed_seconds": 0.09202684299999975,
+  "counts": {
+    "model_calls": 0,
+    "GPU_calls": 0,
+    "training_updates": 0,
+    "verifier_calls": 0,
+    "upstream_modules_executed": 0,
+    "paid_API_calls": 0
+  },
+  "limitations": [
+    "Static schema/AST only, verifier and dependencies not validated.",
+    "Word/URL subset is not full IFEval.",
+    "Candidate split capacity does not prove task learnability or transfer.",
+    "No tokenizer/input-length gate performed.",
+    "Family co-occurrence prevents conflating single-family holdout with wholly disjoint family sets."
+  ]
+}

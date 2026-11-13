@@ -26,4 +26,12 @@
 新的[有限响应设计](../bottleneck_diagnostics/finite_response_v1/REVIEW.md)仍NOT_READY；
 原长实验失败后的夜间范围只有离线工作。真实语言任务的
 [候选协议](../overnight_exploration_20261113/NEXT_REAL_TASK_DESIGN.md)已具体化，但
-尚无数据划分、模型能力检查、RL或迁移结果，不进入论文已完成证据。
+当时尚无数据划分、模型能力检查、RL或迁移结果，不进入论文已完成证据。
+
+2026-11-14 00:00离线更新：现在已完成541条IFEval元数据审计及176条候选ID划分，
+不是模型评价。原数据9族共现图连通，不能把候选单族holdout称为全族隔离。
+所选48条OOD/support中33条涉及语言检测异常时通过的checker，需要先验证退化
+输出风险。合同原型的8组CPU边界测试通过，但持久日志、真实task ID权限、
+tokenizer与Executor隔离尚未实现/验证。当前优先补这些离线基础，而不是重复
+旧优化器失败或开始GPU；见[数据准备报告](../overnight_exploration_20261113/ifeval_metadata_v1/REPORT.md)
+和[合同原型边界](../overnight_exploration_20261113/contract_v1/REPORT.md)。

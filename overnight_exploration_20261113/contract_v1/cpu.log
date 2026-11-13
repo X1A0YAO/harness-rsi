@@ -1,0 +1,72 @@
+{
+  "status": "PASS_CPU_CONTRACT_ONLY",
+  "checks": [
+    "9 combinations: own-slot restoration invariant; other edit retained",
+    "Runtime-control and invalid-text edits denied",
+    "Closed independent-request metadata; query feedback denied (not a sampling proof)",
+    "Cache identity covers Executor/task/checker; actor adapter and query selection denied",
+    "Two measured stages required; unused output released; duplicate/exhausted call blocked before start",
+    "Warm cache still charges logical episode and cannot generate hidden calls",
+    "Failure consumes full reservation; cannot recycle receipt or claim zero usage",
+    "Over-limit measurement keeps reservation; query leakage and Boolean budgets rejected"
+  ],
+  "completed_mock_episode": {
+    "limits": {
+      "episodes": 3,
+      "calls": 2,
+      "input_tokens": 20,
+      "output_tokens": 12
+    },
+    "charged_upper_bound_resources": {
+      "episodes": 2,
+      "calls": 2,
+      "input_tokens": 10,
+      "output_tokens": 7
+    },
+    "call_attempts": 2,
+    "completed_measured_calls": 2,
+    "failed_unknown_usage_calls": 0,
+    "pending_or_unstarted_reservations": 0,
+    "completed_measured_input_tokens": 10,
+    "completed_measured_output_tokens": 7,
+    "cache_hits": 1,
+    "completed_episodes": 2,
+    "note": "Call attempts here are mock-only in CPU tests; no inference runner is implemented."
+  },
+  "failed_mock_call": {
+    "limits": {
+      "episodes": 1,
+      "calls": 1,
+      "input_tokens": 4,
+      "output_tokens": 5
+    },
+    "charged_upper_bound_resources": {
+      "episodes": 0,
+      "calls": 1,
+      "input_tokens": 4,
+      "output_tokens": 5
+    },
+    "call_attempts": 1,
+    "completed_measured_calls": 0,
+    "failed_unknown_usage_calls": 1,
+    "pending_or_unstarted_reservations": 0,
+    "completed_measured_input_tokens": 0,
+    "completed_measured_output_tokens": 0,
+    "cache_hits": 0,
+    "completed_episodes": 0,
+    "note": "Call attempts here are mock-only in CPU tests; no inference runner is implemented."
+  },
+  "counts": {
+    "models": 0,
+    "model_forwards": 0,
+    "GPU_calls": 0,
+    "training_updates": 0,
+    "paid_API_calls": 0
+  },
+  "limitations": "Handwritten fixtures only; not actual sampling independence, tokenization, adapter isolation, IFEval verifier or real model behavior.",
+  "source_sha256": {
+    "core.py": "c7699fc75485230333b4c88ac51226448f2d5cbe17b2eafd394d88da9e2b52ba",
+    "test_contract.py": "8df77c8bb02c516e7dee4f827747d088439bb952205d89ef369c2464fdfd2dd1",
+    "PLAN.md": "5f411e043a8b337f06fce3ac237f36ef77a449fd08f445886f0e99f96ba99fe7"
+  }
+}

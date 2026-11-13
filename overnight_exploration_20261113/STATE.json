@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-13T23:37:22.5744934+08:00",
+  "updated_at": "2026-11-14T00:04:43.5468178+08:00",
   "phase": "OFFLINE_ONLY_ORIGINAL_EXPERIMENT_FAILED",
   "original_execution_status": "STOP_NO_RETRY",
   "original_updates_completed": 16,
@@ -20,7 +20,11 @@
     "training_updates": 0,
     "paid_API_calls": 0,
     "CPU_optimizer_map_attempts": 1,
-    "CPU_optimizer_map_retries": 0
+    "CPU_optimizer_map_retries": 0,
+    "source_acquisition_attempts": 1,
+    "metadata_audit_attempts": 1,
+    "contract_test_attempts": 1,
+    "source_file_download_bytes": 308885
   },
   "terminal_attempts": [
     {
@@ -32,9 +36,10 @@
   ],
   "live_handles": [],
   "next_actions": [
-    "Preserve CPU failure; do not generate targets or run a model probe",
-    "Prepare offline actual-Harness protocol and cost/search baselines",
-    "Accumulate evidence and final morning report"
+    "Keep original/CPU optimizer attempts terminal; no retries or GPU",
+    "Plan and validate checker semantics/degenerate responses offline before model optimization",
+    "Harden persistence and real task-ID access in the contract prototype",
+    "Update morning report; do not start new experiments after 08:00"
   ],
   "new_experiment_cutoff": "2026-11-14T08:00:00+08:00",
   "report_deadline": "2026-11-14T08:30:00+08:00",
@@ -49,12 +54,37 @@
     ],
     "also_counted_full_documents": [
       "README.md",
-      "paper/MECHANISM_STATUS_20261113.md"
+      "RESEARCH_ROUTE.md",
+      "paper/MECHANISM_STATUS_20261113.md",
+      "paper/MANUSCRIPT.md"
     ],
-    "tracked_bytes_before_state_refresh": 69272.0,
-    "conservative_reserved_bytes": 1117848.0,
+    "tracked_bytes_before_state_refresh": 597923.0,
+    "conservative_reserved_bytes": 1646499.0,
     "limit_bytes": 2147483648,
     "note": "Full file sizes counted conservatively; 1MiB reserved for mutable records."
   },
-  "last_live_process_snapshot": "overnight_exploration_20261113/RUNTIME_SNAPSHOT_233632.json"
+  "last_live_process_snapshot": "overnight_exploration_20261113/RUNTIME_SNAPSHOT_0005.json",
+  "completed_offline_steps": [
+    {
+      "scope": "ifeval_metadata_v1",
+      "status": "PASS_METADATA_ONLY",
+      "records": 541,
+      "eligible": 513,
+      "candidate_groups": 176,
+      "source_revision": "f8d6d14a1fc6eaef606d7d1e1fa4e96ee09afb81"
+    },
+    {
+      "scope": "contract_v1",
+      "status": "PASS_CPU_CONTRACT_ONLY",
+      "boundary_groups": 8,
+      "execution_ready": false
+    },
+    {
+      "scope": "static_checker_risks",
+      "status": "STATIC_SOURCE_RISK_ONLY",
+      "affected_OOD_support_items": 33,
+      "total_OOD_support_items": 48,
+      "verifier_calls": 0
+    }
+  ]
 }

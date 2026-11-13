@@ -1,0 +1,66 @@
+{
+  "status": "STATIC_SOURCE_RISK_ONLY",
+  "findings": [
+    {
+      "class": "ResponseLanguageChecker",
+      "except_line": 159,
+      "return_true_line": 164,
+      "instruction_id": "language:response_language"
+    },
+    {
+      "class": "CapitalLettersEnglishChecker",
+      "except_line": 1417,
+      "return_true_line": 1422,
+      "instruction_id": "change_case:english_capital"
+    },
+    {
+      "class": "LowercaseLettersEnglishChecker",
+      "except_line": 1449,
+      "return_true_line": 1454,
+      "instruction_id": "change_case:english_lowercase"
+    }
+  ],
+  "selected_OOD_support_items": 48,
+  "items_with_these_checkers": 33,
+  "affected_keys": [
+    24,
+    1051,
+    1087,
+    1122,
+    1287,
+    1516,
+    1535,
+    1566,
+    1593,
+    1645,
+    1779,
+    1813,
+    1843,
+    1967,
+    1999,
+    2247,
+    2372,
+    2422,
+    2531,
+    2563,
+    2765,
+    2817,
+    2908,
+    3035,
+    3069,
+    3150,
+    3186,
+    3380,
+    3456,
+    3572,
+    3608,
+    3617,
+    3703
+  ],
+  "source_manifest_sha256": "28b1aeec605491cdc2dafbb2ebc22708928ac9c1022797a3745610e43afadb7f",
+  "candidate_split_sha256": "bd948ed9bdb3f099f06736bec317172afffc8c97ab2175fd6bc5807c2e7cd126",
+  "source_sha256": "cd948d0fb2706d5a054e0ba0d09b903e693eb2f2ca62148efe226bac2edee865",
+  "verifier_calls": 0,
+  "model_calls": 0,
+  "limitation": "Exception branches verified statically. No actual detector exception, verifier exploit rate or model reward hacking measured."
+}

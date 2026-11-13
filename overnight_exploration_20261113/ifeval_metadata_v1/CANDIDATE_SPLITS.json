@@ -1,0 +1,2708 @@
+{
+  "status": "CANDIDATE_METADATA_SPLIT_NOT_EXPERIMENT_AUTHORIZATION",
+  "selected_held_out_family": "change_case",
+  "selection_rule": "Lexicographically first eligible family; fixed SHA256 group order",
+  "data_sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49",
+  "revision": "f8d6d14a1fc6eaef606d7d1e1fa4e96ee09afb81",
+  "splits": {
+    "pilot": [
+      {
+        "group_hash": "dfc62adecc692ce990effbdf5b421214f281a0206e64b58bbd066d6a194ef429",
+        "keys": [
+          3682
+        ],
+        "families": [
+          "language"
+        ]
+      },
+      {
+        "group_hash": "1b160c61abc1fad011d41d0e1bc03e6bc5401ac1a210677939424e997664358f",
+        "keys": [
+          3323
+        ],
+        "families": [
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "206458ed1c01906ba79584fd6410125fa1e90b661c9d5520c28eb16727cfccf8",
+        "keys": [
+          3563
+        ],
+        "families": [
+          "combination"
+        ]
+      },
+      {
+        "group_hash": "fe279aef83a2e91c74fb161c6fd6d7ae9c18d08fc707fb82a7fb45483b489f75",
+        "keys": [
+          1381
+        ],
+        "families": [
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "94a9b4ff9b64e10a79ba2ce0128c90d98f9c67dd98354d7e1421d92d7decfbe1",
+        "keys": [
+          3131
+        ],
+        "families": [
+          "detectable_content",
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "6038d5db41a0af0a09dbb7626e08dd672d493a197e7548f2477116c986184e47",
+        "keys": [
+          3506
+        ],
+        "families": [
+          "detectable_format",
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "82c221089e40611894dbf23c0f799b5a284349f1e80ab28e2a23a7150614083f",
+        "keys": [
+          2752
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "4107802eaf853228313ec671090e61e3be7e25fe0a47b264d5b0c38e52878d97",
+        "keys": [
+          1242
+        ],
+        "families": [
+          "detectable_format",
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "3f4795d794fc71fd66ab3dd576c5a5addaa233006e7f39b38918e3793122334f",
+        "keys": [
+          1880
+        ],
+        "families": [
+          "keywords",
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "0bce6d058572a7365d4222c7a7a0ae90167f8a4613a002b5d9d4d1354559f009",
+        "keys": [
+          2069
+        ],
+        "families": [
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "7f5a8c7672d8e154a4d9eff018d2c88c92c00de800af311519308585fcb20847",
+        "keys": [
+          2585
+        ],
+        "families": [
+          "combination"
+        ]
+      },
+      {
+        "group_hash": "6b6575a637a468661cfcacdfa3092e1ea6f7ba743f90bd1daf0a42be83f40fc2",
+        "keys": [
+          2207
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "677e9570f102f8c54475cff78bbb9a2d234053ce81d69662463f815192bb1855",
+        "keys": [
+          1561
+        ],
+        "families": [
+          "combination",
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "b2491477f556b681dc35ed3c4f3933a4f627d2448cc2a249ec6b569af7e06f89",
+        "keys": [
+          2534
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "316c6723adda8e78907265ec99f0b21d3d9488ba63f89ee6575350d29d651c40",
+        "keys": [
+          1619
+        ],
+        "families": [
+          "detectable_content"
+        ]
+      },
+      {
+        "group_hash": "797e4fab1c1e1b4640352e03983ef786cd4612aacf5c3c0200a889f19e0564e3",
+        "keys": [
+          3748
+        ],
+        "families": [
+          "combination",
+          "keywords"
+        ]
+      }
+    ],
+    "train": [
+      {
+        "group_hash": "3f596245dbdec9928e66f2c56e417628dc186364e17d30e66aca90865d8776a7",
+        "keys": [
+          2035
+        ],
+        "families": [
+          "detectable_format",
+          "length_constraints",
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "6c41b68f857c1a0183d9249f5081ac6403f99c7c001bb435f4e119fcfe491b5d",
+        "keys": [
+          1531
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "d4b5e77704ee5b7c5528e2d2da604eb8a6206561a04611780860718e33d4db9a",
+        "keys": [
+          3690
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "21c8e0b9296dd062c7e1887da9edc70cb73eb3228ea9c33266d63740250080d8",
+        "keys": [
+          2063
+        ],
+        "families": [
+          "combination",
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "54faa7eef341034f013f5fd7d7800fa5b4a45a3a7ba5edfb83e3f68956d886ec",
+        "keys": [
+          1147
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "c4e24b7f1383feb3ef21387f6d752ae2c86fa3ca823470bc3b225b8b2276442b",
+        "keys": [
+          2880
+        ],
+        "families": [
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "776f0aa2155f3e12f032d1cff9c50f13279ab181683f3c41211eba4ca21ec533",
+        "keys": [
+          201
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "c127f7f614121d4d32877b6649336ea4f789a1f3e5bbbca0c76c8dfca348e512",
+        "keys": [
+          2596
+        ],
+        "families": [
+          "combination",
+          "language",
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "b3bd6a6b51dba5e278e26d28ca28d44553f0778d02369f81096cac3a6fcd7a86",
+        "keys": [
+          1402
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "6bab3dc62dc0ff7c7ff92054031785e4104571835d94fae60b105d844f96d471",
+        "keys": [
+          1897
+        ],
+        "families": [
+          "detectable_format",
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "1dc1d6293dc919b1f2add852ae0d249e1b2278cbb217862e4327783584bf6ddb",
+        "keys": [
+          1342
+        ],
+        "families": [
+          "detectable_format",
+          "keywords",
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "ca953a46b08684f19a0f086d5aaf5f497ed0c2cb48e74437254407390c245ee5",
+        "keys": [
+          2739
+        ],
+        "families": [
+          "combination",
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "0712429db2ccba88042299e73121212dd8b04708afaf400354f8bd0dffe17b2a",
+        "keys": [
+          2704
+        ],
+        "families": [
+          "combination",
+          "detectable_format",
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "5824d7a7a25f73b41cca37ac94a4c3be6e96f287b767ab66a9980f91d9e74372",
+        "keys": [
+          3126
+        ],
+        "families": [
+          "detectable_content"
+        ]
+      },
+      {
+        "group_hash": "fe31f614f1f8af0038836cac2e5469198e5688bdcd543f9b2e799f7c4c1a536b",
+        "keys": [
+          2583
+        ],
+        "families": [
+          "keywords",
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "25fa8e30bfa7fa1ebb5fa93fa604a5d568f11a2bce5231ba8fe611526c600df5",
+        "keys": [
+          3757
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "be083a5f00b82867fe3ddd536b55c271e08d7dff0bd7e68fd6b1af0cf82c7dfc",
+        "keys": [
+          1793
+        ],
+        "families": [
+          "combination",
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "3bc1e271922ce3e912e0042da7ec77907b76f0f699d8e786e12ecf4bb5554ee8",
+        "keys": [
+          3109
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "9e39ed1c9e4ebe761837452dda859cc1985d80606c18bd7a1c6ae87b8681d69c",
+        "keys": [
+          1954
+        ],
+        "families": [
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "7a859d077acb7ac66694c0938e5e4cdac65e8ad195707aa0319d8dc062fb04b2",
+        "keys": [
+          2162
+        ],
+        "families": [
+          "detectable_content",
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "337806c1e16a9736829cd7e3ac26900d282c15924da67830af73f23331c52d61",
+        "keys": [
+          2929
+        ],
+        "families": [
+          "detectable_content"
+        ]
+      },
+      {
+        "group_hash": "3e07d4bf66e801180b32e24aa0d308a78c64a518f293aa385349400b0f37095d",
+        "keys": [
+          1162
+        ],
+        "families": [
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "5e3b29556dabb20722e30ca11c67495e0f9b18a80fd2d294dc65c3e983a161ca",
+        "keys": [
+          349
+        ],
+        "families": [
+          "detectable_format",
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "4d02de10c67534dd347ea96654410bc6e87c876a19865e2dc5508b2305e3dfde",
+        "keys": [
+          2139
+        ],
+        "families": [
+          "keywords",
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "a385116140f170d45fc32c48929401f04f3ba54a0442be476a789c7e507146fc",
+        "keys": [
+          2195
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "437a8e21b3fcc7f1210c416af9bf60f77d3ffe2f7becc913b26a94f9d29a4a8d",
+        "keys": [
+          2323
+        ],
+        "families": [
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "f630aa5cb07f66a68e9bee6c3488312d0a3f7cf69f3e0becebc20be906f3547a",
+        "keys": [
+          2143
+        ],
+        "families": [
+          "keywords",
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "de09e75fb35ba24a4d3ebe915a85e2c6bc5166b722e6584b80178fe59702a961",
+        "keys": [
+          1658
+        ],
+        "families": [
+          "keywords",
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "879776be02fb95e222109cf383175fc82eb732966db3b45acc077cea2d740f92",
+        "keys": [
+          1886
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "39e5fad28d4f35b333c6b698c0efe5ac6d1d173fff59334fab35893aee637e70",
+        "keys": [
+          1233
+        ],
+        "families": [
+          "keywords",
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "42db9ba5cbe71e5ea75bfebee7aba78df3786ebe2ad31c5b9f95e5cb9425a72b",
+        "keys": [
+          2380
+        ],
+        "families": [
+          "detectable_format",
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "cec5bed4f4f449e050925e179fe5025c8b344003a48d1a11d6a18d97b9ddce40",
+        "keys": [
+          3350
+        ],
+        "families": [
+          "detectable_content",
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "857dcce89f09e40aa8b575eafa6882cb474ff03fac6ae81c6cfc20a9d39d27c0",
+        "keys": [
+          2977
+        ],
+        "families": [
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "dc73bcc7bf9496d0061e5c13985f29297f2e6396cea92c84765e4a0b03be766d",
+        "keys": [
+          1739
+        ],
+        "families": [
+          "language",
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "b55961baa30c6e9b2c3648848868d9843641d0be69dc5e9874a9bf058f8cae5c",
+        "keys": [
+          179
+        ],
+        "families": [
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "07db6bd042ee76fb92d9c07c7a2c962c10ba762fb6be402c9786bb27a0505a64",
+        "keys": [
+          2617
+        ],
+        "families": [
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "367c9afc0610d51de5d7daee05a721a9dc4e59158fdb7a3a1d50e459e898c685",
+        "keys": [
+          3256
+        ],
+        "families": [
+          "detectable_format",
+          "length_constraints",
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "3125bfa1f50512b7b60bf113544e6e0a4a9eecfeb0484e2f0dc7578d54bad4c7",
+        "keys": [
+          3367
+        ],
+        "families": [
+          "detectable_format",
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "4ab0f159d127a2f2e83e1a0f26beae8a4ab652bea6c2aea10d09b3d9afe2af47",
+        "keys": [
+          1713
+        ],
+        "families": [
+          "detectable_format",
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "a17bc10be870b512d764ec9867f23da654183aee08b3138c6d0d1d6cff0bd5e6",
+        "keys": [
+          3327
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "b02043fba676aef989e51b97d15bc727cee7f17dea92321ff59331103dfafdc5",
+        "keys": [
+          2392
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "5459592afeba8cf79a0dc0b1932412e52b6797afe64d1a445503e87dc7af603d",
+        "keys": [
+          3739
+        ],
+        "families": [
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "5af6b285679de7e9474a4cf58456645c88a820f15ca0bb1bf53548a159c13078",
+        "keys": [
+          1367
+        ],
+        "families": [
+          "detectable_content"
+        ]
+      },
+      {
+        "group_hash": "9e1e2bc2910f376260ecb0f6e908c4f1e421eee4cd8a327f8b0fd398984b85a1",
+        "keys": [
+          3709
+        ],
+        "families": [
+          "keywords",
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "1753f85736c7ec6d12bc5219fc0486d151ead551c301c9170bbb11c57f9886e0",
+        "keys": [
+          2209
+        ],
+        "families": [
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "3744e71f9cd21a11ad4c09b012ce54bd2e8ab8f1966cfde04576b8d54e539d4c",
+        "keys": [
+          1857
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "e6a5331088ff1abef2a6ec1c28f5f9e16fbd0ca47010a71f8a5e3371c3489581",
+        "keys": [
+          3540
+        ],
+        "families": [
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "466d0bcc493fca3ddb008064c1c656985a54158b5d33c2ccbfaccf8a976f55b1",
+        "keys": [
+          2759
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "c337a56121ee81cf530768a9329fe46773247ea7dfbcef61700bd376ff53ee59",
+        "keys": [
+          2662
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "1a03bba86890dc8fd271e30907df5a0f93b83683a5b272d8e055a5955b11185f",
+        "keys": [
+          2779
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "43928587b8b318a0df1bfc7f248b18b6ff59c912bfac030104ec7fce056957ca",
+        "keys": [
+          3241
+        ],
+        "families": [
+          "language"
+        ]
+      },
+      {
+        "group_hash": "6fceec0a18c3e84ca6fc2a695e426a603e45dfd0b25d2004f79131f4f657e6ac",
+        "keys": [
+          1773
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "4ebe55677aac90fd0115a422e94451fd49c460b480f6ac5e7cd9030161ac1593",
+        "keys": [
+          2905
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "9bc8ec2c43397cc8da7660cf085e870561830e53f14e1a94db9ce2dcb278ef3f",
+        "keys": [
+          2653
+        ],
+        "families": [
+          "detectable_format",
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "b313dac1e19594ed68585bbf89ab1daa48c6e2ff0aaa15d2996b24b24f1d3f18",
+        "keys": [
+          2602
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "6bb0b7db20586f2a99f8fb62b862a8c5dae82b24c9ff5362adf006a5b3e60ee3",
+        "keys": [
+          3680
+        ],
+        "families": [
+          "detectable_format",
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "aba7138dd31db2f18876e75ce29afe6be40fe9600f17142fbdb2c8d3c71b17c9",
+        "keys": [
+          1928
+        ],
+        "families": [
+          "detectable_format",
+          "keywords",
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "7d9a6ae6780fc8ac08a71d1fae94d14522d433b25539bc113110601d8ced4792",
+        "keys": [
+          1705
+        ],
+        "families": [
+          "detectable_content",
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "8154015bc5c80b7e42756e8e682171b7652794ee7093b6b9b02b440a92595e3c",
+        "keys": [
+          2985
+        ],
+        "families": [
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "9eded3bfa84ee11f97c17e5bc7a6394f087e09ee282b694656f81e3b08a5b516",
+        "keys": [
+          2041
+        ],
+        "families": [
+          "keywords",
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "a9b361a01b9df17cd3b124ff6f7daacb3f3ab5091e611d5ec31da46c4255aa91",
+        "keys": [
+          3623
+        ],
+        "families": [
+          "language",
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "2ac4bcf6b821ad3339bd378172a382679176195c5d2c3ac20dbaff0795588ef1",
+        "keys": [
+          1237
+        ],
+        "families": [
+          "detectable_format",
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "c3fe67eb70b6bb61ab2f1b2138c073937d9870208537c44fd5c7b62ccc74908f",
+        "keys": [
+          2683
+        ],
+        "families": [
+          "combination",
+          "detectable_format",
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "3645a471f92905637d452bd5a243f58ed89cbfeac556bce492714d28a7fcbca8",
+        "keys": [
+          3502
+        ],
+        "families": [
+          "detectable_format",
+          "language"
+        ]
+      }
+    ],
+    "dev": [
+      {
+        "group_hash": "8932836635ee4cb3d8eae35af2561974ace51e76d37fe116feb48c79039dcf38",
+        "keys": [
+          2918
+        ],
+        "families": [
+          "combination"
+        ]
+      },
+      {
+        "group_hash": "ab2697c3382033f54a1c371a60e0f73068a28bc7497fc9c32590f18116164fcb",
+        "keys": [
+          1943
+        ],
+        "families": [
+          "length_constraints",
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "f32a626e9eafe8afc4e3aa25fcb3ea62e3810a168880690c53cd7664965d6d21",
+        "keys": [
+          3112
+        ],
+        "families": [
+          "language"
+        ]
+      },
+      {
+        "group_hash": "d2b1ecf9c20f472dbf0c34a2430f1956f6de9466962fae25af2529810a0aeee7",
+        "keys": [
+          371
+        ],
+        "families": [
+          "detectable_format",
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "2839d06a01cdefe21cdbb3015a3c85a2c0feb73cac9ee2b865e0d9b34177bd05",
+        "keys": [
+          3629
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "8c3de5607dfa70efaece728cb1e29b61cb074f490d2068daa4c98d28428896e4",
+        "keys": [
+          2475
+        ],
+        "families": [
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "3bf614ed1ff44538e60eb3e5cf7ff7f4d148b5d3b67e6ac100232450e3965739",
+        "keys": [
+          2921
+        ],
+        "families": [
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "09a3d1d22808cfba6d52117f01292670641f3f5d599c4c2d367c99883a50bb15",
+        "keys": [
+          3001
+        ],
+        "families": [
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "4fa4e91632efd741c4546a7982b7f3d1ff3cda16ef7166d82a745bb5b4d99cad",
+        "keys": [
+          1180
+        ],
+        "families": [
+          "combination",
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "1117943ab8ff961f482281866fcec15c52563f6b7391273c4e91b6501dc7d373",
+        "keys": [
+          3195
+        ],
+        "families": [
+          "keywords",
+          "language",
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "a40b384ef0f2c1cee3c9e64c7f1bd606ddf6f653add8f857ae7ed8aa4c9def9e",
+        "keys": [
+          2925
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "f1875565d551316209d7ce67e157d3dc23943b441a64fcf6b4e96c191e448606",
+        "keys": [
+          1466
+        ],
+        "families": [
+          "keywords",
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "ebe7314b93d2bbdf2d494a45b836f5ed0c76e49bee478e3dee56c49545c531a1",
+        "keys": [
+          1936
+        ],
+        "families": [
+          "detectable_format",
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "d301e191a4ac9091afd9713e7146864293a4dd00a254a610615c722fbc340497",
+        "keys": [
+          2969
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "7cf6f2d7dfd06866827718507df54c1d899ab6e734f55aa7050ab743208dea2d",
+        "keys": [
+          2485
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "996c96ac3122b207ccb6195914954513b26087906fff14b677ada84ebcc4f202",
+        "keys": [
+          1733
+        ],
+        "families": [
+          "keywords"
+        ]
+      }
+    ],
+    "iid_query": [
+      {
+        "group_hash": "0bd3d74cf8af4ba15aa83ef409b8fd0821f185b5606223bf9be2e04f901d8ff5",
+        "keys": [
+          2398
+        ],
+        "families": [
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "88fca1427d141dc4e570db689ab42a18a88202b10af92dd987e3ef065b6733d7",
+        "keys": [
+          2590
+        ],
+        "families": [
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "27306c2227e8e766d3d0399357aabc02d0eb8bea4ad1725c338fe2539f448927",
+        "keys": [
+          357
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "2e16ac257277af19754f66bd0a821d4aa3fbc9c97ac914fd7f0211d3c4d2ba11",
+        "keys": [
+          13
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "b65d867c93407cab0b99a35697758f5f46ad6fba1fc7de03d388a5f95c2fb885",
+        "keys": [
+          1098
+        ],
+        "families": [
+          "combination"
+        ]
+      },
+      {
+        "group_hash": "3ca96232a1eb317f28ac53f01a870aecb2e181281e3e9b77ac5c94c67ce935de",
+        "keys": [
+          1893
+        ],
+        "families": [
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "98a57af57f75e3287167f06c372692de20f4ca23cff93c66f7aea7fb811a8560",
+        "keys": [
+          3718
+        ],
+        "families": [
+          "combination",
+          "detectable_format",
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "e075ad24de68758513f5e7c3202d220c61ebea6f2e7f53bf6d912cd0ee57f5f3",
+        "keys": [
+          2467
+        ],
+        "families": [
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "3ce8a6a20f6eec2e3f59eba489accf1d135807dab40916f6b62ddcc21ae58698",
+        "keys": [
+          3386
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "ddf23ffe4eccf6d1d7277ef0d061d856a656cb8fe33b4776d4827688452efdf3",
+        "keys": [
+          1477
+        ],
+        "families": [
+          "language"
+        ]
+      },
+      {
+        "group_hash": "673f36fc75850cc1a059e942d985faacc245b123c57808eaeca8f2caf52aabfa",
+        "keys": [
+          2724
+        ],
+        "families": [
+          "language",
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "17e8856577ab1a034e65e55bd12e5c7c76e03163d7ac1075cf44e1627b3c1680",
+        "keys": [
+          1305
+        ],
+        "families": [
+          "detectable_content",
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "d19f9572b732095e65ff7777538880221e9c9fa06c6c92f624baf1372a3c5558",
+        "keys": [
+          295
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "d6b57be81cfc8183f4ad3070db256432d41131d18099fd339d31161d668a7682",
+        "keys": [
+          3025
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "3a222c2900475d3c465ab20ff486e461e14a02d1a19f48003ee42f9437eb22f5",
+        "keys": [
+          1902
+        ],
+        "families": [
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "76005779065fadf5fefbd7461b6f81b2b4ff4aff7b51445df899a8449472bc03",
+        "keys": [
+          1325
+        ],
+        "families": [
+          "detectable_format",
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "1bdda736bc8e47f8821e8aa335860b62994b760c30ae9861b9300015759202e7",
+        "keys": [
+          1591
+        ],
+        "families": [
+          "combination"
+        ]
+      },
+      {
+        "group_hash": "3447f60e71d9c4e877bf25cd4194b169f536e3e2720d6489df85e0f7cff044af",
+        "keys": [
+          2250
+        ],
+        "families": [
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "7a85609041b0517188bc143a0fb826d7184344307b1413360a36d255923004d5",
+        "keys": [
+          1546
+        ],
+        "families": [
+          "combination",
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "eb8fc71bae92ccb04953aea67ca4c8ad1a151353b2bcfb399b93e8a4cd1d2e85",
+        "keys": [
+          2265
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "819ba7b7bf81bc6a780127b3b3c1a1dd9e73b593d1379dbd5d25c48542d03272",
+        "keys": [
+          1001
+        ],
+        "families": [
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "7a279e69cbf1806b49e8165d6a01520676c926947552926addb7550a251e49dd",
+        "keys": [
+          1609
+        ],
+        "families": [
+          "length_constraints",
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "6460e6fd270c0a46445591e157b8fc9b92d550f829af6090dfab857ac285faef",
+        "keys": [
+          2497
+        ],
+        "families": [
+          "detectable_format",
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "9faf5f15c28bec73a4febc79f659dc13914d6724abae38d6ae4610240b81ecb0",
+        "keys": [
+          168
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "a5d4c59be58cc339be5c0d9d9cd47959ed463304e75dcb02be721d7c88afbc08",
+        "keys": [
+          1582
+        ],
+        "families": [
+          "combination",
+          "language",
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "827b92b7335a438a7c440795e39f435f49089afbfa8fecc995710e80c2e4c42b",
+        "keys": [
+          3752
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "6bb80fdb0e031f522095678cceecf4e9919eb99c06b0482607e9ce0a0b1498fe",
+        "keys": [
+          3409
+        ],
+        "families": [
+          "detectable_format",
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "d3f384d2a61294a69b78cca5fdd40d61eddacf375e9aa5ed5b3285c32531c86e",
+        "keys": [
+          2798
+        ],
+        "families": [
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "d64832cfb8dc7789a34ebbc456c84ec5738712169024c2e87719f2fa28f80ad3",
+        "keys": [
+          1802
+        ],
+        "families": [
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "7f7db9bcc646cc1eec351b31b10df508bfd2fd5b8c2e2bfa2feb9961f5cc793a",
+        "keys": [
+          2328
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "45ae48e4d362777c754a3a06b0211955b42c0f9f2abf10e5437c50d1eede6dde",
+        "keys": [
+          3091
+        ],
+        "families": [
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "67d13c8385996fe34b1ce028332e65e53613d1cf2eaa16a2793a5e29363590a8",
+        "keys": [
+          1092
+        ],
+        "families": [
+          "length_constraints"
+        ]
+      }
+    ],
+    "transfer_support": [
+      {
+        "group_hash": "be4c361b96db0488a1bc0d3339ad9249757cfd7c492572a9b88273e2a237ec80",
+        "keys": [
+          3069
+        ],
+        "families": [
+          "change_case",
+          "detectable_content",
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "cde2958f65db0f901db2f35e8294d81fed44c77e9ed3b17f3c2b0252399342bc",
+        "keys": [
+          1843
+        ],
+        "families": [
+          "change_case",
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "390ed11e9962c9a39fb28cc8aa670e1461c69be251a1f1541444a679493f8fa6",
+        "keys": [
+          2563
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "f26aff20a45b4debe02c7f8cbb0e5a6b87cc526596ca479e27c203642bb8ba74",
+        "keys": [
+          24
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "eca111d8f9904e246af02995eea6a852ca7bef52e7fa356a6b42116f6d2a27ea",
+        "keys": [
+          3407
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "ae17c14843fc649cfadb80554e52f2f4a8efb8a452a71e5b9a758eaff66835e1",
+        "keys": [
+          2247
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "9ba205ea82e7509204847812e8e32db6373f314540293ba33930ae55d022d681",
+        "keys": [
+          3414
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "f0ac5d63ef296831986f51b967b0e4514b318e47c1645ae8dd62864957ce7fba",
+        "keys": [
+          2870
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "460e320c2a0d5ec6250f6aa55c275f3a4240a6bbf4c8382849540820d164d867",
+        "keys": [
+          331
+        ],
+        "families": [
+          "change_case",
+          "punctuation"
+        ]
+      },
+      {
+        "group_hash": "d0f472aa24a291999b17f9f08549efdaed71a7f593e46b008bd66c3f3ffe81e9",
+        "keys": [
+          2422
+        ],
+        "families": [
+          "change_case",
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "d41d35f7ab58884435a9eead4e77885d97a70264090decc8ff89872d204524f4",
+        "keys": [
+          1967
+        ],
+        "families": [
+          "change_case",
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "85b60ee6ee7532e8853c8d827d36e9ba147bf638452655bbd0d290c69ceac4c7",
+        "keys": [
+          1670
+        ],
+        "families": [
+          "change_case",
+          "length_constraints",
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "474ffd975e027492f0d9f3c8585f92562d43496a6d83810415f4fefd1d4047bb",
+        "keys": [
+          1834
+        ],
+        "families": [
+          "change_case",
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "3d45cab73a529d31cefa9f21423090cdf567bfd963f723e18572e2845ed118b3",
+        "keys": [
+          3572
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "b647ae636c3c49cbdbbf4ff3b619afac4082bb5e0467a1b5433d95cf26ef52ec",
+        "keys": [
+          3617
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "49c9892ce74c6d58d898f1ceee2562cc1da824d67a6d20025e2a8541ec955e0e",
+        "keys": [
+          2765
+        ],
+        "families": [
+          "change_case",
+          "detectable_content"
+        ]
+      }
+    ],
+    "ood_query": [
+      {
+        "group_hash": "a73563c55b3eead3a2464256ca15fcb633d80e17c4e03c5a3fb0f5f78c057bff",
+        "keys": [
+          1051
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "6dc44bc7ba8e80cd9c468a04f8d4e2ad54a18d5a9248db99df35bbe4cb9e5e3c",
+        "keys": [
+          1645
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "8890d50ae2a679c3dcb897658571ee6dc6e172b0afc7fe788744a6e39ea5a3e6",
+        "keys": [
+          1653
+        ],
+        "families": [
+          "change_case",
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "3716709ba558df5113dea095ecc9ec9607244bc8b24787a36f8b44e2465d2652",
+        "keys": [
+          2817
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "a88eb5c781b67a66ce6ffc1d4d7da2333883b94691110a0170ea6ccc9c69dca0",
+        "keys": [
+          3380
+        ],
+        "families": [
+          "change_case",
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "f40ee02717d33c60ee630f9564b0421d9594fb8a2a42896eae2be2853213a2a5",
+        "keys": [
+          1535
+        ],
+        "families": [
+          "change_case",
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "dab748a69a6e693b935471e08579d3024ce75cbcdd655ed122da9415216857eb",
+        "keys": [
+          1813
+        ],
+        "families": [
+          "change_case",
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "8a96da6f9e2b817413dc13ba0418818c917cca2ac2bf734948a5be5ae69d026f",
+        "keys": [
+          3098
+        ],
+        "families": [
+          "change_case",
+          "detectable_format",
+          "length_constraints"
+        ]
+      },
+      {
+        "group_hash": "0f7330b0591d2321e8e9d4f360b4e91577a1710fa64dfb2210a0342be966f13c",
+        "keys": [
+          1516
+        ],
+        "families": [
+          "change_case",
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "d09b9becdb6a51aaca29bfc01df2376dac1a88ce2d9af20c854c0aca0345e0ea",
+        "keys": [
+          1314
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "1067b305cb55ba4df038be348cb1769ac2e97feab2814d0d9b96bd366a2c6245",
+        "keys": [
+          1779
+        ],
+        "families": [
+          "change_case",
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "41da07fe488116dfde1bc1839e341fd83bb08e8b92a73e8919b40abd7382ab2d",
+        "keys": [
+          2372
+        ],
+        "families": [
+          "change_case",
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "393585737b0f8107b00d63aab843c11f375d627497e2251e7e04ae205a93efc8",
+        "keys": [
+          3186
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "5496927f849d15eb35da2853462ff1e63b21e1012aaee353baaa22e4a9f20183",
+        "keys": [
+          1592
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "067804a282535b45abf94a0fa9732316faadfa97c3283156a051f836783bd2c0",
+        "keys": [
+          1999
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "9ffbbe404bcc2c80e47bdcf840fb334bf907f73e66e5fa7c1e0518f43d74ab6f",
+        "keys": [
+          2820
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "6bc74875040bd904a19ac136d46abee372bbefed797ae25dfbda38821412a7b7",
+        "keys": [
+          1566
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "043f965347913a935ac9a5cff741219d53c89f4e66b3ab6b7894ba886be2cc5d",
+        "keys": [
+          1087
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "7f9a2766023236b2878a0cbce65adeb8496e1d54f63f36dd5c79498e0b55647a",
+        "keys": [
+          3150
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "5e3ecb1ea8b89faf2fec90a5c4bec7b0e3e9a99d5820a34e4d12bb86874d217b",
+        "keys": [
+          1122
+        ],
+        "families": [
+          "change_case",
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "cb4f18f27b9a3e8572b384111ff491792919a3d55b32525283f7051c0f41ebba",
+        "keys": [
+          1593
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "b40c6033c03cbcedea50aabaa32eab55158940ca2c3c0e3b3e71734ea2fdc237",
+        "keys": [
+          2853
+        ],
+        "families": [
+          "change_case",
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "4e852a65bf4cb7111927e9afe456d90f75ca9f18e524de897c034f00cb262320",
+        "keys": [
+          3035
+        ],
+        "families": [
+          "change_case",
+          "detectable_content"
+        ]
+      },
+      {
+        "group_hash": "3940865c7b0bdf164353c2dfc71e51e69d2f089a63c6f7815b7f533884bbaa0b",
+        "keys": [
+          1287
+        ],
+        "families": [
+          "change_case",
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "2df2581ab0821de6cbe1b3a758129811585423f0f9121a6215836a8dba4f170f",
+        "keys": [
+          2908
+        ],
+        "families": [
+          "change_case",
+          "detectable_content"
+        ]
+      },
+      {
+        "group_hash": "f80c3cfe9ea6d6ae3e998839f15e72440a6d3fc7d2203406d32e6431375307c4",
+        "keys": [
+          3608
+        ],
+        "families": [
+          "change_case",
+          "keywords"
+        ]
+      },
+      {
+        "group_hash": "0dc00df854685528003a3cc67de4489327f7cb663669401941d0f8a058144222",
+        "keys": [
+          1040
+        ],
+        "families": [
+          "change_case",
+          "startend"
+        ]
+      },
+      {
+        "group_hash": "262b8945a4f1c8b603eab4a233f6e0cf766e6b011a4c8a309cd9d79523aa94cc",
+        "keys": [
+          2849
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "318ad2eda0fab9d6d8072225b29fec8171a26f7772b024ef6bfb8fc1d78ac35c",
+        "keys": [
+          3703
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "ff01514ff3e3f54dc1a78fdfb5e04c5459c5f6aa40befc8d7c84b5836be9e55d",
+        "keys": [
+          3455
+        ],
+        "families": [
+          "change_case"
+        ]
+      },
+      {
+        "group_hash": "055437706804b8d17c0b6165a538d559494303d9c91b8975ebed3d95dea3ca1a",
+        "keys": [
+          3456
+        ],
+        "families": [
+          "change_case",
+          "detectable_format"
+        ]
+      },
+      {
+        "group_hash": "13e367d02bd0cf3a950ca8821cfc19aa5477cc0a070864f77755fc5323105e36",
+        "keys": [
+          2531
+        ],
+        "families": [
+          "change_case"
+        ]
+      }
+    ]
+  },
+  "unused_eligible_group_keys": [
+    [
+      1883
+    ],
+    [
+      2832
+    ],
+    [
+      3756
+    ],
+    [
+      2904
+    ],
+    [
+      1127
+    ],
+    [
+      1131
+    ],
+    [
+      2107
+    ],
+    [
+      3073
+    ],
+    [
+      3243
+    ],
+    [
+      1548
+    ],
+    [
+      3063
+    ],
+    [
+      3595
+    ],
+    [
+      3089
+    ],
+    [
+      2432
+    ],
+    [
+      1858
+    ],
+    [
+      2785
+    ],
+    [
+      2078
+    ],
+    [
+      2457
+    ],
+    [
+      1939
+    ],
+    [
+      3326
+    ],
+    [
+      3081
+    ],
+    [
+      2362
+    ],
+    [
+      1480
+    ],
+    [
+      2034
+    ],
+    [
+      1248
+    ],
+    [
+      3565
+    ],
+    [
+      2749
+    ],
+    [
+      1129
+    ],
+    [
+      2350
+    ],
+    [
+      1094
+    ],
+    [
+      3280
+    ],
+    [
+      3672
+    ],
+    [
+      219
+    ],
+    [
+      2441
+    ],
+    [
+      1627
+    ],
+    [
+      3079
+    ],
+    [
+      1137
+    ],
+    [
+      1476
+    ],
+    [
+      2828
+    ],
+    [
+      2532
+    ],
+    [
+      3754
+    ],
+    [
+      2811
+    ],
+    [
+      3245
+    ],
+    [
+      2505
+    ],
+    [
+      2515
+    ],
+    [
+      1537
+    ],
+    [
+      2667
+    ],
+    [
+      3224
+    ],
+    [
+      1187
+    ],
+    [
+      3494
+    ],
+    [
+      1418
+    ],
+    [
+      2889
+    ],
+    [
+      102
+    ],
+    [
+      2417
+    ],
+    [
+      1837
+    ],
+    [
+      1776
+    ],
+    [
+      2303
+    ],
+    [
+      3428
+    ],
+    [
+      2355
+    ],
+    [
+      3439
+    ],
+    [
+      3567
+    ],
+    [
+      1307
+    ],
+    [
+      1759
+    ],
+    [
+      2383
+    ],
+    [
+      1601
+    ],
+    [
+      2780
+    ],
+    [
+      2859
+    ],
+    [
+      3198
+    ],
+    [
+      3345
+    ],
+    [
+      2239
+    ],
+    [
+      2471
+    ],
+    [
+      3324
+    ],
+    [
+      2825
+    ],
+    [
+      1021
+    ],
+    [
+      2070
+    ],
+    [
+      2616
+    ],
+    [
+      2736
+    ],
+    [
+      2396
+    ],
+    [
+      3719
+    ],
+    [
+      2787
+    ],
+    [
+      279
+    ],
+    [
+      3434
+    ],
+    [
+      2957
+    ],
+    [
+      2386
+    ],
+    [
+      3691
+    ],
+    [
+      2359
+    ],
+    [
+      1268
+    ],
+    [
+      2273
+    ],
+    [
+      3644
+    ],
+    [
+      2436
+    ],
+    [
+      1996
+    ],
+    [
+      281
+    ],
+    [
+      1446
+    ],
+    [
+      163
+    ],
+    [
+      1379
+    ],
+    [
+      2465
+    ],
+    [
+      3744
+    ],
+    [
+      1372
+    ],
+    [
+      3484
+    ],
+    [
+      1825
+    ],
+    [
+      2622
+    ],
+    [
+      3513
+    ],
+    [
+      1154
+    ],
+    [
+      2341
+    ],
+    [
+      247
+    ],
+    [
+      2591
+    ],
+    [
+      1132
+    ],
+    [
+      1389
+    ],
+    [
+      3751
+    ],
+    [
+      2100
+    ],
+    [
+      1082
+    ],
+    [
+      1629
+    ],
+    [
+      1667
+    ],
+    [
+      2449
+    ],
+    [
+      1571
+    ],
+    [
+      2844
+    ],
+    [
+      1107
+    ],
+    [
+      1646
+    ],
+    [
+      2871
+    ],
+    [
+      3335
+    ],
+    [
+      2381
+    ],
+    [
+      3351
+    ],
+    [
+      2097
+    ],
+    [
+      2912
+    ],
+    [
+      3624
+    ],
+    [
+      1927
+    ],
+    [
+      122
+    ],
+    [
+      1823
+    ],
+    [
+      2713
+    ],
+    [
+      1322
+    ],
+    [
+      2010
+    ],
+    [
+      2857
+    ],
+    [
+      1659
+    ],
+    [
+      1508
+    ],
+    [
+      1620
+    ],
+    [
+      127
+    ],
+    [
+      3743
+    ],
+    [
+      3315
+    ],
+    [
+      1332
+    ],
+    [
+      2395
+    ],
+    [
+      2790
+    ],
+    [
+      1265
+    ],
+    [
+      1518
+    ],
+    [
+      251
+    ],
+    [
+      301
+    ],
+    [
+      2941
+    ],
+    [
+      2768
+    ],
+    [
+      3606
+    ],
+    [
+      2028
+    ],
+    [
+      1393
+    ],
+    [
+      1148
+    ],
+    [
+      3453
+    ],
+    [
+      1361
+    ],
+    [
+      1498
+    ],
+    [
+      3615
+    ],
+    [
+      3203
+    ],
+    [
+      1551
+    ],
+    [
+      2142
+    ],
+    [
+      288
+    ],
+    [
+      3534
+    ],
+    [
+      2416
+    ],
+    [
+      1130
+    ],
+    [
+      1512
+    ],
+    [
+      2136
+    ],
+    [
+      2589
+    ],
+    [
+      3305
+    ],
+    [
+      164
+    ],
+    [
+      3750
+    ],
+    [
+      260
+    ],
+    [
+      3263
+    ],
+    [
+      2628
+    ],
+    [
+      2337
+    ],
+    [
+      2728
+    ],
+    [
+      2605
+    ],
+    [
+      3619
+    ],
+    [
+      1580
+    ],
+    [
+      2180
+    ],
+    [
+      1934
+    ],
+    [
+      2304
+    ],
+    [
+      1906
+    ],
+    [
+      374
+    ],
+    [
+      240
+    ],
+    [
+      1738
+    ],
+    [
+      2164
+    ],
+    [
+      340
+    ],
+    [
+      2305
+    ],
+    [
+      2324
+    ],
+    [
+      2716
+    ],
+    [
+      1075
+    ],
+    [
+      2229
+    ],
+    [
+      3041
+    ],
+    [
+      1286
+    ],
+    [
+      1262
+    ],
+    [
+      3505
+    ],
+    [
+      1217
+    ],
+    [
+      3188
+    ],
+    [
+      167
+    ],
+    [
+      2801
+    ],
+    [
+      1281
+    ],
+    [
+      2084
+    ],
+    [
+      2464
+    ],
+    [
+      2266
+    ],
+    [
+      321
+    ],
+    [
+      2071
+    ],
+    [
+      2216
+    ],
+    [
+      332
+    ],
+    [
+      286
+    ],
+    [
+      2674
+    ],
+    [
+      2015
+    ],
+    [
+      1348
+    ],
+    [
+      322
+    ],
+    [
+      3294
+    ],
+    [
+      3276
+    ],
+    [
+      143
+    ],
+    [
+      2299
+    ],
+    [
+      2230
+    ],
+    [
+      3442
+    ],
+    [
+      1259
+    ],
+    [
+      3057
+    ],
+    [
+      3753
+    ],
+    [
+      16
+    ],
+    [
+      3724
+    ],
+    [
+      1375
+    ],
+    [
+      3424
+    ],
+    [
+      3084
+    ],
+    [
+      3311
+    ],
+    [
+      3281
+    ],
+    [
+      1922
+    ],
+    [
+      2517
+    ],
+    [
+      3071
+    ],
+    [
+      2482
+    ],
+    [
+      3048
+    ],
+    [
+      3130
+    ],
+    [
+      3653
+    ],
+    [
+      1730
+    ],
+    [
+      2829
+    ],
+    [
+      3536
+    ],
+    [
+      2292
+    ],
+    [
+      2357
+    ],
+    [
+      1675
+    ],
+    [
+      218
+    ],
+    [
+      1012
+    ],
+    [
+      1691
+    ],
+    [
+      1128
+    ],
+    [
+      2439
+    ],
+    [
+      3362
+    ],
+    [
+      1964
+    ],
+    [
+      2997
+    ],
+    [
+      1656
+    ],
+    [
+      2567
+    ],
+    [
+      3429
+    ],
+    [
+      1481
+    ],
+    [
+      2253
+    ],
+    [
+      2314
+    ],
+    [
+      1644
+    ],
+    [
+      1236
+    ],
+    [
+      3369
+    ],
+    [
+      2118
+    ],
+    [
+      3445
+    ],
+    [
+      3166
+    ],
+    [
+      1019
+    ],
+    [
+      2023
+    ],
+    [
+      2169
+    ],
+    [
+      1377
+    ],
+    [
+      3156
+    ],
+    [
+      181
+    ],
+    [
+      2404
+    ],
+    [
+      3478
+    ],
+    [
+      2225
+    ],
+    [
+      2215
+    ],
+    [
+      3631
+    ],
+    [
+      1139
+    ],
+    [
+      2677
+    ],
+    [
+      136
+    ],
+    [
+      2243
+    ],
+    [
+      3549
+    ],
+    [
+      334
+    ],
+    [
+      202
+    ],
+    [
+      2691
+    ],
+    [
+      1246
+    ],
+    [
+      142
+    ],
+    [
+      227
+    ],
+    [
+      1879
+    ],
+    [
+      1108
+    ],
+    [
+      1845
+    ],
+    [
+      3371
+    ],
+    [
+      3669
+    ],
+    [
+      292
+    ],
+    [
+      3221
+    ],
+    [
+      3633
+    ],
+    [
+      3329
+    ],
+    [
+      1436
+    ],
+    [
+      3272
+    ],
+    [
+      1746
+    ],
+    [
+      2807
+    ],
+    [
+      2311
+    ],
+    [
+      3710
+    ],
+    [
+      1800
+    ],
+    [
+      3557
+    ],
+    [
+      3518
+    ],
+    [
+      3204
+    ],
+    [
+      1908
+    ],
+    [
+      3697
+    ],
+    [
+      1203
+    ],
+    [
+      3479
+    ],
+    [
+      1219
+    ],
+    [
+      1220
+    ],
+    [
+      2577
+    ],
+    [
+      2447
+    ],
+    [
+      2374
+    ],
+    [
+      1944
+    ],
+    [
+      2192
+    ],
+    [
+      2685
+    ],
+    [
+      1634
+    ],
+    [
+      2268
+    ],
+    [
+      3415
+    ],
+    [
+      1174
+    ],
+    [
+      1005
+    ],
+    [
+      3376
+    ],
+    [
+      3755
+    ],
+    [
+      2887
+    ],
+    [
+      2245
+    ],
+    [
+      1686
+    ],
+    [
+      2943
+    ],
+    [
+      296
+    ],
+    [
+      2571
+    ],
+    [
+      2649
+    ],
+    [
+      2309
+    ],
+    [
+      32
+    ],
+    [
+      2637
+    ],
+    [
+      3732
+    ],
+    [
+      3749
+    ],
+    [
+      2549
+    ],
+    [
+      3191
+    ],
+    [
+      1153
+    ],
+    [
+      3223
+    ],
+    [
+      2275
+    ]
+  ],
+  "limits": "Named family absent from train, but OOD prompts may include familiar families; not a pretraining-contamination guarantee."
+}

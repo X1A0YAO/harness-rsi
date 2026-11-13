@@ -327,6 +327,37 @@ idea whose harness-specific efficacy and novelty remain unproven. No surrogate w
 trained or evaluated in this manuscript; zero/perfect predictions are algebraic
 boundaries, not deployable algorithm results.
 
+### 6.1 Prospective language-task evaluation and feedback validity
+
+An offline source/metadata audit freezes one official IFEval revision without
+running a verifier or language model. It finds 541 unique prompts and a prespecified
+resource-feasibility subset of 513 after URL/long-output exclusions. A deterministic
+candidate allocation assigns 64 training, 16 development, 16 pilot, 32 IID query,
+16 transfer-support and 32 OOD-query items. These are candidate IDs, not evaluated
+tasks or a completed transfer result.
+
+All nine constraint families in the original data form one co-occurrence component.
+The proposed change-case holdout therefore means that one family is absent from RL
+training; it is not a guarantee of wholly disjoint family sets. Half of the selected
+48 OOD/support items also contain familiar families. Moreover, three upstream
+language-related checkers return success on a specified language-detection exception;
+33 of those 48 items involve these checkers. This static finding motivates a
+degenerate-output audit before optimization. No actual exploit frequency or model
+reward hacking has been measured. See the [source audit and candidate splits](../overnight_exploration_20261113/ifeval_metadata_v1/REPORT.md).
+
+The prospective harness has independently proposed drafting and self-review text
+slots around a fixed two-generation Executor. Deletion restores a parent slot.
+All slot combinations must satisfy resource/legality constraints before sampling:
+joint rejection followed by resampling can couple otherwise independent proposals
+and invalidate the simple deletion-baseline argument. Task and slot bounds must
+therefore be enforced without conditioning one component on the sampled other.
+
+A pure-Python contract prototype checks restoration, declared split access and
+reservation-before-call budget boundaries on handwritten fixtures. It has no model
+runner, tokenizer validation, persistent audit journal or proved sampler/adapter
+isolation. These engineering and data checks are prospective preparation, not
+additional empirical evidence that proposer RL improves a language-task harness.
+
 ## 7. Limitations, reproducibility and completion gaps
 
 The action space, task distribution and reward are synthetic and tiny. Training has
