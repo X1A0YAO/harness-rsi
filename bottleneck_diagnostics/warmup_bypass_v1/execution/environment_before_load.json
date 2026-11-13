@@ -1,0 +1,19 @@
+{
+  "versions": {
+    "torch": "2.9.1+cu128",
+    "transformers": "4.57.1",
+    "safetensors": "0.8.0",
+    "peft": "0.17.1",
+    "bitsandbytes": "0.48.2",
+    "accelerate": "1.11.0"
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "cuda_runtime": "12.8",
+  "gpu_free_total_bytes": [
+    7406092288,
+    8585216000
+  ],
+  "model_path": "/home/lxy/harness-rsi-load-probe-v1/model",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "python": "3.10.22 (main, Oct  9 2026, 15:21:30) [Clang 22.1.3 ]"
+}

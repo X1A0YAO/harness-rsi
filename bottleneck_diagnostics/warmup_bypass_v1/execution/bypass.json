@@ -1,0 +1,8 @@
+{
+  "device_map_entries": 311,
+  "device_values": [
+    "0"
+  ],
+  "quantizer_type": "Bnb4BitHfQuantizer",
+  "action": "skip_optional_caching_allocator_warmup"
+}

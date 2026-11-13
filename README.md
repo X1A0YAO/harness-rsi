@@ -84,3 +84,8 @@ captured the failed1720574976-byte model-context allocation; the same float16req
 succeeded as a standalone first allocation in both configurations. Root cause remains
 unresolved, with no training updates. [Updated authorization](paper/AUTHORIZATION_UPDATE_20261113.md)
 allows bounded small experiments directly; large-scale work still requires review.
+
+Latest [host-resource finding](bottleneck_diagnostics/warmup_bypass_v1/REPORT.md):
+bypassing warmup still failed during4-bit weight transfer. Windows event2004shows
+about99.64%system commit usage near all four loading failures. Further loading
+requires adequate host commit headroom; no system settings or user applications changed.

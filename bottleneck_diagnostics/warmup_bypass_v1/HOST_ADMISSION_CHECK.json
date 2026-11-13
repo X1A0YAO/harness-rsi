@@ -1,0 +1,14 @@
+{
+    "result":  {
+                   "available_physical_mib":  14039,
+                   "headroom_gib":  8.8226089477539063,
+                   "note":  "Conservative engineering admission threshold,not a learned requirement or guarantee of model success.",
+                   "committed_bytes":  64823144448,
+                   "observed_utc":  "2026-11-13T10:30:36.1026534Z",
+                   "minimum_headroom_gib":  12,
+                   "changes_performed":  0,
+                   "status":  "STOP_INSUFFICIENT_HOST_COMMIT_HEADROOM",
+                   "commit_limit_bytes":  74296348672
+               },
+    "script_exit_code":  2
+}

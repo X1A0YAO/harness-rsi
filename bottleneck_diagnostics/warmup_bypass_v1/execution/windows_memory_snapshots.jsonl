@@ -1,0 +1,2 @@
+{"observed_utc":"2026-11-13T10:23:41.7016756Z","committed_bytes":72011264000,"pagefiles":[{"Name":"C:\\pagefile.sys","AllocatedBaseSize":38399,"CurrentUsage":528,"PeakUsage":3071}],"available_mib":7526,"free_virtual_kib":2231296,"commit_limit_bytes":74296348672}
+{"phase":"after_process_exit","observed_utc":"2026-11-13T10:24:31.2489443Z","commit_limit_bytes":74296348672,"available_mib":8149,"committed_bytes":71329857536}

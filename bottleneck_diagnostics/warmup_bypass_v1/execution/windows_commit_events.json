@@ -1,0 +1,77 @@
+{
+    "checked_utc":  "2026-11-13T10:25:54.5090652Z",
+    "events":  [
+                   {
+                       "system_info":  {
+                                           "PagedPoolUsage":  "1194389504",
+                                           "PhysicalMemorySize":  "34031034368",
+                                           "SystemCommitCharge":  "74029625344",
+                                           "NonPagedPoolUsage":  "1428770816",
+                                           "SystemCommitLimit":  "74296348672",
+                                           "ProcessCommitCharge":  "35426791424",
+                                           "PhysicalMemoryUsage":  "27330121728",
+                                           "Processes":  "454"
+                                       },
+                       "time_utc":  "2026-11-13T10:24:00.5961655Z",
+                       "id":  2004
+                   },
+                   {
+                       "system_info":  {
+                                           "PagedPoolUsage":  "1165520896",
+                                           "PhysicalMemorySize":  "34031034368",
+                                           "SystemCommitCharge":  "74033303552",
+                                           "NonPagedPoolUsage":  "1440968704",
+                                           "SystemCommitLimit":  "74296348672",
+                                           "ProcessCommitCharge":  "34854645760",
+                                           "PhysicalMemoryUsage":  "26640035840",
+                                           "Processes":  "426"
+                                       },
+                       "time_utc":  "2026-11-13T10:11:48.8830313Z",
+                       "id":  2004
+                   },
+                   {
+                       "system_info":  {
+                                           "PagedPoolUsage":  "1166655488",
+                                           "PhysicalMemorySize":  "34031034368",
+                                           "SystemCommitCharge":  "74028359680",
+                                           "NonPagedPoolUsage":  "1438867456",
+                                           "SystemCommitLimit":  "74296348672",
+                                           "ProcessCommitCharge":  "35705536512",
+                                           "PhysicalMemoryUsage":  "27445059584",
+                                           "Processes":  "430"
+                                       },
+                       "time_utc":  "2026-11-13T09:51:27.4455269Z",
+                       "id":  2004
+                   },
+                   {
+                       "system_info":  {
+                                           "PagedPoolUsage":  "1276706816",
+                                           "PhysicalMemorySize":  "34031034368",
+                                           "SystemCommitCharge":  "74028453888",
+                                           "NonPagedPoolUsage":  "1476227072",
+                                           "SystemCommitLimit":  "74296348672",
+                                           "ProcessCommitCharge":  "34077831168",
+                                           "PhysicalMemoryUsage":  "27368378368",
+                                           "Processes":  "441"
+                                       },
+                       "time_utc":  "2026-11-13T09:35:01.0253428Z",
+                       "id":  2004
+                   }
+               ],
+    "automatic_managed_pagefile":  true,
+    "disks":  [
+                  {
+                      "Name":  "C",
+                      "Used":  266707050496,
+                      "Free":  55415492608
+                  },
+                  {
+                      "Name":  "D",
+                      "Used":  192143384576,
+                      "Free":  507555647488
+                  }
+              ],
+    "pagefile_settings":  [
+
+                          ]
+}

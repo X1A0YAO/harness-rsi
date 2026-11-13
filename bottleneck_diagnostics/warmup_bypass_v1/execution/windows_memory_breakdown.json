@@ -1,0 +1,64 @@
+{
+    "process_count":  440,
+    "observed_utc":  "2026-11-13T10:25:19.0971817Z",
+    "memory":  {
+                   "CommittedBytes":  66193412096,
+                   "CommitLimit":  74296348672,
+                   "AvailableMBytes":  12856,
+                   "PoolPagedBytes":  1179648000,
+                   "PoolNonpagedBytes":  1438818304,
+                   "PageTableBytes":  null,
+                   "CacheBytes":  54358016
+               },
+    "sum_process_private_bytes":  28272300032,
+    "largest_private_processes":  [
+                                      {
+                                          "Name":  "zotero.exe",
+                                          "ProcessId":  1556,
+                                          "PrivatePageCount":  1341366272,
+                                          "WorkingSetSize":  275238912
+                                      },
+                                      {
+                                          "Name":  "vmmemWSL",
+                                          "ProcessId":  59924,
+                                          "PrivatePageCount":  1211142144,
+                                          "WorkingSetSize":  1207480320
+                                      },
+                                      {
+                                          "Name":  "msedge.exe",
+                                          "ProcessId":  17396,
+                                          "PrivatePageCount":  790609920,
+                                          "WorkingSetSize":  189587456
+                                      },
+                                      {
+                                          "Name":  "msedge.exe",
+                                          "ProcessId":  12204,
+                                          "PrivatePageCount":  766844928,
+                                          "WorkingSetSize":  8577024
+                                      },
+                                      {
+                                          "Name":  "msedge.exe",
+                                          "ProcessId":  6428,
+                                          "PrivatePageCount":  706670592,
+                                          "WorkingSetSize":  461119488
+                                      },
+                                      {
+                                          "Name":  "ChatGPT.exe",
+                                          "ProcessId":  49676,
+                                          "PrivatePageCount":  651460608,
+                                          "WorkingSetSize":  564428800
+                                      },
+                                      {
+                                          "Name":  "explorer.exe",
+                                          "ProcessId":  6500,
+                                          "PrivatePageCount":  610222080,
+                                          "WorkingSetSize":  488603648
+                                      },
+                                      {
+                                          "Name":  "msedge.exe",
+                                          "ProcessId":  9360,
+                                          "PrivatePageCount":  609144832,
+                                          "WorkingSetSize":  480800768
+                                      }
+                                  ]
+}

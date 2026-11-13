@@ -18,6 +18,11 @@ reproduced the model-contextOOM at1720574976bytes, while two fresh standalone
 first-allocation requests of the same float16size passed. No training occurred.
 New small-scale work follows the verified [standing authorization](../paper/AUTHORIZATION_UPDATE_20261113.md);
 large experiments still require explicit approval.
+
+Latest: [warmup bypass plus Windows commit evidence](warmup_bypass_v1/REPORT.md)
+failed later during actual4-bit weight transfer (24MiBrequest). Four loading failures
+coincide with Windows event2004and about99.64%system commit usage. FurtherGPU loading
+is gated on host commit headroom; no OS settings or user apps were changed.
 On2026-11-13the researcher explicitly approved the98-update scope. The single attempt
 terminated with Bus error during checkpoint loading, before any gate or update.
 No retry, learning curve or model-performance conclusion is available. Raw manifest

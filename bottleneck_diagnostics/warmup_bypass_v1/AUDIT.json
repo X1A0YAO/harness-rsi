@@ -1,0 +1,63 @@
+{
+  "status": "PASS_FAILURE_AND_COMMIT_RECORDS",
+  "gpu_load_success": false,
+  "model_load_attempts": 1,
+  "warmup_bypass_calls": 1,
+  "policy_forwards": 0,
+  "training_updates": 0,
+  "new_gpu_or_model_calls_in_audit": 0,
+  "events": [
+    {
+      "time_utc": "2026-11-13T10:24:00.5961655Z",
+      "commit_charge_bytes": 74029625344,
+      "commit_limit_bytes": 74296348672,
+      "remaining_bytes": 266723328,
+      "remaining_mib": 254.3671875,
+      "commit_usage_percent": 99.64100075876202,
+      "available_physical_bytes": 6700912640
+    },
+    {
+      "time_utc": "2026-11-13T10:11:48.8830313Z",
+      "commit_charge_bytes": 74033303552,
+      "commit_limit_bytes": 74296348672,
+      "remaining_bytes": 263045120,
+      "remaining_mib": 250.859375,
+      "commit_usage_percent": 99.64595148388614,
+      "available_physical_bytes": 7390998528
+    },
+    {
+      "time_utc": "2026-11-13T09:51:27.4455269Z",
+      "commit_charge_bytes": 74028359680,
+      "commit_limit_bytes": 74296348672,
+      "remaining_bytes": 267988992,
+      "remaining_mib": 255.57421875,
+      "commit_usage_percent": 99.63929722417032,
+      "available_physical_bytes": 6585974784
+    },
+    {
+      "time_utc": "2026-11-13T09:35:01.0253428Z",
+      "commit_charge_bytes": 74028453888,
+      "commit_limit_bytes": 74296348672,
+      "remaining_bytes": 267894784,
+      "remaining_mib": 255.484375,
+      "commit_usage_percent": 99.63942402447974,
+      "available_physical_bytes": 6662656000
+    }
+  ],
+  "pagefile_automatic_managed": true,
+  "limitation": "Repeated temporal association with critical host commit pressure, not an intervention proving sole causality.",
+  "input_sha256": {
+    "bottleneck_diagnostics/warmup_bypass_v1/execution/admission.json": "95d263f7f7fb089ca99cb1692517dcd16d5e77338a591630d70c6140b6960fdd",
+    "bottleneck_diagnostics/warmup_bypass_v1/execution/bypass.json": "f39cede765d5ec17ba66650e9d388aa533976a532676e20ebf0ff52ffe2d1c2c",
+    "bottleneck_diagnostics/warmup_bypass_v1/execution/environment_before_load.json": "7abedfbb00c357e50a8f2b93f131264c457923b99e9d5fa6906bf58f82eb1889",
+    "bottleneck_diagnostics/warmup_bypass_v1/execution/gpu_native.started.json": "b3de9deca2574fa06015a1c19d2c1eac7d018109afa609184a0c7472e16cee1c",
+    "bottleneck_diagnostics/warmup_bypass_v1/execution/native_files_verified.json": "7d3502d84865d48187747c2557a103dd85c0138296b8ed86bc9f515df250fb22",
+    "bottleneck_diagnostics/warmup_bypass_v1/execution/summary.json": "efe55b7499100afef418938d034e18a48732a6f8c40f6c045c53ed40127533d4",
+    "bottleneck_diagnostics/warmup_bypass_v1/execution/windows_commit_events.json": "3b94663cb677a7bafc5b4ba48215d05b3a8ee2eb0e3aa0f8940304e85f51f953",
+    "bottleneck_diagnostics/warmup_bypass_v1/execution/windows_memory_breakdown.json": "fe370fd16f1d3dae50b3ff51f9308ca3f09ba9f61b05dc767da58dab07043fd1",
+    "bottleneck_diagnostics/warmup_bypass_v1/execution/windows_memory_snapshots.jsonl": "8cf11219b351f1a909ec9fd3388b3ce082182b24b53f3a4c1519c74ab81552b4",
+    "bottleneck_diagnostics/warmup_bypass_v1/execution/windows_resource_events.json": "210b2036c0b61abd90c8e994b2fecd61f389df3d11172fd1f4d346ffeff55c13",
+    "bottleneck_diagnostics/warmup_bypass_v1/launcher/driver.log": "44c913ac905750983917797178eaf5d50fdd9fc1f55f783128cbf2430c9688c1",
+    "bottleneck_diagnostics/warmup_bypass_v1/launcher/exit_code": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  }
+}

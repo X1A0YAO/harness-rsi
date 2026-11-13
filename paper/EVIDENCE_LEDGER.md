@@ -132,3 +132,13 @@ can succeed; the observed failure remains specific to the tested model-loading
 context, without an identified causal mechanism. No model forward, reward monitor,
 backward or training update occurred. See warmup_trace_v1/REPORT.md and the joint
 DIAGNOSTIC_AUDIT.json. Authorization policy is in AUTHORIZATION_UPDATE_20261113.md.
+
+A single separately budgeted optional-warmup bypass did not restore loading: it
+failed during bitsandbytes weight transfer on a24MiBrequest, with no policy forward
+or update. Windows Resource-Exhaustion-Detector event2004records critical system
+commit pressure near all four loading failures; recorded charge is about99.64%of
+the74.296GBlimit, leaving251–256MiB. This is direct evidence of host resource pressure
+and repeated temporal association, not an intervention proving sole CUDA causality.
+See warmup_bypass_v1/REPORT.md,raw events and AUDIT.json. No apps were terminated,
+pagefiles changed, or OS restarted. A conservative12GiBhost-commit-headroom admission
+check is added before any further model load; it is not a measured minimum or success guarantee.

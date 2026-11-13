@@ -1,0 +1,26 @@
+{
+    "events":  [
+                   {
+                       "TimeCreated":  "\/Date(1794565440596)\/",
+                       "Id":  2004,
+                       "Message":  "Windows successfully diagnosed a low virtual memory condition. The following programs consumed the most virtual memory: vmmemWSL (59924) consumed 7729418240 bytes, zotero.exe (1556) consumed 1341366272 bytes, and msedge.exe (17396) consumed 808611840 bytes."
+                   },
+                   {
+                       "TimeCreated":  "\/Date(1794564708883)\/",
+                       "Id":  2004,
+                       "Message":  "Windows successfully diagnosed a low virtual memory condition. The following programs consumed the most virtual memory: vmmemWSL (20372) consumed 7769849856 bytes, zotero.exe (1556) consumed 1341243392 bytes, and msedge.exe (17396) consumed 922202112 bytes."
+                   },
+                   {
+                       "TimeCreated":  "\/Date(1794563487445)\/",
+                       "Id":  2004,
+                       "Message":  "Windows successfully diagnosed a low virtual memory condition. The following programs consumed the most virtual memory: vmmemWSL (13068) consumed 8259403776 bytes, zotero.exe (1556) consumed 1339514880 bytes, and msedge.exe (17396) consumed 877961216 bytes."
+                   },
+                   {
+                       "TimeCreated":  "\/Date(1794562501025)\/",
+                       "Id":  2004,
+                       "Message":  "Windows successfully diagnosed a low virtual memory condition. The following programs consumed the most virtual memory: vmmemWSL (43252) consumed 5894680576 bytes, zotero.exe (1556) consumed 1339064320 bytes, and msedge.exe (17396) consumed 1100660736 bytes."
+                   }
+               ],
+    "queried_utc":  "2026-11-13T10:25:19.3989666Z",
+    "lookback_hours":  1
+}

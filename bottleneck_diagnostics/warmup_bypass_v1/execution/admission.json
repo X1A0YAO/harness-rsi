@@ -1,0 +1,8 @@
+{
+  "plan_sha256": "45103d265feaab30c60b2be5f1a3ef30f4cce98b026d7d0d3df43667d10ad020",
+  "authorization": "Standing user small-scale grant verified in message01a1d45f-d4d1-71c0-934e-e5d20c98e3ed.See paper/AUTHORIZATION_UPDATE_20261113.md.",
+  "inherited_allocator": {
+    "PYTORCH_ALLOC_CONF": null,
+    "PYTORCH_CUDA_ALLOC_CONF": null
+  }
+}

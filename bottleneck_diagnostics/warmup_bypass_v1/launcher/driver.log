@@ -1,0 +1,115 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/2 [00:01<?, ?it/s]
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/warmup_bypass_v1/run.py", line 76, in <module>
+    main()
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/warmup_bypass_v1/run.py", line 62, in main
+    helper.worker('gpu_native', plan)
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/load_diagnostic_v1/run_load_probe.py", line 91, in worker
+    model, tokenizer = original.init_model(str(NATIVE), 8, None)
+  File "/mnt/d/Proj/harness-rsi/harness_rsi_4060_smoke.py", line 128, in init_model
+    model = AutoModelForCausalLM.from_pretrained(
+  File "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 604, in from_pretrained
+    return model_class.from_pretrained(
+  File "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+  File "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/transformers/modeling_utils.py", line 5048, in from_pretrained
+    ) = cls._load_pretrained_model(
+  File "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/transformers/modeling_utils.py", line 5468, in _load_pretrained_model
+    _error_msgs, disk_offload_index = load_shard_file(args)
+  File "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/transformers/modeling_utils.py", line 843, in load_shard_file
+    disk_offload_index = _load_state_dict_into_meta_model(
+  File "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/transformers/modeling_utils.py", line 774, in _load_state_dict_into_meta_model
+    hf_quantizer.create_quantized_param(model, param, param_name, param_device)
+  File "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/transformers/quantizers/quantizer_bnb_4bit.py", line 233, in create_quantized_param
+    new_value = bnb.nn.Params4bit(new_value, requires_grad=False, **kwargs).to(target_device)
+  File "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/bitsandbytes/nn/modules.py", line 337, in to
+    return self._quantize(device)
+  File "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/bitsandbytes/nn/modules.py", line 295, in _quantize
+    w = self.data.contiguous().to(device)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 24.00 MiB. GPU 0 has a total capacity of 8.00 GiB of which 6.03 GiB is free. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. Of the allocated memory 840.56 MiB is allocated by PyTorch, and 25.44 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Exception raised from malloc at /pytorch/c10/cuda/CUDACachingAllocator.cpp:1500 (most recent call first):
+C++ CapturedTraceback:
+#4 ?? from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libc10.so:641394
+#5 c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libc10.so:646015
+#6 ?? from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libc10_cuda.so:258488
+#7 ?? from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libc10_cuda.so:259524
+#8 ?? from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libc10_cuda.so:260926
+#9 ?? from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so:24259356
+#10 at::detail::empty_strided_generic(c10::ArrayRef<long>, c10::ArrayRef<long>, c10::Allocator*, c10::DispatchKeySet, c10::ScalarType) from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so:24241183
+#11 at::detail::empty_strided_cuda(c10::ArrayRef<long>, c10::ArrayRef<long>, c10::ScalarType, std::optional<c10::Device>) from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so:13106820
+#12 at::detail::empty_strided_cuda(c10::ArrayRef<long>, c10::ArrayRef<long>, std::optional<c10::ScalarType>, std::optional<c10::Layout>, std::optional<c10::Device>, std::optional<bool>) from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so:13107230
+#13 at::native::empty_strided_cuda(c10::ArrayRef<long>, c10::ArrayRef<long>, std::optional<c10::ScalarType>, std::optional<c10::Layout>, std::optional<c10::Device>, std::optional<bool>) from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so:15831560
+#14 ?? from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so:53524065
+#15 ?? from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cuda.so:53524318
+#16 at::_ops::empty_strided::redispatch(c10::DispatchKeySet, c10::ArrayRef<c10::SymInt>, c10::ArrayRef<c10::SymInt>, std::optional<c10::ScalarType>, std::optional<c10::Layout>, std::optional<c10::Device>, std::optional<bool>) from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so:40325012
+#17 ?? from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so:44146813
+#18 at::_ops::empty_strided::call(c10::ArrayRef<c10::SymInt>, c10::ArrayRef<c10::SymInt>, std::optional<c10::ScalarType>, std::optional<c10::Layout>, std::optional<c10::Device>, std::optional<bool>) from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so:40646554
+#19 ?? from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so:28274422
+#20 at::native::_to_copy(at::Tensor const&, std::optional<c10::ScalarType>, std::optional<c10::Layout>, std::optional<c10::Device>, std::optional<bool>, bool, std::optional<c10::MemoryFormat>) from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so:31869435
+#21 ?? from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so:46461483
+#22 at::_ops::_to_copy::redispatch(c10::DispatchKeySet, at::Tensor const&, std::optional<c10::ScalarType>, std::optional<c10::Layout>, std::optional<c10::Device>, std::optional<bool>, bool, std::optional<c10::MemoryFormat>) from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so:36801393
+#23 ?? from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so:44133402
+#24 at::_ops::_to_copy::redispatch(c10::DispatchKeySet, at::Tensor const&, std::optional<c10::ScalarType>, std::optional<c10::Layout>, std::optional<c10::Device>, std::optional<bool>, bool, std::optional<c10::MemoryFormat>) from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so:36801393
+#25 ?? from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so:78733611
+#26 ?? from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so:78734734
+#27 at::_ops::_to_copy::call(at::Tensor const&, std::optional<c10::ScalarType>, std::optional<c10::Layout>, std::optional<c10::Device>, std::optional<bool>, bool, std::optional<c10::MemoryFormat>) from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so:37464908
+#28 at::native::to(at::Tensor const&, std::optional<c10::ScalarType>, std::optional<c10::Layout>, std::optional<c10::Device>, std::optional<bool>, bool, bool, std::optional<c10::MemoryFormat>) from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so:31859661
+#29 ?? from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so:47486769
+#30 at::_ops::to_dtype_layout::call(at::Tensor const&, std::optional<c10::ScalarType>, std::optional<c10::Layout>, std::optional<c10::Device>, std::optional<bool>, bool, bool, std::optional<c10::MemoryFormat>) from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.so:39146806
+#31 at::Tensor::to(c10::TensorOptions, bool, bool, std::optional<c10::MemoryFormat>) const from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_python.so:4770504
+#32 ?? from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_python.so:4389328
+#33 ?? from /mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/lib/libtorch_python.so:4393674
+#34 ?? from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:3711218
+#35 _PyEval_EvalFrameDefault from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2963681
+#36 _PyFunction_Vectorcall from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2560882
+#37 _PyEval_EvalFrameDefault from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2963681
+#38 _PyFunction_Vectorcall from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2560882
+#39 _PyEval_EvalFrameDefault from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2963681
+#40 _PyFunction_Vectorcall from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2560882
+#41 _PyEval_EvalFrameDefault from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2963681
+#42 _PyFunction_Vectorcall from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2560882
+#43 _PyEval_EvalFrameDefault from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:3149374
+#44 _PyFunction_Vectorcall from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2560882
+#45 ?? from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:3150059
+#46 _PyEval_EvalFrameDefault from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:3050167
+#47 _PyFunction_Vectorcall from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2560882
+#48 ?? from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:3150059
+#49 _PyEval_EvalFrameDefault from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:3045268
+#50 _PyFunction_Vectorcall from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2560882
+#51 ?? from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2570280
+#52 ?? from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:3150059
+#53 _PyEval_EvalFrameDefault from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:3050167
+#54 _PyFunction_Vectorcall from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2560882
+#55 _PyEval_EvalFrameDefault from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:3149374
+#56 _PyFunction_Vectorcall from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2560882
+#57 ?? from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2570280
+#58 _PyEval_EvalFrameDefault from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:3149374
+#59 _PyFunction_Vectorcall from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2560882
+#60 ?? from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2570280
+#61 ?? from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:3150059
+#62 _PyEval_EvalFrameDefault from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:3050167
+#63 _PyFunction_Vectorcall from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2560882
+#64 _PyEval_EvalFrameDefault from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2970239
+#65 _PyFunction_Vectorcall from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2560882
+#66 _PyEval_EvalFrameDefault from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2970239
+#67 _PyFunction_Vectorcall from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:2560882
+#68 ?? from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:3150059
+#69 _PyEval_EvalFrameDefault from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:3045268
+#70 ?? from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:4121713
+#71 ?? from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:4345217
+#72 ?? from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:1798795
+#73 _PyRun_SimpleFileObject from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:1797522
+#74 _PyRun_AnyFileObject from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:1795973
+#75 ?? from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:1838871
+#76 ?? from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:1837604
+#77 Py_RunMain from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:4397281
+#78 ?? from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:4399025
+#79 ?? from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:3507323
+#80 ?? from /usr/lib/x86_64-linux-gnu/libc.so.6:173568
+#81 __libc_start_main from /usr/lib/x86_64-linux-gnu/libc.so.6:173847
+#82 ?? from /home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10:3507084
+
+[W1113 18:24:01.040668177 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())
