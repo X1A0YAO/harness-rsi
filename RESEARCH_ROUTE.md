@@ -100,3 +100,9 @@ Sparse边际生成成本，逻辑反事实数不能直接冒充真实调用或to
 canonical全文重分词或模型能力验证。下一优先级是预先明确内容正确性/效用与强
 冻结搜索的成本协议，而非继续增加toy优化器诊断。今夜仍无模型/GPU执行权限。
 
+02:40更新：[GSM8K内容答案候选](overnight_exploration_20261113/gsm8k_candidate_v1/REPORT.md)
+完成8792gold/20固定夹具CPU审计和176候选组划分，未执行模型。官方EM与候选精确
+数值EM不是同一指标；仅test划分也不证明族OOD。新增强冻结反思搜索、同成本
+信用对照与[有限能力预检候选](overnight_exploration_20261113/gsm8k_candidate_v1/PILOT_REVIEW.md)，
+具体预算不代表执行授权。今夜先补专用输入、数据隔离与生成/费用协议；不恢复训练。
+

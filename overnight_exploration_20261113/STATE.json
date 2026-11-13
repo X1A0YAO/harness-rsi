@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-14T02:21:57.5193214+08:00",
+  "updated_at": "2026-11-14T02:41:44.8468892+08:00",
   "phase": "OFFLINE_ONLY_ORIGINAL_EXPERIMENT_FAILED",
   "original_execution_status": "STOP_NO_RETRY",
   "original_updates_completed": 16,
@@ -21,10 +21,10 @@
     "paid_API_calls": 0,
     "CPU_optimizer_map_attempts": 1,
     "CPU_optimizer_map_retries": 0,
-    "source_acquisition_attempts": 1,
+    "source_acquisition_attempts": 2,
     "metadata_audit_attempts": 1,
     "contract_test_attempts": 1,
-    "source_file_download_bytes": 308885,
+    "source_file_download_bytes": 5234249,
     "verifier_environment_attempts": 2,
     "verifier_environment_retries": 1,
     "dynamic_verifier_calls": 180,
@@ -40,7 +40,13 @@
     "stage_cache_mock_backend_calls": 16002,
     "input_contract_CPU_attempts": 1,
     "CPU_tokenizer_loads": 1,
-    "input_contract_retries": 0
+    "input_contract_retries": 0,
+    "gsm8k_audit_retries": 0,
+    "gsm8k_connector_reads": 4,
+    "gsm8k_handwritten_fixtures": 20,
+    "gsm8k_audit_attempts": 1,
+    "gsm8k_source_downloads": 5,
+    "gsm8k_gold_records": 8792
   },
   "terminal_attempts": [
     {
@@ -59,9 +65,9 @@
   ],
   "live_handles": [],
   "next_actions": [
-    "Keep original failed experiments terminal; no overnight GPU/model/real Harness inference",
-    "Prepare costed semantic-answer task utility and strong frozen search before model pilot review",
-    "Do not equate segmented IDs with canonical input IDs or CPU length checks with capability",
+    "Keep all failed experiments terminal; overnight GPU/model/real Harness inference remains forbidden",
+    "Implement GSM8K-specific frozen templates, support/query dataflow and bounded generation/ledger with CPU mock checks before any GPU review",
+    "Maintain distinct official/candidate metrics; no family-OOD or learning claim from source/CPU evidence",
     "No new experiments after08:00; final morning report by08:30 then pause existing heartbeat"
   ],
   "new_experiment_cutoff": "2026-11-14T08:00:00+08:00",
@@ -82,12 +88,12 @@
       "paper/MECHANISM_STATUS_20261113.md",
       "paper/MANUSCRIPT.md"
     ],
-    "tracked_bytes_before_state_refresh": 177406485.0,
-    "conservative_reserved_bytes": 178455061.0,
+    "tracked_bytes_before_state_refresh": 186765494.0,
+    "conservative_reserved_bytes": 187814070.0,
     "limit_bytes": 2147483648,
     "note": "Full file sizes counted conservatively; 1MiB reserved for mutable records."
   },
-  "last_live_process_snapshot": "overnight_exploration_20261113/RUNTIME_SNAPSHOT_0225.json",
+  "last_live_process_snapshot": "overnight_exploration_20261113/RUNTIME_SNAPSHOT_0242.json",
   "completed_offline_steps": [
     {
       "scope": "ifeval_metadata_v1",
@@ -158,6 +164,18 @@
       "model_weight_loads": 0,
       "forwards": 0,
       "updates": 0
+    },
+    {
+      "scope": "gsm8k_candidate_v1",
+      "status": "PASS_SAVED_SEMANTIC_CANDIDATE_AUDIT",
+      "session_id": 47072,
+      "terminal_exit_code": 0,
+      "source_download_bytes": 4925364,
+      "source_rows": 8792,
+      "candidate_groups": 176,
+      "fixed_fixtures": 20,
+      "model_Executor_GPU_tokenizer_training_calls": 0,
+      "pilot_status": "NOT_READY_NOT_AUTHORIZED_TONIGHT"
     }
   ],
   "latest_publication_receipt": "overnight_exploration_20261113/PUBLICATION_RECEIPT_001.json"

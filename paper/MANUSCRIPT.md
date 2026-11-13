@@ -380,6 +380,17 @@ no model-behavior equivalence is asserted. This preparation has no inference,
 adapter-isolation, task-utility or learning evidence; details are in the
 [input contract audit](../overnight_exploration_20261113/input_contract_v1/REPORT.md).
 
+To make content-answer utility explicit, a separate offline GSM8K candidate audit
+checks 8,792 gold records and freezes 176 question groups without model scoring.
+Official first-marker string EM and a unique-final-line exact-numeric candidate
+metric differ on 10 of 20 targeted handwritten fixtures; they are different
+estimands, not interchangeable scores or a model exploit-rate measurement.
+No GSM8K harness inference or training has run. Official train/test separation
+does not establish task-family OOD transfer; the broader learned-improvement claim
+still requires reviewed, cost-matched real-task learning and transfer experiments.
+The [candidate audit and strong-search protocol](../overnight_exploration_20261113/gsm8k_candidate_v1/REPORT.md)
+are preparation artifacts rather than performance or novelty evidence.
+
 ### 6.2 Execution-graph reuse and the cost estimand
 
 A separate deterministic hash-backend audit checks 1,152 fixed trials spanning

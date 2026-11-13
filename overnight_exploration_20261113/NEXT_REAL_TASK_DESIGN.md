@@ -180,6 +180,17 @@ token、墙钟与GPU时间；这些不是完全相同的成本指标。两次生
 
 ## 8. 目前的判断与风险
 
+为补内容答案缺口，另完成[GSM8K离线候选审计](gsm8k_candidate_v1/REPORT.md)：官方
+冻结8792题，问题去重/官方划分交叠与数值标签冲突均为0，全部gold解析一致。固定
+20夹具中官方首次marker字符串EM与唯一最终行精确数值EM分歧10项；不把格式更严
+直接称语义更正确，也不覆盖旧任务分数。新增176候选ID，没有任何模型评分。
+
+[强搜索协议](gsm8k_candidate_v1/SEARCH_PROTOCOL.md)明确五臂、支持信息、序列score、
+成本账本与未见父Harness评估；提议的Harness要跨support/query复用，不能读取query
+后逐题生成答案伪装成Harness改进。GSM8K官方train/test不代表任务族OOD，完整论文
+仍缺跨分布任务。[有限能力预检候选](gsm8k_candidate_v1/PILOT_REVIEW.md)最多28双阶段
+episode/60生成/0更新/30分钟，当前NOT_READY且今夜无GPU授权；不自动进入主训练。
+
 **GO：离线接口、合法删除、数据划分与预算账本验证。**
 **MODIFY：用真实联合方向的有限响应替代未验证的任意权重Jacobian推断；相应CPU
 参考门槛仍需解决，不能按旧实现直接执行。**

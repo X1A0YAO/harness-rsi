@@ -1,0 +1,12 @@
+{
+  "repository": "openai/grade-school-math",
+  "requested_branch": "master",
+  "revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+  "tree": "565dcdab3f9c299c758fa5e8974bcde5c1ac98aa",
+  "commit_url": "https://github.com/openai/grade-school-math/commit/3101c7d5072418e28b9008a6636bde82a006892c",
+  "source": "GitHub connector GET /repos/openai/grade-school-math/branches/master",
+  "read_before_acquisition": true,
+  "small_file_connector_reads": 3,
+  "branch_metadata_requests": 1,
+  "paid_API_calls": 0
+}

@@ -1,0 +1,63 @@
+{
+  "status": "PASS_CPU_SEMANTIC_ANSWER_CANDIDATE_AUDIT",
+  "source_revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+  "source_manifest_sha256": "d20c2353ce09dfe721ec933228f2286ccf7b303baf177b0e23a928f0520e0132",
+  "official_dataset_py_sha256": "c22b81bccaaebfd1123be296e8b3c3dca3ddc704c46b70bf4a50603bb627e197",
+  "source_rows": 8792,
+  "unique_question_groups": 8792,
+  "source_splits": {
+    "train": {
+      "rows": 7473,
+      "gold_value_types": {
+        "integer": 7473
+      }
+    },
+    "test": {
+      "rows": 1319,
+      "gold_value_types": {
+        "integer": 1319
+      }
+    }
+  },
+  "duplicate_groups": [],
+  "conflicting_gold_groups": 0,
+  "cross_source_split_groups": 0,
+  "candidate_groups": 176,
+  "unused_eligible_groups": 8616,
+  "candidate_metric_version": "unique-final-hash-exact-rational-v1",
+  "fixture_cases": 20,
+  "fixtures_passed": 20,
+  "fixture_metric_disagreements": 10,
+  "CPU_parser_calls": {
+    "gold_official_extract": 8792,
+    "gold_candidate_final": 8792,
+    "gold_official_number_normalization": 8792,
+    "fixture_candidate_score": 20,
+    "fixture_target_number_parse": 20,
+    "fixture_official_is_correct": 20,
+    "fixture_nested_official_extract": 40,
+    "counts_are_named_invocations_not_Executor_rewards": true
+  },
+  "counts": {
+    "model_loads": 0,
+    "tokenizer_loads": 0,
+    "Executor_calls": 0,
+    "GPU_calls": 0,
+    "training_updates": 0,
+    "paid_API_calls": 0
+  },
+  "elapsed_seconds": 0.38618234300000154,
+  "data_outputs_sha256": {
+    "fixtures.jsonl": "211d5a2af1806fdda769369bc0dd898de32d62ae3c6cfc6fcb789dac422a2d88",
+    "gold_audit.jsonl": "bdad5a1d67332337510984edc833ebea881b2aacb9e9c1b46441c1edcf00456a",
+    "CANDIDATE_SPLITS.json": "06c038d25416cfeb596f2f69013a601d9731a6862ee6cbbda4b70ac535079a19"
+  },
+  "source_sha256": {
+    "PLAN.md": "98b8881835608c1a09917880aa9059bf1e13566d5d8fe056fba9633f303124c8",
+    "acquire.py": "8a5c5e40b8ba42a929b9a007d8993f5ae603341b4c04b5c4b22d6a59b4515db5",
+    "audit.py": "368571052b904eb749d7e943dcbb6d4d3f0ec6fc96bb7164580cf9a03429dc8f",
+    "score.py": "2f39db7fe822fc8b2aa43ae18ef8b095f56fbcd6723bbca60f00bfe0f49b2ea9",
+    "run.sh": "c1c3bcf3a0b79f7cb23cf24f685c1ef9550267fdcce55b03aac73d5812754f68"
+  },
+  "limitations": "No model scores, reasoning validity, official family OOD, novel benchmark, pretraining decontamination or learned Harness transfer."
+}

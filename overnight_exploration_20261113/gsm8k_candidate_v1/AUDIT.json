@@ -1,0 +1,35 @@
+{
+  "status": "PASS_SAVED_SEMANTIC_CANDIDATE_AUDIT",
+  "source_rows_checked": 8792,
+  "candidate_groups_checked": 176,
+  "frozen_sources_unchanged": true,
+  "new_scoring_or_tokenizer_or_model_calls": 0,
+  "candidate_only_fixture_labels": [
+    "equivalent_decimal",
+    "equivalent_fraction",
+    "leading_plus",
+    "leading_zero"
+  ],
+  "official_only_fixture_labels": [
+    "multiple_markers",
+    "nonfinal_marker",
+    "numeric_prefix_prose",
+    "units_suffix",
+    "zero_denominator",
+    "malformed_grouping"
+  ],
+  "archive": {
+    "file": "gold_audit.jsonl.gz",
+    "bytes": 921910,
+    "sha256": "fda7b70ea9ef0674551157f33573f0fc58c7e9c7e0547522b839e49c3297443f",
+    "raw_sha256": "bdad5a1d67332337510984edc833ebea881b2aacb9e9c1b46441c1edcf00456a"
+  },
+  "source_sha256": "37f8d1a38f991e2b80ba22f5c78ae0c6c8c89a87e3e828d052cb5ab2cd4a3a43",
+  "input_sha256": {
+    "RESULTS.json": "67793a8ace3a159bcd20711697064a34c0c6c2009a7aa0c0266f1e531d2afdd2",
+    "PREPARED.json": "a23ffc4c3ae3ac7b286552680ce9126758aa2e8b65027ff652e6ff3045237006",
+    "SOURCE_MANIFEST.json": "d20c2353ce09dfe721ec933228f2286ccf7b303baf177b0e23a928f0520e0132",
+    "fixtures.jsonl": "211d5a2af1806fdda769369bc0dd898de32d62ae3c6cfc6fcb789dac422a2d88",
+    "CANDIDATE_SPLITS.json": "06c038d25416cfeb596f2f69013a601d9731a6862ee6cbbda4b70ac535079a19"
+  }
+}

@@ -276,3 +276,10 @@ has an 839-token maximum Executor input envelope, while its IDs need not match
 canonical full-text tokenization. It is a preparation result, not model capability,
 sampling isolation or learning evidence; no weights or forward passes were loaded.
 
+A separate [GSM8K content-answer candidate audit](overnight_exploration_20261113/gsm8k_candidate_v1/REPORT.md)
+checks all 8,792 gold records and 20 fixed parser fixtures without model inference.
+Official string EM and candidate exact-numeric final-line EM remain distinct.
+The [five-arm credit/search protocol](overnight_exploration_20261113/gsm8k_candidate_v1/SEARCH_PROTOCOL.md)
+and bounded zero-training pilot proposal are preparation only, not executed real
+Harness learning or task-family OOD transfer. Overnight GPU work remains stopped.
+

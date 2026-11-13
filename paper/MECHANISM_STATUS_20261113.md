@@ -61,3 +61,8 @@ venv/ensurepip阶段停止，未下载依赖、未执行checker、无动态风�
 全文重分词不保证模型行为等价；未来cache必须绑定实际IDs。一次CPU tokenizer加载
 不是模型权重加载或真实Harness运行。任务语义效用、generation/score、adapter与
 采样随机流隔离、训练和迁移均未补齐，不能因长度通过扩大模型阶段。
+
+02:40更新：[GSM8K候选](../overnight_exploration_20261113/gsm8k_candidate_v1/REPORT.md)
+用内容数值答案补任务定义：8792gold审计与20固定夹具通过，官方/候选EM分歧10项。
+这不是实际模型成绩，官方test也不是族OOD。五臂强搜索/信用协议与28episode能力
+候选已具体化但未实现/运行模型；它们不构成训练必要性或可迁移改进能力证据。

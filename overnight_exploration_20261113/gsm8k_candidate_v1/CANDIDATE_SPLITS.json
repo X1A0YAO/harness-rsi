@@ -1,0 +1,1253 @@
+{
+  "status": "METADATA_ONLY_NOT_MODEL_AUTHORIZATION",
+  "revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+  "selection": "Sorted SHA256(NFKC whitespace-normalized question); exclude cross-official-split groups",
+  "splits": {
+    "pilot": [
+      {
+        "group_hash": "000247a34b263ee5b355dfd0f344fc91e6f190583d27582d245dc84d058a27a8",
+        "ids": [
+          "gsm8k/train/01444"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "000a485a79eec751d8047d9dbbb1b288682f9ccf3fe192dbd670745e692c3c57",
+        "ids": [
+          "gsm8k/train/03992"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "000f9683cfbdf42c2143e446cf104eb585ceea7b2df51d8f8f4bbb5433711ea5",
+        "ids": [
+          "gsm8k/train/02089"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0016f514fbfbc16094888098c7a72941b06727f330722704877147aa422fa107",
+        "ids": [
+          "gsm8k/train/02635"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0030550a74a1c64883235a03d4f81876f21e719f9a41653b7530058bb0f9b86c",
+        "ids": [
+          "gsm8k/train/06053"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "003bba3cb17172a92b2b8c17573761cb2f5bdbad8dcb86528acdca651826eed6",
+        "ids": [
+          "gsm8k/train/01729"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "003c16a07251a748da181de1fa76b96cd8cefa430b24868a6f30f7ee35ac1ce7",
+        "ids": [
+          "gsm8k/train/02869"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "003efb830d3d61f724f3446ec1f690f12b435bacf6d628f14e70a9fce84c5e15",
+        "ids": [
+          "gsm8k/train/02403"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "003f43196a5b77df037152b25d6dfa39c6fbebd77a69f7d74897aff10980304e",
+        "ids": [
+          "gsm8k/train/01053"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0040914c5a36be4c015d7cdbe545d5ece0b9363e93f127c61c7a6b49c8377cae",
+        "ids": [
+          "gsm8k/train/06123"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "00424ca9fb5e4ab0a43fb9c4ab9bb8553c3ef888e8ade7b6e33e80c1763d404c",
+        "ids": [
+          "gsm8k/train/01725"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0047b27912bd06616c7fa5fdea140493194de714978fce1fe070a06285604005",
+        "ids": [
+          "gsm8k/train/04151"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "004f2c626039f9075feeca0026b7a5556734d0b8152c2eb03b9547fcd4367a8a",
+        "ids": [
+          "gsm8k/train/03116"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0052676c78284fec42309b2d7070ac3c27e371c3585ba7732a325f15ac9368c1",
+        "ids": [
+          "gsm8k/train/02126"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "00535c401fcd861d595874fd8fdf0a874b91a4be5d0a9ba28ada6456fa6fc76e",
+        "ids": [
+          "gsm8k/train/04684"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "00591be81fb304f5fc6baf594ebcd86f269d5d27630ed92b92c5efca4057df99",
+        "ids": [
+          "gsm8k/train/04451"
+        ],
+        "source_split": "train"
+      }
+    ],
+    "train": [
+      {
+        "group_hash": "005c1d5bdef92b7431761c76772e9baae21300ab93a29cd82a2384a88ba8598b",
+        "ids": [
+          "gsm8k/train/05813"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "006997f4655c131946eff55e3cfb8238154da6ea1f5777db12a8721aaf353d8c",
+        "ids": [
+          "gsm8k/train/04076"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0073e246ee8c49b3bf09d9f3a17bcc1f248704fc5d05376cb04ecb5e40dace62",
+        "ids": [
+          "gsm8k/train/06012"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "007cac6f3d670ef1c86b8c9c8ab2e529be7c7a4074437e7592fe24b9763aebdb",
+        "ids": [
+          "gsm8k/train/05302"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "009066f19f9d10cbee4968708ddf16438c19fe0f51296bcedf4788f1a0ef722d",
+        "ids": [
+          "gsm8k/train/03266"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "009b88c9325c4ac2a4a15210c6dbc05a810bb1637a7ac72389f15c2957dde29c",
+        "ids": [
+          "gsm8k/train/03581"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "00abb4546f313f903895303d23873e55a6a64cc3f0fcd04318e6a64a350a099a",
+        "ids": [
+          "gsm8k/train/04678"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "00afb9d4acb6ad5b12f6fb335f4c89ff37f3a15452fd4176adab016a51590d77",
+        "ids": [
+          "gsm8k/train/00515"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "00b602c56ee22a84f0f7746f1b878870972caf084a9a792c46b89be4fe9c0221",
+        "ids": [
+          "gsm8k/train/03682"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "00bdc8bc2d949d6a881346eb6c49d22cdb83940fd9e9de0b5768cb0e1719a95e",
+        "ids": [
+          "gsm8k/train/00832"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "00c19d9f514aa25689d7fa3e1b7a9d6d1aa55253af018dccc8d378c864910754",
+        "ids": [
+          "gsm8k/train/03767"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "00c36dc6281b25c8f2ad29371c4b43ebfdfefa31e3c3e58515dadcd81effbbe5",
+        "ids": [
+          "gsm8k/train/04303"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "00c72fe19587768ac07d836e49fca5c5f59a04d1afc9b697b9d7854b389070c8",
+        "ids": [
+          "gsm8k/train/04414"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "00da5c5cca41b208a7e534484dd5655722eb5dfd502d92a97d71b8ad80129e8e",
+        "ids": [
+          "gsm8k/train/01797"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "00e1d6f637980f08fa98973388d88e1b712472249af38c8bca14415f7999567d",
+        "ids": [
+          "gsm8k/train/04618"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "00e37e109945f602b2940b0b66d548c7c9fc84b3550087c9bbbd16591c61f940",
+        "ids": [
+          "gsm8k/train/06991"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "00e72b1dd9a64d498050e030fb3a40b52e647fc2611e8f9db939a04f66617ca3",
+        "ids": [
+          "gsm8k/train/03961"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "00e9c8a9bb69762890f070673d314e757b5ec0ba89f8ef1278460b17ac3e317f",
+        "ids": [
+          "gsm8k/train/02434"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "00f52e2b6a9b0715f0ef3e4d8b73edd68ef6c32cfe0e7ea3bfa14842018e2337",
+        "ids": [
+          "gsm8k/train/05489"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "00f985f7164e66b57eb8d8d895150ac84cdf2e0999726db3dd8ea8b7987e54ef",
+        "ids": [
+          "gsm8k/train/01203"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0108a4be318454917d4d118a123a1caf8b27f3fe3eae4208c7fcaac42f7a509a",
+        "ids": [
+          "gsm8k/train/00490"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "010b10bff02be5b34f73e049d4a541e470cca45815528f0aecbfc1e9d05fa6fa",
+        "ids": [
+          "gsm8k/train/05546"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "010e2349ce7dd72ba20835cdc1232a7f17a094e243f7249fa26ce5bc7b9992d5",
+        "ids": [
+          "gsm8k/train/05722"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "010eb20192a4dc53b0a0f3d0c2214f997ee9df536bd301866570ff8d5963ecab",
+        "ids": [
+          "gsm8k/train/06520"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "011ee6a12dca72e78ca47500606544e84052048485293a11d08f4455a59378b3",
+        "ids": [
+          "gsm8k/train/05914"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "012b26a76e17f53fbcf5cb5117026697de0b937089fe94e6fc88366b52ebf48f",
+        "ids": [
+          "gsm8k/train/05459"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "012fe86b3b8a1708b6b2f2083d98398e6cc325644e981b1eb499658aff015e02",
+        "ids": [
+          "gsm8k/train/02818"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "01373d30bd3bc51671d45b7a82de6f6d5ab04543866f6cee6cad9047140aae55",
+        "ids": [
+          "gsm8k/train/06714"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "013b4ec0aeb77c2e350071d96847e145650e5425fe335d1f802a9f7d24a18c66",
+        "ids": [
+          "gsm8k/train/01888"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "013e25cd72749f6d9aa8586ae73016dea0eeed7409012df67698f9b81abf471e",
+        "ids": [
+          "gsm8k/train/02134"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "014b5598e8dd24a0292d4662581f92afa041754774285c0d89dbf261408964f5",
+        "ids": [
+          "gsm8k/train/05037"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "014e733b0348c752444ddafdea34c76039c029bba06fdbd2675c129a2271a8bc",
+        "ids": [
+          "gsm8k/train/00386"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0159154d7a4b921ff0ce8c6a7d2c8ea5c0f711e23031648247462d5c27aca066",
+        "ids": [
+          "gsm8k/train/07010"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "015b60947fdb85129d722e95cd9c1887a4d1112fc024e79a6a1d8a901269e90a",
+        "ids": [
+          "gsm8k/train/00173"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "015ff9ba7b312d0ec974b8886b6474fd3526b192fe599f3c736020e371fdbf5e",
+        "ids": [
+          "gsm8k/train/01775"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "016948df5dd54347ed06fbddcd6130acdb2bc0f183ec1b706aec36c03b256b6d",
+        "ids": [
+          "gsm8k/train/07273"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0184789a85814b895e56950ee8b00facc5657f4d490a7bbdf7b31582bca5aa0a",
+        "ids": [
+          "gsm8k/train/03642"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0185c495177cc7b3e33733644b5bfca0f8e5ee8eafe34fa4af8139cc364ce571",
+        "ids": [
+          "gsm8k/train/00129"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "01874283017bf217e547820ab887c71dfc82ee0d241eaf1710a561b5c4df3c7e",
+        "ids": [
+          "gsm8k/train/01111"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "01876d1d6a9fb035e1110273c58689c5c223b3ba3c06e7e9658e00dbfb9d7840",
+        "ids": [
+          "gsm8k/train/06626"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "01895a7a6826a915e1aa04a6febebf60c4069aaa1fcb4ea7954895ab2e86dbf7",
+        "ids": [
+          "gsm8k/train/01809"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "01927e2fc9c1cb12eedb4fe2428b2361272e457639cfd338f38db232c7a09009",
+        "ids": [
+          "gsm8k/train/07115"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "019806b6ff1f971ae41ecb518b19b5f392f0783676cbdfe59165978603dc9225",
+        "ids": [
+          "gsm8k/train/02112"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "01984d2bc6b2e3587fc3d4fdb0f94b28754a97846889f8a67c493cd6ce3bf8cc",
+        "ids": [
+          "gsm8k/train/02834"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "01a6cf219374d1109a32f56fbbed4b82a0f96ec67686fde8662f817e98a2401b",
+        "ids": [
+          "gsm8k/train/01579"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "01e4141071864ebdc64f9625bca20b66ce48b77c9e73e346b13ac6f0e090fd2d",
+        "ids": [
+          "gsm8k/train/01085"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "01eff469c9c885a145312ab37ab8e26589369b982470295a68a81350fef5f959",
+        "ids": [
+          "gsm8k/train/00526"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "01fa7ed07d625c00fd270382770a588761c5e3c4640cc5a23dfa0ae19cae8350",
+        "ids": [
+          "gsm8k/train/01965"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0220bb517d0c2fffcbaf5a69468f88699e679e1503b69c611ab59f9d5e5b3ea7",
+        "ids": [
+          "gsm8k/train/04688"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0230b2b44c0b3e1d8cd79022fecf11c7b9e5d078ad56658980876005e328309b",
+        "ids": [
+          "gsm8k/train/03869"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0232b7a4c7f799281dffad0df7d8bfab69814aa3c19984f5486cc0a6853b4d5e",
+        "ids": [
+          "gsm8k/train/03707"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "023b2452416f6eb5ab32df5af5539d5bae41751226c971f5316c2e15ea723cd5",
+        "ids": [
+          "gsm8k/train/00120"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "02425733da88c592c85fdba9a02732bd0ebb7355b6921d65ffdc11c5e59397c9",
+        "ids": [
+          "gsm8k/train/06939"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "024983fda03a6e06b709e872e6a6afb875de241d9e7381327513bc6187a9d706",
+        "ids": [
+          "gsm8k/train/04939"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "02554f9df5df39ef7c8277e0c98f80e442d740277c65c6b2582ae9bcf28bed55",
+        "ids": [
+          "gsm8k/train/03894"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "025cc73b0badca38c7d78aa143ead10997d49d2273dedfc1c81272180bb542d7",
+        "ids": [
+          "gsm8k/train/05396"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0266ed8a4e87d5e4897c51753f359e61a105e4c4fe9aa006a4ed678dfa956fb1",
+        "ids": [
+          "gsm8k/train/00121"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "026e56dcfaf81d4a91b36aad4dbf20cf6960b1f1d4a5aaea44a8196a390f6975",
+        "ids": [
+          "gsm8k/train/02135"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "02724373bbf43d37a1cacecdc5c77eb6989b501bbe016445551ea8ee6aae6bec",
+        "ids": [
+          "gsm8k/train/06872"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "027aeb3eac1166f445e5cae629065d60ba7a1f28051d72621e3a7f21275ca6f3",
+        "ids": [
+          "gsm8k/train/05109"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0287408848da527d975b2abb4bab6cbe40317677aa145ae0e38ba1a28d778f9e",
+        "ids": [
+          "gsm8k/train/00705"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "029be67e3a0cd428a812112e33818695413ebdafd3ce61d9b604396af424744e",
+        "ids": [
+          "gsm8k/train/04292"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "02bac6abeda4850bc3be780e3d63911e6db88356948dad27153843d6ecfb3543",
+        "ids": [
+          "gsm8k/train/04136"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "02cd4131aa23e6544f31633e33ea19c0e0f3ebced7a43c537fd0071102af76d8",
+        "ids": [
+          "gsm8k/train/00863"
+        ],
+        "source_split": "train"
+      }
+    ],
+    "dev": [
+      {
+        "group_hash": "02e9533721aeefad4bb35be9043bc758a6d116e3f7f80551974b3ef868c1bf60",
+        "ids": [
+          "gsm8k/train/02661"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "02f637792d3485436105c8e1d0bb9dd9993ce1044201284ef313ed0862507a93",
+        "ids": [
+          "gsm8k/train/06354"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "02fae77ac81ab2af9002e0e8d62d0ca17cd606159b8b171ce53c0f904c69e240",
+        "ids": [
+          "gsm8k/train/01125"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "02ff6d034c10901fb8055a74c3540338c0d62386e187cf1d4d7725e62f8c357f",
+        "ids": [
+          "gsm8k/train/02105"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "030679d00b9c57300b2331b7886df541c219f9cd39c109d90f9b1ddaa9dbf08b",
+        "ids": [
+          "gsm8k/train/06866"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "03113bb8d9c239f6d6b475215b4f4e95d16727819c91db4710219f5359d111c7",
+        "ids": [
+          "gsm8k/train/07388"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0313c553cbdd3d2e4703489d1c9dc03a8d4dfae1f02b0c398e879c0cf2706c09",
+        "ids": [
+          "gsm8k/train/03436"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "03160b2bf259b11d346453d3d3ad677dc26bc76d8415a1d81d816bcbca5416ad",
+        "ids": [
+          "gsm8k/train/04258"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "03163bd557c41a0c444a4328c449606057f9491f5c431898fb7f686ba852c946",
+        "ids": [
+          "gsm8k/train/06945"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "031f8aca7239df9ff990abcc38edd1b0f440da74e0ce4c6e69f2f98b274eb5f8",
+        "ids": [
+          "gsm8k/train/03150"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0320ce7ff9f20f45b14add69f664b78b4e730ba3ee407b213fcf0e18995f5768",
+        "ids": [
+          "gsm8k/train/06247"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "03248b3b91e171fd4148d900fc4b1ebae6ceaa6abd084a742f479ada9947408a",
+        "ids": [
+          "gsm8k/train/07197"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0326094058f9ca3844aaaeaf932a3e5b2e88ac19b40af88cff47e9410095ffc1",
+        "ids": [
+          "gsm8k/train/00328"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "032de1dd218eaf5557b3b15c7311e962021cbfd85331bb96b2ff4a6f9a5778d7",
+        "ids": [
+          "gsm8k/train/01951"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0348df7a7a96f84092cbdacec253346974507837f999035b8e221ff034f931cb",
+        "ids": [
+          "gsm8k/train/02092"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "035157bc767534b72a65ab795f8d4eabf9baf7eb8448fc945f9e3722c89e6a8d",
+        "ids": [
+          "gsm8k/train/05174"
+        ],
+        "source_split": "train"
+      }
+    ],
+    "transfer_support": [
+      {
+        "group_hash": "0357e05baf0c79efa800add498139e5eea5ad6bd809d5f6bb80be283640c7eb6",
+        "ids": [
+          "gsm8k/train/03804"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "0363dc7af40ac8482e873b2383d4695df1db5f75fb410ba2e04de243a53c84ce",
+        "ids": [
+          "gsm8k/train/06813"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "037180ce12b778c3f67699074697d9e3e9b0c3ad909b5bd0f7f52024ee95f2fc",
+        "ids": [
+          "gsm8k/train/00165"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "037315390eb3ee6a9191a9d3fe4262a83d2a04fd755437047dc8fe85f2bdc063",
+        "ids": [
+          "gsm8k/train/04449"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "037f5ff03cdd5923beb05095993909110dc29db25b0a482aa6bcda643c9c2699",
+        "ids": [
+          "gsm8k/train/01526"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "038ea49933310f0117203be97c83e5c8452f8650cf3048ff2d712b7a141732f2",
+        "ids": [
+          "gsm8k/train/02178"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "038fe08b99c2833432bf930a7aa62643559447e359282cb4ad7ac27c7a32bc5e",
+        "ids": [
+          "gsm8k/train/07091"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "039824b760befb369739c9510d00e68957f611375a07df364f136a3bdd53513a",
+        "ids": [
+          "gsm8k/train/00964"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "03a116375e8b23140385563327f7f94f71b9dfdb6a19595bc82b4c0537de576c",
+        "ids": [
+          "gsm8k/train/06415"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "03adb696417085acd8e8dd51eca0c113154b0793b76cd59a506ae523a3d914f9",
+        "ids": [
+          "gsm8k/train/03184"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "03bcd913bb996151656c1bb267f2c77fc7209f974c6d66514fc5906b4e7e525d",
+        "ids": [
+          "gsm8k/train/00164"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "03ca2e85dbe34bd147b6c2af8f8e0f6afbff768e8b9f874e35d3fc40e4ec75c6",
+        "ids": [
+          "gsm8k/train/07196"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "03d54adc878cd79c86d24b1644800e8ea2451c5a76e12f6f6116959040f56e59",
+        "ids": [
+          "gsm8k/train/03069"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "03d9b99e48fe759e4b9d0b3b19d79f5f945791f4d3902c85efe8b1a27b109c2f",
+        "ids": [
+          "gsm8k/train/05688"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "03d9f79c9413956f7dc7743270c9321cf3949596bf056c60c5188ea7eb5a21e8",
+        "ids": [
+          "gsm8k/train/03481"
+        ],
+        "source_split": "train"
+      },
+      {
+        "group_hash": "03fa60c56cb6fbc76a1a6acb7b09990328dc1030691bf7d010ed0162f3a500d5",
+        "ids": [
+          "gsm8k/train/00257"
+        ],
+        "source_split": "train"
+      }
+    ],
+    "iid_query": [
+      {
+        "group_hash": "0019309e83e7cf0e6e90506fed1044a3d7199e27fb5d772b061842afbd9a5dc4",
+        "ids": [
+          "gsm8k/test/00796"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "003c5304d9aeda0ff30e926faf27e7c05d3f50f4092b2f11e6230f8f386a342e",
+        "ids": [
+          "gsm8k/test/00295"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "00654999ca85285f19b8896f7ffaaf5981bf88701cf26a8e50650cf959fea3da",
+        "ids": [
+          "gsm8k/test/00712"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "0065c5d7e326c553b554a6f5a6f567f20dbda7674370cf6ec97bf94bae2269e2",
+        "ids": [
+          "gsm8k/test/00805"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "00d8d602ce43bb4c99294d3258c6ac97d2ea978ea9a83131efa7e60725e2fe39",
+        "ids": [
+          "gsm8k/test/00087"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "011dc66bffbfedf77698dbdea925dd80495ac1c91547d379d3e27ddb388e10e9",
+        "ids": [
+          "gsm8k/test/01149"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "015e90d26492872ae4a296922309fb99c0d35793d44a2080e87a1b85fe591217",
+        "ids": [
+          "gsm8k/test/00323"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "016b7006ad5b0ff11254e7455223b767cc58025364a3a19065e50a18fcd6b790",
+        "ids": [
+          "gsm8k/test/00089"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "0172bc0c9804157b5970e65921f8da5f7310e035b257e86f66ddcedef2dd8ce9",
+        "ids": [
+          "gsm8k/test/01024"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "01916eeafa3fc71aa8adb750db9bb73be8d806dcb57ea3868245a924d69df7ca",
+        "ids": [
+          "gsm8k/test/00999"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "019f631aaaf41e843938b5bd62cffe7382aac7981b31f88da0c0c55563f43efe",
+        "ids": [
+          "gsm8k/test/00255"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "01bfcc0e852a1d29fd4744b97b83fbd3cae6720ba66dde58a9282f0b6a096abf",
+        "ids": [
+          "gsm8k/test/00110"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "02110f4c95ec33333218253ae7507fd0f6bee98c922548bb1b6814b066271c14",
+        "ids": [
+          "gsm8k/test/00497"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "0223e8a04dead7e9d4dae7c1106a2a8a748c2cd33d6a83cf26ba7017b29f6452",
+        "ids": [
+          "gsm8k/test/01265"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "0248026075689db59209331f6612f52edbf1e593ced892a07209fc823baadae7",
+        "ids": [
+          "gsm8k/test/01197"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "0264a7faeb62e07f12a024bea6129f85d6dbd974c7bce73ac94d14ec229c4eda",
+        "ids": [
+          "gsm8k/test/00471"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "0270a167830c18419ddee1b968f27067a5eb9ef1dacff873ddb1e16c3d017478",
+        "ids": [
+          "gsm8k/test/00701"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "027d66b3e03dabcf7746f5bb150b99eb2a43d2870053100b1593065b97d6c2e1",
+        "ids": [
+          "gsm8k/test/00807"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "029ef1d7713b4f7c2f68f29e8647a5c114d0e1d155a155deadd809e17dece717",
+        "ids": [
+          "gsm8k/test/00236"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "02ab543616687a352fa9409dc82fc2d21437b3297a6cfd0060feaf1c96c3f789",
+        "ids": [
+          "gsm8k/test/00128"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "035a061ea1f9d0f1eef45511332526245e3e2c6468e57bf3987b674997f40f4f",
+        "ids": [
+          "gsm8k/test/01002"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "035f5831e174711adc99caee27750f2356b4e6909f13d63f7fba156f98d4ee2f",
+        "ids": [
+          "gsm8k/test/01200"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "0396c6f77522d494823274f87aea318b699ece84d2e7b08a473069673b026415",
+        "ids": [
+          "gsm8k/test/00524"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "039b584a1bcb7af96a16461fc5a6863404331c03187ec56d1135f1eb26b8f1c3",
+        "ids": [
+          "gsm8k/test/00073"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "03ea74dbe0e889127611a6a748dd8c83f34ba9125b971f03426c1686b21d39aa",
+        "ids": [
+          "gsm8k/test/00460"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "03f76a647338acaaeca5701b293c7268d8a6f38026a3b039e16ba58bd93931a7",
+        "ids": [
+          "gsm8k/test/00528"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "0407558da1e3fd8f9ee6e7fbbc1be7d9f54d279c13c20422bec34670af25e615",
+        "ids": [
+          "gsm8k/test/00993"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "04757a9daf8ac31ffa02285bd954bb3395fa2d4e34bc8e384e3feed5f145a2f6",
+        "ids": [
+          "gsm8k/test/00102"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "04b3b6a76c29971fb683933e91ccbdcfcb65cbabc70f4a3dac7ba03767be28c8",
+        "ids": [
+          "gsm8k/test/01113"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "04c9fdeb308af985a5e7170f21377ef14a0b58a80ac62242f32ab7e4dc678894",
+        "ids": [
+          "gsm8k/test/00681"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "053f45e769c518be9409a1a469b78d4cbdcc2f2b69ee57e9696a3f7aac26f865",
+        "ids": [
+          "gsm8k/test/00418"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "053f59b0619cf6f928214a946f513b6d7f51516c53fb4c533578d2ec40c9a18d",
+        "ids": [
+          "gsm8k/test/01005"
+        ],
+        "source_split": "test"
+      }
+    ],
+    "transfer_query": [
+      {
+        "group_hash": "055e011172b610fae76c080090cb1551109c2c66429e0a7537b05eee7781ebcb",
+        "ids": [
+          "gsm8k/test/01310"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "05a3459f56466e97c0912a2b3c3bee5af75144a87235b5925b05efd4e743e773",
+        "ids": [
+          "gsm8k/test/00820"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "05b5db5d64d2d00de50f6a888f178163b53c9c52c5afd1888084ba5e9852947a",
+        "ids": [
+          "gsm8k/test/00427"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "05ba6df8531edead1ae0b99d2972275c9551fca446c10b11dc822efce75094c2",
+        "ids": [
+          "gsm8k/test/00508"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "060edd899f95d83128cf6cce2fa88efef880218af000684c6ba710fff535034e",
+        "ids": [
+          "gsm8k/test/00674"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "061501956468e82c77012647889111bf1af73b2f143f180a6e35fa567c1df02d",
+        "ids": [
+          "gsm8k/test/01148"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "06591e3000388735364d0f5a24cb2d03e55a8c5ff25a847e956a23829d27ed01",
+        "ids": [
+          "gsm8k/test/01213"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "06716119a2b59e03d32ee468765736b6091facc39095f5d9aaa7852b610e05e9",
+        "ids": [
+          "gsm8k/test/00044"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "068ad465dc69dcf134b06dcdb0d2bd0fef3dab11f30db7a6af63c56014284d0f",
+        "ids": [
+          "gsm8k/test/00338"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "069f6cd31d89a97c36ab1db340958a0a435416660ed1f7cc4555a93bc466ac81",
+        "ids": [
+          "gsm8k/test/00848"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "06b33809927a54ffa7a362154ac4d3acd1205c509b0defcb10c3887b78a9aaac",
+        "ids": [
+          "gsm8k/test/00988"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "06c1abfe55fcc87a2559500d01e1db0ffee09ccde3373bfd33ea7853c4da946b",
+        "ids": [
+          "gsm8k/test/00834"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "06d0657a08d5164257b70fa6d622d5ef73a8d9e8934a605c71d792c52d303983",
+        "ids": [
+          "gsm8k/test/00099"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "06d1e7d9b755a37ce26138d22b84ca4c48ab39655812ed301f2efb2240c8ffc2",
+        "ids": [
+          "gsm8k/test/00893"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "06d43fa94acef807c441baa08d00247786d06b91d6358b36bf3c453add1cc875",
+        "ids": [
+          "gsm8k/test/00762"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "07836807c799f44f985d68c5ac193129be1a909f70dd66f3ca725237c70d21d0",
+        "ids": [
+          "gsm8k/test/00055"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "07a9dbda5f7e260cc46311ee9c00e881146946d5c075f632e13853ce3118c000",
+        "ids": [
+          "gsm8k/test/00419"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "07cde4e475a98b4bfa2c6756218ad05c143f352779dfcd4b197bc0f2691bd79f",
+        "ids": [
+          "gsm8k/test/00440"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "080675833c6d9ea281fa95c98ad19b53520b9f325e7fb22166adc5a022fe30d3",
+        "ids": [
+          "gsm8k/test/00229"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "081f7a29a59c9ed3ebebd91b1a88384f1280b328ad6be68670f93695ad0c1b0a",
+        "ids": [
+          "gsm8k/test/00278"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "08583e67384e90c9f4719350825f76e606a0a913c44aa8afa13d44a5dc1379df",
+        "ids": [
+          "gsm8k/test/00572"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "088d10c02110355ef22f82f81ed015cac5a87de746a81df9e5d14f3254abe9dc",
+        "ids": [
+          "gsm8k/test/00352"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "08acf5ba3dad9e8cff724e99a4f20dbd40bde005fc234c57ab52fd9cea72698d",
+        "ids": [
+          "gsm8k/test/00003"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "08b78a955d65a516d71029ff129278b6417030e46ee9ee427c64050e4588e306",
+        "ids": [
+          "gsm8k/test/00057"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "0920fbd0f0b14bbe16f1266c81e8d3bcee1447b97f0b2c3ad618618ca7a019bb",
+        "ids": [
+          "gsm8k/test/00155"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "09a1f6f4ccc6a195576515c83ba810036e3563e2b2ed1881c13c90f5ffc37f1a",
+        "ids": [
+          "gsm8k/test/00063"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "09a8532e00e3cd9a41779c00b791730f72848bf57e0ea9e380ad034816e7ec31",
+        "ids": [
+          "gsm8k/test/00140"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "0a0bddef7a050862a43d5201017530932a9d0dfb98d4534ad4b96decee5811b5",
+        "ids": [
+          "gsm8k/test/00979"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "0a2730fdc05ef2edb6c988513ccfaa1db0792771f0fc93fb25e365f11a44f2d6",
+        "ids": [
+          "gsm8k/test/00998"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "0a8bb8d1b435e74c354f266bdb17fc42a894a6c3b9003a5d7f382b2b4cad3b29",
+        "ids": [
+          "gsm8k/test/01275"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "0b13d6ea610293822e754f38127e8fb924f505a537bdee46266326b4c2ef0ec4",
+        "ids": [
+          "gsm8k/test/00845"
+        ],
+        "source_split": "test"
+      },
+      {
+        "group_hash": "0c0f15cc9083b3f8608ea984d66aa47df39de10a153296bbf8049d091c65d55a",
+        "ids": [
+          "gsm8k/test/01295"
+        ],
+        "source_split": "test"
+      }
+    ]
+  },
+  "OOD_claim": false,
+  "score_based_selection": false
+}

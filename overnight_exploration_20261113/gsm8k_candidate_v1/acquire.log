@@ -1,0 +1,10 @@
+{
+  "status": "PASS_BOUNDED_SOURCE_ACQUISITION",
+  "repository": "openai/grade-school-math",
+  "revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+  "source_downloads": 5,
+  "total_bytes": 4925364,
+  "metadata_resolution": "One GitHub branch GET after three small connector file reads; no download retry",
+  "elapsed_seconds": 89.781836545,
+  "source_sha256": "8a5c5e40b8ba42a929b9a007d8993f5ae603341b4c04b5c4b22d6a59b4515db5"
+}

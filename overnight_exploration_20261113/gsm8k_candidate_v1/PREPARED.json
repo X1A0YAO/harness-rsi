@@ -1,0 +1,29 @@
+{
+  "prepared_at": "2026-11-14T02:30:34.7461364+08:00",
+  "files": [
+    {
+      "file": "PLAN.md",
+      "sha256": "98b8881835608c1a09917880aa9059bf1e13566d5d8fe056fba9633f303124c8"
+    },
+    {
+      "file": "acquire.py",
+      "sha256": "8a5c5e40b8ba42a929b9a007d8993f5ae603341b4c04b5c4b22d6a59b4515db5"
+    },
+    {
+      "file": "audit.py",
+      "sha256": "368571052b904eb749d7e943dcbb6d4d3f0ec6fc96bb7164580cf9a03429dc8f"
+    },
+    {
+      "file": "score.py",
+      "sha256": "2f39db7fe822fc8b2aa43ae18ef8b095f56fbcd6723bbca60f00bfe0f49b2ea9"
+    },
+    {
+      "file": "run.sh",
+      "sha256": "c1c3bcf3a0b79f7cb23cf24f685c1ef9550267fdcce55b03aac73d5812754f68"
+    }
+  ],
+  "acquisition_attempts_allowed": 1,
+  "audit_attempts_allowed": 1,
+  "retries": 0,
+  "model_GPU_training_allowed": false
+}
