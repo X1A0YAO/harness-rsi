@@ -1,6 +1,10 @@
 # Positive controls — approved attempt stopped during loading
 
 Read [REPORT.md](REPORT.md) and [EXECUTION_STATUS.json](EXECUTION_STATUS.json) first.
+
+Follow-up: [load-only diagnostic review](load_diagnostic_v1/REVIEW.md) adds read-only
+header/index evidence and a bounded, unexecuted native-filesystem load proposal.
+It requires separate approval and does not resume the98-update experiment.
 On2026-11-13the researcher explicitly approved the98-update scope. The single attempt
 terminated with Bus error during checkpoint loading, before any gate or update.
 No retry, learning curve or model-performance conclusion is available. Raw manifest

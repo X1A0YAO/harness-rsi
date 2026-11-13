@@ -1,0 +1,48 @@
+{
+  "status": "PASS_STRUCTURE_ONLY",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "python": "3.10.22 (main, Oct  9 2026, 15:21:30) [Clang 22.1.3 ]",
+  "packages": {
+    "torch": "2.9.1+cu128",
+    "transformers": "4.57.1",
+    "safetensors": "0.8.0",
+    "peft": "0.17.1",
+    "bitsandbytes": "0.48.2",
+    "accelerate": "1.11.0"
+  },
+  "tensor_count": 311,
+  "data_bytes": 4063479808,
+  "shards": [
+    {
+      "name": "model-00001-of-00002.safetensors",
+      "target_blob": "169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5",
+      "header_bytes": 35648,
+      "file_bytes": 3441185608,
+      "tensor_count": 310,
+      "data_bytes": 3441149952,
+      "dtype_set": [
+        "BF16"
+      ]
+    },
+    {
+      "name": "model-00002-of-00002.safetensors",
+      "target_blob": "912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9",
+      "header_bytes": 120,
+      "file_bytes": 622329984,
+      "tensor_count": 1,
+      "data_bytes": 622329856,
+      "dtype_set": [
+        "BF16"
+      ]
+    }
+  ],
+  "tensor_index_agrees": true,
+  "contiguous_data_and_bounds_agree": true,
+  "torch_imported": false,
+  "model_load_attempts": 0,
+  "mmap_attempts": 0,
+  "optimizer_updates": 0,
+  "loader_source_sha256": "bf1c6b2a43cf7c36fb79f37c981424dd6ae78eb863fcaa5d2a37e76c9828611d",
+  "index_sha256": "0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d",
+  "limitation": "Header/index checks and installed-version inspection only; not mmap or tensor loading validation."
+}

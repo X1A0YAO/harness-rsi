@@ -1,0 +1,12 @@
+{
+  "status": "PASS_PROPOSAL_CPU_ONLY",
+  "synthetic_mmap_test_bytes": 65536,
+  "real_checkpoint_mmap_attempts": 0,
+  "new_model_load_attempts": 0,
+  "native_checkpoint_copy_created": false,
+  "false_approval_rejected": true,
+  "model_runtime_validated": false,
+  "torch_imported": false,
+  "plan_sha256": "9966c794c6565673bddb7283db7a9fe9c3244304968392be7635c4f4aa6acea6",
+  "negative_test_stderr": "Traceback (most recent call last):\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/load_diagnostic_v1/run_load_probe.py\", line 170, in <module>\n    raise SystemExit(main())\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/load_diagnostic_v1/run_load_probe.py\", line 161, in main\n    plan = check(args.approval_file)\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/load_diagnostic_v1/run_load_probe.py\", line 49, in check\n    raise PermissionError('New load-only approval for this exact plan is required')\nPermissionError: New load-only approval for this exact plan is required\n"
+}

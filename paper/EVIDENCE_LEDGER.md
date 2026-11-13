@@ -86,3 +86,10 @@ the loading fault's root cause remains unknown. The original RUNNING manifest is
 stale, not proof of a live process. See [the failure report](../bottleneck_diagnostics/REPORT.md)
 and separate EXECUTION_STATUS.json. No automatic retry was performed. This does not
 resolve conditional expressibility, RL variance, capacity, or transfer questions.
+
+Read-only follow-up checks all311checkpoint tensors against the shard index, shape
+byte sizes, contiguous offsets and file bounds; these pass. The installed
+safetensors0.8.0matches the historical round1/round3dependency records. These checks
+do not verify runtime mmap or GPU behavior. A separate, unexecuted load-only proposal
+and CPU admission tests are in bottleneck_diagnostics/load_diagnostic_v1/REVIEW.md;
+no model reload, cache migration or additional training has occurred in that follow-up.
