@@ -261,3 +261,12 @@ controls pass across 180 strict checks and 30 direct detections. Nonlinguistic
 strings pass pure-language checks while case/compound checks reject them. These
 handwritten boundary cases are not actual model scores or exploit rates. No model,
 GPU or training retry occurred; the real-task capability gate remains pending.
+# Offline stage-cache cost contract (2026-11-14 02:08)
+
+The [completed CPU accounting audit](overnight_exploration_20261113/stage_cache_v1/REPORT.md)
+preserves all 1,152 trials and complete lossless traces. For four distinct proposals,
+Full mock generation calls are 24 without reuse, 20 with per-parent paired nonces,
+or 17 with a shared nonce and stage reuse; Outcome remains 8. These are hash-backend
+contract counts, not model speedups, measured variances or learning results. The
+stopped training stays stopped; no GPU/model/training work was added overnight.
+

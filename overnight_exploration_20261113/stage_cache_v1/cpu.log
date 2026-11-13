@@ -1,0 +1,22 @@
+{
+  "status": "PASS_CPU_STAGE_CACHE_CONTRACT",
+  "trials": 1152,
+  "mock_backend_calls": 16002,
+  "logical_episodes": 10656,
+  "checks": [
+    "All cached outputs match no-cache counterparts",
+    "Task-ID access checked before lookup",
+    "Nonce/Executor/tokenizer/precision/decoding/task changes invalidate stage identity",
+    "Draft identity excludes only downstream review instruction",
+    "Actor-enabled Executor metadata rejected"
+  ],
+  "counts": {
+    "real_Executor_calls": 0,
+    "verifier_calls": 0,
+    "LLM_calls": 0,
+    "GPU_calls": 0,
+    "training_updates": 0,
+    "paid_API_calls": 0
+  },
+  "elapsed_seconds": 1.5170361970000004
+}

@@ -49,3 +49,9 @@ venv/ensurepip阶段停止，未下载依赖、未执行checker、无动态风�
 原环境失败保留、累计修复尝试为1，原训练和优化器尝试不重跑；见
 [只读定位](../overnight_exploration_20261113/bootstrap_readonly_v1/REPORT.md)及
 [修复/判分夹具](../overnight_exploration_20261113/verifier_repair_v2/REPORT.md)。
+
+02:08更新：[阶段缓存成本合同](../overnight_exploration_20261113/stage_cache_v1/REPORT.md)
+一次CPU检查通过1152trial。互异G4的Full模拟调用从无复用24降到每parent配对nonce20，
+共同nonce17；Sparse16→14/12.9375，Outcome8。计入预热并保留重复/no-op情景。
+这是执行图的有条件计数，不是模型加速、实测梯度方差或学习收益；不可据此改写
+旧toy预算/排名。噪声设计与各方法统一缓存政策将决定未来成本比较的合法性。

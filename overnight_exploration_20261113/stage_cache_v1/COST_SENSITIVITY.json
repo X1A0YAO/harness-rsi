@@ -1,0 +1,102 @@
+{
+  "status": "ANALYTIC_SCENARIOS_NOT_MEASURED_LATENCY",
+  "rows": [
+    {
+      "review_to_draft_unit_cost": 0.5,
+      "nonce_design": "shared",
+      "hypothetical_costs": {
+        "O": 6.0,
+        "F": 11.0,
+        "S": 8.9375
+      },
+      "Full_to_Outcome_variance_ratio_threshold": 0.5454545454545454,
+      "Sparse_to_Outcome_variance_ratio_threshold": 0.6713286713286714,
+      "Full_to_Sparse_variance_ratio_threshold": 0.8125
+    },
+    {
+      "review_to_draft_unit_cost": 0.5,
+      "nonce_design": "paired_per_parent",
+      "hypothetical_costs": {
+        "O": 6.0,
+        "F": 14.0,
+        "S": 10.0
+      },
+      "Full_to_Outcome_variance_ratio_threshold": 0.42857142857142855,
+      "Sparse_to_Outcome_variance_ratio_threshold": 0.6,
+      "Full_to_Sparse_variance_ratio_threshold": 0.7142857142857143
+    },
+    {
+      "review_to_draft_unit_cost": 1.0,
+      "nonce_design": "shared",
+      "hypothetical_costs": {
+        "O": 8.0,
+        "F": 17.0,
+        "S": 12.9375
+      },
+      "Full_to_Outcome_variance_ratio_threshold": 0.47058823529411764,
+      "Sparse_to_Outcome_variance_ratio_threshold": 0.6183574879227053,
+      "Full_to_Sparse_variance_ratio_threshold": 0.7610294117647058
+    },
+    {
+      "review_to_draft_unit_cost": 1.0,
+      "nonce_design": "paired_per_parent",
+      "hypothetical_costs": {
+        "O": 8.0,
+        "F": 20.0,
+        "S": 14.0
+      },
+      "Full_to_Outcome_variance_ratio_threshold": 0.4,
+      "Sparse_to_Outcome_variance_ratio_threshold": 0.5714285714285714,
+      "Full_to_Sparse_variance_ratio_threshold": 0.7
+    },
+    {
+      "review_to_draft_unit_cost": 2.0,
+      "nonce_design": "shared",
+      "hypothetical_costs": {
+        "O": 12.0,
+        "F": 29.0,
+        "S": 20.9375
+      },
+      "Full_to_Outcome_variance_ratio_threshold": 0.41379310344827586,
+      "Sparse_to_Outcome_variance_ratio_threshold": 0.573134328358209,
+      "Full_to_Sparse_variance_ratio_threshold": 0.7219827586206896
+    },
+    {
+      "review_to_draft_unit_cost": 2.0,
+      "nonce_design": "paired_per_parent",
+      "hypothetical_costs": {
+        "O": 12.0,
+        "F": 32.0,
+        "S": 22.0
+      },
+      "Full_to_Outcome_variance_ratio_threshold": 0.375,
+      "Sparse_to_Outcome_variance_ratio_threshold": 0.5454545454545454,
+      "Full_to_Sparse_variance_ratio_threshold": 0.6875
+    },
+    {
+      "review_to_draft_unit_cost": 4.0,
+      "nonce_design": "shared",
+      "hypothetical_costs": {
+        "O": 20.0,
+        "F": 53.0,
+        "S": 36.9375
+      },
+      "Full_to_Outcome_variance_ratio_threshold": 0.37735849056603776,
+      "Sparse_to_Outcome_variance_ratio_threshold": 0.5414551607445008,
+      "Full_to_Sparse_variance_ratio_threshold": 0.6969339622641509
+    },
+    {
+      "review_to_draft_unit_cost": 4.0,
+      "nonce_design": "paired_per_parent",
+      "hypothetical_costs": {
+        "O": 20.0,
+        "F": 56.0,
+        "S": 38.0
+      },
+      "Full_to_Outcome_variance_ratio_threshold": 0.35714285714285715,
+      "Sparse_to_Outcome_variance_ratio_threshold": 0.5263157894736842,
+      "Full_to_Sparse_variance_ratio_threshold": 0.6785714285714286
+    }
+  ],
+  "assumptions": "Fixed policy, unbiased raw independent-group estimators; criterion v*C only. Not clipped/AdamW learning, reward validity or transfer."
+}

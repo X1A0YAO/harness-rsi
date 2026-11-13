@@ -371,6 +371,26 @@ no training attempt was restarted. Formal constraint scores still need a separat
 task-utility interpretation and costed quality controls. These engineering and
 fixture checks do not establish that proposer RL improves a language-task harness.
 
+### 6.2 Execution-graph reuse and the cost estimand
+
+A separate deterministic hash-backend audit checks 1,152 fixed trials spanning
+proposal duplication, nonce designs, cache policies and charged parent prewarming.
+All cached generated-output lists match their no-cache counterparts. For four
+distinct proposals in a draft-then-review graph, cold O/F/S mock generation counts
+are 8/24/16 without reuse, 8/20/14 with per-parent paired nonces and stage reuse,
+and 8/17/12.9375 with a shared nonce and stage reuse. Sparse counts are exact means
+over all 16 independently uniform deletion-choice configurations. Parent warm-up
+is charged, not treated as free; permissions are checked before cache lookup.
+
+Under the stated independent-group, unbiased raw-estimator and additive-cost
+assumptions, a variance-times-cost comparison depends on this execution graph.
+For equal draft/review unit costs, the Full/Outcome variance-ratio threshold is
+8/17 with shared-nonce reuse rather than the no-reuse 1/3. This is a conditional
+accounting calculation, not measured latency, variance, model speedup or learning
+advantage. Shared random numbers can alter noise dependence, and the old synthetic
+learning runs did not execute this graph. Their budgets or rankings are not revised.
+See the [cost contract and complete traces](../overnight_exploration_20261113/stage_cache_v1/REPORT.md).
+
 ## 7. Limitations, reproducibility and completion gaps
 
 The action space, task distribution and reward are synthetic and tiny. Training has

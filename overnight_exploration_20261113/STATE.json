@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-14T01:29:22.2265107+08:00",
+  "updated_at": "2026-11-14T02:07:21.5526268+08:00",
   "phase": "OFFLINE_ONLY_ORIGINAL_EXPERIMENT_FAILED",
   "original_execution_status": "STOP_NO_RETRY",
   "original_updates_completed": 16,
@@ -34,7 +34,10 @@
     "direct_language_detector_calls": 30,
     "verifier_fixture_grid_executions": 1,
     "verifier_fixture_grid_retries": 0,
-    "bootstrap_readonly_diagnostics": 1
+    "bootstrap_readonly_diagnostics": 1,
+    "stage_cache_CPU_attempts": 1,
+    "stage_cache_retries": 0,
+    "stage_cache_mock_backend_calls": 16002
   },
   "terminal_attempts": [
     {
@@ -53,10 +56,10 @@
   ],
   "live_handles": [],
   "next_actions": [
-    "Keep original long-training and optimizer failures terminal; no GPU in overnight scope",
-    "Do not change frozen candidate IDs or official scores to hide evaluator boundary findings",
-    "Define costed task-utility/degeneracy evaluation before reviewing any real model pilot",
-    "Continue evidence-driven offline protocol work; no new experiments after 08:00; final morning report by08:30"
+    "Keep failed long training and optimizer maps terminal; no overnight GPU or real Harness inference",
+    "Freeze actual-input/cache/nonce semantics and costed task-utility before any model pilot review",
+    "Do not infer real speedup, gradient variance or learning from deterministic mock counts",
+    "No new experiments after08:00; final morning report by08:30 and pause the existing heartbeat"
   ],
   "new_experiment_cutoff": "2026-11-14T08:00:00+08:00",
   "report_deadline": "2026-11-14T08:30:00+08:00",
@@ -76,12 +79,12 @@
       "paper/MECHANISM_STATUS_20261113.md",
       "paper/MANUSCRIPT.md"
     ],
-    "tracked_bytes_before_state_refresh": 172057122.0,
-    "conservative_reserved_bytes": 173105698.0,
+    "tracked_bytes_before_state_refresh": 177121443.0,
+    "conservative_reserved_bytes": 178170019.0,
     "limit_bytes": 2147483648,
     "note": "Full file sizes counted conservatively; 1MiB reserved for mutable records."
   },
-  "last_live_process_snapshot": "overnight_exploration_20261113/RUNTIME_SNAPSHOT_0128.json",
+  "last_live_process_snapshot": "overnight_exploration_20261113/RUNTIME_SNAPSHOT_0210.json",
   "completed_offline_steps": [
     {
       "scope": "ifeval_metadata_v1",
@@ -130,6 +133,16 @@
       "strict_calls": 180,
       "controls_passed": 44,
       "models_or_GPU_or_training": 0
+    },
+    {
+      "scope": "stage_cache_v1",
+      "status": "PASS_SAVED_TRACE_ACCOUNTING",
+      "trials": 1152,
+      "mock_backend_calls": 16002,
+      "logical_episodes": 10656,
+      "actual_model_verifier_GPU_training_paid_API_calls": 0,
+      "execution_attempts": 1,
+      "retries": 0
     }
   ],
   "latest_publication_receipt": "overnight_exploration_20261113/PUBLICATION_RECEIPT_001.json"

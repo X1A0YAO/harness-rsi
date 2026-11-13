@@ -1,0 +1,30 @@
+{
+  "status": "PASS_SAVED_TRACE_ACCOUNTING",
+  "trials_checked": 1152,
+  "mock_call_lines_checked": 16002,
+  "logical_episodes_checked": 10656,
+  "all_cache_outputs_equal_no_cache": true,
+  "prewarm_fully_charged": true,
+  "archives": [
+    {
+      "archive": "mock_calls.jsonl.gz",
+      "bytes": 63360,
+      "sha256": "eec17ad2e7d9bf3ffb4e55eb0ac5d1b21c3b915fd43cf37974a44fcc8a1ee10d",
+      "uncompressed": "mock_calls.jsonl",
+      "uncompressed_sha256": "9c4a292e74afcd398c970ccf7eabbce5c59de21f31f09f202417da857e6b5db2"
+    },
+    {
+      "archive": "trials.jsonl.gz",
+      "bytes": 19645,
+      "sha256": "a64a63a8343f58ac187db6a8427e51d05a046ade90731c083712dbae2843aced",
+      "uncompressed": "trials.jsonl",
+      "uncompressed_sha256": "01c4f44494890d612383bb8a8ff3f7ecd9f0f1b60e7e741b2d81c9ce4ab9d623"
+    }
+  ],
+  "source_sha256": "87d0514e25b2f0b9a8b30fb8dcfa87f6f53b9a1dca0cd60b5b795a58dfd6945c",
+  "input_sha256": {
+    "RESULTS.json": "4df4a3aab73b017802c8265bd2e1f8c805484f2f682cb928cea6b1e40c7fd866"
+  },
+  "real_Executor_or_verifier_calls": 0,
+  "hypothetical_sensitivity_not_runtime_evidence": true
+}
