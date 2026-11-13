@@ -212,3 +212,10 @@ L2 mismatch 0.039697 versus 0.060383 after backward: a 34.26% reduction, below t
 halving criterion. All probabilities reproduced exactly and parameters were unchanged.
 The measurement/audit passed, while the scaling-only signal was not met. Full arrays
 remain local with hashes. No long training, optimizer updates or extra paths followed.
+
+A [CPU-only fixed-vector robustness audit](bottleneck_diagnostics/response_robustness_cpu_v1/REPORT.md)
+finds that all eight t=16 inner-product signs survive the measured reconstruction-error
+bound, including the two negative XOR entries. It also measures strong concentration
+in common state-gradient directions. These qualify the numerical evidence without
+claiming finite-step responses, model-capacity limits or AdamW causality. No model
+operations or training were run for this analysis.

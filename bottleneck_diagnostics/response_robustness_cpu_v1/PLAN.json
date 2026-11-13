@@ -1,0 +1,17 @@
+{
+  "scope": "Read saved t=16 A and C rows only; exact vector arithmetic, not new model measurements",
+  "endpoints": 1,
+  "gram_shape": [8, 8],
+  "spectra": ["raw Gram", "unit-row cosine Gram"],
+  "state_contrasts": ["constant", "x", "y", "xy"],
+  "model_loads": 0,
+  "model_forwards": 0,
+  "model_backwards": 0,
+  "optimizer_updates": 0,
+  "new_history_maps": 0,
+  "paid_API_calls": 0,
+  "timeout_seconds": 180,
+  "max_extra_cpu_arrays_bytes": 268435456,
+  "retry": false,
+  "stop": "source hash, finite/shape, PSD or exact vector bound inconsistency; no model escalation"
+}

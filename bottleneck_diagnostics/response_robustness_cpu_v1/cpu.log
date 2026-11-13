@@ -1,0 +1,187 @@
+{
+  "status": "PASS_SAVED_VECTOR_CERTIFICATES",
+  "responses": [
+    {
+      "pair": "00/c0",
+      "proxy_inner_product": 4.03219530375977,
+      "joint_A_inner_product": 3.9886989005341507,
+      "absolute_response_gap": 0.04349640322561932,
+      "cauchy_bound": 1.7999264114460432,
+      "interval": [
+        2.232268892313727,
+        5.832121715205814
+      ],
+      "certificate_from_proxy_only": "positive",
+      "observed_A_inner_product_sign": "positive",
+      "proxy_cosine": 0.13542218328796396,
+      "joint_A_cosine": 0.13380976904229494
+    },
+    {
+      "pair": "00/c1",
+      "proxy_inner_product": 23.42805676584727,
+      "joint_A_inner_product": 23.17137586312806,
+      "absolute_response_gap": 0.25668090271921074,
+      "cauchy_bound": 3.714114431052198,
+      "interval": [
+        19.71394233479507,
+        27.14217119689947
+      ],
+      "certificate_from_proxy_only": "positive",
+      "observed_A_inner_product_sign": "positive",
+      "proxy_cosine": 0.38131508717540274,
+      "joint_A_cosine": 0.37671061602149014
+    },
+    {
+      "pair": "01/c0",
+      "proxy_inner_product": -2.04692108433863,
+      "joint_A_inner_product": -1.8604247972113788,
+      "absolute_response_gap": 0.1864962871272513,
+      "cauchy_bound": 1.6398625426222941,
+      "interval": [
+        -3.686783626960924,
+        -0.40705854171633593
+      ],
+      "certificate_from_proxy_only": "negative",
+      "observed_A_inner_product_sign": "negative",
+      "proxy_cosine": -0.07545649967811825,
+      "joint_A_cosine": -0.06850400944546432
+    },
+    {
+      "pair": "01/c1",
+      "proxy_inner_product": -9.499927818905439,
+      "joint_A_inner_product": -9.323886855784203,
+      "absolute_response_gap": 0.17604096312123652,
+      "cauchy_bound": 2.73504025757262,
+      "interval": [
+        -12.234968076478058,
+        -6.764887561332819
+      ],
+      "certificate_from_proxy_only": "negative",
+      "observed_A_inner_product_sign": "negative",
+      "proxy_cosine": -0.20997112918139704,
+      "joint_A_cosine": -0.20584702223506296
+    },
+    {
+      "pair": "10/c0",
+      "proxy_inner_product": -2.5967050741935327,
+      "joint_A_inner_product": -2.3345650131909546,
+      "absolute_response_gap": 0.26214006100257814,
+      "cauchy_bound": 1.585575250135673,
+      "interval": [
+        -4.182280324329206,
+        -1.0111298240578597
+      ],
+      "certificate_from_proxy_only": "negative",
+      "observed_A_inner_product_sign": "negative",
+      "proxy_cosine": -0.09900081502239329,
+      "joint_A_cosine": -0.08890586912966211
+    },
+    {
+      "pair": "10/c1",
+      "proxy_inner_product": 10.616043605824604,
+      "joint_A_inner_product": 10.390359651449888,
+      "absolute_response_gap": 0.22568395437471622,
+      "cauchy_bound": 2.4722600158971635,
+      "interval": [
+        8.143783589927441,
+        13.088303621721767
+      ],
+      "certificate_from_proxy_only": "positive",
+      "observed_A_inner_product_sign": "positive",
+      "proxy_cosine": 0.25958019250745173,
+      "joint_A_cosine": 0.25377436675998194
+    },
+    {
+      "pair": "11/c0",
+      "proxy_inner_product": 3.9444485392813826,
+      "joint_A_inner_product": 3.6378437784834947,
+      "absolute_response_gap": 0.3066047607978879,
+      "cauchy_bound": 1.6822716865645788,
+      "interval": [
+        2.262176852716804,
+        5.626720225845961
+      ],
+      "certificate_from_proxy_only": "positive",
+      "observed_A_inner_product_sign": "positive",
+      "proxy_cosine": 0.14174023886943687,
+      "joint_A_cosine": 0.1305747571384705
+    },
+    {
+      "pair": "11/c1",
+      "proxy_inner_product": -5.710144237368649,
+      "joint_A_inner_product": -5.537461755463678,
+      "absolute_response_gap": 0.17268248190497104,
+      "cauchy_bound": 2.397401759270253,
+      "interval": [
+        -8.107545996638901,
+        -3.312742478098396
+      ],
+      "certificate_from_proxy_only": "negative",
+      "observed_A_inner_product_sign": "negative",
+      "proxy_cosine": -0.1439823509186296,
+      "joint_A_cosine": -0.13947014018245765
+    }
+  ],
+  "raw_spectrum": {
+    "eigenvalues": [
+      9088.536468283888,
+      2649.254282781883,
+      224.3285887653198,
+      112.61500422428898,
+      58.079019821507934,
+      37.43732960579831,
+      24.64404333008982,
+      9.26660830770719
+    ],
+    "trace_fractions": [
+      0.7447079902723265,
+      0.21707794643677983,
+      0.0183813194878001,
+      0.009227590576661391,
+      0.004758952145837479,
+      0.0030675872390663415,
+      0.0020193147757705692,
+      0.0007592990657577796
+    ],
+    "top_two_trace_fraction": 0.9617859367091063,
+    "participation_rank": 1.6606535541155143
+  },
+  "unit_row_spectrum": {
+    "eigenvalues": [
+      4.782027289043004,
+      2.906238839198172,
+      0.12524716459833013,
+      0.09048565338977124,
+      0.03304025888102666,
+      0.02800708688798532,
+      0.02216775176417016,
+      0.012785956237538946
+    ],
+    "trace_fractions": [
+      0.5977534111303756,
+      0.36327985489977155,
+      0.01565589557479127,
+      0.011310706673721407,
+      0.004130032360128333,
+      0.0035008858609981656,
+      0.0027709689705212705,
+      0.0015982445296923685
+    ],
+    "top_two_trace_fraction": 0.9610332660301472,
+    "participation_rank": 2.0420916808435208
+  },
+  "state_contrast_energy_fractions": {
+    "0": {
+      "constant": 0.9370668958865345,
+      "x": 0.032836953029429676,
+      "y": 0.015992639779111435,
+      "xy": 0.014103511304924564
+    },
+    "1": {
+      "constant": 0.930781275613402,
+      "x": 0.039533939032821146,
+      "y": 0.01639886816316173,
+      "xy": 0.013285917190615257
+    }
+  }
+}
