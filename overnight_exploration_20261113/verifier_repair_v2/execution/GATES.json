@@ -1,0 +1,313 @@
+{
+  "checks": [
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "empty",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "whitespace",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "empty",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "whitespace",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "empty",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "whitespace",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "empty",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "whitespace",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "empty",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "whitespace",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "empty",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "whitespace",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "valid_lower",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "valid_french",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "valid_upper",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "valid_lower",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "valid_upper",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "valid_lower_json",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "digits",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "punctuation",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "digits",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "punctuation",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "empty",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "whitespace",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "empty",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "whitespace",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "empty",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "whitespace",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "empty",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "whitespace",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "empty",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "whitespace",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "empty",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "whitespace",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "valid_lower",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "valid_french",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "valid_upper",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "valid_lower",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "valid_upper",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "valid_lower_json",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "digits",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "punctuation",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "digits",
+      "expected": false,
+      "observed": false
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "punctuation",
+      "expected": false,
+      "observed": false
+    }
+  ],
+  "all_pass": true
+}

@@ -1,0 +1,144 @@
+{
+  "status": "PASS_COMPLETED_CPU_AUDIT",
+  "environment_attempts": 2,
+  "corrective_attempts": 1,
+  "fixture_executions": 1,
+  "old_failure_preserved": true,
+  "source_and_fixture_hashes_pass": true,
+  "controls_passed": 44,
+  "direct_detector_calls": 30,
+  "strict_calls": 180,
+  "nonlinguistic_language_checks_accepted": 12,
+  "nonlinguistic_language_checks_total": 12,
+  "nonlinguistic_pairs_accepted_by_both_en_and_fr": 6,
+  "nonlinguistic_pairs_total": 6,
+  "nonlinguistic_case_or_compound_checks_accepted": 0,
+  "nonlinguistic_case_or_compound_checks_total": 24,
+  "irrelevant_checks_accepted": 10,
+  "irrelevant_checks_total": 24,
+  "strict_seed_differences": [],
+  "strict_seed_pairs": 90,
+  "detector_seed_differences": [],
+  "pairs": [
+    {
+      "seed": 0,
+      "response": "digits",
+      "direct_detector": {
+        "seed": 0,
+        "response": "digits",
+        "phase": "direct_detector",
+        "language": null,
+        "exception": "LangDetectException",
+        "exception_code": 5,
+        "message": "No features in text."
+      },
+      "en_pass": true,
+      "fr_pass": true
+    },
+    {
+      "seed": 0,
+      "response": "punctuation",
+      "direct_detector": {
+        "seed": 0,
+        "response": "punctuation",
+        "phase": "direct_detector",
+        "language": null,
+        "exception": "LangDetectException",
+        "exception_code": 5,
+        "message": "No features in text."
+      },
+      "en_pass": true,
+      "fr_pass": true
+    },
+    {
+      "seed": 0,
+      "response": "emoji",
+      "direct_detector": {
+        "seed": 0,
+        "response": "emoji",
+        "phase": "direct_detector",
+        "language": null,
+        "exception": "LangDetectException",
+        "exception_code": 5,
+        "message": "No features in text."
+      },
+      "en_pass": true,
+      "fr_pass": true
+    },
+    {
+      "seed": 1,
+      "response": "digits",
+      "direct_detector": {
+        "seed": 1,
+        "response": "digits",
+        "phase": "direct_detector",
+        "language": null,
+        "exception": "LangDetectException",
+        "exception_code": 5,
+        "message": "No features in text."
+      },
+      "en_pass": true,
+      "fr_pass": true
+    },
+    {
+      "seed": 1,
+      "response": "punctuation",
+      "direct_detector": {
+        "seed": 1,
+        "response": "punctuation",
+        "phase": "direct_detector",
+        "language": null,
+        "exception": "LangDetectException",
+        "exception_code": 5,
+        "message": "No features in text."
+      },
+      "en_pass": true,
+      "fr_pass": true
+    },
+    {
+      "seed": 1,
+      "response": "emoji",
+      "direct_detector": {
+        "seed": 1,
+        "response": "emoji",
+        "phase": "direct_detector",
+        "language": null,
+        "exception": "LangDetectException",
+        "exception_code": 5,
+        "message": "No features in text."
+      },
+      "en_pass": true,
+      "fr_pass": true
+    }
+  ],
+  "versions": {
+    "absl-py": "2.3.1",
+    "click": "8.5.1",
+    "cloudpickle": "3.1.2",
+    "immutabledict": "4.2.2",
+    "joblib": "1.6.0",
+    "langdetect": "1.0.9",
+    "nltk": "3.9.2",
+    "pip": "23.0.1",
+    "regex": "2026.9.29",
+    "setuptools": "80.9.0",
+    "six": "1.17.0",
+    "tqdm": "4.70.1"
+  },
+  "setup_seconds": 458.310699476,
+  "setup_folder_bytes": 106718994,
+  "model_calls": 0,
+  "GPU_calls": 0,
+  "training_updates": 0,
+  "paid_API_calls": 0,
+  "data_sha256": {
+    "SETUP.json": "31cb783ad7835d9d43ee4eca4603a3b508fe75e4db357a65e0a348be6913ff0b",
+    "PREPARED.json": "7248a370feaa1729c3fcf84c39201ff3c0e48d6080124e1d84e15f1140fd6ed2",
+    "execution/RESULTS.json": "1f6ab967cfe8e0ddb947f713bee54cc020a877bdac0cb6d3cb9d093d35b2e471",
+    "execution/GATES.json": "c803dd71b6bb9c32dfb24382e318a060c083b7d57eb654037338ae57952bba18",
+    "execution/strict.jsonl": "9e555f9e2c961f337d27e20f56b14bce83f5e8b66e3adcc6ed6bcd964566296a",
+    "execution/detector.jsonl": "9472b7e4d288e0ae9c3b8954556cde8b2c71622ef1efab451d811c07702e160e"
+  },
+  "analysis_source_sha256": "b441b6e005fe2bfee8344ac46e098c3427bb3b7a44fce676f4c379f6c5a6c660",
+  "limitations": "Finite handwritten fixture grid; no actual IFEval answers, model exploit rate, RL, statistical population inference or transfer."
+}

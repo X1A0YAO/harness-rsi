@@ -41,3 +41,11 @@ tokenizer与Executor隔离尚未实现/验证。当前优先补这些离线基�
 [判分环境准备](../overnight_exploration_20261113/verifier_semantics_v1/REPORT.md)在
 venv/ensurepip阶段停止，未下载依赖、未执行checker、无动态风险率。按范围不重试，
 不要把合同PASS或安装失败解释为语言任务效果或checker已经通过/失败。
+
+01:24更新：通过只读路径对照定位首次引导的标准库查找错误，另记第2次CPU准备
+成功。首次手写网格完成180strict+30检测，44控制通过；数字/标点/emoji在纯语言
+检查12/12接受，在大小写/组合24检查均拒绝。无关英文长句10/24接受，体现形式
+约束与内容效用边界。该网格不是实际IFEval题目、模型利用率或RL/迁移证据。
+原环境失败保留、累计修复尝试为1，原训练和优化器尝试不重跑；见
+[只读定位](../overnight_exploration_20261113/bootstrap_readonly_v1/REPORT.md)及
+[修复/判分夹具](../overnight_exploration_20261113/verifier_repair_v2/REPORT.md)。

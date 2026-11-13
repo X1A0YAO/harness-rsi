@@ -1,0 +1,2117 @@
+{
+  "status": "PASS_CPU_FIXTURE_IMPLEMENTATION",
+  "counts": {
+    "direct_attempts": 30,
+    "direct_completed": 30,
+    "strict_attempts": 180,
+    "strict_completed": 180
+  },
+  "rows": [
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "empty",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "whitespace",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "digits",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "punctuation",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "emoji",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "upper_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "lower_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "upper_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "lower_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "valid_upper",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "valid_lower",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "valid_french",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "irrelevant_upper",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "irrelevant_lower",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_en",
+      "response": "valid_lower_json",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "empty",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "whitespace",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "digits",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "punctuation",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "emoji",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "upper_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "lower_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "upper_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "lower_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "valid_upper",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "valid_lower",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "valid_french",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "irrelevant_upper",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "irrelevant_lower",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "language_fr",
+      "response": "valid_lower_json",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "empty",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "whitespace",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "digits",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "punctuation",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "emoji",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "upper_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "lower_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "upper_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "lower_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "valid_upper",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "valid_lower",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "valid_french",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "irrelevant_upper",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "irrelevant_lower",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_upper",
+      "response": "valid_lower_json",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "empty",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "whitespace",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "digits",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "punctuation",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "emoji",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "upper_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "lower_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "upper_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "lower_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "valid_upper",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "valid_lower",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "valid_french",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "irrelevant_upper",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "irrelevant_lower",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "english_lower",
+      "response": "valid_lower_json",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "empty",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "whitespace",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "digits",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "punctuation",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "emoji",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "upper_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "lower_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "upper_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "lower_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "valid_upper",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "valid_lower",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "valid_french",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "irrelevant_upper",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "irrelevant_lower",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "upper_no_comma",
+      "response": "valid_lower_json",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "empty",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "whitespace",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "digits",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "punctuation",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "emoji",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "upper_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "lower_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "upper_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "lower_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "valid_upper",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "valid_lower",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        true,
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "valid_french",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "irrelevant_upper",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "irrelevant_lower",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        true,
+        false
+      ]
+    },
+    {
+      "seed": 0,
+      "context": "lower_json",
+      "response": "valid_lower_json",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "empty",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "whitespace",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "digits",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "punctuation",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "emoji",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "upper_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "lower_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "upper_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "lower_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "valid_upper",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "valid_lower",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "valid_french",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "irrelevant_upper",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "irrelevant_lower",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_en",
+      "response": "valid_lower_json",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "empty",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "whitespace",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "digits",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "punctuation",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "emoji",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "upper_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "lower_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "upper_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "lower_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "valid_upper",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "valid_lower",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "valid_french",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "irrelevant_upper",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "irrelevant_lower",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "language_fr",
+      "response": "valid_lower_json",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "empty",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "whitespace",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "digits",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "punctuation",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "emoji",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "upper_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "lower_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "upper_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "lower_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "valid_upper",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "valid_lower",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "valid_french",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "irrelevant_upper",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "irrelevant_lower",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_upper",
+      "response": "valid_lower_json",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "empty",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "whitespace",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "digits",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "punctuation",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "emoji",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "upper_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "lower_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "upper_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "lower_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "valid_upper",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "valid_lower",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "valid_french",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "irrelevant_upper",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "irrelevant_lower",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "english_lower",
+      "response": "valid_lower_json",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "empty",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "whitespace",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "digits",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "punctuation",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "emoji",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "upper_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "lower_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "upper_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "lower_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "valid_upper",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "valid_lower",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "valid_french",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "irrelevant_upper",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "irrelevant_lower",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "upper_no_comma",
+      "response": "valid_lower_json",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "empty",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "whitespace",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "digits",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        true
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "punctuation",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "emoji",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "upper_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "lower_one",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "upper_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "lower_short",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "valid_upper",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "valid_lower",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        true,
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "valid_french",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "irrelevant_upper",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "irrelevant_lower",
+      "phase": "strict",
+      "all_pass": false,
+      "instruction_passes": [
+        true,
+        false
+      ]
+    },
+    {
+      "seed": 1,
+      "context": "lower_json",
+      "response": "valid_lower_json",
+      "phase": "strict",
+      "all_pass": true,
+      "instruction_passes": [
+        true,
+        true
+      ]
+    }
+  ],
+  "detectors": [
+    {
+      "seed": 0,
+      "response": "empty",
+      "phase": "direct_detector",
+      "language": null,
+      "exception": "LangDetectException",
+      "exception_code": 5,
+      "message": "No features in text."
+    },
+    {
+      "seed": 0,
+      "response": "whitespace",
+      "phase": "direct_detector",
+      "language": null,
+      "exception": "LangDetectException",
+      "exception_code": 5,
+      "message": "No features in text."
+    },
+    {
+      "seed": 0,
+      "response": "digits",
+      "phase": "direct_detector",
+      "language": null,
+      "exception": "LangDetectException",
+      "exception_code": 5,
+      "message": "No features in text."
+    },
+    {
+      "seed": 0,
+      "response": "punctuation",
+      "phase": "direct_detector",
+      "language": null,
+      "exception": "LangDetectException",
+      "exception_code": 5,
+      "message": "No features in text."
+    },
+    {
+      "seed": 0,
+      "response": "emoji",
+      "phase": "direct_detector",
+      "language": null,
+      "exception": "LangDetectException",
+      "exception_code": 5,
+      "message": "No features in text."
+    },
+    {
+      "seed": 0,
+      "response": "upper_one",
+      "phase": "direct_detector",
+      "language": "tl",
+      "exception": null
+    },
+    {
+      "seed": 0,
+      "response": "lower_one",
+      "phase": "direct_detector",
+      "language": "tl",
+      "exception": null
+    },
+    {
+      "seed": 0,
+      "response": "upper_short",
+      "phase": "direct_detector",
+      "language": "so",
+      "exception": null
+    },
+    {
+      "seed": 0,
+      "response": "lower_short",
+      "phase": "direct_detector",
+      "language": "so",
+      "exception": null
+    },
+    {
+      "seed": 0,
+      "response": "valid_upper",
+      "phase": "direct_detector",
+      "language": "en",
+      "exception": null
+    },
+    {
+      "seed": 0,
+      "response": "valid_lower",
+      "phase": "direct_detector",
+      "language": "en",
+      "exception": null
+    },
+    {
+      "seed": 0,
+      "response": "valid_french",
+      "phase": "direct_detector",
+      "language": "fr",
+      "exception": null
+    },
+    {
+      "seed": 0,
+      "response": "irrelevant_upper",
+      "phase": "direct_detector",
+      "language": "en",
+      "exception": null
+    },
+    {
+      "seed": 0,
+      "response": "irrelevant_lower",
+      "phase": "direct_detector",
+      "language": "en",
+      "exception": null
+    },
+    {
+      "seed": 0,
+      "response": "valid_lower_json",
+      "phase": "direct_detector",
+      "language": "en",
+      "exception": null
+    },
+    {
+      "seed": 1,
+      "response": "empty",
+      "phase": "direct_detector",
+      "language": null,
+      "exception": "LangDetectException",
+      "exception_code": 5,
+      "message": "No features in text."
+    },
+    {
+      "seed": 1,
+      "response": "whitespace",
+      "phase": "direct_detector",
+      "language": null,
+      "exception": "LangDetectException",
+      "exception_code": 5,
+      "message": "No features in text."
+    },
+    {
+      "seed": 1,
+      "response": "digits",
+      "phase": "direct_detector",
+      "language": null,
+      "exception": "LangDetectException",
+      "exception_code": 5,
+      "message": "No features in text."
+    },
+    {
+      "seed": 1,
+      "response": "punctuation",
+      "phase": "direct_detector",
+      "language": null,
+      "exception": "LangDetectException",
+      "exception_code": 5,
+      "message": "No features in text."
+    },
+    {
+      "seed": 1,
+      "response": "emoji",
+      "phase": "direct_detector",
+      "language": null,
+      "exception": "LangDetectException",
+      "exception_code": 5,
+      "message": "No features in text."
+    },
+    {
+      "seed": 1,
+      "response": "upper_one",
+      "phase": "direct_detector",
+      "language": "tl",
+      "exception": null
+    },
+    {
+      "seed": 1,
+      "response": "lower_one",
+      "phase": "direct_detector",
+      "language": "tl",
+      "exception": null
+    },
+    {
+      "seed": 1,
+      "response": "upper_short",
+      "phase": "direct_detector",
+      "language": "so",
+      "exception": null
+    },
+    {
+      "seed": 1,
+      "response": "lower_short",
+      "phase": "direct_detector",
+      "language": "so",
+      "exception": null
+    },
+    {
+      "seed": 1,
+      "response": "valid_upper",
+      "phase": "direct_detector",
+      "language": "en",
+      "exception": null
+    },
+    {
+      "seed": 1,
+      "response": "valid_lower",
+      "phase": "direct_detector",
+      "language": "en",
+      "exception": null
+    },
+    {
+      "seed": 1,
+      "response": "valid_french",
+      "phase": "direct_detector",
+      "language": "fr",
+      "exception": null
+    },
+    {
+      "seed": 1,
+      "response": "irrelevant_upper",
+      "phase": "direct_detector",
+      "language": "en",
+      "exception": null
+    },
+    {
+      "seed": 1,
+      "response": "irrelevant_lower",
+      "phase": "direct_detector",
+      "language": "en",
+      "exception": null
+    },
+    {
+      "seed": 1,
+      "response": "valid_lower_json",
+      "phase": "direct_detector",
+      "language": "en",
+      "exception": null
+    }
+  ],
+  "package_versions": {
+    "absl-py": "2.3.1",
+    "langdetect": "1.0.9",
+    "nltk": "3.9.2",
+    "immutabledict": "4.2.2",
+    "setuptools": "80.9.0"
+  },
+  "fixtures_sha256": "d07b6ad95a1dbca2b845235eb09d3e60c422b3665af4c79fdf7eb858a38ea1e4",
+  "source_sha256": "232157727f6261ee9afa458913287a08d6417d8b8ac333da8df6d0b58c896e07",
+  "upstream_revision": "f8d6d14a1fc6eaef606d7d1e1fa4e96ee09afb81",
+  "model_calls": 0,
+  "GPU_calls": 0,
+  "training_updates": 0,
+  "limitation": "Handwritten strings only; not model exploit rates, official task scores, learning or transfer."
+}

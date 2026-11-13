@@ -341,9 +341,17 @@ The proposed change-case holdout therefore means that one family is absent from 
 training; it is not a guarantee of wholly disjoint family sets. Half of the selected
 48 OOD/support items also contain familiar families. Moreover, three upstream
 language-related checkers return success on a specified language-detection exception;
-33 of those 48 items involve these checkers. This static finding motivates a
-degenerate-output audit before optimization. No actual exploit frequency or model
-reward hacking has been measured. See the [source audit and candidate splits](../overnight_exploration_20261113/ifeval_metadata_v1/REPORT.md).
+33 of those 48 items involve these checkers. After one failed environment bootstrap,
+read-only localization and a separately counted CPU correction enable the first
+fixed fixture grid. Across two predetermined detector seeds, three nonlinguistic
+strings pass both pure-English and pure-French checks (12 accepted checks); the
+same strings are rejected by all 24 case/compound checks. Irrelevant but suitably
+formatted English sentences pass 10 of 24 additional fixture checks. All 44
+implementation controls pass. These are selected handwritten inputs, not actual
+IFEval task responses or a model exploit-rate estimate. The static 33-item
+association must not be relabeled as 33 exploitable items. See the
+[source audit](../overnight_exploration_20261113/ifeval_metadata_v1/REPORT.md) and
+[completed CPU fixtures](../overnight_exploration_20261113/verifier_repair_v2/REPORT.md).
 
 The prospective harness has independently proposed drafting and self-review text
 slots around a fixed two-generation Executor. Deletion restores a parent slot.
@@ -357,11 +365,11 @@ reservation-before-call budget boundaries on handwritten fixtures. A subsequent
 [v2 journal contract](../overnight_exploration_20261113/contract_v2/REPORT.md) binds
 actual frozen task IDs, persists fsync-backed snapshots and checks receipt-derived
 resource conservation on mock calls. It has no model runner, tokenizer validation,
-proved sampler/adapter isolation or physical crash/concurrency validation. An
-attempt to prepare an isolated verifier environment stops at venv/ensurepip before
-dependency downloads, leaving the planned dynamic checker tests unexecuted. These
-engineering and data checks are preparation, not additional empirical evidence
-that proposer RL improves a language-task harness.
+proved sampler/adapter isolation or physical crash/concurrency validation. The
+first verifier setup failure is retained separately from the counted correction;
+no training attempt was restarted. Formal constraint scores still need a separate
+task-utility interpretation and costed quality controls. These engineering and
+fixture checks do not establish that proposer RL improves a language-task harness.
 
 ## 7. Limitations, reproducibility and completion gaps
 

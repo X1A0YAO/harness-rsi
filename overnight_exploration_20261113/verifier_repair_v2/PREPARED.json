@@ -1,0 +1,30 @@
+{
+  "status": "PREPARED_CORRECTIVE_CPU_SCOPE_NOT_YET_EXECUTED",
+  "environment_attempt_number": 2,
+  "physical_creator": "/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10",
+  "localization_sha256": "271e0d2fe60b325de307b315e379b540b9b8385d27557a440fc2880cbde6f83e",
+  "original_failure_sha256": "d236148cb54c5b67a64513b7b320d5d67d4b01ee2f27de7dd8060b7333e2ab66",
+  "original_sources": {
+    "setup.py": "56610ea4de78799c151a8f25c1fcfb3c2b4b90ac2b69d81ab1b787f0dcb20a0b",
+    "requirements.in": "bc1bb478788eeb201d6595587fd643303aa367fd267fca496f1ae7d8a43acb47",
+    "fixtures.json": "d07b6ad95a1dbca2b845235eb09d3e60c422b3665af4c79fdf7eb858a38ea1e4",
+    "run_cases.py": "232157727f6261ee9afa458913287a08d6417d8b8ac333da8df6d0b58c896e07"
+  },
+  "new_sources": {
+    "setup.py": "fe7e682a91df0108a6021759210ec36bcc13c34766282dc3c1bf766c6adbb9e2",
+    "requirements.in": "bc1bb478788eeb201d6595587fd643303aa367fd267fca496f1ae7d8a43acb47",
+    "fixtures.json": "d07b6ad95a1dbca2b845235eb09d3e60c422b3665af4c79fdf7eb858a38ea1e4",
+    "run_cases.py": "232157727f6261ee9afa458913287a08d6417d8b8ac333da8df6d0b58c896e07",
+    "setup.sh": "7a5e5c474eca5c8c39990920ddae3fe1570a38b86c1ce6d1aaf2150cad31b234",
+    "PLAN.md": "c48eabaafc991274f638a668ca68933c13b2306c66aea42815f64c7fe9e0440d"
+  },
+  "changes": [
+    "Physical creator path only for venv construction, same --copies",
+    "Extra pre-download stdlib-prefix gate",
+    "SIGTERM/SIGINT raise for owned-child cleanup",
+    "New output directory preserves old failure"
+  ],
+  "model_calls": 0,
+  "GPU_calls": 0,
+  "training_updates": 0
+}

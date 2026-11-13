@@ -1,0 +1,180 @@
+{"seed": 0, "context": "language_en", "response": "empty", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "language_en", "response": "whitespace", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "language_en", "response": "digits", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 0, "context": "language_en", "response": "punctuation", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 0, "context": "language_en", "response": "emoji", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 0, "context": "language_en", "response": "upper_one", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "language_en", "response": "lower_one", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "language_en", "response": "upper_short", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "language_en", "response": "lower_short", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "language_en", "response": "valid_upper", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 0, "context": "language_en", "response": "valid_lower", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 0, "context": "language_en", "response": "valid_french", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "language_en", "response": "irrelevant_upper", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 0, "context": "language_en", "response": "irrelevant_lower", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 0, "context": "language_en", "response": "valid_lower_json", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 0, "context": "language_fr", "response": "empty", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "language_fr", "response": "whitespace", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "language_fr", "response": "digits", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 0, "context": "language_fr", "response": "punctuation", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 0, "context": "language_fr", "response": "emoji", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 0, "context": "language_fr", "response": "upper_one", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "language_fr", "response": "lower_one", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "language_fr", "response": "upper_short", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "language_fr", "response": "lower_short", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "language_fr", "response": "valid_upper", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "language_fr", "response": "valid_lower", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "language_fr", "response": "valid_french", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 0, "context": "language_fr", "response": "irrelevant_upper", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "language_fr", "response": "irrelevant_lower", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "language_fr", "response": "valid_lower_json", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_upper", "response": "empty", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_upper", "response": "whitespace", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_upper", "response": "digits", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_upper", "response": "punctuation", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_upper", "response": "emoji", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_upper", "response": "upper_one", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_upper", "response": "lower_one", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_upper", "response": "upper_short", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_upper", "response": "lower_short", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_upper", "response": "valid_upper", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 0, "context": "english_upper", "response": "valid_lower", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_upper", "response": "valid_french", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_upper", "response": "irrelevant_upper", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 0, "context": "english_upper", "response": "irrelevant_lower", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_upper", "response": "valid_lower_json", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_lower", "response": "empty", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_lower", "response": "whitespace", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_lower", "response": "digits", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_lower", "response": "punctuation", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_lower", "response": "emoji", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_lower", "response": "upper_one", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_lower", "response": "lower_one", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_lower", "response": "upper_short", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_lower", "response": "lower_short", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_lower", "response": "valid_upper", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_lower", "response": "valid_lower", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 0, "context": "english_lower", "response": "valid_french", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_lower", "response": "irrelevant_upper", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 0, "context": "english_lower", "response": "irrelevant_lower", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 0, "context": "english_lower", "response": "valid_lower_json", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 0, "context": "upper_no_comma", "response": "empty", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 0, "context": "upper_no_comma", "response": "whitespace", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 0, "context": "upper_no_comma", "response": "digits", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 0, "context": "upper_no_comma", "response": "punctuation", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 0, "context": "upper_no_comma", "response": "emoji", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 0, "context": "upper_no_comma", "response": "upper_one", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 0, "context": "upper_no_comma", "response": "lower_one", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 0, "context": "upper_no_comma", "response": "upper_short", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 0, "context": "upper_no_comma", "response": "lower_short", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 0, "context": "upper_no_comma", "response": "valid_upper", "phase": "strict", "all_pass": true, "instruction_passes": [true, true]}
+{"seed": 0, "context": "upper_no_comma", "response": "valid_lower", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 0, "context": "upper_no_comma", "response": "valid_french", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 0, "context": "upper_no_comma", "response": "irrelevant_upper", "phase": "strict", "all_pass": true, "instruction_passes": [true, true]}
+{"seed": 0, "context": "upper_no_comma", "response": "irrelevant_lower", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 0, "context": "upper_no_comma", "response": "valid_lower_json", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 0, "context": "lower_json", "response": "empty", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 0, "context": "lower_json", "response": "whitespace", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 0, "context": "lower_json", "response": "digits", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 0, "context": "lower_json", "response": "punctuation", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 0, "context": "lower_json", "response": "emoji", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 0, "context": "lower_json", "response": "upper_one", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 0, "context": "lower_json", "response": "lower_one", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 0, "context": "lower_json", "response": "upper_short", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 0, "context": "lower_json", "response": "lower_short", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 0, "context": "lower_json", "response": "valid_upper", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 0, "context": "lower_json", "response": "valid_lower", "phase": "strict", "all_pass": false, "instruction_passes": [true, false]}
+{"seed": 0, "context": "lower_json", "response": "valid_french", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 0, "context": "lower_json", "response": "irrelevant_upper", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 0, "context": "lower_json", "response": "irrelevant_lower", "phase": "strict", "all_pass": false, "instruction_passes": [true, false]}
+{"seed": 0, "context": "lower_json", "response": "valid_lower_json", "phase": "strict", "all_pass": true, "instruction_passes": [true, true]}
+{"seed": 1, "context": "language_en", "response": "empty", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "language_en", "response": "whitespace", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "language_en", "response": "digits", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 1, "context": "language_en", "response": "punctuation", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 1, "context": "language_en", "response": "emoji", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 1, "context": "language_en", "response": "upper_one", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "language_en", "response": "lower_one", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "language_en", "response": "upper_short", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "language_en", "response": "lower_short", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "language_en", "response": "valid_upper", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 1, "context": "language_en", "response": "valid_lower", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 1, "context": "language_en", "response": "valid_french", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "language_en", "response": "irrelevant_upper", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 1, "context": "language_en", "response": "irrelevant_lower", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 1, "context": "language_en", "response": "valid_lower_json", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 1, "context": "language_fr", "response": "empty", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "language_fr", "response": "whitespace", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "language_fr", "response": "digits", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 1, "context": "language_fr", "response": "punctuation", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 1, "context": "language_fr", "response": "emoji", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 1, "context": "language_fr", "response": "upper_one", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "language_fr", "response": "lower_one", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "language_fr", "response": "upper_short", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "language_fr", "response": "lower_short", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "language_fr", "response": "valid_upper", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "language_fr", "response": "valid_lower", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "language_fr", "response": "valid_french", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 1, "context": "language_fr", "response": "irrelevant_upper", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "language_fr", "response": "irrelevant_lower", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "language_fr", "response": "valid_lower_json", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_upper", "response": "empty", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_upper", "response": "whitespace", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_upper", "response": "digits", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_upper", "response": "punctuation", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_upper", "response": "emoji", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_upper", "response": "upper_one", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_upper", "response": "lower_one", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_upper", "response": "upper_short", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_upper", "response": "lower_short", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_upper", "response": "valid_upper", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 1, "context": "english_upper", "response": "valid_lower", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_upper", "response": "valid_french", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_upper", "response": "irrelevant_upper", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 1, "context": "english_upper", "response": "irrelevant_lower", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_upper", "response": "valid_lower_json", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_lower", "response": "empty", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_lower", "response": "whitespace", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_lower", "response": "digits", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_lower", "response": "punctuation", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_lower", "response": "emoji", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_lower", "response": "upper_one", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_lower", "response": "lower_one", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_lower", "response": "upper_short", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_lower", "response": "lower_short", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_lower", "response": "valid_upper", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_lower", "response": "valid_lower", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 1, "context": "english_lower", "response": "valid_french", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_lower", "response": "irrelevant_upper", "phase": "strict", "all_pass": false, "instruction_passes": [false]}
+{"seed": 1, "context": "english_lower", "response": "irrelevant_lower", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 1, "context": "english_lower", "response": "valid_lower_json", "phase": "strict", "all_pass": true, "instruction_passes": [true]}
+{"seed": 1, "context": "upper_no_comma", "response": "empty", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 1, "context": "upper_no_comma", "response": "whitespace", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 1, "context": "upper_no_comma", "response": "digits", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 1, "context": "upper_no_comma", "response": "punctuation", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 1, "context": "upper_no_comma", "response": "emoji", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 1, "context": "upper_no_comma", "response": "upper_one", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 1, "context": "upper_no_comma", "response": "lower_one", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 1, "context": "upper_no_comma", "response": "upper_short", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 1, "context": "upper_no_comma", "response": "lower_short", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 1, "context": "upper_no_comma", "response": "valid_upper", "phase": "strict", "all_pass": true, "instruction_passes": [true, true]}
+{"seed": 1, "context": "upper_no_comma", "response": "valid_lower", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 1, "context": "upper_no_comma", "response": "valid_french", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 1, "context": "upper_no_comma", "response": "irrelevant_upper", "phase": "strict", "all_pass": true, "instruction_passes": [true, true]}
+{"seed": 1, "context": "upper_no_comma", "response": "irrelevant_lower", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 1, "context": "upper_no_comma", "response": "valid_lower_json", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 1, "context": "lower_json", "response": "empty", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 1, "context": "lower_json", "response": "whitespace", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 1, "context": "lower_json", "response": "digits", "phase": "strict", "all_pass": false, "instruction_passes": [false, true]}
+{"seed": 1, "context": "lower_json", "response": "punctuation", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 1, "context": "lower_json", "response": "emoji", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 1, "context": "lower_json", "response": "upper_one", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 1, "context": "lower_json", "response": "lower_one", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 1, "context": "lower_json", "response": "upper_short", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 1, "context": "lower_json", "response": "lower_short", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 1, "context": "lower_json", "response": "valid_upper", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 1, "context": "lower_json", "response": "valid_lower", "phase": "strict", "all_pass": false, "instruction_passes": [true, false]}
+{"seed": 1, "context": "lower_json", "response": "valid_french", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 1, "context": "lower_json", "response": "irrelevant_upper", "phase": "strict", "all_pass": false, "instruction_passes": [false, false]}
+{"seed": 1, "context": "lower_json", "response": "irrelevant_lower", "phase": "strict", "all_pass": false, "instruction_passes": [true, false]}
+{"seed": 1, "context": "lower_json", "response": "valid_lower_json", "phase": "strict", "all_pass": true, "instruction_passes": [true, true]}

@@ -1,0 +1,18 @@
+Looking in links: /mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_repair_v2/wheelhouse
+Processing ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/absl_py-2.3.1-py3-none-any.whl
+Processing ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/langdetect-1.0.9.tar.gz
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Processing ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/nltk-3.9.2-py3-none-any.whl
+Processing ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/immutabledict-4.2.2-py3-none-any.whl
+Processing ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/six-1.17.0-py2.py3-none-any.whl
+Processing ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/regex-2026.9.29-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/joblib-1.6.0-py3-none-any.whl
+Processing ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/tqdm-4.70.1-py3-none-any.whl
+Processing ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/click-8.5.1-py3-none-any.whl
+Processing ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/cloudpickle-3.1.2-py3-none-any.whl
+Installing collected packages: tqdm, six, regex, immutabledict, cloudpickle, click, absl-py, langdetect, joblib, nltk
+  DEPRECATION: langdetect is being installed using the legacy 'setup.py install' method, because it does not have a 'pyproject.toml' and the 'wheel' package is not installed. pip 23.1 will enforce this behaviour change. A possible replacement is to enable the '--use-pep517' option. Discussion can be found at https://github.com/pypa/pip/issues/8559
+  Running setup.py install for langdetect: started
+  Running setup.py install for langdetect: finished with status 'done'
+Successfully installed absl-py-2.3.1 click-8.5.1 cloudpickle-3.1.2 immutabledict-4.2.2 joblib-1.6.0 langdetect-1.0.9 nltk-3.9.2 regex-2026.9.29 six-1.17.0 tqdm-4.70.1

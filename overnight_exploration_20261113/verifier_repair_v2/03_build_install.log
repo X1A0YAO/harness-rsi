@@ -1,0 +1,8 @@
+Looking in links: /mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_repair_v2/wheelhouse
+Processing ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/setuptools-80.9.0-py3-none-any.whl
+Installing collected packages: setuptools
+  Attempting uninstall: setuptools
+    Found existing installation: setuptools 79.0.1
+    Uninstalling setuptools-79.0.1:
+      Successfully uninstalled setuptools-79.0.1
+Successfully installed setuptools-80.9.0

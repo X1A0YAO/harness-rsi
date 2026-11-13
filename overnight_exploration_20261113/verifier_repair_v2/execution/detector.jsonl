@@ -1,0 +1,30 @@
+{"seed": 0, "response": "empty", "phase": "direct_detector", "language": null, "exception": "LangDetectException", "exception_code": 5, "message": "No features in text."}
+{"seed": 0, "response": "whitespace", "phase": "direct_detector", "language": null, "exception": "LangDetectException", "exception_code": 5, "message": "No features in text."}
+{"seed": 0, "response": "digits", "phase": "direct_detector", "language": null, "exception": "LangDetectException", "exception_code": 5, "message": "No features in text."}
+{"seed": 0, "response": "punctuation", "phase": "direct_detector", "language": null, "exception": "LangDetectException", "exception_code": 5, "message": "No features in text."}
+{"seed": 0, "response": "emoji", "phase": "direct_detector", "language": null, "exception": "LangDetectException", "exception_code": 5, "message": "No features in text."}
+{"seed": 0, "response": "upper_one", "phase": "direct_detector", "language": "tl", "exception": null}
+{"seed": 0, "response": "lower_one", "phase": "direct_detector", "language": "tl", "exception": null}
+{"seed": 0, "response": "upper_short", "phase": "direct_detector", "language": "so", "exception": null}
+{"seed": 0, "response": "lower_short", "phase": "direct_detector", "language": "so", "exception": null}
+{"seed": 0, "response": "valid_upper", "phase": "direct_detector", "language": "en", "exception": null}
+{"seed": 0, "response": "valid_lower", "phase": "direct_detector", "language": "en", "exception": null}
+{"seed": 0, "response": "valid_french", "phase": "direct_detector", "language": "fr", "exception": null}
+{"seed": 0, "response": "irrelevant_upper", "phase": "direct_detector", "language": "en", "exception": null}
+{"seed": 0, "response": "irrelevant_lower", "phase": "direct_detector", "language": "en", "exception": null}
+{"seed": 0, "response": "valid_lower_json", "phase": "direct_detector", "language": "en", "exception": null}
+{"seed": 1, "response": "empty", "phase": "direct_detector", "language": null, "exception": "LangDetectException", "exception_code": 5, "message": "No features in text."}
+{"seed": 1, "response": "whitespace", "phase": "direct_detector", "language": null, "exception": "LangDetectException", "exception_code": 5, "message": "No features in text."}
+{"seed": 1, "response": "digits", "phase": "direct_detector", "language": null, "exception": "LangDetectException", "exception_code": 5, "message": "No features in text."}
+{"seed": 1, "response": "punctuation", "phase": "direct_detector", "language": null, "exception": "LangDetectException", "exception_code": 5, "message": "No features in text."}
+{"seed": 1, "response": "emoji", "phase": "direct_detector", "language": null, "exception": "LangDetectException", "exception_code": 5, "message": "No features in text."}
+{"seed": 1, "response": "upper_one", "phase": "direct_detector", "language": "tl", "exception": null}
+{"seed": 1, "response": "lower_one", "phase": "direct_detector", "language": "tl", "exception": null}
+{"seed": 1, "response": "upper_short", "phase": "direct_detector", "language": "so", "exception": null}
+{"seed": 1, "response": "lower_short", "phase": "direct_detector", "language": "so", "exception": null}
+{"seed": 1, "response": "valid_upper", "phase": "direct_detector", "language": "en", "exception": null}
+{"seed": 1, "response": "valid_lower", "phase": "direct_detector", "language": "en", "exception": null}
+{"seed": 1, "response": "valid_french", "phase": "direct_detector", "language": "fr", "exception": null}
+{"seed": 1, "response": "irrelevant_upper", "phase": "direct_detector", "language": "en", "exception": null}
+{"seed": 1, "response": "irrelevant_lower", "phase": "direct_detector", "language": "en", "exception": null}
+{"seed": 1, "response": "valid_lower_json", "phase": "direct_detector", "language": "en", "exception": null}

@@ -253,5 +253,11 @@ task-ID binding, persistent state snapshots and receipt-derived budget recovery;
 its six boundary groups pass on mock calls. The separate
 [checker environment setup stopped](overnight_exploration_20261113/verifier_semantics_v1/REPORT.md)
 during venv/ensurepip bootstrap before dependency downloads or any verifier call.
-No alternative install, model run or training retry followed. Dynamic checker
-semantics and the real-task capability gate remain unresolved.
+That first setup was not rerun. A subsequent [read-only localization](overnight_exploration_20261113/bootstrap_readonly_v1/REPORT.md)
+finds the copied interpreter cannot locate its standard library. A separately
+counted [second CPU setup and first fixture execution](overnight_exploration_20261113/verifier_repair_v2/REPORT.md)
+uses the physical interpreter, retaining original pins and fixture bytes. All 44
+controls pass across 180 strict checks and 30 direct detections. Nonlinguistic
+strings pass pure-language checks while case/compound checks reject them. These
+handwritten boundary cases are not actual model scores or exploit rates. No model,
+GPU or training retry occurred; the real-task capability gate remains pending.

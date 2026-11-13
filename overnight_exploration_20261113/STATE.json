@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-14T00:47:00.7761374+08:00",
+  "updated_at": "2026-11-14T01:29:22.2265107+08:00",
   "phase": "OFFLINE_ONLY_ORIGINAL_EXPERIMENT_FAILED",
   "original_execution_status": "STOP_NO_RETRY",
   "original_updates_completed": 16,
@@ -25,11 +25,16 @@
     "metadata_audit_attempts": 1,
     "contract_test_attempts": 1,
     "source_file_download_bytes": 308885,
-    "verifier_environment_attempts": 1,
-    "verifier_environment_retries": 0,
-    "dynamic_verifier_calls": 0,
+    "verifier_environment_attempts": 2,
+    "verifier_environment_retries": 1,
+    "dynamic_verifier_calls": 180,
     "contract_v2_test_attempts": 1,
-    "verifier_readonly_admission_checks": 1
+    "verifier_readonly_admission_checks": 1,
+    "verifier_corrective_CPU_attempts": 1,
+    "direct_language_detector_calls": 30,
+    "verifier_fixture_grid_executions": 1,
+    "verifier_fixture_grid_retries": 0,
+    "bootstrap_readonly_diagnostics": 1
   },
   "terminal_attempts": [
     {
@@ -48,10 +53,10 @@
   ],
   "live_handles": [],
   "next_actions": [
-    "Keep long-training, optimizer and verifier-environment attempts terminal without retries",
-    "Preserve bootstrap failure; no dynamic checker or task-performance result exists",
-    "Use validated contracts for further offline cost and protocol design; no model execution",
-    "Update morning report and propose concrete next review; no new experiments after 08:00"
+    "Keep original long-training and optimizer failures terminal; no GPU in overnight scope",
+    "Do not change frozen candidate IDs or official scores to hide evaluator boundary findings",
+    "Define costed task-utility/degeneracy evaluation before reviewing any real model pilot",
+    "Continue evidence-driven offline protocol work; no new experiments after 08:00; final morning report by08:30"
   ],
   "new_experiment_cutoff": "2026-11-14T08:00:00+08:00",
   "report_deadline": "2026-11-14T08:30:00+08:00",
@@ -71,12 +76,12 @@
       "paper/MECHANISM_STATUS_20261113.md",
       "paper/MANUSCRIPT.md"
     ],
-    "tracked_bytes_before_state_refresh": 64899844.0,
-    "conservative_reserved_bytes": 65948420.0,
+    "tracked_bytes_before_state_refresh": 172057122.0,
+    "conservative_reserved_bytes": 173105698.0,
     "limit_bytes": 2147483648,
     "note": "Full file sizes counted conservatively; 1MiB reserved for mutable records."
   },
-  "last_live_process_snapshot": "overnight_exploration_20261113/RUNTIME_SNAPSHOT_0040.json",
+  "last_live_process_snapshot": "overnight_exploration_20261113/RUNTIME_SNAPSHOT_0128.json",
   "completed_offline_steps": [
     {
       "scope": "ifeval_metadata_v1",
@@ -106,6 +111,25 @@
       "fixture_receipts": 16,
       "actual_model_or_verifier_calls": 0,
       "execution_ready": false
+    },
+    {
+      "scope": "bootstrap_readonly_v1",
+      "status": "COMPLETE_READONLY_DIAGNOSTIC",
+      "CPU_children": 4,
+      "environment_creations": 0,
+      "pip_commands": 0
+    },
+    {
+      "scope": "verifier_repair_v2",
+      "status": "PASS_COMPLETED_CPU_AUDIT",
+      "unified_exec_session": 91937,
+      "terminal_exit_code": 0,
+      "environment_attempt_number": 2,
+      "fixture_execution_number": 1,
+      "direct_detector_calls": 30,
+      "strict_calls": 180,
+      "controls_passed": 44,
+      "models_or_GPU_or_training": 0
     }
   ],
   "latest_publication_receipt": "overnight_exploration_20261113/PUBLICATION_RECEIPT_001.json"

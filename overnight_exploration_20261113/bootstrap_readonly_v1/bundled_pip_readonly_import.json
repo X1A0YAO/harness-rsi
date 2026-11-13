@@ -1,0 +1,8 @@
+{
+  "probe": "bundled_pip_readonly_import",
+  "executable": "/mnt/d/Proj/harness-rsi/.venv-round1/bin/python",
+  "returncode": 0,
+  "stdout": "{\"bundles\": [{\"name\": \"pip-23.0.1-py3-none-any.whl\", \"bytes\": 2055563, \"sha256\": \"236bcb61156d76c4b8a05821b988c7b8c35bf0da28a4b614e8d6ab5212c25c6f\"}, {\"name\": \"setuptools-79.0.1-py3-none-any.whl\", \"bytes\": 1256281, \"sha256\": \"e147c0549f27767ba362f9da434eab9c5dc0045d5304feb602a0af001089fc51\"}], \"pip_imported\": true, \"pip_version\": \"23.0.1\", \"pip_origin\": \"/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/ensurepip/_bundled/pip-23.0.1-py3-none-any.whl/pip/__init__.py\", \"torch_imported\": false}\n",
+  "stderr": "",
+  "elapsed_seconds": 0.13117931899999968
+}

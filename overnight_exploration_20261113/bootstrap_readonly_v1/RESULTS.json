@@ -1,0 +1,63 @@
+{
+  "status": "COMPLETE_READONLY_DIAGNOSTIC",
+  "probes": [
+    {
+      "probe": "original_venv",
+      "executable": "/mnt/d/Proj/harness-rsi/.venv-round1/bin/python",
+      "returncode": 0,
+      "stdout": "{\"executable\": \"/mnt/d/Proj/harness-rsi/.venv-round1/bin/python\", \"base_executable\": \"/mnt/d/Proj/harness-rsi/.venv-round1/bin/python\", \"prefix\": \"/mnt/d/Proj/harness-rsi/.venv-round1\", \"base_prefix\": \"/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu\", \"path\": [\"/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python310.zip\", \"/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10\", \"/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/lib-dynload\", \"/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages\"], \"imports\": {\"encodings\": {\"ok\": true, \"file\": \"/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/encodings/__init__.py\"}, \"ssl\": {\"ok\": true, \"file\": \"/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/ssl.py\"}, \"zlib\": {\"ok\": true, \"file\": null}, \"ensurepip\": {\"ok\": true, \"file\": \"/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/ensurepip/__init__.py\", \"bundled_pip_version\": \"23.0.1\"}}, \"torch_imported\": false}\n",
+      "stderr": "",
+      "elapsed_seconds": 0.08053659099999999
+    },
+    {
+      "probe": "failed_copied_venv",
+      "executable": "/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_semantics_v1/.venv/bin/python",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Could not find platform independent libraries <prefix>\nCould not find platform dependent libraries <exec_prefix>\nConsider setting $PYTHONHOME to <prefix>[:<exec_prefix>]\nPython path configuration:\n  PYTHONHOME = (not set)\n  PYTHONPATH = (not set)\n  program name = '/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_semantics_v1/.venv/bin/python'\n  isolated = 1\n  environment = 0\n  user site = 0\n  import site = 1\n  sys._base_executable = '/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_semantics_v1/.venv/bin/python'\n  sys.base_prefix = '/install'\n  sys.base_exec_prefix = '/install'\n  sys.platlibdir = 'lib'\n  sys.executable = '/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_semantics_v1/.venv/bin/python'\n  sys.prefix = '/install'\n  sys.exec_prefix = '/install'\n  sys.path = [\n    '/install/lib/python310.zip',\n    '/install/lib/python3.10',\n    '/install/lib/lib-dynload',\n  ]\nFatal Python error: init_fs_encoding: failed to get the Python codec of the filesystem encoding\nPython runtime state: core initialized\nModuleNotFoundError: No module named 'encodings'\n\nCurrent thread 0x0000763095210740 (most recent call first):\n  <no Python frame>\n",
+      "elapsed_seconds": 0.05547718799999979
+    },
+    {
+      "probe": "physical_base",
+      "executable": "/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10",
+      "returncode": 0,
+      "stdout": "{\"executable\": \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10\", \"base_executable\": \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10\", \"prefix\": \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu\", \"base_prefix\": \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu\", \"path\": [\"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/lib/python310.zip\", \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/lib/python3.10\", \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/lib/python3.10/lib-dynload\", \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/lib/python3.10/site-packages\"], \"imports\": {\"encodings\": {\"ok\": true, \"file\": \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/lib/python3.10/encodings/__init__.py\"}, \"ssl\": {\"ok\": true, \"file\": \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/lib/python3.10/ssl.py\"}, \"zlib\": {\"ok\": true, \"file\": null}, \"ensurepip\": {\"ok\": true, \"file\": \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/lib/python3.10/ensurepip/__init__.py\", \"bundled_pip_version\": \"23.0.1\"}}, \"torch_imported\": false}\n",
+      "stderr": "",
+      "elapsed_seconds": 0.036115957000000254
+    },
+    {
+      "probe": "bundled_pip_readonly_import",
+      "executable": "/mnt/d/Proj/harness-rsi/.venv-round1/bin/python",
+      "returncode": 0,
+      "stdout": "{\"bundles\": [{\"name\": \"pip-23.0.1-py3-none-any.whl\", \"bytes\": 2055563, \"sha256\": \"236bcb61156d76c4b8a05821b988c7b8c35bf0da28a4b614e8d6ab5212c25c6f\"}, {\"name\": \"setuptools-79.0.1-py3-none-any.whl\", \"bytes\": 1256281, \"sha256\": \"e147c0549f27767ba362f9da434eab9c5dc0045d5304feb602a0af001089fc51\"}], \"pip_imported\": true, \"pip_version\": \"23.0.1\", \"pip_origin\": \"/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/ensurepip/_bundled/pip-23.0.1-py3-none-any.whl/pip/__init__.py\", \"torch_imported\": false}\n",
+      "stderr": "",
+      "elapsed_seconds": 0.13117931899999968
+    }
+  ],
+  "anchors_unchanged_sha256": {
+    "/mnt/d/Proj/harness-rsi/.venv-round1/bin/python": "473dd9c9a03e0b41ba35f986afd9bb13162d7ac7aa5d44d4dfdf75a2e19c9989",
+    "/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_semantics_v1/.venv/bin/python": "473dd9c9a03e0b41ba35f986afd9bb13162d7ac7aa5d44d4dfdf75a2e19c9989",
+    "/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10": "473dd9c9a03e0b41ba35f986afd9bb13162d7ac7aa5d44d4dfdf75a2e19c9989",
+    "/mnt/d/Proj/harness-rsi/.venv-round1/pyvenv.cfg": "0a4704e41dc83e3ae28f75c70ab252a1aa2342d8245302978cdd2ba3201e478a",
+    "/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_semantics_v1/.venv/pyvenv.cfg": "fea138e42c33540e1c11be227fc2691e08b60b8d512ddf9297984dda6fee8cfb",
+    "/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_semantics_v1/SETUP_FAILURE.json": "d236148cb54c5b67a64513b7b320d5d67d4b01ee2f27de7dd8060b7333e2ab66",
+    "/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_semantics_v1/setup.py": "56610ea4de78799c151a8f25c1fcfb3c2b4b90ac2b69d81ab1b787f0dcb20a0b",
+    "/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_semantics_v1/fixtures.json": "d07b6ad95a1dbca2b845235eb09d3e60c422b3665af4c79fdf7eb858a38ea1e4"
+  },
+  "resolved_physical_base": "/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10",
+  "source_sha256": "14606400bf8d2bbace94c88ff3e6c5fee2e73dfaaa8796b3e2fc6f3b22205c8d",
+  "plan_sha256": "9f6ead74ef1ce5a8c7a52d67bbe52d770e5620c4491c4b540140653c28224777",
+  "elapsed_seconds": 0.5778854919999996,
+  "counts": {
+    "CPU_children": 4,
+    "environment_creations": 0,
+    "ensurepip_bootstrap_calls": 0,
+    "pip_commands": 0,
+    "package_installs": 0,
+    "verifier_calls": 0,
+    "model_calls": 0,
+    "GPU_calls": 0,
+    "training_updates": 0,
+    "paid_API_calls": 0
+  }
+}

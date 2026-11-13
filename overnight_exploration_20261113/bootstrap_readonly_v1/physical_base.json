@@ -1,0 +1,8 @@
+{
+  "probe": "physical_base",
+  "executable": "/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10",
+  "returncode": 0,
+  "stdout": "{\"executable\": \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10\", \"base_executable\": \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10\", \"prefix\": \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu\", \"base_prefix\": \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu\", \"path\": [\"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/lib/python310.zip\", \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/lib/python3.10\", \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/lib/python3.10/lib-dynload\", \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/lib/python3.10/site-packages\"], \"imports\": {\"encodings\": {\"ok\": true, \"file\": \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/lib/python3.10/encodings/__init__.py\"}, \"ssl\": {\"ok\": true, \"file\": \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/lib/python3.10/ssl.py\"}, \"zlib\": {\"ok\": true, \"file\": null}, \"ensurepip\": {\"ok\": true, \"file\": \"/home/lxy/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/lib/python3.10/ensurepip/__init__.py\", \"bundled_pip_version\": \"23.0.1\"}}, \"torch_imported\": false}\n",
+  "stderr": "",
+  "elapsed_seconds": 0.036115957000000254
+}

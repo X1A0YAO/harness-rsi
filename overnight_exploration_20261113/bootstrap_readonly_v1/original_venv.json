@@ -1,0 +1,8 @@
+{
+  "probe": "original_venv",
+  "executable": "/mnt/d/Proj/harness-rsi/.venv-round1/bin/python",
+  "returncode": 0,
+  "stdout": "{\"executable\": \"/mnt/d/Proj/harness-rsi/.venv-round1/bin/python\", \"base_executable\": \"/mnt/d/Proj/harness-rsi/.venv-round1/bin/python\", \"prefix\": \"/mnt/d/Proj/harness-rsi/.venv-round1\", \"base_prefix\": \"/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu\", \"path\": [\"/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python310.zip\", \"/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10\", \"/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/lib-dynload\", \"/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages\"], \"imports\": {\"encodings\": {\"ok\": true, \"file\": \"/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/encodings/__init__.py\"}, \"ssl\": {\"ok\": true, \"file\": \"/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/ssl.py\"}, \"zlib\": {\"ok\": true, \"file\": null}, \"ensurepip\": {\"ok\": true, \"file\": \"/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/ensurepip/__init__.py\", \"bundled_pip_version\": \"23.0.1\"}}, \"torch_imported\": false}\n",
+  "stderr": "",
+  "elapsed_seconds": 0.08053659099999999
+}

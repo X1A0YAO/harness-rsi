@@ -1,0 +1,7 @@
+.venv/
+wheelhouse/
+cache/
+tmp/
+vendor/
+__pycache__/
+install_report.json

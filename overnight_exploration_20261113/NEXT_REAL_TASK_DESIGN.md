@@ -40,8 +40,10 @@ Proposer的LoRA只用于生成修改，不能影响Executor。若后续为节省
 原样，两个槽位都不能更改checker、任务、答案、解码或资源上限。
 
 离线进展：新版[预算/task-ID合同](contract_v2/REPORT.md)已通过模拟边界检查；
-真实判分依赖的[隔离环境引导失败](verifier_semantics_v1/REPORT.md)，未执行任何
-checker。因此模型能力探针当前仍未就绪，不能把静态风险计数当成动态判分结果。
+真实判分依赖的[首次隔离引导失败](verifier_semantics_v1/REPORT.md)保留。后续
+[只读定位](bootstrap_readonly_v1/REPORT.md)与明确计数的[第2次CPU准备](verifier_repair_v2/REPORT.md)
+完成首次固定180strict/30直接检测，44控制通过。这里只验证了手写边界案例，
+模型能力探针仍未执行，不能把它换算成真实任务或模型利用率。
 
 三个必须区分的基线是：单次基础回答（另列能力/计算基线）、固定双次人工Harness、
 以及在同样双次Executor预算下使用冻结Proposer进行搜索。单次与双次比较不能
@@ -88,6 +90,10 @@ Executor和配对解码随机设计。这样baseline不依赖本组件动作，�
 已知限制：原始9族共现图连通；当前change_case候选是单族缺席训练，不是所有族
 完全隔离。所选48个OOD/support题中33个涉及语言检测异常时通过的checker，需先
 做退化输出验证。不能因这个发现悄悄换族、改官方分数或据结果删题。
+
+已完成的手写网格观察到三个非语言串通过纯语言检查，但大小写及组合检查对这些
+串均拒绝。无关英文长句能通过某些形式约束。静态33条关联不等于33条已证实漏洞；
+保留原ID和官方指标，并在模型运行前明确内容/退化评价或语义正确性任务及成本。
 
 对资源可行子集的过滤只能使用事前可读的任务元数据，例如外部URL依赖、明确要求
 的最低篇幅是否超过已冻结输出上限。记录所有排除条目/理由，所有方法同一子集；
@@ -165,7 +171,7 @@ IFEval只是一个有可验证反馈的候选，不是已确认的新颖研究�
 ## 一手来源与未解决项
 
 - [官方README](https://github.com/google-research/google-research/blob/master/instruction_following_eval/README.md)：评价入口；未运行。
-- [官方requirements](https://github.com/google-research/google-research/blob/master/instruction_following_eval/requirements.txt)：依赖未固定版本，尚未安装/验证。
+- [官方requirements](https://github.com/google-research/google-research/blob/master/instruction_following_eval/requirements.txt)：上游未固定版本；本地CPU夹具已另存完整版本与分发包hash，覆盖范围见修复报告。
 - [官方strict评价实现](https://github.com/google-research/google-research/blob/master/instruction_following_eval/evaluation_lib.py)：逐约束与整prompt通过标记；不是事实质量判分器。
 - [官方数据卡](https://huggingface.co/datasets/google/IFEval/blob/main/README.md)：字段、规模与许可证信息；正式使用前冻结版本并保留归属。
 - [原论文](https://arxiv.org/abs/2311.07911)：可验证指令的设计目的。

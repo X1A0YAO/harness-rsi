@@ -1,0 +1,8 @@
+{
+  "probe": "failed_copied_venv",
+  "executable": "/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_semantics_v1/.venv/bin/python",
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "Could not find platform independent libraries <prefix>\nCould not find platform dependent libraries <exec_prefix>\nConsider setting $PYTHONHOME to <prefix>[:<exec_prefix>]\nPython path configuration:\n  PYTHONHOME = (not set)\n  PYTHONPATH = (not set)\n  program name = '/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_semantics_v1/.venv/bin/python'\n  isolated = 1\n  environment = 0\n  user site = 0\n  import site = 1\n  sys._base_executable = '/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_semantics_v1/.venv/bin/python'\n  sys.base_prefix = '/install'\n  sys.base_exec_prefix = '/install'\n  sys.platlibdir = 'lib'\n  sys.executable = '/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_semantics_v1/.venv/bin/python'\n  sys.prefix = '/install'\n  sys.exec_prefix = '/install'\n  sys.path = [\n    '/install/lib/python310.zip',\n    '/install/lib/python3.10',\n    '/install/lib/lib-dynload',\n  ]\nFatal Python error: init_fs_encoding: failed to get the Python codec of the filesystem encoding\nPython runtime state: core initialized\nModuleNotFoundError: No module named 'encodings'\n\nCurrent thread 0x0000763095210740 (most recent call first):\n  <no Python frame>\n",
+  "elapsed_seconds": 0.05547718799999979
+}

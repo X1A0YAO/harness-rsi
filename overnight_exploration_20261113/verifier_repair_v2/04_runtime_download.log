@@ -1,0 +1,40 @@
+Collecting absl-py==2.3.1
+  Downloading absl_py-2.3.1-py3-none-any.whl (135 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 135.8/135.8 kB 718.4 kB/s eta 0:00:00
+Collecting langdetect==1.0.9
+  Downloading langdetect-1.0.9.tar.gz (981 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 981.5/981.5 kB 216.5 kB/s eta 0:00:00
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Collecting nltk==3.9.2
+  Downloading nltk-3.9.2-py3-none-any.whl (1.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 200.6 kB/s eta 0:00:00
+Collecting immutabledict==4.2.2
+  Downloading immutabledict-4.2.2-py3-none-any.whl (4.7 kB)
+Collecting six
+  Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Collecting tqdm
+  Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 80.2/80.2 kB 155.4 kB/s eta 0:00:00
+Collecting click
+  Downloading click-8.5.1-py3-none-any.whl (126 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 kB 205.6 kB/s eta 0:00:00
+Collecting joblib
+  Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 306.1/306.1 kB 167.5 kB/s eta 0:00:00
+Collecting regex>=2021.8.3
+  Downloading regex-2026.9.29-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (797 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 797.6/797.6 kB 205.1 kB/s eta 0:00:00
+Collecting cloudpickle>=3.0
+  Downloading cloudpickle-3.1.2-py3-none-any.whl (22 kB)
+Saved ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/absl_py-2.3.1-py3-none-any.whl
+Saved ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/langdetect-1.0.9.tar.gz
+Saved ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/nltk-3.9.2-py3-none-any.whl
+Saved ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/immutabledict-4.2.2-py3-none-any.whl
+Saved ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/regex-2026.9.29-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Saved ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/click-8.5.1-py3-none-any.whl
+Saved ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/joblib-1.6.0-py3-none-any.whl
+Saved ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/six-1.17.0-py2.py3-none-any.whl
+Saved ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/tqdm-4.70.1-py3-none-any.whl
+Saved ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/cloudpickle-3.1.2-py3-none-any.whl
+Successfully downloaded absl-py langdetect nltk immutabledict regex click joblib six tqdm cloudpickle

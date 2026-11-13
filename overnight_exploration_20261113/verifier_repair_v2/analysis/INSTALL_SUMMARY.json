@@ -1,0 +1,115 @@
+{
+  "packages": [
+    {
+      "name": "absl-py",
+      "version": "2.3.1",
+      "requested": true,
+      "download_info": {
+        "url": "file:///mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_repair_v2/wheelhouse/absl_py-2.3.1-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=eeecf07f0c2a93ace0772c92e596ace6d3d3996c042b2128459aaae2a76de11d"
+        }
+      }
+    },
+    {
+      "name": "langdetect",
+      "version": "1.0.9",
+      "requested": true,
+      "download_info": {
+        "url": "file:///mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_repair_v2/wheelhouse/langdetect-1.0.9.tar.gz",
+        "archive_info": {
+          "hash": "sha256=cbc1fef89f8d062739774bd51eda3da3274006b3661d199c2655f6b3f6d605a0"
+        }
+      }
+    },
+    {
+      "name": "nltk",
+      "version": "3.9.2",
+      "requested": true,
+      "download_info": {
+        "url": "file:///mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_repair_v2/wheelhouse/nltk-3.9.2-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=1e209d2b3009110635ed9709a67a1a3e33a10f799490fa71cf4bec218c11c88a"
+        }
+      }
+    },
+    {
+      "name": "immutabledict",
+      "version": "4.2.2",
+      "requested": true,
+      "download_info": {
+        "url": "file:///mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_repair_v2/wheelhouse/immutabledict-4.2.2-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=97c31d098a2c850e93a958badeef765e4736ed7942ec73e439facd764a3a7217"
+        }
+      }
+    },
+    {
+      "name": "regex",
+      "version": "2026.9.29",
+      "requested": false,
+      "download_info": {
+        "url": "file:///mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_repair_v2/wheelhouse/regex-2026.9.29-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+        "archive_info": {
+          "hash": "sha256=4fb41211d2333eb930a51e0546a65999761cf1f572a4da56ef9b8a62966c06f2"
+        }
+      }
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "requested": false,
+      "download_info": {
+        "url": "file:///mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_repair_v2/wheelhouse/click-8.5.1-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37"
+        }
+      }
+    },
+    {
+      "name": "joblib",
+      "version": "1.6.0",
+      "requested": false,
+      "download_info": {
+        "url": "file:///mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_repair_v2/wheelhouse/joblib-1.6.0-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba"
+        }
+      }
+    },
+    {
+      "name": "six",
+      "version": "1.17.0",
+      "requested": false,
+      "download_info": {
+        "url": "file:///mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_repair_v2/wheelhouse/six-1.17.0-py2.py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274"
+        }
+      }
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.1",
+      "requested": false,
+      "download_info": {
+        "url": "file:///mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_repair_v2/wheelhouse/tqdm-4.70.1-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73"
+        }
+      }
+    },
+    {
+      "name": "cloudpickle",
+      "version": "3.1.2",
+      "requested": false,
+      "download_info": {
+        "url": "file:///mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_repair_v2/wheelhouse/cloudpickle-3.1.2-py3-none-any.whl",
+        "archive_info": {
+          "hash": "sha256=9acb47f6afd73f60dc1df93bb801b472f05ff42fa6c84167d25cb206be1fbf4a"
+        }
+      }
+    }
+  ],
+  "full_local_install_report_sha256": "cc6f2618bba3ab5c1d6a658ab719e207e563248a31efcb6b24a2086d2f5ed316"
+}

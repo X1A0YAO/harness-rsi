@@ -1,0 +1,5 @@
+Collecting setuptools==80.9.0
+  Downloading setuptools-80.9.0-py3-none-any.whl (1.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 227.6 kB/s eta 0:00:00
+Saved ./overnight_exploration_20261113/verifier_repair_v2/wheelhouse/setuptools-80.9.0-py3-none-any.whl
+Successfully downloaded setuptools
