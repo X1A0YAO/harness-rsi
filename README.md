@@ -283,3 +283,8 @@ The [five-arm credit/search protocol](overnight_exploration_20261113/gsm8k_candi
 and bounded zero-training pilot proposal are preparation only, not executed real
 Harness learning or task-family OOD transfer. Overnight GPU work remains stopped.
 
+The [CPU-only pilot orchestration](overnight_exploration_20261113/gsm8k_pilot_cpu_v1/REPORT.md)
+now implements support selection, sealed queries, independent slot requests and
+durable EOS/token accounting. All 42 controls pass on scripted mocks; no real
+Qwen tokenizer, model generation, task performance or transfer was tested here.
+

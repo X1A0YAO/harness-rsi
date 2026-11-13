@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-14T02:41:44.8468892+08:00",
+  "updated_at": "2026-11-14T03:02:32.3257431+08:00",
   "phase": "OFFLINE_ONLY_ORIGINAL_EXPERIMENT_FAILED",
   "original_execution_status": "STOP_NO_RETRY",
   "original_updates_completed": 16,
@@ -46,7 +46,11 @@
     "gsm8k_handwritten_fixtures": 20,
     "gsm8k_audit_attempts": 1,
     "gsm8k_source_downloads": 5,
-    "gsm8k_gold_records": 8792
+    "gsm8k_gold_records": 8792,
+    "gsm8k_mock_orchestration_attempts": 1,
+    "gsm8k_mock_orchestration_retries": 0,
+    "gsm8k_synthetic_score_calls": 91,
+    "gsm8k_mock_backend_calls": 194
   },
   "terminal_attempts": [
     {
@@ -65,9 +69,9 @@
   ],
   "live_handles": [],
   "next_actions": [
-    "Keep all failed experiments terminal; overnight GPU/model/real Harness inference remains forbidden",
-    "Implement GSM8K-specific frozen templates, support/query dataflow and bounded generation/ledger with CPU mock checks before any GPU review",
-    "Maintain distinct official/candidate metrics; no family-OOD or learning claim from source/CPU evidence",
+    "Keep old failed experiments terminal; overnight GPU/model/real Harness inference remains forbidden",
+    "Run one bounded CPU-only Qwen tokenizer check for frozen GSM8K templates, legal slot/draft envelopes and parent-feedback contexts",
+    "Do not infer real probability/RNG isolation or learning from scripted mock workflows; real backend and admission still required",
     "No new experiments after08:00; final morning report by08:30 then pause existing heartbeat"
   ],
   "new_experiment_cutoff": "2026-11-14T08:00:00+08:00",
@@ -88,12 +92,12 @@
       "paper/MECHANISM_STATUS_20261113.md",
       "paper/MANUSCRIPT.md"
     ],
-    "tracked_bytes_before_state_refresh": 186765494.0,
-    "conservative_reserved_bytes": 187814070.0,
+    "tracked_bytes_before_state_refresh": 193173982.0,
+    "conservative_reserved_bytes": 194222558.0,
     "limit_bytes": 2147483648,
     "note": "Full file sizes counted conservatively; 1MiB reserved for mutable records."
   },
-  "last_live_process_snapshot": "overnight_exploration_20261113/RUNTIME_SNAPSHOT_0242.json",
+  "last_live_process_snapshot": "overnight_exploration_20261113/RUNTIME_SNAPSHOT_0306.json",
   "completed_offline_steps": [
     {
       "scope": "ifeval_metadata_v1",
@@ -176,7 +180,24 @@
       "fixed_fixtures": 20,
       "model_Executor_GPU_tokenizer_training_calls": 0,
       "pilot_status": "NOT_READY_NOT_AUTHORIZED_TONIGHT"
+    },
+    {
+      "scope": "gsm8k_pilot_cpu_v1",
+      "status": "PASS_SAVED_ORCHESTRATION_TRACE_AUDIT",
+      "session_id": 76897,
+      "terminal_exit_code": 0,
+      "controls": 42,
+      "mock_calls": 194,
+      "synthetic_scores": 91,
+      "actual_model_tokenizer_GPU_training": 0,
+      "real_backend_ready": false
     }
   ],
-  "latest_publication_receipt": "overnight_exploration_20261113/PUBLICATION_RECEIPT_001.json"
+  "historical_initial_publication_receipt": "overnight_exploration_20261113/PUBLICATION_RECEIPT_001.json",
+  "publication_baseline": {
+    "verified_commit": "98fa14512bd252c21db51e79370c9843f3919408",
+    "tree": "2675968fd8cac97f0be98ede1d37b6cf5e4baa35",
+    "receipt_local": "sync/GSM8K_CANDIDATE_PUBLICATION_20261114.json",
+    "recorded_before_current_snapshot_publication": true
+  }
 }

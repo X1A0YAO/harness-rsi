@@ -1,0 +1,412 @@
+{
+  "status": "PASS_CPU_MOCK_ORCHESTRATION_ONLY",
+  "controls_passed": 42,
+  "controls": [
+    "real_catalog_public_fields_only",
+    "pilot_groups_disjoint",
+    "actual_query_cannot_serve_support",
+    "complete_receipt_conservation",
+    "complete_exact_logical_budget",
+    "support_selects_candidate0",
+    "worse_query_does_not_reselect",
+    "four_unique_random_stream_labels",
+    "shared_parent_context_independent_of_children",
+    "natural_language_parent_not_ID_lists",
+    "terminal_in_score_and_cost",
+    "selection_persisted_before_query",
+    "query_swap_receipt_conservation",
+    "query_swap_preserves_selection_and_actor_inputs",
+    "ties_and_cache_receipt_conservation",
+    "fixed_tie_parent_priority",
+    "duplicate_query_cache_not_extra_budget",
+    "query_denied_before_cache_or_backend",
+    "query_denial_receipt_conservation",
+    "query_ID_cannot_enter_actor_feedback",
+    "low_validity_receipt_conservation",
+    "invalid_slots_no_resampling_or_query",
+    "backend_fail_receipt_conservation",
+    "backend_fail_retains_full_reservation",
+    "backend_fail_second_run_no_backend",
+    "usage_mismatch_receipt_conservation",
+    "usage_mismatch_retains_full_reservation",
+    "usage_mismatch_second_run_no_backend",
+    "control_receipt_conservation",
+    "control_retains_full_reservation",
+    "control_second_run_no_backend",
+    "insufficient_budget_receipt_conservation",
+    "budget_prevents_eighth_backend_call",
+    "request_write_failure_receipt_conservation",
+    "request_write_failure_no_backend",
+    "expired_deadline_receipt_conservation",
+    "expired_deadline_prevents_all_inference",
+    "no_model_or_tokenizer_frameworks",
+    "mock_calls_cap",
+    "synthetic_score_cap",
+    "frozen_sources_unchanged",
+    "artifact_cap"
+  ],
+  "cases": [
+    {
+      "case": "complete",
+      "backend_calls": 60,
+      "synthetic_scores": 28,
+      "ledger_records": 209,
+      "pending_or_failed": 0,
+      "resources": {
+        "limits": {
+          "episodes": 28,
+          "calls": 60,
+          "input_tokens": 122880,
+          "output_tokens": 28928
+        },
+        "charged_upper_bound_resources": {
+          "episodes": 28,
+          "calls": 60,
+          "input_tokens": 19110,
+          "output_tokens": 1074
+        },
+        "call_attempts": 60,
+        "completed_measured_calls": 60,
+        "failed_unknown_usage_calls": 0,
+        "pending_or_unstarted_reservations": 0,
+        "completed_measured_input_tokens": 19110,
+        "completed_measured_output_tokens": 1074,
+        "cache_hits": 0,
+        "completed_episodes": 28,
+        "note": "Call attempts here are mock-only in CPU tests; no inference runner is implemented."
+      },
+      "last_hash": "f5ac5bbc3a54e4926054b25192f224b75678ca937cc344fe928948da6218e9a3"
+    },
+    {
+      "case": "query_swap",
+      "backend_calls": 60,
+      "synthetic_scores": 28,
+      "ledger_records": 209,
+      "pending_or_failed": 0,
+      "resources": {
+        "limits": {
+          "episodes": 28,
+          "calls": 60,
+          "input_tokens": 122880,
+          "output_tokens": 28928
+        },
+        "charged_upper_bound_resources": {
+          "episodes": 28,
+          "calls": 60,
+          "input_tokens": 19302,
+          "output_tokens": 1074
+        },
+        "call_attempts": 60,
+        "completed_measured_calls": 60,
+        "failed_unknown_usage_calls": 0,
+        "pending_or_unstarted_reservations": 0,
+        "completed_measured_input_tokens": 19302,
+        "completed_measured_output_tokens": 1074,
+        "cache_hits": 0,
+        "completed_episodes": 28,
+        "note": "Call attempts here are mock-only in CPU tests; no inference runner is implemented."
+      },
+      "last_hash": "4e5c3673ba57886b828d2813e801531c52afdef4bcd173d578920b1c9f87e40e"
+    },
+    {
+      "case": "ties_and_cache",
+      "backend_calls": 52,
+      "synthetic_scores": 28,
+      "ledger_records": 185,
+      "pending_or_failed": 0,
+      "resources": {
+        "limits": {
+          "episodes": 28,
+          "calls": 60,
+          "input_tokens": 122880,
+          "output_tokens": 28928
+        },
+        "charged_upper_bound_resources": {
+          "episodes": 28,
+          "calls": 52,
+          "input_tokens": 17126,
+          "output_tokens": 938
+        },
+        "call_attempts": 52,
+        "completed_measured_calls": 52,
+        "failed_unknown_usage_calls": 0,
+        "pending_or_unstarted_reservations": 0,
+        "completed_measured_input_tokens": 17126,
+        "completed_measured_output_tokens": 938,
+        "cache_hits": 4,
+        "completed_episodes": 28,
+        "note": "Call attempts here are mock-only in CPU tests; no inference runner is implemented."
+      },
+      "last_hash": "945608ac798eb121602a226d5777bda33899a6300069170939abfb216600cc65"
+    },
+    {
+      "case": "query_denial",
+      "backend_calls": 0,
+      "synthetic_scores": 0,
+      "ledger_records": 1,
+      "pending_or_failed": 0,
+      "resources": {
+        "limits": {
+          "episodes": 28,
+          "calls": 60,
+          "input_tokens": 122880,
+          "output_tokens": 28928
+        },
+        "charged_upper_bound_resources": {
+          "episodes": 0,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0
+        },
+        "call_attempts": 0,
+        "completed_measured_calls": 0,
+        "failed_unknown_usage_calls": 0,
+        "pending_or_unstarted_reservations": 0,
+        "completed_measured_input_tokens": 0,
+        "completed_measured_output_tokens": 0,
+        "cache_hits": 0,
+        "completed_episodes": 0,
+        "note": "Call attempts here are mock-only in CPU tests; no inference runner is implemented."
+      },
+      "last_hash": "83a8f92b417916ec083a7465dfe910a8fc6b5f6c4cf4135a5c57d90fa7631407"
+    },
+    {
+      "case": "low_validity",
+      "backend_calls": 12,
+      "synthetic_scores": 4,
+      "ledger_records": 41,
+      "pending_or_failed": 0,
+      "resources": {
+        "limits": {
+          "episodes": 28,
+          "calls": 60,
+          "input_tokens": 122880,
+          "output_tokens": 28928
+        },
+        "charged_upper_bound_resources": {
+          "episodes": 4,
+          "calls": 12,
+          "input_tokens": 6674,
+          "output_tokens": 140
+        },
+        "call_attempts": 12,
+        "completed_measured_calls": 12,
+        "failed_unknown_usage_calls": 0,
+        "pending_or_unstarted_reservations": 0,
+        "completed_measured_input_tokens": 6674,
+        "completed_measured_output_tokens": 140,
+        "cache_hits": 0,
+        "completed_episodes": 4,
+        "note": "Call attempts here are mock-only in CPU tests; no inference runner is implemented."
+      },
+      "last_hash": "564866b835d2cb3e7c3747920d2e24d992fbede695fe897446069ec8809c47a5"
+    },
+    {
+      "case": "backend_fail",
+      "backend_calls": 1,
+      "synthetic_scores": 0,
+      "ledger_records": 5,
+      "pending_or_failed": 1,
+      "resources": {
+        "limits": {
+          "episodes": 28,
+          "calls": 60,
+          "input_tokens": 122880,
+          "output_tokens": 28928
+        },
+        "charged_upper_bound_resources": {
+          "episodes": 1,
+          "calls": 1,
+          "input_tokens": 242,
+          "output_tokens": 512
+        },
+        "call_attempts": 1,
+        "completed_measured_calls": 0,
+        "failed_unknown_usage_calls": 1,
+        "pending_or_unstarted_reservations": 0,
+        "completed_measured_input_tokens": 0,
+        "completed_measured_output_tokens": 0,
+        "cache_hits": 0,
+        "completed_episodes": 0,
+        "note": "Call attempts here are mock-only in CPU tests; no inference runner is implemented."
+      },
+      "last_hash": "3acedf2b3914d480928c7e2f3b5fab646f2a05f3422641ee55aa128602cb6fa1"
+    },
+    {
+      "case": "usage_mismatch",
+      "backend_calls": 1,
+      "synthetic_scores": 0,
+      "ledger_records": 5,
+      "pending_or_failed": 1,
+      "resources": {
+        "limits": {
+          "episodes": 28,
+          "calls": 60,
+          "input_tokens": 122880,
+          "output_tokens": 28928
+        },
+        "charged_upper_bound_resources": {
+          "episodes": 1,
+          "calls": 1,
+          "input_tokens": 242,
+          "output_tokens": 512
+        },
+        "call_attempts": 1,
+        "completed_measured_calls": 0,
+        "failed_unknown_usage_calls": 1,
+        "pending_or_unstarted_reservations": 0,
+        "completed_measured_input_tokens": 0,
+        "completed_measured_output_tokens": 0,
+        "cache_hits": 0,
+        "completed_episodes": 0,
+        "note": "Call attempts here are mock-only in CPU tests; no inference runner is implemented."
+      },
+      "last_hash": "706c41574f909fe5cf9d7cb7733fc6f31308233ed5cdbbc041586613874a7688"
+    },
+    {
+      "case": "control",
+      "backend_calls": 1,
+      "synthetic_scores": 0,
+      "ledger_records": 5,
+      "pending_or_failed": 1,
+      "resources": {
+        "limits": {
+          "episodes": 28,
+          "calls": 60,
+          "input_tokens": 122880,
+          "output_tokens": 28928
+        },
+        "charged_upper_bound_resources": {
+          "episodes": 1,
+          "calls": 1,
+          "input_tokens": 242,
+          "output_tokens": 512
+        },
+        "call_attempts": 1,
+        "completed_measured_calls": 0,
+        "failed_unknown_usage_calls": 1,
+        "pending_or_unstarted_reservations": 0,
+        "completed_measured_input_tokens": 0,
+        "completed_measured_output_tokens": 0,
+        "cache_hits": 0,
+        "completed_episodes": 0,
+        "note": "Call attempts here are mock-only in CPU tests; no inference runner is implemented."
+      },
+      "last_hash": "814ef850460122fb3cd0c40a6626f4c934b6e57de9910dc1bafea78a83ed76a5"
+    },
+    {
+      "case": "insufficient_budget",
+      "backend_calls": 7,
+      "synthetic_scores": 3,
+      "ledger_records": 26,
+      "pending_or_failed": 0,
+      "resources": {
+        "limits": {
+          "episodes": 28,
+          "calls": 7,
+          "input_tokens": 122880,
+          "output_tokens": 28928
+        },
+        "charged_upper_bound_resources": {
+          "episodes": 4,
+          "calls": 7,
+          "input_tokens": 1823,
+          "output_tokens": 128
+        },
+        "call_attempts": 7,
+        "completed_measured_calls": 7,
+        "failed_unknown_usage_calls": 0,
+        "pending_or_unstarted_reservations": 0,
+        "completed_measured_input_tokens": 1823,
+        "completed_measured_output_tokens": 128,
+        "cache_hits": 0,
+        "completed_episodes": 3,
+        "note": "Call attempts here are mock-only in CPU tests; no inference runner is implemented."
+      },
+      "last_hash": "186eb8e4b1bd1616a581483f29b1e78f04f184580aedc5fc1c1cad80883f9053"
+    },
+    {
+      "case": "request_write_failure",
+      "backend_calls": 0,
+      "synthetic_scores": 0,
+      "ledger_records": 3,
+      "pending_or_failed": 1,
+      "resources": {
+        "limits": {
+          "episodes": 28,
+          "calls": 60,
+          "input_tokens": 122880,
+          "output_tokens": 28928
+        },
+        "charged_upper_bound_resources": {
+          "episodes": 1,
+          "calls": 1,
+          "input_tokens": 242,
+          "output_tokens": 512
+        },
+        "call_attempts": 0,
+        "completed_measured_calls": 0,
+        "failed_unknown_usage_calls": 0,
+        "pending_or_unstarted_reservations": 1,
+        "completed_measured_input_tokens": 0,
+        "completed_measured_output_tokens": 0,
+        "cache_hits": 0,
+        "completed_episodes": 0,
+        "note": "Call attempts here are mock-only in CPU tests; no inference runner is implemented."
+      },
+      "last_hash": "87205507e35b6d81a6870a8cbec590131499ce9e9f9f33a32d4bcd469095054f"
+    },
+    {
+      "case": "expired_deadline",
+      "backend_calls": 0,
+      "synthetic_scores": 0,
+      "ledger_records": 1,
+      "pending_or_failed": 0,
+      "resources": {
+        "limits": {
+          "episodes": 28,
+          "calls": 60,
+          "input_tokens": 122880,
+          "output_tokens": 28928
+        },
+        "charged_upper_bound_resources": {
+          "episodes": 0,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0
+        },
+        "call_attempts": 0,
+        "completed_measured_calls": 0,
+        "failed_unknown_usage_calls": 0,
+        "pending_or_unstarted_reservations": 0,
+        "completed_measured_input_tokens": 0,
+        "completed_measured_output_tokens": 0,
+        "cache_hits": 0,
+        "completed_episodes": 0,
+        "note": "Call attempts here are mock-only in CPU tests; no inference runner is implemented."
+      },
+      "last_hash": "83a8f92b417916ec083a7465dfe910a8fc6b5f6c4cf4135a5c57d90fa7631407"
+    }
+  ],
+  "mock_backend_calls": 194,
+  "synthetic_scoring_calls": 91,
+  "actual_source_public_questions_checked": 8,
+  "counts": {
+    "model_loads": 0,
+    "tokenizer_loads": 0,
+    "real_Executor_calls": 0,
+    "GPU_calls": 0,
+    "updates": 0,
+    "paid_API_calls": 0
+  },
+  "elapsed_seconds": 9.363713534999999,
+  "prepared_sha256": "2902a06034c255b05cfc2b5a0809c0581e3f52a1b76e689a28720748b8ec8e18",
+  "source_sha256": {
+    "PLAN.md": "1b58bc1783a7670b320b806ccf19395ac2cf5e14238144775754457c5e4784b4",
+    "protocol.py": "5b8eb42252b07199f307e1d7aa817a05811e7ca60dcc2c8b013adc94efcdabb5",
+    "runner.py": "f4eb33d27f85a2a8a410350e8dae543f4584784e42539cc0c392ca985a6bf9d6",
+    "test_runner.py": "db23484367ae477927f297b2b8f6a777d01b6d9ec3569b49979e08bb54f8d914",
+    "run.sh": "847bcb40c06e320b4fc1f98f0feceee95ccd3edc5bc36646961ce90c3c16483b"
+  },
+  "limitations": "Mock byte codec and scripted answers only; no Qwen length, mask/logprob, RNG/KV, model behavior, real task quality, training or transfer evidence."
+}

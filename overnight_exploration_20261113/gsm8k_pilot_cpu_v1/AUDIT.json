@@ -1,0 +1,106 @@
+{
+  "status": "PASS_SAVED_ORCHESTRATION_TRACE_AUDIT",
+  "mock_backend_calls": 194,
+  "synthetic_scores": 91,
+  "complete_receipts": 191,
+  "unknown_or_pending_receipts": 4,
+  "cases": [
+    {
+      "case": "complete",
+      "calls": 60,
+      "synthetic_scores": 28,
+      "journal_records": 209,
+      "complete_receipts": 60,
+      "unknown_or_pending_receipts": 0
+    },
+    {
+      "case": "query_swap",
+      "calls": 60,
+      "synthetic_scores": 28,
+      "journal_records": 209,
+      "complete_receipts": 60,
+      "unknown_or_pending_receipts": 0
+    },
+    {
+      "case": "ties_and_cache",
+      "calls": 52,
+      "synthetic_scores": 28,
+      "journal_records": 185,
+      "complete_receipts": 52,
+      "unknown_or_pending_receipts": 0
+    },
+    {
+      "case": "query_denial",
+      "calls": 0,
+      "synthetic_scores": 0,
+      "journal_records": 1,
+      "complete_receipts": 0,
+      "unknown_or_pending_receipts": 0
+    },
+    {
+      "case": "low_validity",
+      "calls": 12,
+      "synthetic_scores": 4,
+      "journal_records": 41,
+      "complete_receipts": 12,
+      "unknown_or_pending_receipts": 0
+    },
+    {
+      "case": "backend_fail",
+      "calls": 1,
+      "synthetic_scores": 0,
+      "journal_records": 5,
+      "complete_receipts": 0,
+      "unknown_or_pending_receipts": 1
+    },
+    {
+      "case": "usage_mismatch",
+      "calls": 1,
+      "synthetic_scores": 0,
+      "journal_records": 5,
+      "complete_receipts": 0,
+      "unknown_or_pending_receipts": 1
+    },
+    {
+      "case": "control",
+      "calls": 1,
+      "synthetic_scores": 0,
+      "journal_records": 5,
+      "complete_receipts": 0,
+      "unknown_or_pending_receipts": 1
+    },
+    {
+      "case": "insufficient_budget",
+      "calls": 7,
+      "synthetic_scores": 3,
+      "journal_records": 26,
+      "complete_receipts": 7,
+      "unknown_or_pending_receipts": 0
+    },
+    {
+      "case": "request_write_failure",
+      "calls": 0,
+      "synthetic_scores": 0,
+      "journal_records": 3,
+      "complete_receipts": 0,
+      "unknown_or_pending_receipts": 1
+    },
+    {
+      "case": "expired_deadline",
+      "calls": 0,
+      "synthetic_scores": 0,
+      "journal_records": 1,
+      "complete_receipts": 0,
+      "unknown_or_pending_receipts": 0
+    }
+  ],
+  "new_backend_or_scoring_or_model_calls": 0,
+  "archive_sha256": "35adf04b606e9f239c8634b278544106ebf5f068bfa7e37241762fd58cf182c8",
+  "source_sha256": "c53a69b98a1f08895e29329e77a88d387e366806a2fbd797b09d311986acf517",
+  "input_sha256": {
+    "PREPARED.json": "2902a06034c255b05cfc2b5a0809c0581e3f52a1b76e689a28720748b8ec8e18",
+    "RESULTS.json": "55267a5b680c037b13b36f8d89c828a6fd5804c8203055dee07145bc7d631545",
+    "cpu.log": "31fcaaf69f78c314f9b72d27c7bd630c61cea828e87f61d2c2065fce48483ab1",
+    "exit_code": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  }
+}

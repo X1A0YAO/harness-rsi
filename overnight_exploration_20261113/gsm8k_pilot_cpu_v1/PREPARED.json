@@ -1,0 +1,30 @@
+{
+  "prepared_at": "2026-11-14T02:56:48.4076958+08:00",
+  "files": [
+    {
+      "file": "PLAN.md",
+      "sha256": "1b58bc1783a7670b320b806ccf19395ac2cf5e14238144775754457c5e4784b4"
+    },
+    {
+      "file": "protocol.py",
+      "sha256": "5b8eb42252b07199f307e1d7aa817a05811e7ca60dcc2c8b013adc94efcdabb5"
+    },
+    {
+      "file": "runner.py",
+      "sha256": "f4eb33d27f85a2a8a410350e8dae543f4584784e42539cc0c392ca985a6bf9d6"
+    },
+    {
+      "file": "test_runner.py",
+      "sha256": "db23484367ae477927f297b2b8f6a777d01b6d9ec3569b49979e08bb54f8d914"
+    },
+    {
+      "file": "run.sh",
+      "sha256": "847bcb40c06e320b4fc1f98f0feceee95ccd3edc5bc36646961ce90c3c16483b"
+    }
+  ],
+  "CPU_test_processes": 1,
+  "retries": 0,
+  "mock_backend_cap": 256,
+  "synthetic_score_cap": 128,
+  "model_tokenizer_GPU_allowed": false
+}

@@ -1,0 +1,25 @@
+{
+  "status": "PASS_CPU_MOCK_ORCHESTRATION_ONLY",
+  "controls_passed": 42,
+  "mock_backend_calls": 194,
+  "synthetic_scoring_calls": 91,
+  "actual_source_public_questions_checked": 8,
+  "counts": {
+    "model_loads": 0,
+    "tokenizer_loads": 0,
+    "real_Executor_calls": 0,
+    "GPU_calls": 0,
+    "updates": 0,
+    "paid_API_calls": 0
+  },
+  "elapsed_seconds": 9.363713534999999,
+  "prepared_sha256": "2902a06034c255b05cfc2b5a0809c0581e3f52a1b76e689a28720748b8ec8e18",
+  "source_sha256": {
+    "PLAN.md": "1b58bc1783a7670b320b806ccf19395ac2cf5e14238144775754457c5e4784b4",
+    "protocol.py": "5b8eb42252b07199f307e1d7aa817a05811e7ca60dcc2c8b013adc94efcdabb5",
+    "runner.py": "f4eb33d27f85a2a8a410350e8dae543f4584784e42539cc0c392ca985a6bf9d6",
+    "test_runner.py": "db23484367ae477927f297b2b8f6a777d01b6d9ec3569b49979e08bb54f8d914",
+    "run.sh": "847bcb40c06e320b4fc1f98f0feceee95ccd3edc5bc36646961ce90c3c16483b"
+  },
+  "limitations": "Mock byte codec and scripted answers only; no Qwen length, mask/logprob, RNG/KV, model behavior, real task quality, training or transfer evidence."
+}

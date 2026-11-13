@@ -106,3 +106,8 @@ canonical全文重分词或模型能力验证。下一优先级是预先明确�
 信用对照与[有限能力预检候选](overnight_exploration_20261113/gsm8k_candidate_v1/PILOT_REVIEW.md)，
 具体预算不代表执行授权。今夜先补专用输入、数据隔离与生成/费用协议；不恢复训练。
 
+03:02补充：[GSM8K CPU编排](overnight_exploration_20261113/gsm8k_pilot_cpu_v1/REPORT.md)
+已将支持→提议→选择→封闭query落实成代码，42控制通过。194模拟调用/91合成
+评分不是真实模型实验。下一项是专用Qwen输入检查；真实后端与能力/迁移仍未证实，
+今夜GPU停止不变，不用工程PASS授权后续训练。
+
