@@ -1,0 +1,14 @@
+{
+  "status": "HEADROOM_GATE_PASS_OBSERVATION_ONLY",
+  "snapshot": {
+    "observed_utc": "2026-11-13T20:43:39.4719975Z",
+    "committed_bytes": 23717249024,
+    "commit_limit_bytes": 85241937920,
+    "available_physical_mib": 17742,
+    "headroom_gib": 57.29933166503906
+  },
+  "headroom_gib": 57.29933166503906,
+  "GPU_permission": false,
+  "model_loads": 0,
+  "query_attempts": 1
+}

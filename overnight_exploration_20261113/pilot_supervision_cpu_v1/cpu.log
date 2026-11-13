@@ -1,0 +1,36 @@
+{
+  "status": "PASS_CPU_PIDFD_SUPERVISION_ONLY",
+  "controls_passed": 45,
+  "dummy_root_processes": 6,
+  "dummy_grandchildren": 2,
+  "owned_sentinel": 1,
+  "real_host_queries": 1,
+  "host_observation_status": "HEADROOM_GATE_PASS_OBSERVATION_ONLY",
+  "fake_loader_callbacks": {
+    "success": 1,
+    "failure": 1
+  },
+  "counts": {
+    "model_loads": 0,
+    "tokenizer_loads": 0,
+    "GPU_calls": 0,
+    "actual_model_forwards": 0,
+    "updates": 0,
+    "paid_API_calls": 0
+  },
+  "elapsed_seconds": 7.512788544,
+  "source_anchors": {
+    "bottleneck_diagnostics/resource_load_v1/controller.py": "773eb32b14d9e5505dd02da93c91278bfc9bfd7db8ec2029088ecbac6c137eb3",
+    "bottleneck_diagnostics/resource_load_v1/host_snapshot.ps1": "1954d9e32d3e1537a0b4507e406a88417a33bf0e4efc59f9ff5cfd11368874ab"
+  },
+  "prepared_sha256": "c5415d69de86eb71959f19a9d53c8d889a093d7493a69fc7a09f984161ea0b73",
+  "source_sha256": {
+    "PLAN.md": "5d4777196de4c81b54b5511460f55df116707cedda286a685a8b4a5ec54771f4",
+    "supervision.py": "1cde8d71305d4bc8261ef15552d25eb7303b8fd1abd30baaec9fd3d146cb4092",
+    "fixture_worker.py": "a8f6695a9dc9fb8ce4115c699275008962181e7d922d5c4d9a3daffe932ae8d2",
+    "verify.py": "18aae5432fa28a40890754d64417b645d3bac6baecd5fc331c9c92b4b3fc5455",
+    "run.sh": "597194c132809e7f803c027780303902f458cb73a92524979c2cb8dd64187efa",
+    "OLD_SOURCE_ANCHORS.json": "3a90c9284687dfb33d6552cadf2dc3045198a7895780b468b9ee3eff799ec8ce"
+  },
+  "limits": "Dummy processes/read-only host observation only; no real worker/model/loading/GPU/watchdog-kernel validation or benchmark/learning/transfer."
+}

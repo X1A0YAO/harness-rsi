@@ -1,0 +1,126 @@
+{
+  "status": "PASS_SAVED_PIDFD_SUPERVISION_AUDIT",
+  "cases": [
+    {
+      "case": "low_admission",
+      "status": "STOP_ADMISSION_LOW",
+      "worker_started": false,
+      "cleanup_confirmed": null,
+      "elapsed_seconds": 0.014836047000000185
+    },
+    {
+      "case": "unknown_admission",
+      "status": "STOP_ADMISSION_UNKNOWN",
+      "worker_started": false,
+      "cleanup_confirmed": null,
+      "elapsed_seconds": 3.11410000000123e-05
+    },
+    {
+      "case": "success",
+      "status": "WORKER_EXITED_OK",
+      "worker_started": true,
+      "cleanup_confirmed": true,
+      "elapsed_seconds": 0.24624370100000004
+    },
+    {
+      "case": "worker_exit5",
+      "status": "STOP_WORKER_EXIT",
+      "worker_started": true,
+      "cleanup_confirmed": true,
+      "elapsed_seconds": 0.2518019140000005
+    },
+    {
+      "case": "runtime_pressure",
+      "status": "STOP_HOST_PRESSURE",
+      "worker_started": true,
+      "cleanup_confirmed": true,
+      "elapsed_seconds": 0.054842387999999964
+    },
+    {
+      "case": "runtime_telemetry_unknown",
+      "status": "STOP_TELEMETRY_UNKNOWN",
+      "worker_started": true,
+      "cleanup_confirmed": true,
+      "elapsed_seconds": 0.04202827199999959
+    },
+    {
+      "case": "stubborn_deadline",
+      "status": "STOP_DEADLINE",
+      "worker_started": true,
+      "cleanup_confirmed": true,
+      "elapsed_seconds": 1.0390572650000003
+    },
+    {
+      "case": "orphan_child",
+      "status": "STOP_DESCENDANTS_AFTER_EXIT",
+      "worker_started": true,
+      "cleanup_confirmed": true,
+      "elapsed_seconds": 0.4645122380000002
+    }
+  ],
+  "verified_signal_records": [
+    {
+      "case": "runtime_pressure",
+      "pid": 447,
+      "start_ticks": 549,
+      "signal": "SIGTERM",
+      "pidfd": true
+    },
+    {
+      "case": "runtime_telemetry_unknown",
+      "pid": 448,
+      "start_ticks": 556,
+      "signal": "SIGTERM",
+      "pidfd": true
+    },
+    {
+      "case": "stubborn_deadline",
+      "pid": 449,
+      "start_ticks": 563,
+      "signal": "SIGTERM",
+      "pidfd": true
+    },
+    {
+      "case": "stubborn_deadline",
+      "pid": 450,
+      "start_ticks": 569,
+      "signal": "SIGTERM",
+      "pidfd": true
+    },
+    {
+      "case": "stubborn_deadline",
+      "pid": 449,
+      "start_ticks": 563,
+      "signal": "SIGKILL",
+      "pidfd": true
+    },
+    {
+      "case": "orphan_child",
+      "pid": 452,
+      "start_ticks": 675,
+      "signal": "SIGTERM",
+      "pidfd": true
+    },
+    {
+      "case": "orphan_child",
+      "pid": 452,
+      "start_ticks": 675,
+      "signal": "SIGKILL",
+      "pidfd": true
+    }
+  ],
+  "dummy_roots": 6,
+  "dummy_grandchildren": 2,
+  "owned_sentinel_cleaned": true,
+  "real_host_query_repeats": 0,
+  "saved_headroom_gib": 57.29933166503906,
+  "source_sha256": "ef0ee013a90f93769b936f9ab7f734e4be07db83691179b2996556e905346ea0",
+  "input_sha256": {
+    "RESULTS.json": "cbd5a6d10d78ab33dcc2abe46e93974474570993ba407d8ae952306c911c4f20",
+    "PREPARED.json": "c5415d69de86eb71959f19a9d53c8d889a093d7493a69fc7a09f984161ea0b73",
+    "HOST_OBSERVATION.json": "5ff0949018157cd8edac7e4ed7bc4d20a8612bb1de5a9e47c56f638704cdaab5",
+    "cpu.log": "621ea1ab46d4ca4b9cdc3d8a73534ea1e865b954e079e690c34cefcebb164377",
+    "exit_code": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  "archive_sha256": "07d691ef89ff6adcc0c16f12ef71955333e52d6da29344f933d803e0814395b5"
+}

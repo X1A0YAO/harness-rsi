@@ -1,0 +1,228 @@
+{
+  "status": "PASS_CPU_PIDFD_SUPERVISION_ONLY",
+  "controls_passed": 45,
+  "controls": [
+    "low_admission_status",
+    "low_admission_sentinel_untouched",
+    "low_admission_no_worker_created",
+    "unknown_admission_status",
+    "unknown_admission_sentinel_untouched",
+    "unknown_admission_no_worker_created",
+    "success_status",
+    "success_sentinel_untouched",
+    "success_no_live_owned_process",
+    "worker_exit5_status",
+    "worker_exit5_sentinel_untouched",
+    "worker_exit5_no_live_owned_process",
+    "runtime_pressure_status",
+    "runtime_pressure_sentinel_untouched",
+    "runtime_pressure_no_live_owned_process",
+    "runtime_telemetry_unknown_status",
+    "runtime_telemetry_unknown_sentinel_untouched",
+    "runtime_telemetry_unknown_no_live_owned_process",
+    "stubborn_deadline_status",
+    "stubborn_deadline_sentinel_untouched",
+    "stubborn_deadline_no_live_owned_process",
+    "stubborn_deadline_child_not_live",
+    "stubborn_deadline_pidfd_signals_only",
+    "stubborn_deadline_SIGKILL_escalation",
+    "orphan_child_status",
+    "orphan_child_sentinel_untouched",
+    "orphan_child_no_live_owned_process",
+    "orphan_child_child_not_live",
+    "orphan_child_pidfd_signals_only",
+    "orphan_child_SIGKILL_escalation",
+    "denied_load_before_callback",
+    "denied_load_no_marker_or_callback",
+    "success_load_latch_consumed",
+    "success_second_callback_forbidden",
+    "failure_consumes_load_latch",
+    "failure_second_callback_forbidden",
+    "exactly_two_fake_callbacks_zero_models",
+    "boolean_host_counter_rejected",
+    "host_observation_never_authorizes_GPU",
+    "no_model_or_tokenizer_framework_imports",
+    "frozen_sources_unchanged",
+    "old_resource_sources_unchanged",
+    "dummy_process_bound",
+    "owned_sentinel_cleaned_after_tests",
+    "artifact_budget"
+  ],
+  "cases": [
+    {
+      "case": "low_admission",
+      "expected": "STOP_ADMISSION_LOW",
+      "observed": {
+        "status": "STOP_ADMISSION_LOW",
+        "worker_started": false,
+        "start_monotonic": 4.88789706,
+        "deadline_monotonic": 6.88789706,
+        "elapsed_seconds": 0.014836047000000185
+      },
+      "model_loads": 0
+    },
+    {
+      "case": "unknown_admission",
+      "expected": "STOP_ADMISSION_UNKNOWN",
+      "observed": {
+        "status": "STOP_ADMISSION_UNKNOWN",
+        "worker_started": false,
+        "start_monotonic": 4.920349535,
+        "deadline_monotonic": 6.920349535,
+        "error": "OSError('SCRIPTED unavailable counters')",
+        "elapsed_seconds": 3.11410000000123e-05
+      },
+      "model_loads": 0
+    },
+    {
+      "case": "success",
+      "expected": "WORKER_EXITED_OK",
+      "observed": {
+        "status": "WORKER_EXITED_OK",
+        "worker_started": true,
+        "start_monotonic": 4.933715551,
+        "deadline_monotonic": 6.933715551,
+        "pid": 445,
+        "worker_returncode": 0,
+        "cleanup": {
+          "confirmed_no_live_owned": true,
+          "zombie_entries": [],
+          "root_returncode": 0,
+          "elapsed_seconds": 0.0043228019999999034
+        },
+        "elapsed_seconds": 0.24624370100000004
+      },
+      "model_loads": 0
+    },
+    {
+      "case": "worker_exit5",
+      "expected": "STOP_WORKER_EXIT",
+      "observed": {
+        "status": "STOP_WORKER_EXIT",
+        "worker_started": true,
+        "start_monotonic": 5.200848483,
+        "deadline_monotonic": 7.200848483,
+        "pid": 446,
+        "worker_returncode": 5,
+        "cleanup": {
+          "confirmed_no_live_owned": true,
+          "zombie_entries": [],
+          "root_returncode": 5,
+          "elapsed_seconds": 0.005966510000000369
+        },
+        "elapsed_seconds": 0.2518019140000005
+      },
+      "model_loads": 0
+    },
+    {
+      "case": "runtime_pressure",
+      "expected": "STOP_HOST_PRESSURE",
+      "observed": {
+        "status": "STOP_HOST_PRESSURE",
+        "worker_started": true,
+        "start_monotonic": 5.474750804,
+        "deadline_monotonic": 7.474750804,
+        "pid": 447,
+        "cleanup": {
+          "confirmed_no_live_owned": true,
+          "zombie_entries": [],
+          "root_returncode": -15,
+          "elapsed_seconds": 0.01765044600000021
+        },
+        "elapsed_seconds": 0.054842387999999964
+      },
+      "model_loads": 0
+    },
+    {
+      "case": "runtime_telemetry_unknown",
+      "expected": "STOP_TELEMETRY_UNKNOWN",
+      "observed": {
+        "status": "STOP_TELEMETRY_UNKNOWN",
+        "worker_started": true,
+        "start_monotonic": 5.554779817,
+        "deadline_monotonic": 7.554779817,
+        "pid": 448,
+        "error": "OSError('SCRIPTED runtime telemetry unavailable')",
+        "cleanup": {
+          "confirmed_no_live_owned": true,
+          "zombie_entries": [],
+          "root_returncode": -15,
+          "elapsed_seconds": 0.014245472999999897
+        },
+        "elapsed_seconds": 0.04202827199999959
+      },
+      "model_loads": 0
+    },
+    {
+      "case": "stubborn_deadline",
+      "expected": "STOP_DEADLINE",
+      "observed": {
+        "status": "STOP_DEADLINE",
+        "worker_started": true,
+        "start_monotonic": 5.614639165,
+        "deadline_monotonic": 6.414639165,
+        "pid": 449,
+        "cleanup": {
+          "confirmed_no_live_owned": true,
+          "zombie_entries": [],
+          "root_returncode": -9,
+          "elapsed_seconds": 0.2388284780000003
+        },
+        "elapsed_seconds": 1.0390572650000003
+      },
+      "model_loads": 0
+    },
+    {
+      "case": "orphan_child",
+      "expected": "STOP_DESCENDANTS_AFTER_EXIT",
+      "observed": {
+        "status": "STOP_DESCENDANTS_AFTER_EXIT",
+        "worker_started": true,
+        "start_monotonic": 6.689308649,
+        "deadline_monotonic": 8.689308649,
+        "pid": 451,
+        "worker_returncode": 0,
+        "cleanup": {
+          "confirmed_no_live_owned": true,
+          "zombie_entries": [],
+          "root_returncode": 0,
+          "elapsed_seconds": 0.23409894600000047
+        },
+        "elapsed_seconds": 0.4645122380000002
+      },
+      "model_loads": 0
+    }
+  ],
+  "dummy_root_processes": 6,
+  "dummy_grandchildren": 2,
+  "owned_sentinel": 1,
+  "real_host_queries": 1,
+  "host_observation_status": "HEADROOM_GATE_PASS_OBSERVATION_ONLY",
+  "fake_loader_callbacks": {
+    "success": 1,
+    "failure": 1
+  },
+  "counts": {
+    "model_loads": 0,
+    "tokenizer_loads": 0,
+    "GPU_calls": 0,
+    "actual_model_forwards": 0,
+    "updates": 0,
+    "paid_API_calls": 0
+  },
+  "elapsed_seconds": 7.512788544,
+  "source_anchors": {
+    "bottleneck_diagnostics/resource_load_v1/controller.py": "773eb32b14d9e5505dd02da93c91278bfc9bfd7db8ec2029088ecbac6c137eb3",
+    "bottleneck_diagnostics/resource_load_v1/host_snapshot.ps1": "1954d9e32d3e1537a0b4507e406a88417a33bf0e4efc59f9ff5cfd11368874ab"
+  },
+  "prepared_sha256": "c5415d69de86eb71959f19a9d53c8d889a093d7493a69fc7a09f984161ea0b73",
+  "source_sha256": {
+    "PLAN.md": "5d4777196de4c81b54b5511460f55df116707cedda286a685a8b4a5ec54771f4",
+    "supervision.py": "1cde8d71305d4bc8261ef15552d25eb7303b8fd1abd30baaec9fd3d146cb4092",
+    "fixture_worker.py": "a8f6695a9dc9fb8ce4115c699275008962181e7d922d5c4d9a3daffe932ae8d2",
+    "verify.py": "18aae5432fa28a40890754d64417b645d3bac6baecd5fc331c9c92b4b3fc5455",
+    "run.sh": "597194c132809e7f803c027780303902f458cb73a92524979c2cb8dd64187efa",
+    "OLD_SOURCE_ANCHORS.json": "3a90c9284687dfb33d6552cadf2dc3045198a7895780b468b9ee3eff799ec8ce"
+  },
+  "limits": "Dummy processes/read-only host observation only; no real worker/model/loading/GPU/watchdog-kernel validation or benchmark/learning/transfer."
+}

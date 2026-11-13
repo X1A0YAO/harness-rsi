@@ -1,0 +1,34 @@
+{
+  "prepared_at": "2026-11-14T04:43:32.0933735+08:00",
+  "files": [
+    {
+      "file": "PLAN.md",
+      "sha256": "5d4777196de4c81b54b5511460f55df116707cedda286a685a8b4a5ec54771f4"
+    },
+    {
+      "file": "supervision.py",
+      "sha256": "1cde8d71305d4bc8261ef15552d25eb7303b8fd1abd30baaec9fd3d146cb4092"
+    },
+    {
+      "file": "fixture_worker.py",
+      "sha256": "a8f6695a9dc9fb8ce4115c699275008962181e7d922d5c4d9a3daffe932ae8d2"
+    },
+    {
+      "file": "verify.py",
+      "sha256": "18aae5432fa28a40890754d64417b645d3bac6baecd5fc331c9c92b4b3fc5455"
+    },
+    {
+      "file": "run.sh",
+      "sha256": "597194c132809e7f803c027780303902f458cb73a92524979c2cb8dd64187efa"
+    },
+    {
+      "file": "OLD_SOURCE_ANCHORS.json",
+      "sha256": "3a90c9284687dfb33d6552cadf2dc3045198a7895780b468b9ee3eff799ec8ce"
+    }
+  ],
+  "CPU_processes": 1,
+  "dummy_subprocess_cap": 12,
+  "actual_Windows_memory_query_cap": 1,
+  "actual_model_GPU_training_allowed": false,
+  "retries": 0
+}

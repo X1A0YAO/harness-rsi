@@ -172,3 +172,17 @@ GitHub连接器两次提交传输失败，远端分支未移动。改用隔离ba
   不importTorch，重算trace概率/状态hash/失败账本；日志归档18320字节，成员SHA通过。
 - 实际Qwen/QLoRA/CUDA分支与host准入/加载/外部硬超时仍未运行/未完成；下一步
   仅准备这些代码及预算，不把小词表概率检查当模型能力或训练/迁移结果。
+
+## 2026-11-14 04:52 Asia/Shanghai
+
+- 新监督器复用旧只读资源函数，不改旧实现；所有信号按PID启动tick/PGID/SID/
+  nonce核对后通过pidfd发送。低/未知准入不开worker，压力/遥测失败/超时停止。
+- 一次CPU验证7.51秒通过45控制；6个假worker、2个子孙和1个哨兵，总9假进程。
+  TERM-resistant与根退出遗留子孙均升级KILL并确认无活跃拥有进程，哨兵未被误杀。
+- 成功/失败各1次fake loader callback消费独占marker，第二次均拒绝；未批准不
+  调用callback。没有真实批准文件或模型加载；门闩不被包装成用户授权真实性证明。
+- 只进行1次Windows只读查询：04:43 UTC+8提交余量57.2993GiB；GPU_permission=false。
+  没有关闭用户程序或改系统/pagefile，没有再查来挑选更好的内存值。
+- 保存8个终态/拥有身份/信号与marker；只读审计43成员日志包2948字节，SHA一致。
+  实际框架/tokenizer/模型/GPU/训练均0。仍缺真实worker和最外层硬超时/实际CUDA
+  验证，下一项只准备组合代码与清晰预算；旧失败/夜间GPU0保持。

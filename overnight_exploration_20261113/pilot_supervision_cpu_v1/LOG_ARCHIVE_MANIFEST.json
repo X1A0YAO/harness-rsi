@@ -1,0 +1,223 @@
+{
+  "archive": "execution.tar.gz",
+  "bytes": 2948,
+  "sha256": "07d691ef89ff6adcc0c16f12ef71955333e52d6da29344f933d803e0814395b5",
+  "all_member_hashes_match": true,
+  "files": [
+    {
+      "path": "execution/loader_latch/failure.json",
+      "bytes": 130,
+      "sha256": "395b9e0bcc7e268dcdab595772f1662b27f125090c839f090278aabcb2ef9cc9"
+    },
+    {
+      "path": "execution/loader_latch/success.json",
+      "bytes": 130,
+      "sha256": "395b9e0bcc7e268dcdab595772f1662b27f125090c839f090278aabcb2ef9cc9"
+    },
+    {
+      "path": "execution/low_admission/admission.json",
+      "bytes": 92,
+      "sha256": "a37f35e7baf7467191f5509c2d41ba676f8f292b95ceef2a463358d370b3328a"
+    },
+    {
+      "path": "execution/low_admission/supervisor.json",
+      "bytes": 175,
+      "sha256": "551af0b368f039ae9c239c52e001b54fbab4ac97ce1992c19ec8aae0ccbd50c5"
+    },
+    {
+      "path": "execution/orphan_child/admission.json",
+      "bytes": 92,
+      "sha256": "4a1d7900afb2e8ed529346998b5463c9fec7f913c49f5bf6feb799d43a660e9c"
+    },
+    {
+      "path": "execution/orphan_child/cleanup_signals.jsonl",
+      "bytes": 138,
+      "sha256": "d74984efff1ae379961f4bc696929ebde30b3b81c4d8bae326b3e7fb56fe1a29"
+    },
+    {
+      "path": "execution/orphan_child/fixture/dummy_child.json",
+      "bytes": 42,
+      "sha256": "9eb64494ed3ee922ae7b5f1b168297408f6c26df17448fc6fc5d44e8b0f11311"
+    },
+    {
+      "path": "execution/orphan_child/ownership.json",
+      "bytes": 498,
+      "sha256": "605f6b301205ea2dd6f866843dae410b797658b66e3aa2af683edd80ea9f0eba"
+    },
+    {
+      "path": "execution/orphan_child/supervisor.json",
+      "bytes": 375,
+      "sha256": "62831b5e977a14b47bf9f59a3dfddd2b8007717d415eb551d63934c00c09ac2b"
+    },
+    {
+      "path": "execution/orphan_child/telemetry.jsonl",
+      "bytes": 788,
+      "sha256": "57b3e1fb4eafc9f8832f93f1ca12641f6c72d77479e69e262ee37ffebb32aff4"
+    },
+    {
+      "path": "execution/orphan_child/worker.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "execution/runtime_pressure/admission.json",
+      "bytes": 92,
+      "sha256": "4a1d7900afb2e8ed529346998b5463c9fec7f913c49f5bf6feb799d43a660e9c"
+    },
+    {
+      "path": "execution/runtime_pressure/cleanup_signals.jsonl",
+      "bytes": 69,
+      "sha256": "07a09f34c9d78b422a13ddf569e89722ca6944b4b4ab55c29a56f419f84a528b"
+    },
+    {
+      "path": "execution/runtime_pressure/ownership.json",
+      "bytes": 492,
+      "sha256": "e14d97a86f46e3a3faa78f7ca2f106172c73ae95f3d20d5551b79f0641cbb90b"
+    },
+    {
+      "path": "execution/runtime_pressure/supervisor.json",
+      "bytes": 344,
+      "sha256": "f0d9014be9ad7fc9ec85b6fd9a593ed90ffc43ecdb134899c92668e4fa512673"
+    },
+    {
+      "path": "execution/runtime_pressure/telemetry.jsonl",
+      "bytes": 159,
+      "sha256": "3f22cec5498ce98096c78bf3139b8193428cf4ae3c646836dc5511a5e2367081"
+    },
+    {
+      "path": "execution/runtime_pressure/worker.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "execution/runtime_telemetry_unknown/admission.json",
+      "bytes": 92,
+      "sha256": "4a1d7900afb2e8ed529346998b5463c9fec7f913c49f5bf6feb799d43a660e9c"
+    },
+    {
+      "path": "execution/runtime_telemetry_unknown/cleanup_signals.jsonl",
+      "bytes": 69,
+      "sha256": "b1cc160a1b8617a385d7a7799b92be92759a8627cf8bc3df4cb8a00116c78df8"
+    },
+    {
+      "path": "execution/runtime_telemetry_unknown/ownership.json",
+      "bytes": 501,
+      "sha256": "b0dfd6dff14c3a55c5bc8cc7bbde760e743883b238c5ae61adf7dd8ba48892f6"
+    },
+    {
+      "path": "execution/runtime_telemetry_unknown/supervisor.json",
+      "bytes": 412,
+      "sha256": "39f3eb9167b4764c53da1ccec2ca047e26b0e6425606e6e04ad1949f3b68d315"
+    },
+    {
+      "path": "execution/runtime_telemetry_unknown/worker.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "execution/sentinel/cleanup.json",
+      "bytes": 130,
+      "sha256": "650c0ff9466187cb2a334ed1128bebd621865ca24da735fc6c44cdfae7cfbca1"
+    },
+    {
+      "path": "execution/sentinel/cleanup_signals.jsonl",
+      "bytes": 69,
+      "sha256": "5272cfe71bbb9dce17f1930a1c90ae726b068f1a04789081618e2ee8bd35c0fb"
+    },
+    {
+      "path": "execution/sentinel/ownership.json",
+      "bytes": 212,
+      "sha256": "f0c1a52f29f311860bbf35e2847be9e4de29023633559336c30fddc645552fec"
+    },
+    {
+      "path": "execution/stubborn_deadline/admission.json",
+      "bytes": 92,
+      "sha256": "4a1d7900afb2e8ed529346998b5463c9fec7f913c49f5bf6feb799d43a660e9c"
+    },
+    {
+      "path": "execution/stubborn_deadline/cleanup_signals.jsonl",
+      "bytes": 207,
+      "sha256": "a252bfa9da7fb54d7d36c228200e2951e7a28ed9eee780bab80e6350f6cfccbb"
+    },
+    {
+      "path": "execution/stubborn_deadline/fixture/dummy_child.json",
+      "bytes": 42,
+      "sha256": "f24c159dd90111d5bb4683968dc8bcfbce7f829516dfde16d0478cbfdf659c8f"
+    },
+    {
+      "path": "execution/stubborn_deadline/ownership.json",
+      "bytes": 504,
+      "sha256": "dd8f81292c6a792f55ff2cb4a89501575b405a07c93e099139927a23109ea76b"
+    },
+    {
+      "path": "execution/stubborn_deadline/supervisor.json",
+      "bytes": 335,
+      "sha256": "a6c9191e0b6451fbd7125785793a9ab0cb17497dfedf433b655ff18ca90da490"
+    },
+    {
+      "path": "execution/stubborn_deadline/telemetry.jsonl",
+      "bytes": 2998,
+      "sha256": "1e0af4ddf5f70f16d692dda571900bbede0e7430229dcc75c58d5e8a593caaa3"
+    },
+    {
+      "path": "execution/stubborn_deadline/worker.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "execution/success/admission.json",
+      "bytes": 92,
+      "sha256": "4a1d7900afb2e8ed529346998b5463c9fec7f913c49f5bf6feb799d43a660e9c"
+    },
+    {
+      "path": "execution/success/ownership.json",
+      "bytes": 483,
+      "sha256": "2ba9997ec845ff1f17f0d81e9a2cbbe40d9dcb6fa9bfea2d04398b69dc9b4af4"
+    },
+    {
+      "path": "execution/success/supervisor.json",
+      "bytes": 367,
+      "sha256": "74a7c5bcc33aaa1cbc7aa19e481fe75efc151f7c0639d2348dae3ad7869e90a8"
+    },
+    {
+      "path": "execution/success/telemetry.jsonl",
+      "bytes": 946,
+      "sha256": "a13b86c586675ec9ba4ab87e0845d6e40f2b95a29e37d0eadd4a5f89cae14279"
+    },
+    {
+      "path": "execution/success/worker.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "execution/unknown_admission/supervisor.json",
+      "bytes": 236,
+      "sha256": "d6697d261ff7d5c45d629ffcd7e3724049da6358ed04df70ec903e9c8e4bd418"
+    },
+    {
+      "path": "execution/worker_exit5/admission.json",
+      "bytes": 92,
+      "sha256": "4a1d7900afb2e8ed529346998b5463c9fec7f913c49f5bf6feb799d43a660e9c"
+    },
+    {
+      "path": "execution/worker_exit5/ownership.json",
+      "bytes": 490,
+      "sha256": "eacac54fea671c4ff06a1ff574103ca071c53c446832010e45bdbb587c9192a0"
+    },
+    {
+      "path": "execution/worker_exit5/supervisor.json",
+      "bytes": 365,
+      "sha256": "c1da1fd7233e82e375613b25d644ae95c9ea361e2a1e685d58583a4c2df630c7"
+    },
+    {
+      "path": "execution/worker_exit5/telemetry.jsonl",
+      "bytes": 946,
+      "sha256": "2c85931f8e1116b88f64c6a65933c79f1d775fc7289270d96507c32b60eecdf4"
+    },
+    {
+      "path": "execution/worker_exit5/worker.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

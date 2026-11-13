@@ -82,3 +82,7 @@ guard拒绝。反馈合同需修改；这不是模型失败率、训练机制或
 04:20更新：[生成核心CPU检查](../overnight_exploration_20261113/generation_backend_cpu_v1/REPORT.md)
 补齐参数为空的脚本logits概率、KV与日志合同，60控制/20次fixture调用。无Qwen/
 CUDA/训练，不能将小词表数值误差当实际模型梯度/学习瓶颈已经修复；原科学缺口不变。
+
+04:52更新：[CPU监督](../overnight_exploration_20261113/pilot_supervision_cpu_v1/REPORT.md)
+完成45工程控制和一次只读内存观测，无模型/GPU。只补准入/进程/加载门闩接口，
+对组件归因学习效率、训练必要性和可迁移改进能力仍没有新增实证结论。

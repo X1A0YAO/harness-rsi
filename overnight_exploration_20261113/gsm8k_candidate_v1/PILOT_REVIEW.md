@@ -98,3 +98,8 @@ watchdog与完整shared元数据持久化尚缺；下一项只准备这些代码
 与完整shared/截断日志包装器。CUDA未初始化，未实例化Qwen，也未验证实际模型
 或GPU分支。仍NOT_READY/NOT_AUTHORIZED_TONIGHT：宿主准入/一次加载/owned进程
 watchdog与实际Qwen概率/KV/显存/吞吐门槛仍需具体化，不能直接按旧预算启动GPU。
+
+04:52附注：[CPU监督检查](../pilot_supervision_cpu_v1/REPORT.md)完成45控制，6假worker/
+2子孙/1哨兵清理、低/未知准入拒绝、超时pidfd收尾和单次加载门闩通过。04:43的
+只读Windows提交余量57.30GiB仅作观测，未授权/启动模型。实际worker和最外层
+watchdog组合、Qwen分支与具体额外验证预算仍待完成，本候选继续NOT_READY。
