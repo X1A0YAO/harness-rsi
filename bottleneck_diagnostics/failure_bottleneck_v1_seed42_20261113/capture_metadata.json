@@ -1,0 +1,7 @@
+{
+    "new_model_loads":  0,
+    "optimizer_updates":  0,
+    "note":  "Resource snapshots are after termination, not peak measurements. Cached shard hashes use Windows sequential reads; no GPU or mmap retry.",
+    "only_post_failure_resources":  true,
+    "captured_utc":  "2026-11-13T09:36:57.7133699Z"
+}

@@ -63,3 +63,8 @@ comprehensive literature review. See the claim audit before reusing them in a pa
 Initial literature/design documents remain in this directory. Phase-0 simulations
 are under `sim/` and `sim_results/`; conflicting older root files were preserved
 under `legacy_root/` rather than overwriting the experimental implementation.
+
+Latest diagnostic execution: the explicitly approved seed42 positive controls
+stopped during model loading with Bus error, before any of98planned updates.
+See [failure evidence and research limits](bottleneck_diagnostics/REPORT.md).
+No retry or new learning claim is included.

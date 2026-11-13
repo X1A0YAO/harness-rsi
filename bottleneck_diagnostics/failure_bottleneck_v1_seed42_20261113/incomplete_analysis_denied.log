@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/analyze_completed.py", line 161, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/analyze_completed.py", line 27, in main
+    assert manifest['state'] == 'COMPLETE_DIAGNOSTIC_NOT_ALGORITHM_COMPARISON'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

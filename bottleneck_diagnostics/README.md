@@ -1,8 +1,16 @@
-# Pending positive controls
+# Positive controls — approved attempt stopped during loading
+
+Read [REPORT.md](REPORT.md) and [EXECUTION_STATUS.json](EXECUTION_STATUS.json) first.
+On2026-11-13the researcher explicitly approved the98-update scope. The single attempt
+terminated with Bus error during checkpoint loading, before any gate or update.
+No retry, learning curve or model-performance conclusion is available. Raw manifest
+still says RUNNING because fatal signal7 prevented cleanup; the process is verified ended.
+
+The text below describes the preserved pre-execution review package, not current status.
 
 Start with [IMPLEMENTATION_REVIEW.md](IMPLEMENTATION_REVIEW.md) and
 [the frozen unapproved contract](RUN_CONTRACT.json). CPU validation is complete;
-no model has been loaded or trained for this package. Existing experiments are unchanged.
+at publication no model had been loaded or trained for this package. Existing experiments are unchanged.
 
 - `harness_rsi_bottleneck_diagnostics.py`: CLI, with approval-before-runtime import.
 - `objectives.py`: two differentiable objectives and monitoring metrics.

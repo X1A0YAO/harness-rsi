@@ -1,0 +1,8 @@
+{
+    "checked_utc":  "2026-11-13T09:36:51.4912261Z",
+    "command":  "wsl -e pgrep -af harness_rsi_bottleneck",
+    "output":  [
+
+               ],
+    "exit_code":  1
+}

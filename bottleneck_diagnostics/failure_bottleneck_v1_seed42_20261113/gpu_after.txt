@@ -1,0 +1,48 @@
+Fri Nov 13 17:36:51 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 621.14                 KMD Version: 621.14        CUDA UMD Version: 13.5     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 4060 Ti   WDDM  |   00000000:01:00.0  On |                  N/A |
+| 31%   36C    P0             17W /  160W |    2603MiB /   8188MiB |      1%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A            1048    C+G   ...2p2nqsd0c76g0\app\ChatGPT.exe      N/A      |
+|    0   N/A  N/A            1164    C+G   ...t\Edge\Application\msedge.exe      N/A      |
+|    0   N/A  N/A            1556    C+G   ...ogram Files\Zotero\zotero.exe      N/A      |
+|    0   N/A  N/A            2428    C+G   ...am Files\DeepSeek Harness.exe      N/A      |
+|    0   N/A  N/A            4664    C+G   ...y\StartMenuExperienceHost.exe      N/A      |
+|    0   N/A  N/A            6500    C+G   C:\Windows\explorer.exe               N/A      |
+|    0   N/A  N/A            6704    C+G   ..._8wekyb3d8bbwe\XboxPcTray.exe      N/A      |
+|    0   N/A  N/A           10828    C+G   ..._cw5n1h2txyewy\SearchHost.exe      N/A      |
+|    0   N/A  N/A           11496    C+G   ...2txyewy\CrossDeviceResume.exe      N/A      |
+|    0   N/A  N/A           16816    C+G   ....0.4341.42\msedgewebview2.exe      N/A      |
+|    0   N/A  N/A           17100    C+G   ...Chrome\Application\chrome.exe      N/A      |
+|    0   N/A  N/A           17396    C+G   ...t\Edge\Application\msedge.exe      N/A      |
+|    0   N/A  N/A           17708    C+G   ...IA app\CEF\NVIDIA Overlay.exe      N/A      |
+|    0   N/A  N/A           19004    C+G   ...ows\System32\NahimicSvc64.exe      N/A      |
+|    0   N/A  N/A           19596    C+G   ...IA app\CEF\NVIDIA Overlay.exe      N/A      |
+|    0   N/A  N/A           22036    C+G   ...cw5n1h2txyewy\WidgetBoard.exe      N/A      |
+|    0   N/A  N/A           23780    C+G   ...5n1h2txyewy\TextInputHost.exe      N/A      |
+|    0   N/A  N/A           24024    C+G   ...Chrome\Application\chrome.exe      N/A      |
+|    0   N/A  N/A           24076    C+G   ...t\Edge\Application\msedge.exe      N/A      |
+|    0   N/A  N/A           24144    C+G   ...2p2nqsd0c76g0\app\ChatGPT.exe      N/A      |
+|    0   N/A  N/A           28084    C+G   ...\codex-computer-use-swift.exe      N/A      |
+|    0   N/A  N/A           30400    C+G   ...les\Tencent\Weixin\Weixin.exe      N/A      |
+|    0   N/A  N/A           30944    C+G   ...ns\RadiumWMPF\WeChatAppEx.exe      N/A      |
+|    0   N/A  N/A           32512    C+G   ...xyewy\ShellExperienceHost.exe      N/A      |
+|    0   N/A  N/A           32852    C+G   ...am Files\DeepSeek Harness.exe      N/A      |
+|    0   N/A  N/A           32988    C+G   ...Chrome\Application\chrome.exe      N/A      |
+|    0   N/A  N/A           36232    C+G   ...ogram Files\Zotero\zotero.exe      N/A      |
+|    0   N/A  N/A           38776    C+G   ...ogram Files\Zotero\zotero.exe      N/A      |
+|    0   N/A  N/A           45216    C+G   ...indows\System32\ShellHost.exe      N/A      |
++-----------------------------------------------------------------------------------------+

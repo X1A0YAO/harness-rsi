@@ -1,0 +1,9 @@
+{
+  "state": "RUNNING",
+  "completed": [],
+  "total": {
+    "optimizer_updates": 0
+  },
+  "contract_sha256": "64de40de4863e58ab43091c747635269626e2b3a6f58fc0dc7f1920cffed7903",
+  "approval_record_sha256": "4c5cee62b3c7c977f78878c7945a9f0df8e4a135ec63bb6538c8e54c23af1a46"
+}

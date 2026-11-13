@@ -75,3 +75,14 @@ claim that mutable research documents can never change.
 6. Complete manuscript, reproducibility package and claim-by-claim verification.
 
 Large-scale experiments and paid APIs are not started. The overarching paper goal remains active.
+
+## Approved positive-control attempt: loading failure, no learning evidence
+
+On2026-11-13the researcher approved the frozen98-update seed42 diagnostic. Its only
+execution ended during checkpoint loading with Bus error (timeout child135, outer
+tool1); zero gate/main updates and no policy monitor points exist. The kernel log
+records fatal signal7. Both cached weight shard SHA256s match content addresses;
+the loading fault's root cause remains unknown. The original RUNNING manifest is
+stale, not proof of a live process. See [the failure report](../bottleneck_diagnostics/REPORT.md)
+and separate EXECUTION_STATUS.json. No automatic retry was performed. This does not
+resolve conditional expressibility, RL variance, capacity, or transfer questions.

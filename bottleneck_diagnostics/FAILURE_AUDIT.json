@@ -1,0 +1,22 @@
+{
+  "status": "PASS_FAILURE_ACCOUNTING_ONLY",
+  "model_or_training_success": false,
+  "frozen_sources_unchanged": true,
+  "no_new_training_or_evaluator_calls_in_audit": true,
+  "complete_analysis_refuses_partial_input": true,
+  "torch_imported": false,
+  "input_sha256": {
+    "bottleneck_diagnostics/EXECUTION_STATUS.json": "d140918d6bfa80b953a439c45101f3ab82c76d283ae628bf9585a535bab52560",
+    "bottleneck_diagnostics/runs/bottleneck_v1_seed42_20261113/manifest.json": "50fa8d2cfe148cce8262468b532e8a9d749773a6daa25592e5b5a51e575f95c0",
+    "bottleneck_diagnostics/execution_bottleneck_v1_seed42_20261113/driver.log": "0c0047c6b3e832225e95df46dd2fcb8c1015b7117954650e2036a1af99bcf8e3",
+    "bottleneck_diagnostics/execution_bottleneck_v1_seed42_20261113/exit_code": "35696336da00b304d91bb78c4be84c0e975baa9ee85d1b26d4a0168203c19288",
+    "bottleneck_diagnostics/failure_bottleneck_v1_seed42_20261113/cached_shard_hashes.json": "35e53bdd056fc7d62a2134362a184b1644cb142a3a1e564917a4e68156675fcb",
+    "bottleneck_diagnostics/failure_bottleneck_v1_seed42_20261113/capture_metadata.json": "d38f0124e9930e0bd770ea5e512371052b4ffbe1e12ebe72754d034cf339eea7",
+    "bottleneck_diagnostics/failure_bottleneck_v1_seed42_20261113/disk_after.txt": "0f9ebffd704617899765df0a4b6481b4f3652c151aa9d39df005fea3d0710cd6",
+    "bottleneck_diagnostics/failure_bottleneck_v1_seed42_20261113/dmesg.txt": "024488016c00e68484cf3d016797acb19abe9db2587676c950412893917a2bbd",
+    "bottleneck_diagnostics/failure_bottleneck_v1_seed42_20261113/gpu_after.txt": "4a027d1492c0e615dd5c9dae8a36bba30fcf3318e641e427c9be6729d8a384ce",
+    "bottleneck_diagnostics/failure_bottleneck_v1_seed42_20261113/incomplete_analysis_denied.log": "6cd3a4074a23cf6ab2ae8491a69da59ff89353cdb3abb3a4cd19400f3b78f380",
+    "bottleneck_diagnostics/failure_bottleneck_v1_seed42_20261113/memory_after.txt": "5dc018a4902e6e93d99242669a2a57c2e9612d32566a70123f6de561783b2a16",
+    "bottleneck_diagnostics/failure_bottleneck_v1_seed42_20261113/process_check.json": "0f2253a3215305d94d3224e60679f08803b38c371f0806b32aba913a7eaab6ef"
+  }
+}
