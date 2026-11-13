@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-14T02:07:21.5526268+08:00",
+  "updated_at": "2026-11-14T02:21:57.5193214+08:00",
   "phase": "OFFLINE_ONLY_ORIGINAL_EXPERIMENT_FAILED",
   "original_execution_status": "STOP_NO_RETRY",
   "original_updates_completed": 16,
@@ -37,7 +37,10 @@
     "bootstrap_readonly_diagnostics": 1,
     "stage_cache_CPU_attempts": 1,
     "stage_cache_retries": 0,
-    "stage_cache_mock_backend_calls": 16002
+    "stage_cache_mock_backend_calls": 16002,
+    "input_contract_CPU_attempts": 1,
+    "CPU_tokenizer_loads": 1,
+    "input_contract_retries": 0
   },
   "terminal_attempts": [
     {
@@ -56,10 +59,10 @@
   ],
   "live_handles": [],
   "next_actions": [
-    "Keep failed long training and optimizer maps terminal; no overnight GPU or real Harness inference",
-    "Freeze actual-input/cache/nonce semantics and costed task-utility before any model pilot review",
-    "Do not infer real speedup, gradient variance or learning from deterministic mock counts",
-    "No new experiments after08:00; final morning report by08:30 and pause the existing heartbeat"
+    "Keep original failed experiments terminal; no overnight GPU/model/real Harness inference",
+    "Prepare costed semantic-answer task utility and strong frozen search before model pilot review",
+    "Do not equate segmented IDs with canonical input IDs or CPU length checks with capability",
+    "No new experiments after08:00; final morning report by08:30 then pause existing heartbeat"
   ],
   "new_experiment_cutoff": "2026-11-14T08:00:00+08:00",
   "report_deadline": "2026-11-14T08:30:00+08:00",
@@ -79,12 +82,12 @@
       "paper/MECHANISM_STATUS_20261113.md",
       "paper/MANUSCRIPT.md"
     ],
-    "tracked_bytes_before_state_refresh": 177121443.0,
-    "conservative_reserved_bytes": 178170019.0,
+    "tracked_bytes_before_state_refresh": 177406485.0,
+    "conservative_reserved_bytes": 178455061.0,
     "limit_bytes": 2147483648,
     "note": "Full file sizes counted conservatively; 1MiB reserved for mutable records."
   },
-  "last_live_process_snapshot": "overnight_exploration_20261113/RUNTIME_SNAPSHOT_0210.json",
+  "last_live_process_snapshot": "overnight_exploration_20261113/RUNTIME_SNAPSHOT_0225.json",
   "completed_offline_steps": [
     {
       "scope": "ifeval_metadata_v1",
@@ -143,6 +146,18 @@
       "actual_model_verifier_GPU_training_paid_API_calls": 0,
       "execution_attempts": 1,
       "retries": 0
+    },
+    {
+      "scope": "input_contract_v1",
+      "status": "PASS_SAVED_INPUT_CONTRACT_AUDIT",
+      "session_id": 18433,
+      "terminal_exit_code": 0,
+      "tokenizer_loads": 1,
+      "candidate_ids": 176,
+      "controls": 541,
+      "model_weight_loads": 0,
+      "forwards": 0,
+      "updates": 0
     }
   ],
   "latest_publication_receipt": "overnight_exploration_20261113/PUBLICATION_RECEIPT_001.json"

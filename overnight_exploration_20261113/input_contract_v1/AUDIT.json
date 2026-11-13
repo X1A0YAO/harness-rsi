@@ -1,0 +1,73 @@
+{
+  "status": "PASS_SAVED_INPUT_CONTRACT_AUDIT",
+  "selected_ids_unchanged": true,
+  "frozen_sources_unchanged": true,
+  "progress_rows_match_results": true,
+  "controls": 541,
+  "fixture_inputs": 2112,
+  "restoration_checks": 352,
+  "per_split": [
+    {
+      "split": "dev",
+      "tasks": 16,
+      "max_task_tokens": 103,
+      "max_draft_bound": 205,
+      "max_review_bound": 728,
+      "max_proposer_input": 220
+    },
+    {
+      "split": "iid_query",
+      "tasks": 32,
+      "max_task_tokens": 76,
+      "max_draft_bound": 178,
+      "max_review_bound": 701,
+      "max_proposer_input": 193
+    },
+    {
+      "split": "ood_query",
+      "tasks": 32,
+      "max_task_tokens": 214,
+      "max_draft_bound": 316,
+      "max_review_bound": 839,
+      "max_proposer_input": 331
+    },
+    {
+      "split": "pilot",
+      "tasks": 16,
+      "max_task_tokens": 70,
+      "max_draft_bound": 172,
+      "max_review_bound": 695,
+      "max_proposer_input": 187
+    },
+    {
+      "split": "train",
+      "tasks": 64,
+      "max_task_tokens": 97,
+      "max_draft_bound": 199,
+      "max_review_bound": 722,
+      "max_proposer_input": 214
+    },
+    {
+      "split": "transfer_support",
+      "tasks": 16,
+      "max_task_tokens": 69,
+      "max_draft_bound": 171,
+      "max_review_bound": 694,
+      "max_proposer_input": 186
+    }
+  ],
+  "read_only_analysis_no_tokenizer_reload": true,
+  "source_sha256": "2e1d6f3312b109d2e062660432635b9d005532df1ec60b7e90db9417ae91a794",
+  "input_sha256": {
+    "RESULTS.json": "9b2ffe35282f3648062e5e356298008402f3a76b06d536b5d6aac405b847f063",
+    "PREPARED.json": "7c8d4d7c0373d7f848c9c591658cbd2f80089eea53fe427f9c2c1aac717b0e4d",
+    "progress.jsonl": "02383ec01dfa4244eef78158b2f5c9171fdbb533883748a4503325aa0efe5ef5",
+    "cpu.log": "194d4f1355c1b8e87d22994b0f880ad8a6a46c00d53801f499f30e501415b570",
+    "exit_code": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  "limitations": [
+    "Python-level weight/network guards are not OS-level sandbox proof",
+    "Segmented IDs are not asserted equivalent to canonical chat tokenization",
+    "No model inference, sampler/adapter isolation, reward validity or transfer evidence"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "scope": "CPU tokenizer-only input contract",
+  "prepared_at": "2026-11-14T02:16:30.8326322+08:00",
+  "authorization": "Overnight offline preparation and standing small-scale local authorization; no model/GPU authority",
+  "files": [
+    {
+      "file": "PLAN.md",
+      "bytes": 3433,
+      "sha256": "c42aafdf5f72e597c06d7555437069b9bc5594812cd011e5fe07993f91c830e7"
+    },
+    {
+      "file": "render.py",
+      "bytes": 4888,
+      "sha256": "43a98e87355468b2a2103f9550a5580f5d178fdd2b49ce5ccb0b493155544dc3"
+    },
+    {
+      "file": "run_preflight.py",
+      "bytes": 6939,
+      "sha256": "1afc1cb8cc1b1f575ca0d37eccb830c8fd41e5f22bb314d30a64dcb7a604dd1b"
+    },
+    {
+      "file": "run.sh",
+      "bytes": 733,
+      "sha256": "885b58b6053fb4909987a9fdeab569c32079a4b47177ad2248b0165512ff2969"
+    }
+  ],
+  "execution_attempts_allowed": 1,
+  "retries_allowed": 0
+}

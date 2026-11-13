@@ -270,3 +270,9 @@ or 17 with a shared nonce and stage reuse; Outcome remains 8. These are hash-bac
 contract counts, not model speedups, measured variances or learning results. The
 stopped training stays stopped; no GPU/model/training work was added overnight.
 
+The [tokenizer-only input preflight](overnight_exploration_20261113/input_contract_v1/REPORT.md)
+also retains all 176 task IDs and passes 541 controls. An explicit segmented renderer
+has an 839-token maximum Executor input envelope, while its IDs need not match
+canonical full-text tokenization. It is a preparation result, not model capability,
+sampling isolation or learning evidence; no weights or forward passes were loaded.
+

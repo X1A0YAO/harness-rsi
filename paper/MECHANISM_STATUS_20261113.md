@@ -55,3 +55,9 @@ venv/ensurepip阶段停止，未下载依赖、未执行checker、无动态风�
 共同nonce17；Sparse16→14/12.9375，Outcome8。计入预热并保留重复/no-op情景。
 这是执行图的有条件计数，不是模型加速、实测梯度方差或学习收益；不可据此改写
 旧toy预算/排名。噪声设计与各方法统一缓存政策将决定未来成本比较的合法性。
+
+02:22更新：[实际tokenizer输入合同](../overnight_exploration_20261113/input_contract_v1/REPORT.md)
+保留176个候选ID，最大分段输入包络839，541控制通过。分段保留IDs与canonical
+全文重分词不保证模型行为等价；未来cache必须绑定实际IDs。一次CPU tokenizer加载
+不是模型权重加载或真实Harness运行。任务语义效用、generation/score、adapter与
+采样随机流隔离、训练和迁移均未补齐，不能因长度通过扩大模型阶段。

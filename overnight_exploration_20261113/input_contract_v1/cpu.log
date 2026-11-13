@@ -1,0 +1,46 @@
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+{
+  "status": "PASS_TOKENIZER_ONLY_CANDIDATE_INPUT_CONTRACT",
+  "renderer": "qwen-segmented-draft-review-v1",
+  "selected_task_count": 176,
+  "fixture_executor_inputs": 2112,
+  "restoration_checks": 352,
+  "controls_passed": 541,
+  "canonical_full_string_tokenization_differences": 1408,
+  "max_executor_bound": 839,
+  "max_proposer_input": 331,
+  "slot_cap": 64,
+  "draft_cap": 512,
+  "input_cap": 2048,
+  "asset_sha256": {
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "config.json": "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197"
+  },
+  "data_sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49",
+  "split_sha256": "bd948ed9bdb3f099f06736bec317172afffc8c97ab2175fd6bc5807c2e7cd126",
+  "source_sha256": {
+    "PLAN.md": "c42aafdf5f72e597c06d7555437069b9bc5594812cd011e5fe07993f91c830e7",
+    "render.py": "43a98e87355468b2a2103f9550a5580f5d178fdd2b49ce5ccb0b493155544dc3",
+    "run_preflight.py": "1afc1cb8cc1b1f575ca0d37eccb830c8fd41e5f22bb314d30a64dcb7a604dd1b",
+    "run.sh": "885b58b6053fb4909987a9fdeab569c32079a4b47177ad2248b0165512ff2969"
+  },
+  "versions": {
+    "transformers": "4.57.1",
+    "tokenizers": "0.22.2",
+    "jinja2": "3.1.6"
+  },
+  "elapsed_seconds": 60.401470681000006,
+  "peak_RSS_KiB": 189072,
+  "counts": {
+    "tokenizer_loads": 1,
+    "model_loads": 0,
+    "GPU_calls": 0,
+    "forwards": 0,
+    "backwards": 0,
+    "updates": 0,
+    "verifier_calls": 0,
+    "paid_API_calls": 0
+  },
+  "limits": "Explicit segmented candidate renderer only; not actual inference, canonical-ID equivalence, adapter/RNG isolation, reward quality, training or transfer."
+}

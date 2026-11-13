@@ -371,6 +371,15 @@ no training attempt was restarted. Formal constraint scores still need a separat
 task-utility interpretation and costed quality controls. These engineering and
 fixture checks do not establish that proposer RL improves a language-task harness.
 
+A tokenizer-only preflight retains all 176 candidate IDs and verifies an explicit
+segmented input contract, with a maximum Executor input envelope of 839 tokens.
+The contract preserves bounded draft generation IDs rather than assuming that
+decode-and-retokenize preserves token count. Its IDs differ from canonical full-text
+tokenization on fixed repeated-ASCII review fixtures despite equal decoded text;
+no model-behavior equivalence is asserted. This preparation has no inference,
+adapter-isolation, task-utility or learning evidence; details are in the
+[input contract audit](../overnight_exploration_20261113/input_contract_v1/REPORT.md).
+
 ### 6.2 Execution-graph reuse and the cost estimand
 
 A separate deterministic hash-backend audit checks 1,152 fixed trials spanning
