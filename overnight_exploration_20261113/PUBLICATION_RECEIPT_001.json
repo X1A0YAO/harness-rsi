@@ -1,0 +1,16 @@
+{
+  "status": "PASS_REMOTE_COMMIT_TREE_AND_BLOBS",
+  "published_data_commit": "0b6605be8c6108632de2e9be48aabd4a7806062c",
+  "published_tree": "66fc30a724a4550d418198f8ee14ee4ac753598e",
+  "verified_remote_tree_files": 41,
+  "verified_at": "2026-11-14T00:13:36.8426100+08:00",
+  "connector_failures": ["Transport HTTP request failure creating commit", "RemoteProtocolError creating commit"],
+  "fallback": "Isolated bare Git repository; reviewed tree matched exactly; non-force fast-forward push; re-fetched remote commit and checked all 41 blob IDs",
+  "original_workspace_index_used": false,
+  "force_push_used": false,
+  "publication_directory": "sync/.publication-20261114-offline-prep",
+  "publication_directory_bytes_at_verification": 7546685,
+  "experiment_retries_for_publication": 0,
+  "model_or_training_operations_for_publication": 0,
+  "note": "This receipt records the data publication; a later additive accounting commit can include this receipt without changing that verified snapshot."
+}

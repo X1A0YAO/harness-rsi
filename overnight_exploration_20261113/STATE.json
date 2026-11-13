@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-14T00:04:43.5468178+08:00",
+  "updated_at": "2026-11-14T00:14:43.2013666+08:00",
   "phase": "OFFLINE_ONLY_ORIGINAL_EXPERIMENT_FAILED",
   "original_execution_status": "STOP_NO_RETRY",
   "original_updates_completed": 16,
@@ -50,7 +50,8 @@
     "registered_roots": [
       "bottleneck_diagnostics/optimizer_maps_cpu_v1",
       "bottleneck_diagnostics/finite_response_v1",
-      "overnight_exploration_20261113"
+      "overnight_exploration_20261113",
+      "sync/.publication-20261114-offline-prep"
     ],
     "also_counted_full_documents": [
       "README.md",
@@ -58,8 +59,8 @@
       "paper/MECHANISM_STATUS_20261113.md",
       "paper/MANUSCRIPT.md"
     ],
-    "tracked_bytes_before_state_refresh": 597923.0,
-    "conservative_reserved_bytes": 1646499.0,
+    "tracked_bytes_before_state_refresh": 8146587.0,
+    "conservative_reserved_bytes": 9195163.0,
     "limit_bytes": 2147483648,
     "note": "Full file sizes counted conservatively; 1MiB reserved for mutable records."
   },
@@ -86,5 +87,6 @@
       "total_OOD_support_items": 48,
       "verifier_calls": 0
     }
-  ]
+  ],
+  "latest_publication_receipt": "overnight_exploration_20261113/PUBLICATION_RECEIPT_001.json"
 }
