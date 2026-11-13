@@ -11,7 +11,7 @@ improvement, but it requires additional evaluations. We study the distinction
 between credit-estimator quality and learning efficiency in a restricted four-state,
 two-component policy optimization pilot. Exact enumeration verifies that outcome
 leave-one-rollout-out, full component leave-one-out and sparse component leave-one-out
-estimate the same population gradient. At initialization, full component credit has
+estimate the same population gradient under independent component sampling. At initialization, full component credit has
 substantially lower logit-gradient variance, while sparse selection adds conditional
 deletion variance. This advantage does not translate into superior evaluation-budget
 learning in the one complete neural-training seed: at576training evaluator conditions,
@@ -54,6 +54,38 @@ show why baseline variance arguments and implementation choices require separate
 empirical scrutiny. These are a focused primary-source context check, not a complete
 or current novelty review of harness-RSI.
 
+Harness-specific work further limits the novelty of a broad training or attribution
+claim. [Evo²](https://arxiv.org/html/2610.13025v1) trains a Proposer–Reflector through
+SFT and GRPO; its Section 4.6 compares trained and untrained evolvers while fixing
+the executor, search procedure and parent harnesses. Training a harness proposer,
+or introducing this kind of control, is therefore not our novelty claim.
+[HarnessEvo](https://arxiv.org/html/2609.02889) combines slot-level LOI/LOO with
+iso-budget evolution and studies the harm of uniform budget splitting. Its probes
+rerun restricted evolution rather than deleting a component from our single sampled
+bundle; that difference in estimand matters without removing the prior-art overlap.
+
+[SkillSV](https://arxiv.org/html/2608.04562v1) estimates structured skill-unit values
+with paired, budgeted counterfactual rollouts. [HarnessLens](https://arxiv.org/html/2608.27311)
+uses behavior-relevant verification and attributable evidence to select updates.
+[SBCO](https://arxiv.org/abs/2608.10157) and
+[ModularRSI](https://arxiv.org/abs/2609.14857) provide further structured optimization
+and modular-evolution precedents. These works prevent presenting component structure,
+deletion feedback, or verification-cost awareness alone as a new contribution.
+
+Evaluation must also separate update production, harness use and transfer.
+[Lin et al.](https://aclanthology.org/2026.emnlp-main.2326/) distinguish updating
+capability from benefiting from an updated harness.
+[Beyond Prompts](https://arxiv.org/html/2609.05736v2) emphasizes held-out reliability
+under a selection budget, while [HDA](https://arxiv.org/abs/2610.22466) separates
+overfitting and inference-scaling contributions to apparent evolution gains.
+Earlier [MIPRO](https://aclanthology.org/2024.emnlp-main.525/) addresses instruction
+and demonstration optimization across modules in LM programs. Our remaining question
+is whether a valid component-credit signal repays its total acquisition cost through
+transferable proposer learning, compared with budget-matched outcome learning and
+frozen search. This is an empirical question, not an established unoccupied niche.
+The [targeted source audit](related_work_audit_20261113/REVIEW.md) records coverage
+and corrects overbroad statements in historical notes; it is not a systematic survey.
+
 ## 3. Environment and estimators
 
 States are00,01,10,11with uniform target distribution. Correct actions are
@@ -75,6 +107,18 @@ is averaged by G, with no group standard-deviation normalization. All primary ne
 arms use one fresh group per step (K=1), without PPO ratio clipping or KL regularization.
 
 ## 4. Exact-gradient analysis
+
+The action-independent-baseline condition is essential. For an autoregressive edit
+bundle, later edits can depend on an earlier sampled edit, so deleting that earlier
+edit while retaining its descendants does not necessarily yield an action-independent
+baseline. A separate [exact scalar boundary check](../credit_validity_boundary_v1/REPORT.md)
+uses `a1~Bernoulli(p)`, `a2|a1~Bernoulli(q_a1)` and `R=a1+a2`.
+Deleting a1 gives credit a1 and expected score gradient `p(1-p)`, whereas the total
+policy gradient is `p(1-p)(1+q1-q0)`. At p=0.5,q0=0.1,q1=0.9 these are0.25and0.45.
+Nine rational-number cases and finite differences verify the distinction. This is
+a standard baseline-condition counterexample, not a new theorem or a refutation of
+our independent-action toy. Sampling or residual corrections toward a Full target
+do not repair a mismatch between that target and the intended policy gradient.
 
 We use saved probabilities from the initial policy and the second-round S0/S3
 endpoints for three seeds, seven fixed policies in total. Each state has256ordered

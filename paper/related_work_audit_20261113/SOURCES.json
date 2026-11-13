@@ -1,0 +1,103 @@
+{
+  "checked_on": "2026-11-13",
+  "timezone": "Asia/Shanghai",
+  "primary_sources_only": true,
+  "coverage": "Targeted audit of ten sources, not systematic proof of novelty or absence",
+  "queries": [
+    "harness improvement component credit assignment trained proposer counterfactual budget",
+    "harness self improvement learning evolver counterfactual attribution evaluation budget 2026"
+  ],
+  "search_domains": [
+    "arxiv.org",
+    "aclanthology.org"
+  ],
+  "papers": [
+    {
+      "id": "Evo2",
+      "title": "Evolving the Evolver through Weight-Harness Co-Evolution",
+      "url": "https://arxiv.org/html/2610.13025v1",
+      "version": "v1",
+      "sections_checked": "3.3;4.6/Table5",
+      "project_implication": "Training and fixed-search trained/untrained controls are established precedents."
+    },
+    {
+      "id": "HarnessEvo",
+      "title": "Where Does Harness-Optimization Value Live? Localized Gains and the Budget-Splitting Trap in Self-Evolving LLM Agents",
+      "url": "https://arxiv.org/html/2609.02889",
+      "version": "displayed page",
+      "sections_checked": "4.3;6;7",
+      "project_implication": "LOI/LOO restricted search and budget allocation overlap; different estimand from a single-bundle deletion baseline."
+    },
+    {
+      "id": "HarnessLens",
+      "title": "Verify Smarter, Evolve Further: Efficient Harness Evolution through Behavior-Aware Verification",
+      "url": "https://arxiv.org/html/2608.27311",
+      "version": "displayed page",
+      "sections_checked": "4.3;6;Appendix C",
+      "project_implication": "Task selection and attributable-evidence verification are prior work."
+    },
+    {
+      "id": "SkillSV",
+      "title": "What Is a Skill Worth? Structure-Aware Shapley Valuation of Agent Skills",
+      "url": "https://arxiv.org/html/2608.04562v1",
+      "version": "v1",
+      "sections_checked": "3.2;3.3",
+      "project_implication": "Valid structural counterfactuals, pairing and rollout budgets are precedents."
+    },
+    {
+      "id": "SBCO",
+      "title": "Self-Supervised, Verifier-Grounded Harness Optimization For Planning Agents",
+      "url": "https://arxiv.org/abs/2608.10157",
+      "version": "v1",
+      "sections_checked": "abstract",
+      "project_implication": "Block-coordinate harness optimization with a fixed meta-agent is described."
+    },
+    {
+      "id": "ModularRSI",
+      "title": "Modular and Generalizable Recursive Harness Self-Improvement",
+      "url": "https://arxiv.org/html/2609.14857v2",
+      "version": "v2",
+      "sections_checked": "abstract;3;4",
+      "project_implication": "Module separation and benchmark-disjoint transfer protocols are precedents."
+    },
+    {
+      "id": "BeyondPrompts",
+      "title": "Measuring and Optimizing LLM Tool-Agent Harnesses",
+      "url": "https://arxiv.org/html/2609.05736v2",
+      "version": "v2",
+      "sections_checked": "abstract;3;4",
+      "project_implication": "Held-out reliability and budget-aware selection are precedents."
+    },
+    {
+      "id": "UpdatingBenefit",
+      "title": "Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving LLM Agents",
+      "url": "https://aclanthology.org/2026.emnlp-main.2326/",
+      "version": "ACL proceedings page; arXiv v2 also checked",
+      "sections_checked": "abstract",
+      "project_implication": "Producing useful updates and benefiting from them are separate measured capabilities."
+    },
+    {
+      "id": "HDA",
+      "title": "Harness-Delta Attribution: Dissecting Gains From Harness Evolution",
+      "url": "https://arxiv.org/abs/2610.22466",
+      "version": "v1",
+      "sections_checked": "abstract",
+      "project_implication": "Apparent evolution gain can involve overfitting and inference scaling; broad transfer needs evidence."
+    },
+    {
+      "id": "MIPRO",
+      "title": "Optimizing Instructions and Demonstrations for Multi-Stage Language Model Programs",
+      "url": "https://aclanthology.org/2024.emnlp-main.525/",
+      "version": "ACL proceedings page",
+      "sections_checked": "abstract",
+      "project_implication": "Module-level program optimization and credit assignment precede harness-RSI."
+    }
+  ],
+  "metadata_flags": [
+    {
+      "id": "HarnessEvo",
+      "flag": "Displayed submission date 2026-06-25 does not align with numeric ID month2609; not used for chronological priority."
+    }
+  ],
+  "claim_policy": "Positive mechanisms supported by inspected sections; no global absence/first-method claim from search coverage."
+}

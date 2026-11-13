@@ -198,3 +198,10 @@ The [three-path diagnostic implementation is now reviewable](bottleneck_diagnost
 with a frozen manifest, hash checks and four CPU-tested denial cases before Torch/worker
 import. Its 24-forward/17-backward, zero-update GPU execution has not been authorized
 or started; this preparation does not resume the stopped six-hour experiment.
+
+A [targeted primary-source literature audit](paper/related_work_audit_20261113/REVIEW.md)
+adds Evo²'s controlled trained-evolver comparison and HarnessEvo's LOI/LOO budget
+study, narrowing novelty claims in the manuscript. An [exact CPU boundary check](credit_validity_boundary_v1/REPORT.md)
+also shows why a deletion baseline valid for independently sampled components need
+not remain valid for autoregressive dependent edits. These are literature and scalar
+arithmetic updates; no model or GPU experiment resumed.

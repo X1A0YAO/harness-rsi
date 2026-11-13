@@ -1,0 +1,92 @@
+{
+  "status": "PASS_EXACT_DEPENDENCE_BOUNDARY",
+  "cases": [
+    {
+      "p": "1/4",
+      "q0": "1/2",
+      "q1": "1/2",
+      "true_gradient": "3/16",
+      "deletion_credit_gradient": "3/16",
+      "bias": "0",
+      "finite_difference_error": 4.003880560432549e-12
+    },
+    {
+      "p": "1/4",
+      "q0": "1/10",
+      "q1": "9/10",
+      "true_gradient": "27/80",
+      "deletion_credit_gradient": "3/16",
+      "bias": "-3/20",
+      "finite_difference_error": 8.31723578897936e-12
+    },
+    {
+      "p": "1/4",
+      "q0": "9/10",
+      "q1": "1/10",
+      "true_gradient": "3/80",
+      "deletion_credit_gradient": "3/16",
+      "bias": "3/20",
+      "finite_difference_error": 5.8605550967705256e-12
+    },
+    {
+      "p": "1/2",
+      "q0": "1/2",
+      "q1": "1/2",
+      "true_gradient": "1/4",
+      "deletion_credit_gradient": "1/4",
+      "bias": "0",
+      "finite_difference_error": 9.46445699590015e-12
+    },
+    {
+      "p": "1/2",
+      "q0": "1/10",
+      "q1": "9/10",
+      "true_gradient": "9/20",
+      "deletion_credit_gradient": "1/4",
+      "bias": "-1/5",
+      "finite_difference_error": 3.713362950463761e-12
+    },
+    {
+      "p": "1/2",
+      "q0": "9/10",
+      "q1": "1/10",
+      "true_gradient": "1/20",
+      "deletion_credit_gradient": "1/4",
+      "bias": "1/5",
+      "finite_difference_error": 6.98888863448488e-12
+    },
+    {
+      "p": "3/4",
+      "q0": "1/2",
+      "q1": "1/2",
+      "true_gradient": "3/16",
+      "deletion_credit_gradient": "3/16",
+      "bias": "0",
+      "finite_difference_error": 4.003880560432549e-12
+    },
+    {
+      "p": "3/4",
+      "q0": "1/10",
+      "q1": "9/10",
+      "true_gradient": "27/80",
+      "deletion_credit_gradient": "3/16",
+      "bias": "-3/20",
+      "finite_difference_error": 1.3868350912105143e-11
+    },
+    {
+      "p": "3/4",
+      "q0": "9/10",
+      "q1": "1/10",
+      "true_gradient": "3/80",
+      "deletion_credit_gradient": "3/16",
+      "bias": "3/20",
+      "finite_difference_error": 1.6343905395732605e-11
+    }
+  ],
+  "joint_probability_terms": 108,
+  "model_loads": 0,
+  "optimizer_updates": 0,
+  "real_executor_calls": 0,
+  "scope": "Illustrates failure of action-independent-baseline condition; not a new method or a claim every correlated policy is biased.",
+  "source_sha256": "298051fbdac4f4d4d2bab5b75dfcaa762beee5666d4b741b2542a9fb512f24d4"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PASS_SOURCE_REGISTER_AND_EXACT_BOUNDARY_AUDIT",
+  "source_count": 10,
+  "exact_cases": 9,
+  "new_model_operations": 0,
+  "new_optimizer_updates": 0,
+  "GPU_path_diagnostic_executed": false,
+  "ACL_goal_complete": false,
+  "input_sha256": {
+    "paper/related_work_audit_20261113/SOURCES.json": "568350d020980832223769802b4f7c7b6ed6116c2bdfeb4393ce2d86efca8866",
+    "paper/related_work_audit_20261113/REVIEW.md": "f2b54217fd506b4ac7ca45ee153243763afe87ce7fdc901f9875745380c11cf5",
+    "paper/MANUSCRIPT.md": "f3fa188e44cb4443feeff6cb1ac822f63c27f6dde84a746d98dd59f1412cfde0",
+    "credit_validity_boundary_v1/check.py": "298051fbdac4f4d4d2bab5b75dfcaa762beee5666d4b741b2542a9fb512f24d4",
+    "credit_validity_boundary_v1/RESULTS.json": "4f51f2d097f0224f620b9d133bafa323daec68a639f6dda130ec9af4fcd1fdfe",
+    "bottleneck_diagnostics/backward_scaling_probe_v1/CPU_ADMISSION.json": "c9bb54e299ec6b322a449a28dc611614acaaabd6fc14038e3402167d87cd12f2"
+  },
+  "audit_source_sha256": "1b8fe4d098ca4df8aad52fce3de8d8207b199a44e3c883f2ca1f46d86184c661"
+}
