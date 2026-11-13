@@ -1,0 +1,3422 @@
+{
+  "status": "PASS_SAVED_DATA_ANALYSIS",
+  "model_loads": 0,
+  "model_forwards": 0,
+  "model_backwards": 0,
+  "optimizer_updates": 0,
+  "paid_api_calls": 0,
+  "finite_difference_margin_coordinates": 208,
+  "input_sha256": {
+    "bottleneck_diagnostics/runs/bottleneck_resume_seed42_v1_20261113/CE_main/curve.jsonl": "3eb56fadf631ed53d1ffb045f1031f7441855e33d689e834574e81f8d1de1e7b",
+    "bottleneck_diagnostics/runs/bottleneck_resume_seed42_v1_20261113/CE_main/steps.jsonl": "154867ea0436fac11a658c361ed5279879c1d28f4a1c183aee44abced84ac130",
+    "bottleneck_diagnostics/runs/bottleneck_resume_seed42_v1_20261113/EXACT_J_main/curve.jsonl": "541ef11438e6cb8cde04fefda3b66a1a410f1508ea53a188179e334bffab07f3",
+    "bottleneck_diagnostics/runs/bottleneck_resume_seed42_v1_20261113/EXACT_J_main/steps.jsonl": "a21d9e0d230c0afbe195736355d91364a44f2f0cf667e1c40f0d29c10e0878a1"
+  },
+  "source_sha256": "e26d0e9d1db79f12468e91c3f48b3728517563666ed4bb93f04b5bff7ac92c8c",
+  "methods": {
+    "CE_main": {
+      "initial_J": 0.07467462021197377,
+      "final_J": 0.2793334096006397,
+      "delta_J": 0.2046587893886659,
+      "delta_J_terms_component0_component1_bonus": [
+        0.05645316876226386,
+        0.11218859174504993,
+        0.036017028881352095
+      ],
+      "state_decomposition": [
+        {
+          "state": [
+            0,
+            0
+          ],
+          "initial_q": [
+            0.4448572641251149,
+            0.7845689950025332
+          ],
+          "final_q": [
+            0.6535455140304206,
+            0.8602859508805567
+          ],
+          "delta_state_J": 0.2523873458851216,
+          "contribution_to_mean_delta_J": 0.0630968364712804,
+          "component_symmetric_contribution_to_mean_delta_J": [
+            0.047247378108566884,
+            0.015849458362713526
+          ]
+        },
+        {
+          "state": [
+            0,
+            1
+          ],
+          "initial_q": [
+            0.5252052098240577,
+            0.30664990788711854
+          ],
+          "final_q": [
+            0.5574105583248884,
+            0.6025623200790599
+          ],
+          "delta_state_J": 0.27338754999654713,
+          "contribution_to_mean_delta_J": 0.06834688749913678,
+          "component_symmetric_contribution_to_mean_delta_J": [
+            0.006550982758359977,
+            0.06179590474077679
+          ]
+        },
+        {
+          "state": [
+            1,
+            0
+          ],
+          "initial_q": [
+            0.4836688932943668,
+            0.4988784808847819
+          ],
+          "final_q": [
+            0.5304137042997288,
+            0.561272108618862
+          ],
+          "delta_state_J": 0.09050051099629275,
+          "contribution_to_mean_delta_J": 0.022625127749073187,
+          "component_symmetric_contribution_to_mean_delta_J": [
+            0.009728983767924939,
+            0.01289614398114823
+          ]
+        },
+        {
+          "state": [
+            1,
+            1
+          ],
+          "initial_q": [
+            0.5164730512649124,
+            0.5049284292463324
+          ],
+          "final_q": [
+            0.551424177637779,
+            0.7119831005568585
+          ],
+          "delta_state_J": 0.20235975067670214,
+          "contribution_to_mean_delta_J": 0.050589937669175536,
+          "component_symmetric_contribution_to_mean_delta_J": [
+            0.007445585510962578,
+            0.043144352158212954
+          ]
+        }
+      ],
+      "checkpoints": [
+        {
+          "update": 0,
+          "J": 0.07467462021197377,
+          "min_q": 0.30664990788711854,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.4881140530679007,
+              "min_p0": 0.4448572641251149,
+              "max_p0": 0.5164730512649124,
+              "hypothetical_common_action0_bias_derivative_J": 0.0070030777342300204,
+              "hypothetical_common_action0_bias_derivative_negative_CE": 0.0059429734660496475,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.4448572641251149,
+                  "w_J": 0.0553276608365845,
+                  "w_CE": 0.06939284198436063,
+                  "J_to_CE_weight_ratio": 0.7973107780922697,
+                  "q_times_one_minus_q": 0.24695927868023262,
+                  "binary_entropy_bits": 0.991208460247283
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5252052098240577,
+                  "w_J": 0.04841805088755889,
+                  "w_CE": 0.059349348771992785,
+                  "J_to_CE_weight_ratio": 0.8158143583608718,
+                  "q_times_one_minus_q": 0.24936469739772524,
+                  "binary_entropy_bits": 0.998166127001848
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.4836688932943668,
+                  "w_J": 0.05148998704271509,
+                  "w_CE": 0.06454138833820415,
+                  "J_to_CE_weight_ratio": 0.7977824519810722,
+                  "q_times_one_minus_q": 0.24973329495376922,
+                  "binary_entropy_bits": 0.9992303150181836
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.5164730512649124,
+                  "w_J": 0.051583454827919505,
+                  "w_CE": 0.06044086859188595,
+                  "J_to_CE_weight_ratio": 0.8534532350325036,
+                  "q_times_one_minus_q": 0.24972863858202357,
+                  "binary_entropy_bits": 0.9992168747467743
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.38203271531153393,
+              "min_p0": 0.21543100499746676,
+              "max_p0": 0.5049284292463324,
+              "hypothetical_common_action0_bias_derivative_J": 0.010416764488138011,
+              "hypothetical_common_action0_bias_derivative_negative_CE": 0.05898364234423302,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.7845689950025332,
+                  "w_J": 0.034277959706127695,
+                  "w_CE": 0.02692887562468335,
+                  "J_to_CE_weight_ratio": 1.2729072013206553,
+                  "q_times_one_minus_q": 0.16902048708324824,
+                  "binary_entropy_bits": 0.7517364568247861
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.30664990788711854,
+                  "w_J": 0.044186935786861524,
+                  "w_CE": 0.08666876151411018,
+                  "J_to_CE_weight_ratio": 0.509836935649157,
+                  "q_times_one_minus_q": 0.21261574187994026,
+                  "binary_entropy_bits": 0.8892684287394186
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.4988784808847819,
+                  "w_J": 0.051307068319251636,
+                  "w_CE": 0.06264018988940226,
+                  "J_to_CE_weight_ratio": 0.8190758746076533,
+                  "q_times_one_minus_q": 0.2499987421948742,
+                  "binary_entropy_bits": 0.9999963707385219
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.5049284292463324,
+                  "w_J": 0.05181485672665582,
+                  "w_CE": 0.06188394634420845,
+                  "J_to_CE_weight_ratio": 0.8372907642064916,
+                  "q_times_one_minus_q": 0.2499757105851639,
+                  "binary_entropy_bits": 0.9999299144284223
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 4,
+          "J": 0.07689783128438293,
+          "min_q": 0.37116467473959225,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.5429277680629201,
+              "min_p0": 0.5153579069638308,
+              "max_p0": 0.570176152615923,
+              "hypothetical_common_action0_bias_derivative_J": 0.0072495485017442865,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.02146388403146006,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.5153579069638308,
+                  "w_J": 0.05425639623181269,
+                  "w_CE": 0.060580261629521154,
+                  "J_to_CE_weight_ratio": 0.8956117846373446,
+                  "q_times_one_minus_q": 0.24976413469369033,
+                  "binary_entropy_bits": 0.9993193295299336
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.47492130815143574,
+                  "w_J": 0.05021393233755053,
+                  "w_CE": 0.06563483648107053,
+                  "J_to_CE_weight_ratio": 0.7650500104777822,
+                  "q_times_one_minus_q": 0.24937105921516475,
+                  "binary_entropy_bits": 0.9981844988215457
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.43890167917663764,
+                  "w_J": 0.048809574731808046,
+                  "w_CE": 0.0701372901029203,
+                  "J_to_CE_weight_ratio": 0.6959147503444215,
+                  "q_times_one_minus_q": 0.2462669951925655,
+                  "binary_entropy_bits": 0.989201857655339
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.570176152615923,
+                  "w_J": 0.05201665933929017,
+                  "w_CE": 0.05372798092300962,
+                  "J_to_CE_weight_ratio": 0.9681484106731701,
+                  "q_times_one_minus_q": 0.24507530760402668,
+                  "binary_entropy_bits": 0.9857433177498566
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.4927265541980175,
+              "min_p0": 0.3243114637990756,
+              "max_p0": 0.6288353252604078,
+              "hypothetical_common_action0_bias_derivative_J": 0.007983757239939833,
+              "hypothetical_common_action0_bias_derivative_negative_CE": 0.003636722900991249,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.6756885362009244,
+                  "w_J": 0.04540663179437898,
+                  "w_CE": 0.04053893297488445,
+                  "J_to_CE_weight_ratio": 1.1200746655692757,
+                  "q_times_one_minus_q": 0.21913353824757648,
+                  "binary_entropy_bits": 0.9090085376143547
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.42179694760646413,
+                  "w_J": 0.04991886461237251,
+                  "w_CE": 0.07227538154919198,
+                  "J_to_CE_weight_ratio": 0.690675905714822,
+                  "q_times_one_minus_q": 0.24388428259633388,
+                  "binary_entropy_bits": 0.9822811100483844
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.37116467473959225,
+                  "w_J": 0.04724777358526007,
+                  "w_CE": 0.07860441565755097,
+                  "J_to_CE_weight_ratio": 0.6010829441325579,
+                  "q_times_one_minus_q": 0.23340145896504494,
+                  "binary_entropy_bits": 0.9515621649940903
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.5959624801261225,
+                  "w_J": 0.05071929800720638,
+                  "w_CE": 0.050504689984234685,
+                  "J_to_CE_weight_ratio": 1.0042492691874494,
+                  "q_times_one_minus_q": 0.24079120240804355,
+                  "binary_entropy_bits": 0.9732634502549111
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 8,
+          "J": 0.09285272087132726,
+          "min_q": 0.371181591659792,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.5486577395628109,
+              "min_p0": 0.5257844873986864,
+              "max_p0": 0.574321096338997,
+              "hypothetical_common_action0_bias_derivative_J": 0.006049711853065701,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.02432886978140547,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.5257844873986864,
+                  "w_J": 0.053385523357993916,
+                  "w_CE": 0.059276939075164195,
+                  "J_to_CE_weight_ratio": 0.900612011870251,
+                  "q_times_one_minus_q": 0.249335160209587,
+                  "binary_entropy_bits": 0.9980808267057726
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.4694713296809048,
+                  "w_J": 0.05124720036885647,
+                  "w_CE": 0.0663160837898869,
+                  "J_to_CE_weight_ratio": 0.7727718140176364,
+                  "q_times_one_minus_q": 0.24906800028854803,
+                  "binary_entropy_bits": 0.9973091439014075
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.4360032958055348,
+                  "w_J": 0.04873797349284917,
+                  "w_CE": 0.07049958802430814,
+                  "J_to_CE_weight_ratio": 0.6913228127807555,
+                  "q_times_one_minus_q": 0.2459044218522461,
+                  "binary_entropy_bits": 0.9881501802280686
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.574321096338997,
+                  "w_J": 0.052649362356777425,
+                  "w_CE": 0.05320986295762538,
+                  "J_to_CE_weight_ratio": 0.9894662273177753,
+                  "q_times_one_minus_q": 0.24447637463896954,
+                  "binary_entropy_bits": 0.9840029715800016
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.5352045655817071,
+              "min_p0": 0.37421611532884935,
+              "max_p0": 0.645689993368226,
+              "hypothetical_common_action0_bias_derivative_J": 0.00343705624192054,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.017602282790853588,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.6257838846711506,
+                  "w_J": 0.048676683609515485,
+                  "w_CE": 0.04677701441610617,
+                  "J_to_CE_weight_ratio": 1.0406111680517007,
+                  "q_times_one_minus_q": 0.23417841435703468,
+                  "binary_entropy_bits": 0.9538544151637578
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.4920937452895454,
+                  "w_J": 0.051072716342688104,
+                  "w_CE": 0.06348828183880682,
+                  "J_to_CE_weight_ratio": 0.8044431958697332,
+                  "q_times_one_minus_q": 0.24993749113645342,
+                  "binary_entropy_bits": 0.9998196300281796
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.371181591659792,
+                  "w_J": 0.04720637470306425,
+                  "w_CE": 0.078602301042526,
+                  "J_to_CE_weight_ratio": 0.6005724269767154,
+                  "q_times_one_minus_q": 0.23340581767269541,
+                  "binary_entropy_bits": 0.9515750315057558
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.645689993368226,
+                  "w_J": 0.04824739821181217,
+                  "w_CE": 0.044288750828971754,
+                  "J_to_CE_weight_ratio": 1.089382683158696,
+                  "q_times_one_minus_q": 0.22877442583236626,
+                  "binary_entropy_bits": 0.9378584667395571
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 12,
+          "J": 0.08977139909223578,
+          "min_q": 0.4131358233903841,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.5245495008417976,
+              "min_p0": 0.49288034880037007,
+              "max_p0": 0.5490437650520157,
+              "hypothetical_common_action0_bias_derivative_J": 0.0052875329113768604,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.012274750420898844,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.5103029923776023,
+                  "w_J": 0.05348587118242549,
+                  "w_CE": 0.061212125952799706,
+                  "J_to_CE_weight_ratio": 0.8737790160019621,
+                  "q_times_one_minus_q": 0.24989384834806708,
+                  "binary_entropy_bits": 0.9996936893972828
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5071196511996299,
+                  "w_J": 0.05106498002448749,
+                  "w_CE": 0.061610043600046266,
+                  "J_to_CE_weight_ratio": 0.8288418095592639,
+                  "q_times_one_minus_q": 0.24994931056679562,
+                  "binary_entropy_bits": 0.9998537362692634
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.45402910286279746,
+                  "w_J": 0.04978084754858404,
+                  "w_CE": 0.06824636214215032,
+                  "J_to_CE_weight_ratio": 0.729428587635126,
+                  "q_times_one_minus_q": 0.24788667661640076,
+                  "binary_entropy_bits": 0.9938936174589839
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.5490437650520157,
+                  "w_J": 0.052647489302022905,
+                  "w_CE": 0.05636952936849804,
+                  "J_to_CE_weight_ratio": 0.9339707088532979,
+                  "q_times_one_minus_q": 0.2475947091095227,
+                  "binary_entropy_bits": 0.9930486256660632
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.5083270012729177,
+              "min_p0": 0.37545015783327806,
+              "max_p0": 0.6021721702451706,
+              "hypothetical_common_action0_bias_derivative_J": 0.0037928952024091356,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.004163500636458872,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.6245498421667219,
+                  "w_J": 0.04851400829609184,
+                  "w_CE": 0.04693126972915976,
+                  "J_to_CE_weight_ratio": 1.0337246057067295,
+                  "q_times_one_minus_q": 0.23448733681624465,
+                  "binary_entropy_bits": 0.954765130178217
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.46882150040360654,
+                  "w_J": 0.05147281660205527,
+                  "w_CE": 0.06639731244954919,
+                  "J_to_CE_weight_ratio": 0.7752243984448312,
+                  "q_times_one_minus_q": 0.24902790116291773,
+                  "binary_entropy_bits": 0.997193295073947
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.4131358233903841,
+                  "w_J": 0.04930964829712258,
+                  "w_CE": 0.07335802207620198,
+                  "J_to_CE_weight_ratio": 0.6721779963737474,
+                  "q_times_one_minus_q": 0.24245461482193345,
+                  "binary_entropy_bits": 0.9781177608869308
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.6021721702451706,
+                  "w_J": 0.05014373519356829,
+                  "w_CE": 0.04972847871935368,
+                  "J_to_CE_weight_ratio": 1.0083504761237145,
+                  "q_times_one_minus_q": 0.23956084762739188,
+                  "binary_entropy_bits": 0.9696657662423754
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 16,
+          "J": 0.11117362724546262,
+          "min_q": 0.43958711240278514,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.5050202707881555,
+              "min_p0": 0.4626342623793619,
+              "max_p0": 0.5298820634461072,
+              "hypothetical_common_action0_bias_derivative_J": 0.006260781142397073,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.0025101353940777116,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.5013413397082409,
+                  "w_J": 0.05426502919482276,
+                  "w_CE": 0.06233233253646989,
+                  "J_to_CE_weight_ratio": 0.8705759432806875,
+                  "q_times_one_minus_q": 0.2499982008077871,
+                  "binary_entropy_bits": 0.9999948086224069
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5373657376206381,
+                  "w_J": 0.05081058879120536,
+                  "w_CE": 0.05782928279742024,
+                  "J_to_CE_weight_ratio": 0.8786307962559069,
+                  "q_times_one_minus_q": 0.24860380165206564,
+                  "binary_entropy_bits": 0.9959676649378848
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.47011793655389283,
+                  "w_J": 0.05043775178652634,
+                  "w_CE": 0.0662352579307634,
+                  "J_to_CE_weight_ratio": 0.7614940042846907,
+                  "q_times_one_minus_q": 0.24910706228420285,
+                  "binary_entropy_bits": 0.9974219904220656
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.5262234176189117,
+                  "w_J": 0.053244092525306014,
+                  "w_CE": 0.05922207279763604,
+                  "J_to_CE_weight_ratio": 0.8990582397756154,
+                  "q_times_one_minus_q": 0.24931233236838415,
+                  "binary_entropy_bits": 0.9980148999919816
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.4936469471307981,
+              "min_p0": 0.3270131372476669,
+              "max_p0": 0.6170210206293358,
+              "hypothetical_common_action0_bias_derivative_J": 0.005327110405403825,
+              "hypothetical_common_action0_bias_derivative_negative_CE": 0.0031765264346009514,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.6729868627523331,
+                  "w_J": 0.045409030975474496,
+                  "w_CE": 0.04087664215595836,
+                  "J_to_CE_weight_ratio": 1.1108796755424166,
+                  "q_times_one_minus_q": 0.22007554531510548,
+                  "binary_entropy_bits": 0.911845558710241
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.47014074304897474,
+                  "w_J": 0.05196037011215661,
+                  "w_CE": 0.06623240711887815,
+                  "J_to_CE_weight_ratio": 0.7845158038555782,
+                  "q_times_one_minus_q": 0.24910842477433262,
+                  "binary_entropy_bits": 0.9974259264246026
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.43958711240278514,
+                  "w_J": 0.05034965494707579,
+                  "w_CE": 0.07005161094965186,
+                  "J_to_CE_weight_ratio": 0.7187508504731399,
+                  "q_times_one_minus_q": 0.24635028301216627,
+                  "binary_entropy_bits": 0.9894433688948263
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.6170210206293358,
+                  "w_J": 0.049125426215797505,
+                  "w_CE": 0.04787237242133302,
+                  "J_to_CE_weight_ratio": 1.0261748839902092,
+                  "q_times_one_minus_q": 0.23630608073086856,
+                  "binary_entropy_bits": 0.9601188387613142
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 20,
+          "J": 0.1216060818378534,
+          "min_q": 0.4533559111405455,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.5051864051601284,
+              "min_p0": 0.45596545716955267,
+              "max_p0": 0.5352189463989548,
+              "hypothetical_common_action0_bias_derivative_J": 0.005490639543906682,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.00259320258006418,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.5352189463989548,
+                  "w_J": 0.05381755335853061,
+                  "w_CE": 0.058097631700130645,
+                  "J_to_CE_weight_ratio": 0.926329555674635,
+                  "q_times_one_minus_q": 0.24875962581454755,
+                  "binary_entropy_bits": 0.9964180712359991
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5440345428304474,
+                  "w_J": 0.050991967306731216,
+                  "w_CE": 0.05699568214619408,
+                  "J_to_CE_weight_ratio": 0.8946636900657963,
+                  "q_times_one_minus_q": 0.2480609590377135,
+                  "binary_entropy_bits": 0.9943978554270259
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.4770540356285822,
+                  "w_J": 0.050726626854805675,
+                  "w_CE": 0.06536824554642723,
+                  "J_to_CE_weight_ratio": 0.77601328337285,
+                  "q_times_one_minus_q": 0.24947348271906564,
+                  "binary_entropy_bits": 0.9984802585505481
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.5066152527005882,
+                  "w_J": 0.05339168034691296,
+                  "w_CE": 0.06167309341242648,
+                  "J_to_CE_weight_ratio": 0.8657208093952216,
+                  "q_times_one_minus_q": 0.24995623843170736,
+                  "binary_entropy_bits": 0.999873727120802
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.4979520388280684,
+              "min_p0": 0.33850237587013793,
+              "max_p0": 0.6176657918622378,
+              "hypothetical_common_action0_bias_derivative_J": 0.0035953526747928705,
+              "hypothetical_common_action0_bias_derivative_negative_CE": 0.0010239805859658113,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.661497624129862,
+                  "w_J": 0.04667608010521317,
+                  "w_CE": 0.04231279698376725,
+                  "J_to_CE_weight_ratio": 1.103119704497905,
+                  "q_times_one_minus_q": 0.2239185174004098,
+                  "binary_entropy_bits": 0.9233783665816254
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.4889958987204432,
+                  "w_J": 0.052225231609101856,
+                  "w_CE": 0.0638755126599446,
+                  "J_to_CE_weight_ratio": 0.8176095883117904,
+                  "q_times_one_minus_q": 0.24987890975502922,
+                  "binary_entropy_bits": 0.9996505791973389
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.4533559111405455,
+                  "w_J": 0.050758357337046034,
+                  "w_CE": 0.06833051110743181,
+                  "J_to_CE_weight_ratio": 0.7428359090895987,
+                  "q_times_one_minus_q": 0.24782432897447132,
+                  "binary_entropy_bits": 0.9937132031417987
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.6176657918622378,
+                  "w_J": 0.04880455850795022,
+                  "w_CE": 0.047791776017220275,
+                  "J_to_CE_weight_ratio": 1.021191564221531,
+                  "q_times_one_minus_q": 0.23615476142543254,
+                  "binary_entropy_bits": 0.959673931730483
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 24,
+          "J": 0.13170291122944272,
+          "min_q": 0.4475791310810295,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.500191415596109,
+              "min_p0": 0.45691425894572163,
+              "max_p0": 0.5261259338856631,
+              "hypothetical_common_action0_bias_derivative_J": 0.004869358187235252,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -9.570779805453955e-05,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.5261259338856631,
+                  "w_J": 0.053861061022729875,
+                  "w_CE": 0.059234258264292114,
+                  "J_to_CE_weight_ratio": 0.909289026333578,
+                  "q_times_one_minus_q": 0.24931743557860195,
+                  "binary_entropy_bits": 0.9980296382171745
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5430857410542783,
+                  "w_J": 0.051454727748468286,
+                  "w_CE": 0.05711428236821521,
+                  "J_to_CE_weight_ratio": 0.9009082424732253,
+                  "q_times_one_minus_q": 0.24814361891780368,
+                  "binary_entropy_bits": 0.994636967676501
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.5060464772326105,
+                  "w_J": 0.050736003227777916,
+                  "w_CE": 0.06174419034592368,
+                  "J_to_CE_weight_ratio": 0.8217129894088485,
+                  "q_times_one_minus_q": 0.24996344011307553,
+                  "binary_entropy_bits": 0.9998945078936032
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.5237719467856621,
+                  "w_J": 0.05319902814075158,
+                  "w_CE": 0.05952850665179224,
+                  "J_to_CE_weight_ratio": 0.8936731514522195,
+                  "q_times_one_minus_q": 0.24943489454601964,
+                  "binary_entropy_bits": 0.9983688354834909
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.5065164022616446,
+              "min_p0": 0.3434548355444366,
+              "max_p0": 0.6124513805544776,
+              "hypothetical_common_action0_bias_derivative_J": 0.003511589981989166,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.0032582011308223136,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.6565451644555634,
+                  "w_J": 0.04687625931798298,
+                  "w_CE": 0.04293185444305457,
+                  "J_to_CE_weight_ratio": 1.0918759491314385,
+                  "q_times_one_minus_q": 0.2254936114855806,
+                  "binary_entropy_bits": 0.9280864390395253
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5177385240286939,
+                  "w_J": 0.052169969739690035,
+                  "w_CE": 0.06028268449641326,
+                  "J_to_CE_weight_ratio": 0.8654221386374072,
+                  "q_times_one_minus_q": 0.24968534476528345,
+                  "binary_entropy_bits": 0.9990919063596484
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.4475791310810295,
+                  "w_J": 0.05108917357262765,
+                  "w_CE": 0.06905260861487131,
+                  "J_to_CE_weight_ratio": 0.7398587047966351,
+                  "q_times_one_minus_q": 0.2472520525017801,
+                  "binary_entropy_bits": 0.9920565098322622
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.6124513805544776,
+                  "w_J": 0.049307053132909756,
+                  "w_CE": 0.048443577430690304,
+                  "J_to_CE_weight_ratio": 1.0178243587285611,
+                  "q_times_one_minus_q": 0.23735468701139206,
+                  "binary_entropy_bits": 0.9631993517094257
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 28,
+          "J": 0.1551366590428972,
+          "min_q": 0.4728142173156894,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.5129884726246345,
+              "min_p0": 0.45351048441056974,
+              "max_p0": 0.5597699964237349,
+              "hypothetical_common_action0_bias_derivative_J": 0.005034255677001526,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.00649423631231727,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.5597699964237349,
+                  "w_J": 0.054070475248568076,
+                  "w_CE": 0.055028750447033134,
+                  "J_to_CE_weight_ratio": 0.9825859175307383,
+                  "q_times_one_minus_q": 0.2464275475275067,
+                  "binary_entropy_bits": 0.9896673899598456
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5464895155894303,
+                  "w_J": 0.05123319336301715,
+                  "w_CE": 0.05668881055132122,
+                  "J_to_CE_weight_ratio": 0.9037620099055523,
+                  "q_times_one_minus_q": 0.24783872494026013,
+                  "binary_entropy_bits": 0.9937548618462821
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.4915398089858979,
+                  "w_J": 0.05112308145007293,
+                  "w_CE": 0.06355752387676276,
+                  "J_to_CE_weight_ratio": 0.8043592376128424,
+                  "q_times_one_minus_q": 0.2499284251680049,
+                  "binary_entropy_bits": 0.9997934688340422
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.5302132186501314,
+                  "w_J": 0.05332005524152353,
+                  "w_CE": 0.05872334766873358,
+                  "J_to_CE_weight_ratio": 0.9079873229010927,
+                  "q_times_one_minus_q": 0.24908716141879936,
+                  "binary_entropy_bits": 0.997364499384989
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.48725401051775835,
+              "min_p0": 0.2893226724965805,
+              "max_p0": 0.6249893852617847,
+              "hypothetical_common_action0_bias_derivative_J": 0.0066055736182373745,
+              "hypothetical_common_action0_bias_derivative_negative_CE": 0.006372994741120824,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.7106773275034195,
+                  "w_J": 0.043176207609464834,
+                  "w_CE": 0.03616533406207256,
+                  "J_to_CE_weight_ratio": 1.1938561810422965,
+                  "q_times_one_minus_q": 0.20561506367601692,
+                  "binary_entropy_bits": 0.8678446896159745
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5075182016283576,
+                  "w_J": 0.05227707650500244,
+                  "w_CE": 0.0615602247964553,
+                  "J_to_CE_weight_ratio": 0.8492021703600505,
+                  "q_times_one_minus_q": 0.24994347664427535,
+                  "binary_entropy_bits": 0.9998369019237787
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.4728142173156894,
+                  "w_J": 0.05127826778238022,
+                  "w_CE": 0.06589822283553882,
+                  "J_to_CE_weight_ratio": 0.7781434092745505,
+                  "q_times_one_minus_q": 0.24926093321984144,
+                  "binary_entropy_bits": 0.9978664520937084
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.6249893852617847,
+                  "w_J": 0.048782972505079986,
+                  "w_CE": 0.04687632684227691,
+                  "J_to_CE_weight_ratio": 1.0406739561574074,
+                  "q_times_one_minus_q": 0.23437765357188114,
+                  "binary_entropy_bits": 0.9544418252750437
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 32,
+          "J": 0.16994152954024952,
+          "min_q": 0.48986097105827986,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.5224437396383658,
+              "min_p0": 0.4651587529049366,
+              "max_p0": 0.5736205625402115,
+              "hypothetical_common_action0_bias_derivative_J": 0.004119996904148153,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.011221869819182897,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.5736205625402115,
+                  "w_J": 0.054112078081104235,
+                  "w_CE": 0.05329742968247356,
+                  "J_to_CE_weight_ratio": 1.0152849472007197,
+                  "q_times_one_minus_q": 0.2445800127712628,
+                  "binary_entropy_bits": 0.984304218818939
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5348412470950634,
+                  "w_J": 0.051572834396401035,
+                  "w_CE": 0.05814484411311707,
+                  "J_to_CE_weight_ratio": 0.8869717544700848,
+                  "q_times_one_minus_q": 0.24878608750086073,
+                  "binary_entropy_bits": 0.9964945488194061
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.48986097105827986,
+                  "w_J": 0.05150528158252565,
+                  "w_CE": 0.06376737861771502,
+                  "J_to_CE_weight_ratio": 0.80770580034816,
+                  "q_times_one_minus_q": 0.24989720009211897,
+                  "binary_entropy_bits": 0.9997033618338573
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.5408566141665949,
+                  "w_J": 0.053086034801970605,
+                  "w_CE": 0.057392923229175635,
+                  "J_to_CE_weight_ratio": 0.9249578487227912,
+                  "q_times_one_minus_q": 0.24833073707884198,
+                  "binary_entropy_bits": 0.9951781509813997
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.4748745559868503,
+              "min_p0": 0.2600817561188909,
+              "max_p0": 0.6203440412688941,
+              "hypothetical_common_action0_bias_derivative_J": 0.00924610600035742,
+              "hypothetical_common_action0_bias_derivative_negative_CE": 0.01256272200657485,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.7399182438811092,
+                  "w_J": 0.04057606027891689,
+                  "w_CE": 0.032510219514861355,
+                  "J_to_CE_weight_ratio": 1.2481017010779765,
+                  "q_times_one_minus_q": 0.19243923625300463,
+                  "binary_entropy_bits": 0.8268697185335543
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5167664584120353,
+                  "w_J": 0.05204830254910182,
+                  "w_CE": 0.06040419269849559,
+                  "J_to_CE_weight_ratio": 0.8616670503138455,
+                  "q_times_one_minus_q": 0.2497188858723175,
+                  "binary_entropy_bits": 0.9991887240034621
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.497694031852419,
+                  "w_J": 0.05140298431029522,
+                  "w_CE": 0.06278824601844762,
+                  "J_to_CE_weight_ratio": 0.8186720854599547,
+                  "q_times_one_minus_q": 0.24999468251090234,
+                  "binary_entropy_bits": 0.9999846569153064
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.6203440412688941,
+                  "w_J": 0.04917684804046771,
+                  "w_CE": 0.04745699484138824,
+                  "J_to_CE_weight_ratio": 1.03624024666601,
+                  "q_times_one_minus_q": 0.2355173117310707,
+                  "binary_entropy_bits": 0.9577986741690508
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 36,
+          "J": 0.18722316724579058,
+          "min_q": 0.49499766828326214,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.5244892534197899,
+              "min_p0": 0.46303733471183356,
+              "max_p0": 0.5933824157647263,
+              "hypothetical_common_action0_bias_derivative_J": 0.003185606279858061,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.012244626709894957,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.5933824157647263,
+                  "w_J": 0.05323417755307537,
+                  "w_CE": 0.050827198029409215,
+                  "J_to_CE_weight_ratio": 1.0473561324839007,
+                  "q_times_one_minus_q": 0.2412797244259438,
+                  "binary_entropy_bits": 0.9746902472446859
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5369626652881665,
+                  "w_J": 0.05187670115791217,
+                  "w_CE": 0.05787966683897919,
+                  "J_to_CE_weight_ratio": 0.8962854140510651,
+                  "q_times_one_minus_q": 0.24863376137479498,
+                  "binary_entropy_bits": 0.9960542701546892
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.5077794472346009,
+                  "w_J": 0.05147187527958227,
+                  "w_CE": 0.06152756909567489,
+                  "J_to_CE_weight_ratio": 0.8365660473200868,
+                  "q_times_one_minus_q": 0.24993948020072407,
+                  "binary_entropy_bits": 0.9998253697252939
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.5493167104372008,
+                  "w_J": 0.053300005164277124,
+                  "w_CE": 0.056335411195349905,
+                  "J_to_CE_weight_ratio": 0.9461190401087668,
+                  "q_times_one_minus_q": 0.2475678620716533,
+                  "binary_entropy_bits": 0.992970910210689
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.48948640962961865,
+              "min_p0": 0.2698780932558905,
+              "max_p0": 0.64471239316842,
+              "hypothetical_common_action0_bias_derivative_J": 0.006313352830659313,
+              "hypothetical_common_action0_bias_derivative_negative_CE": 0.005256795185190649,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.7301219067441094,
+                  "w_J": 0.041790333291529355,
+                  "w_CE": 0.03373476165698633,
+                  "J_to_CE_weight_ratio": 1.238791419855037,
+                  "q_times_one_minus_q": 0.19704390803645544,
+                  "binary_entropy_bits": 0.8412896533091405
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5383528203774264,
+                  "w_J": 0.0518332623975247,
+                  "w_CE": 0.0577058974528217,
+                  "J_to_CE_weight_ratio": 0.8982316311760291,
+                  "q_times_one_minus_q": 0.24852906116909687,
+                  "binary_entropy_bits": 0.995751595856058
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.49499766828326214,
+                  "w_J": 0.05167888063602738,
+                  "w_CE": 0.06312529146459223,
+                  "J_to_CE_weight_ratio": 0.8186715567882125,
+                  "q_times_one_minus_q": 0.24997497667739568,
+                  "binary_entropy_bits": 0.9999277967486063
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.64471239316842,
+                  "w_J": 0.04794930436069135,
+                  "w_CE": 0.0444109508539475,
+                  "J_to_CE_weight_ratio": 1.0796729959324738,
+                  "q_times_one_minus_q": 0.22905832326346862,
+                  "binary_entropy_bits": 0.9387018896182684
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 40,
+          "J": 0.21689718205382075,
+          "min_q": 0.5184080809999839,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.5099270818957302,
+              "min_p0": 0.4380328909005207,
+              "max_p0": 0.5967315255875958,
+              "hypothetical_common_action0_bias_derivative_J": 0.00481213591093075,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.004963540947865108,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.5967315255875958,
+                  "w_J": 0.05388273707015813,
+                  "w_CE": 0.050408559301550526,
+                  "J_to_CE_weight_ratio": 1.0689203940113547,
+                  "q_times_one_minus_q": 0.2406430119574963,
+                  "binary_entropy_bits": 0.972830449539233
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5619671090994792,
+                  "w_J": 0.05154173990310794,
+                  "w_CE": 0.0547541113625651,
+                  "J_to_CE_weight_ratio": 0.9413309543426646,
+                  "q_times_one_minus_q": 0.24616007738985324,
+                  "binary_entropy_bits": 0.9888917862815819
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.5214468885596555,
+                  "w_J": 0.051754728456719794,
+                  "w_CE": 0.059819138930043064,
+                  "J_to_CE_weight_ratio": 0.8651867844043294,
+                  "q_times_one_minus_q": 0.24954003097110972,
+                  "binary_entropy_bits": 0.998672402648751
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.5263907996544598,
+                  "w_J": 0.05422586720060035,
+                  "w_CE": 0.05920115004319253,
+                  "J_to_CE_weight_ratio": 0.915959692692418,
+                  "q_times_one_minus_q": 0.24930352569359818,
+                  "binary_entropy_bits": 0.9979894658128734
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.48232177407598925,
+              "min_p0": 0.2174160466591769,
+              "max_p0": 0.6801508434177956,
+              "hypothetical_common_action0_bias_derivative_J": 0.009281752731798189,
+              "hypothetical_common_action0_bias_derivative_negative_CE": 0.008839112962005388,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.7825839533408231,
+                  "w_J": 0.03612133330063528,
+                  "w_CE": 0.027177005832397114,
+                  "J_to_CE_weight_ratio": 1.329113792865873,
+                  "q_times_one_minus_q": 0.17014630931427152,
+                  "binary_entropy_bits": 0.7554211336807344
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5501282872269683,
+                  "w_J": 0.052002729651775645,
+                  "w_CE": 0.056233964096628966,
+                  "J_to_CE_weight_ratio": 0.9247566037211492,
+                  "q_times_one_minus_q": 0.24748715481969058,
+                  "binary_entropy_bits": 0.992737266019575
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.5184080809999839,
+                  "w_J": 0.051827264070618315,
+                  "w_CE": 0.06019898987500201,
+                  "J_to_CE_weight_ratio": 0.8609324538207891,
+                  "q_times_one_minus_q": 0.24966114255389804,
+                  "binary_entropy_bits": 0.9990220430906447
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.6801508434177956,
+                  "w_J": 0.04522762045127614,
+                  "w_CE": 0.039981144572775545,
+                  "J_to_CE_weight_ratio": 1.131223753961088,
+                  "q_times_one_minus_q": 0.2175456736158569,
+                  "binary_entropy_bits": 0.904217345677512
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 44,
+          "J": 0.2335458287698282,
+          "min_q": 0.5218343068887986,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.5244934719425722,
+              "min_p0": 0.4448299441201332,
+              "max_p0": 0.621149149157836,
+              "hypothetical_common_action0_bias_derivative_J": 0.0026739721278998124,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.012246735971286088,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.621149149157836,
+                  "w_J": 0.053178045512577446,
+                  "w_CE": 0.047356356355270496,
+                  "J_to_CE_weight_ratio": 1.1229336377493289,
+                  "q_times_one_minus_q": 0.2353228836583324,
+                  "binary_entropy_bits": 0.9572263692801506
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5551700558798668,
+                  "w_J": 0.05160625647014081,
+                  "w_CE": 0.05560374301501665,
+                  "J_to_CE_weight_ratio": 0.9281075998103895,
+                  "q_times_one_minus_q": 0.24695626493421238,
+                  "binary_entropy_bits": 0.9911997288816632
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.5218343068887986,
+                  "w_J": 0.05223480148349144,
+                  "w_CE": 0.05977071163890017,
+                  "J_to_CE_weight_ratio": 0.8739196849296974,
+                  "q_times_one_minus_q": 0.24952326304268577,
+                  "binary_entropy_bits": 0.9986239903872262
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.5538291013811181,
+                  "w_J": 0.05333698456895462,
+                  "w_CE": 0.05577136232736024,
+                  "J_to_CE_weight_ratio": 0.9563507567895402,
+                  "q_times_one_minus_q": 0.24710242784450132,
+                  "binary_entropy_bits": 0.9916231483534885
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.45800577028915884,
+              "min_p0": 0.18433494025768124,
+              "max_p0": 0.6535951773015497,
+              "hypothetical_common_action0_bias_derivative_J": 0.015940051562820613,
+              "hypothetical_common_action0_bias_derivative_negative_CE": 0.02099711485542058,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.8156650597423187,
+                  "w_J": 0.032149301910915744,
+                  "w_CE": 0.02304186753221016,
+                  "J_to_CE_weight_ratio": 1.3952559125676045,
+                  "q_times_one_minus_q": 0.15035557005787833,
+                  "binary_entropy_bits": 0.6894690078298288
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5435074171623644,
+                  "w_J": 0.05202759551118581,
+                  "w_CE": 0.05706157285470445,
+                  "J_to_CE_weight_ratio": 0.9117799056058861,
+                  "q_times_one_minus_q": 0.24810710465186,
+                  "binary_entropy_bits": 0.9945313452405339
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.54941445356496,
+                  "w_J": 0.051396710052444644,
+                  "w_CE": 0.05632319330438,
+                  "J_to_CE_weight_ratio": 0.9125318902763234,
+                  "q_times_one_minus_q": 0.2475582117788764,
+                  "binary_entropy_bits": 0.9929429743428859
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.6535951773015497,
+                  "w_J": 0.04745846801499519,
+                  "w_CE": 0.04330060283730629,
+                  "J_to_CE_weight_ratio": 1.0960232630781443,
+                  "q_times_one_minus_q": 0.2264085215097055,
+                  "binary_entropy_bits": 0.9308162088765249
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 48,
+          "J": 0.2793334096006397,
+          "min_q": 0.5304137042997288,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.5292863572608956,
+              "min_p0": 0.44258944167511155,
+              "max_p0": 0.6535455140304206,
+              "hypothetical_common_action0_bias_derivative_J": 0.0013030991593948743,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.014643178630447798,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.6535455140304206,
+                  "w_J": 0.05179848518882656,
+                  "w_CE": 0.043306810746197424,
+                  "J_to_CE_weight_ratio": 1.1960817316332801,
+                  "q_times_one_minus_q": 0.2264237751211339,
+                  "binary_entropy_bits": 0.9308616895117692
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5574105583248884,
+                  "w_J": 0.05246411432372513,
+                  "w_CE": 0.05532368020938895,
+                  "J_to_CE_weight_ratio": 0.9483120812852481,
+                  "q_times_one_minus_q": 0.24670402779282458,
+                  "binary_entropy_bits": 0.990468826670768
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.5304137042997288,
+                  "w_J": 0.05232555453797562,
+                  "w_CE": 0.0586982869625339,
+                  "J_to_CE_weight_ratio": 0.8914323951459454,
+                  "q_times_one_minus_q": 0.24907500659076867,
+                  "binary_entropy_bits": 0.997329384899474
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.551424177637779,
+                  "w_J": 0.054294282832269065,
+                  "w_CE": 0.05607197779527763,
+                  "J_to_CE_weight_ratio": 0.9682961965511714,
+                  "q_times_one_minus_q": 0.24735555395427816,
+                  "binary_entropy_bits": 0.9923562324957285
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.4732468402841249,
+              "min_p0": 0.13971404911944324,
+              "max_p0": 0.7119831005568585,
+              "hypothetical_common_action0_bias_derivative_J": 0.016005867075580577,
+              "hypothetical_common_action0_bias_derivative_negative_CE": 0.01337657985793754,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.8602859508805567,
+                  "w_J": 0.02594347284661975,
+                  "w_CE": 0.017464256139930412,
+                  "J_to_CE_weight_ratio": 1.4855183432234706,
+                  "q_times_one_minus_q": 0.12019403359809308,
+                  "binary_entropy_bits": 0.5834894418979178
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.6025623200790599,
+                  "w_J": 0.05025224617966204,
+                  "w_CE": 0.04967970999011752,
+                  "J_to_CE_weight_ratio": 1.0115245477410881,
+                  "q_times_one_minus_q": 0.23948097050000047,
+                  "binary_entropy_bits": 0.9694319858274785
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.561272108618862,
+                  "w_J": 0.05125625934410824,
+                  "w_CE": 0.05484098642264225,
+                  "J_to_CE_weight_ratio": 0.9346341611927319,
+                  "q_times_one_minus_q": 0.24624572870539838,
+                  "binary_entropy_bits": 0.9891401864724237
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.7119831005568585,
+                  "w_J": 0.04295335308664652,
+                  "w_CE": 0.03600211243039268,
+                  "J_to_CE_weight_ratio": 1.1930786886378828,
+                  "q_times_one_minus_q": 0.2050631650783008,
+                  "binary_entropy_bits": 0.8661457478292911
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "raw_gradient_norm_min_median_max": [
+        0.9682738780975342,
+        1.1894516348838806,
+        3.3945648670196533
+      ],
+      "norm_clipped_updates": 39,
+      "final_CE": 0.476681304912435,
+      "initial_CE": 0.7055569413696783,
+      "max_live_gradient_error": 1.4901161193847656e-08
+    },
+    "EXACT_J_main": {
+      "initial_J": 0.07467462021197377,
+      "final_J": 0.3207458106790493,
+      "delta_J": 0.2460711904670755,
+      "delta_J_terms_component0_component1_bonus": [
+        0.034749699485925996,
+        0.15892494085208797,
+        0.052396550129061546
+      ],
+      "state_decomposition": [
+        {
+          "state": [
+            0,
+            0
+          ],
+          "initial_q": [
+            0.4448572641251149,
+            0.7845689950025332
+          ],
+          "final_q": [
+            0.8683981727923283,
+            0.9641321686319514
+          ],
+          "delta_state_J": 0.5442302068416603,
+          "contribution_to_mean_delta_J": 0.1360575517104151,
+          "component_symmetric_contribution_to_mean_delta_J": [
+            0.09726486151154869,
+            0.03879269019886644
+          ]
+        },
+        {
+          "state": [
+            0,
+            1
+          ],
+          "initial_q": [
+            0.5252052098240577,
+            0.30664990788711854
+          ],
+          "final_q": [
+            0.2649749291851817,
+            0.7314903678805205
+          ],
+          "delta_state_J": 0.12342024535176846,
+          "contribution_to_mean_delta_J": 0.030855061337942115,
+          "component_symmetric_contribution_to_mean_delta_J": [
+            -0.053982659590101206,
+            0.08483772092804331
+          ]
+        },
+        {
+          "state": [
+            1,
+            0
+          ],
+          "initial_q": [
+            0.4836688932943668,
+            0.4988784808847819
+          ],
+          "final_q": [
+            0.22323481292757658,
+            0.4118097009775577
+          ],
+          "delta_state_J": -0.2805924374864178,
+          "contribution_to_mean_delta_J": -0.07014810937160446,
+          "component_symmetric_contribution_to_mean_delta_J": [
+            -0.05298765903744525,
+            -0.017160450334159222
+          ]
+        },
+        {
+          "state": [
+            1,
+            1
+          ],
+          "initial_q": [
+            0.5164730512649124,
+            0.5049284292463324
+          ],
+          "final_q": [
+            0.8121662149515138,
+            0.895736094685525
+          ],
+          "delta_state_J": 0.597226747161291,
+          "contribution_to_mean_delta_J": 0.14930668679032275,
+          "component_symmetric_contribution_to_mean_delta_J": [
+            0.06468902003093643,
+            0.08461766675938628
+          ]
+        }
+      ],
+      "checkpoints": [
+        {
+          "update": 0,
+          "J": 0.07467462021197377,
+          "min_q": 0.30664990788711854,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.4881140530679007,
+              "min_p0": 0.4448572641251149,
+              "max_p0": 0.5164730512649124,
+              "hypothetical_common_action0_bias_derivative_J": 0.0070030777342300204,
+              "hypothetical_common_action0_bias_derivative_negative_CE": 0.0059429734660496475,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.4448572641251149,
+                  "w_J": 0.0553276608365845,
+                  "w_CE": 0.06939284198436063,
+                  "J_to_CE_weight_ratio": 0.7973107780922697,
+                  "q_times_one_minus_q": 0.24695927868023262,
+                  "binary_entropy_bits": 0.991208460247283
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5252052098240577,
+                  "w_J": 0.04841805088755889,
+                  "w_CE": 0.059349348771992785,
+                  "J_to_CE_weight_ratio": 0.8158143583608718,
+                  "q_times_one_minus_q": 0.24936469739772524,
+                  "binary_entropy_bits": 0.998166127001848
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.4836688932943668,
+                  "w_J": 0.05148998704271509,
+                  "w_CE": 0.06454138833820415,
+                  "J_to_CE_weight_ratio": 0.7977824519810722,
+                  "q_times_one_minus_q": 0.24973329495376922,
+                  "binary_entropy_bits": 0.9992303150181836
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.5164730512649124,
+                  "w_J": 0.051583454827919505,
+                  "w_CE": 0.06044086859188595,
+                  "J_to_CE_weight_ratio": 0.8534532350325036,
+                  "q_times_one_minus_q": 0.24972863858202357,
+                  "binary_entropy_bits": 0.9992168747467743
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.38203271531153393,
+              "min_p0": 0.21543100499746676,
+              "max_p0": 0.5049284292463324,
+              "hypothetical_common_action0_bias_derivative_J": 0.010416764488138011,
+              "hypothetical_common_action0_bias_derivative_negative_CE": 0.05898364234423302,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.7845689950025332,
+                  "w_J": 0.034277959706127695,
+                  "w_CE": 0.02692887562468335,
+                  "J_to_CE_weight_ratio": 1.2729072013206553,
+                  "q_times_one_minus_q": 0.16902048708324824,
+                  "binary_entropy_bits": 0.7517364568247861
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.30664990788711854,
+                  "w_J": 0.044186935786861524,
+                  "w_CE": 0.08666876151411018,
+                  "J_to_CE_weight_ratio": 0.509836935649157,
+                  "q_times_one_minus_q": 0.21261574187994026,
+                  "binary_entropy_bits": 0.8892684287394186
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.4988784808847819,
+                  "w_J": 0.051307068319251636,
+                  "w_CE": 0.06264018988940226,
+                  "J_to_CE_weight_ratio": 0.8190758746076533,
+                  "q_times_one_minus_q": 0.2499987421948742,
+                  "binary_entropy_bits": 0.9999963707385219
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.5049284292463324,
+                  "w_J": 0.05181485672665582,
+                  "w_CE": 0.06188394634420845,
+                  "J_to_CE_weight_ratio": 0.8372907642064916,
+                  "q_times_one_minus_q": 0.2499757105851639,
+                  "binary_entropy_bits": 0.9999299144284223
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 4,
+          "J": 0.07707048658641458,
+          "min_q": 0.3881228219276963,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.5620818738697341,
+              "min_p0": 0.5302968347072744,
+              "max_p0": 0.580998989658609,
+              "hypothetical_common_action0_bias_derivative_J": 0.007191437020577514,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.031040936934867036,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.5302968347072744,
+                  "w_J": 0.054839122260306794,
+                  "w_CE": 0.0587128956615907,
+                  "J_to_CE_weight_ratio": 0.9340217620399519,
+                  "q_times_one_minus_q": 0.24908210180672008,
+                  "binary_entropy_bits": 0.997349882573336
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.44205449246696843,
+                  "w_J": 0.04914537521054078,
+                  "w_CE": 0.06974318844162894,
+                  "J_to_CE_weight_ratio": 0.7046620079848034,
+                  "q_times_one_minus_q": 0.24664231815673937,
+                  "binary_entropy_bits": 0.9902899741148994
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.4209138364199786,
+                  "w_J": 0.04933271387365993,
+                  "w_CE": 0.07238577044750268,
+                  "J_to_CE_weight_ratio": 0.6815250230628984,
+                  "q_times_one_minus_q": 0.24374537873019408,
+                  "binary_entropy_bits": 0.9818769629722195
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.580998989658609,
+                  "w_J": 0.050830403844471427,
+                  "w_CE": 0.05237512629267388,
+                  "J_to_CE_weight_ratio": 0.9705065637537464,
+                  "q_times_one_minus_q": 0.24343916367428456,
+                  "binary_entropy_bits": 0.9809857460757974
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.44199852945567725,
+              "min_p0": 0.27736248489759524,
+              "max_p0": 0.5616886683530747,
+              "hypothetical_common_action0_bias_derivative_J": 0.00931745875956682,
+              "hypothetical_common_action0_bias_derivative_negative_CE": 0.02900073527216139,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.7226375151024047,
+                  "w_J": 0.041718740194204254,
+                  "w_CE": 0.03467031061219941,
+                  "J_to_CE_weight_ratio": 1.2032987145931342,
+                  "q_times_one_minus_q": 0.2004325368690265,
+                  "binary_entropy_bits": 0.8518320722632702
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.3881228219276963,
+                  "w_J": 0.04812090240136145,
+                  "w_CE": 0.07648464725903796,
+                  "J_to_CE_weight_ratio": 0.6291576692298224,
+                  "q_times_one_minus_q": 0.23748349702657806,
+                  "binary_entropy_bits": 0.9635774486881887
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.4383113316469253,
+                  "w_J": 0.04956070611886021,
+                  "w_CE": 0.07021108354413433,
+                  "J_to_CE_weight_ratio": 0.7058815163806239,
+                  "q_times_one_minus_q": 0.24619450819682434,
+                  "binary_entropy_bits": 0.9889916436499965
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.5408201426443426,
+                  "w_J": 0.05247600267126983,
+                  "w_CE": 0.05739748216945717,
+                  "J_to_CE_weight_ratio": 0.9142561779337736,
+                  "q_times_one_minus_q": 0.24833371595449552,
+                  "binary_entropy_bits": 0.9951867653897046
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 8,
+          "J": 0.09563554689845298,
+          "min_q": 0.376066221018253,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.6180388417449632,
+              "min_p0": 0.5948146941270048,
+              "max_p0": 0.6354199752975137,
+              "hypothetical_common_action0_bias_derivative_J": 0.003891285940494406,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.05901942087248159,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.6252531016802074,
+                  "w_J": 0.05048829507076275,
+                  "w_CE": 0.04684336228997407,
+                  "J_to_CE_weight_ratio": 1.0778110836328418,
+                  "q_times_one_minus_q": 0.23431166051948762,
+                  "binary_entropy_bits": 0.9542472785150269
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.4051853058729951,
+                  "w_J": 0.04908993026845261,
+                  "w_CE": 0.07435183676587562,
+                  "J_to_CE_weight_ratio": 0.6602382994656943,
+                  "q_times_one_minus_q": 0.24101017377760253,
+                  "binary_entropy_bits": 0.9739031054385447
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.3833324041248734,
+                  "w_J": 0.04692412977509506,
+                  "w_CE": 0.07708344948439083,
+                  "J_to_CE_weight_ratio": 0.6087445500813642,
+                  "q_times_one_minus_q": 0.23638867207271816,
+                  "binary_entropy_bits": 0.9603616329767428
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.6354199752975137,
+                  "w_J": 0.049417050913279324,
+                  "w_CE": 0.04557250308781079,
+                  "J_to_CE_weight_ratio": 1.0843611292989705,
+                  "q_times_one_minus_q": 0.23166143029042077,
+                  "binary_entropy_bits": 0.9464193991329787
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.5120831789204808,
+              "min_p0": 0.3524006814632317,
+              "max_p0": 0.623933778981747,
+              "hypothetical_common_action0_bias_derivative_J": 0.005138122674010093,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.006041589460240415,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.6475993185367683,
+                  "w_J": 0.048855763903570715,
+                  "w_CE": 0.04405008518290396,
+                  "J_to_CE_weight_ratio": 1.109095787232027,
+                  "q_times_one_minus_q": 0.2282144411674816,
+                  "binary_entropy_bits": 0.9361938127256029
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.45894493159455974,
+                  "w_J": 0.04974337043030346,
+                  "w_CE": 0.06763188355068003,
+                  "J_to_CE_weight_ratio": 0.7355017754758849,
+                  "q_times_one_minus_q": 0.24831448135822462,
+                  "binary_entropy_bits": 0.9951311415600168
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.376066221018253,
+                  "w_J": 0.046683652956065885,
+                  "w_CE": 0.07799172237271837,
+                  "J_to_CE_weight_ratio": 0.5985718937320956,
+                  "q_times_one_minus_q": 0.23464041842730346,
+                  "binary_entropy_bits": 0.9552162735846002
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.613053323642385,
+                  "w_J": 0.05093416910334323,
+                  "w_CE": 0.04836833454470188,
+                  "J_to_CE_weight_ratio": 1.0530478169817903,
+                  "q_times_one_minus_q": 0.23721894601341015,
+                  "binary_entropy_bits": 0.9628008366557151
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 12,
+          "J": 0.09676929551064567,
+          "min_q": 0.343798993631607,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.6554580693361323,
+              "min_p0": 0.6531359885571811,
+              "max_p0": 0.6580308933113947,
+              "hypothetical_common_action0_bias_derivative_J": 0.0057383474093389356,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.07772903466806609,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.65446438910756,
+                  "w_J": 0.048730892301752086,
+                  "w_CE": 0.043191951361555,
+                  "J_to_CE_weight_ratio": 1.1282401180217867,
+                  "q_times_one_minus_q": 0.2261407524976283,
+                  "binary_entropy_bits": 0.9300176563755191
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.3468640114428189,
+                  "w_J": 0.04633634443782642,
+                  "w_CE": 0.08164199856964763,
+                  "J_to_CE_weight_ratio": 0.5675552442325079,
+                  "q_times_one_minus_q": 0.2265493690086149,
+                  "binary_entropy_bits": 0.9312361257930976
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.343798993631607,
+                  "w_J": 0.04495713643458799,
+                  "w_CE": 0.08202512579604912,
+                  "J_to_CE_weight_ratio": 0.5480898200189463,
+                  "q_times_one_minus_q": 0.22560124560950123,
+                  "binary_entropy_bits": 0.9284077701828705
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.6580308933113947,
+                  "w_J": 0.048300935980001264,
+                  "w_CE": 0.042746138336075656,
+                  "J_to_CE_weight_ratio": 1.1299485254142274,
+                  "q_times_one_minus_q": 0.22502623675920258,
+                  "binary_entropy_bits": 0.9266905522887363
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.5176419647200221,
+              "min_p0": 0.35217262604531846,
+              "max_p0": 0.6343327551933367,
+              "hypothetical_common_action0_bias_derivative_J": 0.0032186507879900864,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.00882098236001104,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.6478273739546815,
+                  "w_J": 0.04925787001196552,
+                  "w_CE": 0.044021578255664814,
+                  "J_to_CE_weight_ratio": 1.1189482968077566,
+                  "q_times_one_minus_q": 0.22814706750966277,
+                  "binary_entropy_bits": 0.9359934419425342
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.47249426581731346,
+                  "w_J": 0.04902094964940358,
+                  "w_CE": 0.06593821677283582,
+                  "J_to_CE_weight_ratio": 0.7434376003568003,
+                  "q_times_one_minus_q": 0.24924343458707138,
+                  "binary_entropy_bits": 0.9978159112783571
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.3884317881758803,
+                  "w_J": 0.046676088604425875,
+                  "w_CE": 0.07644602647801496,
+                  "J_to_CE_weight_ratio": 0.610575732380929,
+                  "q_times_one_minus_q": 0.23755253411036836,
+                  "binary_entropy_bits": 0.9637800658000928
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.6343327551933367,
+                  "w_J": 0.0501316597549779,
+                  "w_CE": 0.04570840560083292,
+                  "J_to_CE_weight_ratio": 1.096771132048946,
+                  "q_times_one_minus_q": 0.2319547108821671,
+                  "binary_entropy_bits": 0.9472870996797622
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 16,
+          "J": 0.13473981341968466,
+          "min_q": 0.33212887459137946,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.6796739779990311,
+              "min_p0": 0.6481993425778271,
+              "max_p0": 0.7084167010267097,
+              "hypothetical_common_action0_bias_derivative_J": -0.00038146819641441537,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.08983698899951553,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.6942087429829668,
+                  "w_J": 0.04626596863590525,
+                  "w_CE": 0.038223907127129156,
+                  "J_to_CE_weight_ratio": 1.2103934975048194,
+                  "q_times_one_minus_q": 0.21228296414897596,
+                  "binary_entropy_bits": 0.8882553012841266
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.35180065742217287,
+                  "w_J": 0.04707843335259546,
+                  "w_CE": 0.0810249178222284,
+                  "J_to_CE_weight_ratio": 0.5810364838121435,
+                  "q_times_one_minus_q": 0.22803695485949985,
+                  "binary_entropy_bits": 0.9356659224827294
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.33212887459137946,
+                  "w_J": 0.044211050015943006,
+                  "w_CE": 0.08348389067607756,
+                  "J_to_CE_weight_ratio": 0.5295758218490858,
+                  "q_times_one_minus_q": 0.22181928525404318,
+                  "binary_entropy_bits": 0.9170866633363263
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.7084167010267097,
+                  "w_J": 0.0446420465362188,
+                  "w_CE": 0.036447912371661284,
+                  "J_to_CE_weight_ratio": 1.2248176543282232,
+                  "q_times_one_minus_q": 0.2065624787331431,
+                  "binary_entropy_bits": 0.8707577253225336
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.5212553156976782,
+              "min_p0": 0.31288316449648057,
+              "max_p0": 0.6579016913437881,
+              "hypothetical_common_action0_bias_derivative_J": 0.005119390892611819,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.010627657848839137,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.6871168355035193,
+                  "w_J": 0.046950654243623866,
+                  "w_CE": 0.039110395562060085,
+                  "J_to_CE_weight_ratio": 1.2004648270335931,
+                  "q_times_one_minus_q": 0.2149872898711489,
+                  "binary_entropy_bits": 0.8964735906712306
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5032143150027132,
+                  "w_J": 0.04924485003222017,
+                  "w_CE": 0.06209821062466085,
+                  "J_to_CE_weight_ratio": 0.7930156044248999,
+                  "q_times_one_minus_q": 0.24998966817906335,
+                  "binary_entropy_bits": 0.9999701884610024
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.3889779080522689,
+                  "w_J": 0.04652661850022979,
+                  "w_CE": 0.0763777614934664,
+                  "J_to_CE_weight_ratio": 0.6091644686943309,
+                  "q_times_one_minus_q": 0.23767409509954956,
+                  "binary_entropy_bits": 0.964136788078074
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.6579016913437881,
+                  "w_J": 0.0493518136042453,
+                  "w_CE": 0.04276228858202649,
+                  "J_to_CE_weight_ratio": 1.1540966407721327,
+                  "q_times_one_minus_q": 0.22506705587077108,
+                  "binary_entropy_bits": 0.9268125028181269
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 20,
+          "J": 0.13842601504628016,
+          "min_q": 0.30073033694397033,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.7071464886046349,
+              "min_p0": 0.6733351687502055,
+              "max_p0": 0.7387997602950044,
+              "hypothetical_common_action0_bias_derivative_J": -0.0008408019226531158,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.10357324430231743,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.7387997602950044,
+                  "w_J": 0.042323422204707,
+                  "w_CE": 0.03265002996312445,
+                  "J_to_CE_weight_ratio": 1.2962751413247662,
+                  "q_times_one_minus_q": 0.19297467448304845,
+                  "binary_entropy_bits": 0.8285521549479191
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.3266648312497945,
+                  "w_J": 0.04526951785244989,
+                  "w_CE": 0.08416689609377569,
+                  "J_to_CE_weight_ratio": 0.5378541915340711,
+                  "q_times_one_minus_q": 0.21995491927433777,
+                  "binary_entropy_bits": 0.9114824944271428
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.30073033694397033,
+                  "w_J": 0.041834751345874124,
+                  "w_CE": 0.08740870788200371,
+                  "J_to_CE_weight_ratio": 0.4786107970197709,
+                  "q_times_one_minus_q": 0.2102916013855364,
+                  "binary_entropy_bits": 0.8821818262288594
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.7171813623173,
+                  "w_J": 0.0439400450709639,
+                  "w_CE": 0.0353523297103375,
+                  "J_to_CE_weight_ratio": 1.242917947161916,
+                  "q_times_one_minus_q": 0.20283225586200165,
+                  "binary_entropy_bits": 0.8592630327619553
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.5167486301104139,
+              "min_p0": 0.29086204140845756,
+              "max_p0": 0.666118927424152,
+              "hypothetical_common_action0_bias_derivative_J": 0.006318959020003408,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.008374315055206985,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.7091379585915425,
+                  "w_J": 0.04561984309491347,
+                  "w_CE": 0.03635775517605719,
+                  "J_to_CE_weight_ratio": 1.2547486189399197,
+                  "q_times_one_minus_q": 0.20626131427616226,
+                  "binary_entropy_bits": 0.86983220033043
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.4930033482715747,
+                  "w_J": 0.04884457173534913,
+                  "w_CE": 0.06337458146605315,
+                  "J_to_CE_weight_ratio": 0.7707281153645633,
+                  "q_times_one_minus_q": 0.2499510468645911,
+                  "binary_entropy_bits": 0.9998587464985407
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.38298979666252847,
+                  "w_J": 0.04579558019287594,
+                  "w_CE": 0.07712627541718395,
+                  "J_to_CE_weight_ratio": 0.5937740406257522,
+                  "q_times_one_minus_q": 0.2363086123149236,
+                  "binary_entropy_bits": 0.9601262812897176
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.666118927424152,
+                  "w_J": 0.04888981057244369,
+                  "w_CE": 0.041735134071981,
+                  "J_to_CE_weight_ratio": 1.1714305383115087,
+                  "q_times_one_minus_q": 0.2224045019514493,
+                  "binary_entropy_bits": 0.918842599684908
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 24,
+          "J": 0.17767996998334515,
+          "min_q": 0.30551194908754126,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.7218681497366902,
+              "min_p0": 0.6820341862610879,
+              "max_p0": 0.7625283869577438,
+              "hypothetical_common_action0_bias_derivative_J": -0.006353931872637386,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.11093407486834511,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.7625283869577438,
+                  "w_J": 0.04030389010344229,
+                  "w_CE": 0.02968395163028202,
+                  "J_to_CE_weight_ratio": 1.3577670050616295,
+                  "q_times_one_minus_q": 0.18107884604136512,
+                  "binary_entropy_bits": 0.7908103174915477
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.31796581373891203,
+                  "w_J": 0.045263043863566,
+                  "w_CE": 0.08525427328263599,
+                  "J_to_CE_weight_ratio": 0.5309181829925336,
+                  "q_times_one_minus_q": 0.2168635550322635,
+                  "binary_entropy_bits": 0.9021556230448442
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.30551194908754126,
+                  "w_J": 0.04241800384469761,
+                  "w_CE": 0.08681100636405734,
+                  "J_to_CE_weight_ratio": 0.48862472192535356,
+                  "q_times_one_minus_q": 0.21217439805227284,
+                  "binary_entropy_bits": 0.8879246644785281
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.7484219748154706,
+                  "w_J": 0.041023225732183935,
+                  "w_CE": 0.03144725314806618,
+                  "J_to_CE_weight_ratio": 1.3045090310123517,
+                  "q_times_one_minus_q": 0.18828652242878172,
+                  "binary_entropy_bits": 0.813769668466418
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.5163854090318046,
+              "min_p0": 0.23877650121667868,
+              "max_p0": 0.6860254640010772,
+              "hypothetical_common_action0_bias_derivative_J": 0.0091802940303762,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.008192704515902316,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.7612234987833213,
+                  "w_J": 0.040470830956273705,
+                  "w_CE": 0.029847062652084838,
+                  "J_to_CE_weight_ratio": 1.3559401616174378,
+                  "q_times_one_minus_q": 0.18176228368340014,
+                  "binary_entropy_bits": 0.7929997167421016
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5394670750892795,
+                  "w_J": 0.04841467212092184,
+                  "w_CE": 0.057566615613840064,
+                  "J_to_CE_weight_ratio": 0.841019948883048,
+                  "q_times_one_minus_q": 0.24844234998389716,
+                  "binary_entropy_bits": 0.9955008932581861
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.3987274041798169,
+                  "w_J": 0.046532964131177704,
+                  "w_CE": 0.07515907447752289,
+                  "J_to_CE_weight_ratio": 0.6191263590545394,
+                  "q_times_one_minus_q": 0.23974386133584183,
+                  "binary_entropy_bits": 0.9702013043008831
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.6860254640010772,
+                  "w_J": 0.04776941699690577,
+                  "w_CE": 0.03924681699986535,
+                  "J_to_CE_weight_ratio": 1.217153915872201,
+                  "q_times_one_minus_q": 0.21539452674318393,
+                  "binary_entropy_bits": 0.8977082285084433
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 28,
+          "J": 0.18264988518934028,
+          "min_q": 0.2964962852136156,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.7307775301882946,
+              "min_p0": 0.7005064022637031,
+              "max_p0": 0.769179133496783,
+              "hypothetical_common_action0_bias_derivative_J": -0.0037981218223000768,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.11538876509414732,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.769179133496783,
+                  "w_J": 0.040030797824238226,
+                  "w_CE": 0.028852608312902123,
+                  "J_to_CE_weight_ratio": 1.3874238817548261,
+                  "q_times_one_minus_q": 0.17754259408992107,
+                  "binary_entropy_bits": 0.7794395159514687
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.29949359773629697,
+                  "w_J": 0.043640713721078854,
+                  "w_CE": 0.08756330028296289,
+                  "J_to_CE_weight_ratio": 0.49839046244320223,
+                  "q_times_one_minus_q": 0.20979718265126612,
+                  "binary_entropy_bits": 0.8806709957783081
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.2964962852136156,
+                  "w_J": 0.04135498985856989,
+                  "w_CE": 0.08793796434829805,
+                  "J_to_CE_weight_ratio": 0.47027458692100454,
+                  "q_times_one_minus_q": 0.20858623806814192,
+                  "binary_entropy_bits": 0.8769657223202951
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.7499208702063079,
+                  "w_J": 0.04116678393311044,
+                  "w_CE": 0.03125989122421151,
+                  "J_to_CE_weight_ratio": 1.316920255347076,
+                  "q_times_one_minus_q": 0.1875395586353218,
+                  "binary_entropy_bits": 0.8114035181272654
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.5151556142003616,
+              "min_p0": 0.19245574578336144,
+              "max_p0": 0.7121579026992092,
+              "hypothetical_common_action0_bias_derivative_J": 0.013864436074950373,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.007577807100180786,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.8075442542166386,
+                  "w_J": 0.0346693401211329,
+                  "w_CE": 0.02405696822292018,
+                  "J_to_CE_weight_ratio": 1.4411350507626237,
+                  "q_times_one_minus_q": 0.15541653169833158,
+                  "binary_entropy_bits": 0.7065805157455004
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.528221145361733,
+                  "w_J": 0.04827530376927714,
+                  "w_CE": 0.05897235682978337,
+                  "J_to_CE_weight_ratio": 0.8186090291188126,
+                  "q_times_one_minus_q": 0.24920356695447193,
+                  "binary_entropy_bits": 0.9977007582861006
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.37221233704285744,
+                  "w_J": 0.04522245354849792,
+                  "w_CE": 0.07847345786964283,
+                  "J_to_CE_weight_ratio": 0.5762770594819432,
+                  "q_times_one_minus_q": 0.23367031319595175,
+                  "binary_entropy_bits": 0.9523556499732194
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.7121579026992092,
+                  "w_J": 0.04548092597530406,
+                  "w_CE": 0.03598026216259885,
+                  "J_to_CE_weight_ratio": 1.264052100837138,
+                  "q_times_one_minus_q": 0.2049890243222729,
+                  "binary_entropy_bits": 0.865917403002989
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 32,
+          "J": 0.1874454519855463,
+          "min_q": 0.291833543641276,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.7351184503018566,
+              "min_p0": 0.70559844638599,
+              "max_p0": 0.7895400187272827,
+              "hypothetical_common_action0_bias_derivative_J": -0.0029740272505557747,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.11755922515092831,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.7895400187272827,
+                  "w_J": 0.037718420426374494,
+                  "w_CE": 0.026307497659089657,
+                  "J_to_CE_weight_ratio": 1.4337517355377274,
+                  "q_times_one_minus_q": 0.16616657755540476,
+                  "binary_entropy_bits": 0.7423610577768482
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.29440155361400994,
+                  "w_J": 0.042892494560685716,
+                  "w_CE": 0.08819980579824876,
+                  "J_to_CE_weight_ratio": 0.48631053291431803,
+                  "q_times_one_minus_q": 0.20772927884366718,
+                  "binary_entropy_bits": 0.8743393518730054
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.291833543641276,
+                  "w_J": 0.040748871246138484,
+                  "w_CE": 0.0885208070448405,
+                  "J_to_CE_weight_ratio": 0.46033099568892333,
+                  "q_times_one_minus_q": 0.20666672644705145,
+                  "binary_entropy_bits": 0.8710779925501729
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.7371688797354297,
+                  "w_J": 0.04294891812989393,
+                  "w_CE": 0.03285389003307129,
+                  "J_to_CE_weight_ratio": 1.307270405016295,
+                  "q_times_one_minus_q": 0.1937509224850413,
+                  "binary_entropy_bits": 0.8309885910991698
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.5159596925232842,
+              "min_p0": 0.168134099525705,
+              "max_p0": 0.7467324813968689,
+              "hypothetical_common_action0_bias_derivative_J": 0.014546130346390025,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.007979846261642123,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.831865900474295,
+                  "w_J": 0.0313781938272355,
+                  "w_CE": 0.021016762440713127,
+                  "J_to_CE_weight_ratio": 1.4930079699835441,
+                  "q_times_one_minus_q": 0.13986502410238533,
+                  "binary_entropy_bits": 0.6534185374627011
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5037225989093806,
+                  "w_J": 0.0483473441864467,
+                  "w_CE": 0.06203467513632742,
+                  "J_to_CE_weight_ratio": 0.779359996327837,
+                  "q_times_one_minus_q": 0.24998614225735988,
+                  "binary_entropy_bits": 0.999960014637421
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.35475040973881755,
+                  "w_J": 0.044233037656342344,
+                  "w_CE": 0.0806561987826478,
+                  "J_to_CE_weight_ratio": 0.5484146082254814,
+                  "q_times_one_minus_q": 0.2289025565289586,
+                  "binary_entropy_bits": 0.9382391692788047
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.7467324813968689,
+                  "w_J": 0.04181001764352117,
+                  "w_CE": 0.03165843982539139,
+                  "J_to_CE_weight_ratio": 1.3206594473423101,
+                  "q_times_one_minus_q": 0.18912308262374375,
+                  "binary_entropy_bits": 0.8164160621401753
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 36,
+          "J": 0.2294941261789124,
+          "min_q": 0.2937529752367656,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.7362978326031671,
+              "min_p0": 0.7007544403715507,
+              "max_p0": 0.7950331425120749,
+              "hypothetical_common_action0_bias_derivative_J": -0.0048339054237302725,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.1181489163015835,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.7950331425120749,
+                  "w_J": 0.03756328584705557,
+                  "w_CE": 0.025620857185990636,
+                  "J_to_CE_weight_ratio": 1.4661213547373038,
+                  "q_times_one_minus_q": 0.1629554448194497,
+                  "binary_entropy_bits": 0.7317512699353478
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.29924555962844934,
+                  "w_J": 0.04412780612879403,
+                  "w_CE": 0.08759430504644383,
+                  "J_to_CE_weight_ratio": 0.5037748299435311,
+                  "q_times_one_minus_q": 0.20969765467110552,
+                  "binary_entropy_bits": 0.8803667209725541
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.2937529752367656,
+                  "w_J": 0.04111945508425512,
+                  "w_CE": 0.0882808780954043,
+                  "J_to_CE_weight_ratio": 0.4657798605018147,
+                  "q_times_one_minus_q": 0.20746216477631377,
+                  "binary_entropy_bits": 0.873519992900779
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.743156722765808,
+                  "w_J": 0.04285006994226331,
+                  "w_CE": 0.032105409654274,
+                  "J_to_CE_weight_ratio": 1.3346682195833293,
+                  "q_times_one_minus_q": 0.190874808173792,
+                  "binary_entropy_bits": 0.8219453754953399
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.5248545557844341,
+              "min_p0": 0.1117981469180414,
+              "max_p0": 0.7918889749556235,
+              "hypothetical_common_action0_bias_derivative_J": 0.01660632705982465,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.012427277892217065,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.8882018530819585,
+                  "w_J": 0.022311521935754745,
+                  "w_CE": 0.013974768364755183,
+                  "J_to_CE_weight_ratio": 1.5965575495351412,
+                  "q_times_one_minus_q": 0.09929932126373348,
+                  "binary_entropy_bits": 0.505316000941591
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.5669661168508592,
+                  "w_J": 0.04755705904165825,
+                  "w_CE": 0.0541292353936426,
+                  "J_to_CE_weight_ratio": 0.8785836100549049,
+                  "q_times_one_minus_q": 0.24551553919391708,
+                  "binary_entropy_bits": 0.9870216167952999
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.3712350155867876,
+                  "w_J": 0.045133907272323935,
+                  "w_CE": 0.07859562305165155,
+                  "J_to_CE_weight_ratio": 0.5742547169918456,
+                  "q_times_one_minus_q": 0.23341957878906516,
+                  "binary_entropy_bits": 0.9516156525587507
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.7918889749556235,
+                  "w_J": 0.03649469722624508,
+                  "w_CE": 0.026013878130547063,
+                  "J_to_CE_weight_ratio": 1.4028933726490709,
+                  "q_times_one_minus_q": 0.1648008262993554,
+                  "binary_entropy_bits": 0.7378564843017477
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 40,
+          "J": 0.23541571730687927,
+          "min_q": 0.2665587807992371,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.7623454956675118,
+              "min_p0": 0.7264957276494723,
+              "max_p0": 0.8268513781274015,
+              "hypothetical_common_action0_bias_derivative_J": -0.007059316147144834,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.13117274783375588,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.8268513781274015,
+                  "w_J": 0.032964045333053256,
+                  "w_CE": 0.021643577734074812,
+                  "J_to_CE_weight_ratio": 1.5230404944167775,
+                  "q_times_one_minus_q": 0.1431681766162184,
+                  "binary_entropy_bits": 0.6648570562853177
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.2735042723505277,
+                  "w_J": 0.042444479391833344,
+                  "w_CE": 0.09081196595618404,
+                  "J_to_CE_weight_ratio": 0.4673886193842827,
+                  "q_times_one_minus_q": 0.1986996853565361,
+                  "binary_entropy_bits": 0.8464482258914738
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.2665587807992371,
+                  "w_J": 0.038349543178525326,
+                  "w_CE": 0.09168015240009536,
+                  "J_to_CE_weight_ratio": 0.41829711420162774,
+                  "q_times_one_minus_q": 0.19550519717806136,
+                  "binary_entropy_bits": 0.8364832469571386
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.76259365769241,
+                  "w_J": 0.04077066109016058,
+                  "w_CE": 0.029675792788448743,
+                  "J_to_CE_weight_ratio": 1.373869314319734,
+                  "q_times_one_minus_q": 0.18104457093972137,
+                  "binary_entropy_bits": 0.7907004475243457
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.5496195040416427,
+              "min_p0": 0.1160477572981516,
+              "max_p0": 0.803149070179863,
+              "hypothetical_common_action0_bias_derivative_J": 0.014393059142289097,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.024809752020821335,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.8839522427018484,
+                  "w_J": 0.02325280397930564,
+                  "w_CE": 0.014505969662268955,
+                  "J_to_CE_weight_ratio": 1.6029817048210029,
+                  "q_times_one_minus_q": 0.10258067532422094,
+                  "binary_entropy_bits": 0.5178925358208392
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.6177792936650696,
+                  "w_J": 0.04535878334780161,
+                  "w_CE": 0.047777588291866305,
+                  "J_to_CE_weight_ratio": 0.9493736492246412,
+                  "q_times_one_minus_q": 0.2361280379837573,
+                  "binary_entropy_bits": 0.9595953500221318
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.33849810497651356,
+                  "w_J": 0.04291594158815008,
+                  "w_CE": 0.0826877368779358,
+                  "J_to_CE_weight_ratio": 0.5190121680498148,
+                  "q_times_one_minus_q": 0.22391713790382275,
+                  "binary_entropy_bits": 0.9233742384051491
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.803149070179863,
+                  "w_J": 0.03520302136194321,
+                  "w_CE": 0.02460636622751712,
+                  "J_to_CE_weight_ratio": 1.4306468918021682,
+                  "q_times_one_minus_q": 0.1581006412490845,
+                  "binary_entropy_bits": 0.7155850686137402
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 44,
+          "J": 0.27994370290914816,
+          "min_q": 0.25449955904929455,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.7763223333988376,
+              "min_p0": 0.7174037606222248,
+              "max_p0": 0.851275517539721,
+              "hypothetical_common_action0_bias_derivative_J": -0.01381169241081693,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.1381611666994188,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.851275517539721,
+                  "w_J": 0.02954074176948758,
+                  "w_CE": 0.01859056030753488,
+                  "J_to_CE_weight_ratio": 1.5890183663541608,
+                  "q_times_one_minus_q": 0.1266055107772012,
+                  "binary_entropy_bits": 0.6066390954084532
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.2825962393777753,
+                  "w_J": 0.044138348412861794,
+                  "w_CE": 0.0896754700777781,
+                  "J_to_CE_weight_ratio": 0.4922009148608794,
+                  "q_times_one_minus_q": 0.20273560486731443,
+                  "binary_entropy_bits": 0.8589642958257395
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.25449955904929455,
+                  "w_J": 0.037002263607839106,
+                  "w_CE": 0.09318755511883818,
+                  "J_to_CE_weight_ratio": 0.39707301646289217,
+                  "q_times_one_minus_q": 0.1897295334930092,
+                  "binary_entropy_bits": 0.8183321748498813
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.7911096144826991,
+                  "w_J": 0.03778817784039639,
+                  "w_CE": 0.02611129818966261,
+                  "J_to_CE_weight_ratio": 1.4471964421652779,
+                  "q_times_one_minus_q": 0.1652551923557343,
+                  "binary_entropy_bits": 0.739356392042964
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.572096136849135,
+              "min_p0": 0.06673542557268156,
+              "max_p0": 0.8586496123210164,
+              "hypothetical_common_action0_bias_derivative_J": 0.013141485501402064,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.036048068424567495,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.9332645744273184,
+                  "w_J": 0.014213002670828442,
+                  "w_CE": 0.008341928196585205,
+                  "J_to_CE_weight_ratio": 1.7038030459967972,
+                  "q_times_one_minus_q": 0.06228180854631471,
+                  "binary_entropy_bits": 0.3536210697885217
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.6834215483165303,
+                  "w_J": 0.04168374019037196,
+                  "w_CE": 0.03957230646043371,
+                  "J_to_CE_weight_ratio": 1.0533563473751364,
+                  "q_times_one_minus_q": 0.21635653561316673,
+                  "binary_entropy_bits": 0.9006217684137694
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.32042203881368847,
+                  "w_J": 0.041570165140304594,
+                  "w_CE": 0.08494724514828894,
+                  "J_to_CE_weight_ratio": 0.4893644881330437,
+                  "q_times_one_minus_q": 0.2177517558561676,
+                  "binary_entropy_bits": 0.9048398189292999
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.8586496123210164,
+                  "w_J": 0.027240913122163143,
+                  "w_CE": 0.017668798459872945,
+                  "J_to_CE_weight_ratio": 1.5417524391389221,
+                  "q_times_one_minus_q": 0.12137045558198462,
+                  "binary_entropy_bits": 0.5877644591358822
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "update": 48,
+          "J": 0.3207458106790493,
+          "min_q": 0.22323481292757658,
+          "components": [
+            {
+              "component": 0,
+              "mean_p0": 0.7980886614077709,
+              "min_p0": 0.7350250708148184,
+              "max_p0": 0.8683981727923283,
+              "hypothetical_common_action0_bias_derivative_J": -0.015672946961278952,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.1490443307038855,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.8683981727923283,
+                  "w_J": 0.026885969510610074,
+                  "w_CE": 0.016450228400958958,
+                  "J_to_CE_weight_ratio": 1.6343827486944054,
+                  "q_times_one_minus_q": 0.11428278628327379,
+                  "binary_entropy_bits": 0.5618148941117832
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.2649749291851817,
+                  "w_J": 0.042987776352120845,
+                  "w_CE": 0.09187813385185228,
+                  "J_to_CE_weight_ratio": 0.4678782050736461,
+                  "q_times_one_minus_q": 0.19476321608848962,
+                  "binary_entropy_bits": 0.8341611955137886
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.22323481292757658,
+                  "w_J": 0.03480819464045108,
+                  "w_CE": 0.09709564838405293,
+                  "J_to_CE_weight_ratio": 0.35849386887835033,
+                  "q_times_one_minus_q": 0.17340103122476647,
+                  "binary_entropy_bits": 0.7660303426677244
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.8121662149515138,
+                  "w_J": 0.0352370545206829,
+                  "w_CE": 0.02347922313106078,
+                  "J_to_CE_weight_ratio": 1.500775997740216,
+                  "q_times_one_minus_q": 0.1525522542428453,
+                  "binary_entropy_bits": 0.6969178474934118
+                }
+              ]
+            },
+            {
+              "component": 1,
+              "mean_p0": 0.5628211482391341,
+              "min_p0": 0.035867831368048546,
+              "max_p0": 0.895736094685525,
+              "hypothetical_common_action0_bias_derivative_J": 0.0050122398537891175,
+              "hypothetical_common_action0_bias_derivative_negative_CE": -0.03141057411956705,
+              "per_pair": [
+                {
+                  "state": [
+                    0,
+                    0
+                  ],
+                  "q": 0.9641321686319514,
+                  "w_J": 0.007928630495946224,
+                  "w_CE": 0.004483478921006076,
+                  "J_to_CE_weight_ratio": 1.7684103428698776,
+                  "q_times_one_minus_q": 0.034581330041001834,
+                  "binary_entropy_bits": 0.2230144298521333
+                },
+                {
+                  "state": [
+                    0,
+                    1
+                  ],
+                  "q": 0.7314903678805205,
+                  "w_J": 0.03762490613400591,
+                  "w_CE": 0.03356370401493494,
+                  "J_to_CE_weight_ratio": 1.1209998192471202,
+                  "q_times_one_minus_q": 0.1964122095785413,
+                  "binary_entropy_bits": 0.8393179135061136
+                },
+                {
+                  "state": [
+                    1,
+                    0
+                  ],
+                  "q": 0.4118097009775577,
+                  "w_J": 0.04576846295495098,
+                  "w_CE": 0.0735237873778053,
+                  "J_to_CE_weight_ratio": 0.6224987121483239,
+                  "q_times_one_minus_q": 0.24222247115833223,
+                  "binary_entropy_bits": 0.9774409647677305
+                },
+                {
+                  "state": [
+                    1,
+                    1
+                  ],
+                  "q": 0.895736094685525,
+                  "w_J": 0.021084427170680414,
+                  "w_CE": 0.013032988164309381,
+                  "J_to_CE_weight_ratio": 1.6177738293678317,
+                  "q_times_one_minus_q": 0.09339294336304924,
+                  "binary_entropy_bits": 0.48236793651090804
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "raw_gradient_norm_min_median_max": [
+        0.8385084271430969,
+        1.1896142363548279,
+        1.8326952457427979
+      ],
+      "norm_clipped_updates": 34,
+      "final_CE": 0.5654134811321314,
+      "initial_CE": 0.7055569413696783,
+      "max_live_gradient_error": 2.421438694000244e-08
+    }
+  }
+}

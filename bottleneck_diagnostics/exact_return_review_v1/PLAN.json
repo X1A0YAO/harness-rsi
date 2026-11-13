@@ -1,0 +1,62 @@
+{
+  "status": "PROPOSED_NOT_AUTHORIZED_NOT_EXECUTED",
+  "approved": false,
+  "purpose": "Single fixed Exact-J48 endpoint margin-gradient geometry; no parameter update",
+  "seed": 42,
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "adapter_path": "bottleneck_diagnostics/runs/bottleneck_resume_seed42_v1_20261113/EXACT_J_main/adapter",
+  "expected_adapter_parameter_hash": "a1108f5251afdc0e55c01cb0282350a07c45bf732e417ea75c535fe3fc6ef40c",
+  "max_model_loads": 1,
+  "max_saved_adapter_loads": 1,
+  "max_endpoints": 1,
+  "max_no_grad_forward_pairs": 8,
+  "max_grad_forward_pairs": 8,
+  "max_model_forward_pairs": 16,
+  "expected_input_tokens": 1176,
+  "max_model_backward_calls": 8,
+  "max_optimizer_creations": 0,
+  "max_optimizer_updates": 0,
+  "max_parameter_perturbations": 0,
+  "max_evaluator_calls": 0,
+  "paid_api_calls": 0,
+  "cpu_weight_vectors": [
+    "J",
+    "negative_CE",
+    "J_without_bonus",
+    "J_without_extra_q"
+  ],
+  "timeout_seconds": 600,
+  "cleanup_grace_seconds": 10,
+  "admission_headroom_gib": 12,
+  "stop_headroom_gib": 2,
+  "probability_max_abs_tolerance": 1e-05,
+  "J_abs_tolerance": 1e-05,
+  "response_cosine_sign_band": 0.001,
+  "expected_trainable_parameters": 1605632,
+  "max_saved_gradient_mib": 64,
+  "max_extra_cpu_working_mib": 256,
+  "no_automatic_retry": true,
+  "review_sha256": {
+    "ANALYSIS.json": "685fc42f9d02f4035b348ee3a94bf92d148d1504c4b217fb083212b3274b46a4",
+    "ANALYSIS.md": "e2c19db3837853e1b6ccf9dc46e28280300a6bc9ba93f262c4beb8dbd3b66494",
+    "REVIEW.md": "1493fa7c99592d07cf17cadc7fc758844351e5ce09ae116d1b8853232b241beb",
+    "analyze_saved.py": "e26d0e9d1db79f12468e91c3f48b3728517563666ed4bb93f04b5bff7ac92c8c",
+    "freeze_review.py": "f7d8b71fb45129ff39c4f26cfdc5ed633cabd3229c77346b47aaa7e317c929c2"
+  },
+  "source_snapshot_sha256": {
+    "bottleneck_diagnostics/runs/bottleneck_resume_seed42_v1_20261113/EXACT_J_main/summary.json": "295cd13bed27d6a6da2ffa044dea1aaeabcf17504eb8801f9b50af7c497e5bb4",
+    "bottleneck_diagnostics/runs/bottleneck_resume_seed42_v1_20261113/EXACT_J_main/adapter/adapter_model.safetensors": "700e58fc7cde6a9e5565435cff4172698e8352958a5c543ea9421c8ed88e54ef",
+    "bottleneck_diagnostics/runs/bottleneck_resume_seed42_v1_20261113/EXACT_J_main/adapter/adapter_config.json": "c4d03f8d57dcdebc5553c39c4aa4cdba5ad7110c481cd243ee29e6fcfd5b0c2c",
+    "bottleneck_diagnostics/resume_seed42_v1/analysis/AUDIT.json": "e1b2994534f291813e114f6b174c91d42d00b22678418291b2cabde513d59920",
+    "bottleneck_diagnostics/resource_load_v1/PLAN.json": "64c49809266293e1d3160ffc6c4477308cef87a6457e2829eb8116dc83e12f80",
+    "bottleneck_diagnostics/objectives.py": "1f665a661fdc874bb4e6ad40866d3c6250b1208b92c27cd8885cd9e2cbb5fc76"
+  },
+  "this_turn": {
+    "operation": "saved-log arithmetic and proposal only",
+    "model_loads": 0,
+    "model_forwards": 0,
+    "model_backwards": 0,
+    "optimizer_updates": 0
+  }
+}

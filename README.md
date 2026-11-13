@@ -138,3 +138,11 @@ in 463 seconds with no retry or scale increase. CE48 raised exact J from 0.07467
 the preregistered all-eight >=0.80 success criterion. Implementation, accounting and
 resource audits passed; scientific recommendation is MODIFY after reviewing the
 saved curves and state-level results. Prior logs and weights remain intact.
+
+A [read-only follow-up analysis](bottleneck_diagnostics/exact_return_review_v1/ANALYSIS.md)
+decomposes Exact-J's gains and state regressions, documents the XOR component's
+shared output-0 preference, and distinguishes known logit weighting from unmeasured
+parameter-gradient interference and AdamW history. The [next minimal proposal](bottleneck_diagnostics/exact_return_review_v1/REVIEW.md)
+is pending user review: one saved Exact-J48 endpoint, at most 16 forwards and eight
+gradient-only backwards, zero optimizer updates, a ten-minute execution cap, and
+no automatic retry. No model was loaded for this follow-up analysis.
