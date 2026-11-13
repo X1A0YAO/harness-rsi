@@ -1,0 +1,26 @@
+{
+  "status": "PASS_SAVED_ARRAY_MOMENTS_AND_LOSSLESS_ARCHIVE",
+  "source_unchanged": true,
+  "policy_enumeration_repeated": false,
+  "new_reward_Executor_model_tokenizer_API_training": 0,
+  "raw_tables_audited": 364,
+  "clipped_tables_audited": 1092,
+  "max_independent_mean_difference": 1.1851630787873546e-14,
+  "max_independent_covariance_difference": 5.005029593899146e-15,
+  "archive": "COMPLETE_LOGS_AND_DISTRIBUTIONS.zip",
+  "archive_bytes": 1467739,
+  "archive_sha256": "82121df047eb58472416766dc8b97b40f589334cfcdb33338cb842e1ec951e3e",
+  "member_sha256": {
+    "RESULTS.json": "734428c5bc18a768dcb3438bcb0c0f573555bdc6cf1f09688b713c3e860c7ae8",
+    "DISTRIBUTIONS.npz": "5910d9042283f796a022d3ee31c5f405d4e205bc5cb7ef710b9286fde6b9dc88",
+    "REFERENCE_BASELINES.json": "6701e4fdcf3280a034c90a7305d55ef50122e5a77a07e3726d1496917fc698ec",
+    "PREPARED.json": "0c027abf46f5c21cfc86decec1384168f3772179be634f70f0f953ec0aed162a",
+    "ATTEMPT.json": "a39281c1db28f880a8f9d8996c55786950b05ae899a3f5b2e7388cc79146b5f5",
+    "cpu.log": "32ccce524cbf81408a7afc94ddc57681b7b7b14d25d2fd8839b7194ef0255ed6",
+    "exit_code": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  "main_enumeration_seconds": 7.238820563000001,
+  "audit_seconds": 1.9685987530000002,
+  "main_controls": 5863,
+  "limits": "No learned predictor, actual inference costs, LoRA covariance, SGD/AdamW learning or transfer."
+}

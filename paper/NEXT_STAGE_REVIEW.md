@@ -10,6 +10,13 @@ Status: proposal only. Prior task stops on the interrupted run; do not rerun see
 silently restart an output directory, launch a new training arm or enter real Harness.
 Large experiments always require explicit human approval. No paid API is requested.
 
+2026-11-14 update:the bounded offline residual CPU gate below has now completed
+under the later small-work/overnight authorization, with all failures and GPU stops
+preserved. See [its report](../overnight_exploration_20261113/residual_credit_cpu_v1/REPORT.md).
+This historical review does not authorize a learned predictor or training. The
+tested simple predictors do not beat the tested cheap controls on the disclosed
+cost panels, so a new method/learning plan must address that result explicitly.
+
 ## Decision being sought
 
 Whether the next bounded phase should investigate the residual-credit estimator

@@ -232,3 +232,20 @@ GitHub连接器两次提交传输失败，远端分支未移动。改用隔离ba
   重跑政策/奖励。完整atom/数值/控制/attempt保留，56,868字节zip成员SHA逐项通过。
 - 新SCORE_CONTRACT与主协议、论文证据表补充raw概率/固定分母/纳入限制；不改旧
   reward、训练参数或失败门槛。Qwen数值/吞吐/能力、RL与迁移仍缺，REAL批准false。
+
+## 2026-11-14 06:40 Asia/Shanghai
+
+- residual_credit_cpu_v1先冻结原7概率表/源SHA、G4/四状态/13变体；在冻结前更正清单
+  自带重复控制的计数为1060864，未增加任何配置。一次CPU有限分布7.24秒、56.68MiB、
+  5863控制；O/F/S旧协方差误差0，解析均值误差4.94e-15。原reward唯一32输入memo。
+- 零预测逐样本Sparse，oracle1逐样本Full，alpha误差协方差平方关系通过；所有
+  oracle-alpha都付Full12，不虚称Sparse8。初始状态b表16标签逐臂计费，无模型拟合。
+- R_factual比Sparse低24.75%–30.66%，但成本乘积仍比Outcome_factual高1.48–1.84倍；
+  R_rloo比Sparse更差。R_state同表便宜控制保留，H1的5/7局部有利乘积也完整记录。
+- 2D logit clip阈值.05/.1/1.0结果单列，不等于Qwen参数clip/AdamW。独立只读数组
+  审计364raw+1092clip表，误差约1e-14；未重跑policy、reward或选择。1,467,739字节
+  完整zip含NPZ/原JSON/标签/终态，逐成员SHA通过。原件保留，不覆盖旧失败。
+- 同总预算B=4H是事后描述性派生算术，与预设H组摊销不同；条件列固定单状态后
+  平均四状态，不冒充任意n下的完整均衡8D估计。IID8D列另记，共享状态噪声非旧根因。
+- 论文/证据表将残差更新为CPU gate已做、低成本学习与surrogate仍未执行；MODIFY，
+  不增加toy训练。真实模型/Executor/GPU/updates/付费API均0，当前REAL批准仍false。

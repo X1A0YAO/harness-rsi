@@ -5,7 +5,8 @@ failure chronology below is retained. Current evidence supersedes its earlier
 pending-review status: the separately approved 98-update seed42 positive controls
 completed, the later long run stopped after 16 updates, and the approved zero-update
 path check completed without meeting its halving criterion. No long training has
-resumed. Residual credit remains an untested candidate.
+resumed. Residual credit has a complete finite CPU gate; a learned cost-effective
+predictor and any new learning experiment remain untested.
 
 This is the current claim register, not a declaration that an ACL paper is ready.
 The latest empirical evidence is the saved local artifact, not earlier research intent.
@@ -23,7 +24,7 @@ No new training or reward queries were run to prepare this ledger.
 | Full raw-gradient covariance is no greater than Sparse at fixed policy | Conditional expectation proof in CREDIT_VARIANCE_AND_RESIDUAL.md | Mathematical refinement; no numerical parameter-variance reduction factor measured |
 | Shared saved-gradient geometry preserves Full's idealized cost advantage at theta16 | CPU finite-support proxy: balanced variance×nominal cost O 245.906 / F 33.374 / S 287.079 | Fixed saved linear map only; not measured finite-precision neural covariance, not a historical F48 endpoint or learning advantage |
 | Correct gradients imply better AdamW/clipped learning | No such theorem; actual budget pilot contradicts the naive implication | Not supported |
-| Proposed residual-credit estimator works empirically | Algebraic identity only; no learned surrogate experiment | Unexecuted hypothesis |
+| Proposed residual-credit estimator improves learning/cost | Complete finite CPU identity/cost gate; simple factual/RLOO/state predictions face stronger cheap no-CF controls; no learned surrogate experiment | No learning advantage established; do not treat outperforming Sparse alone as sufficient |
 | Full/Sparse identity validates any sequence-score implementation | 27 finite sequence policies: HT identity holds for both raw-sum and biased token-average Full | False in general; same estimator mean does not identify the correct policy-gradient target |
 | Whole-component credit survives variable length and independent fallback | Exact raw-sum/EOS/effective-mapping gate, 675 artificial pairs; shared five-dimensional parameter scores | Supported for stated finite policy; no actual Qwen/KL/PPO validation or training evidence |
 | Method improves real Harness / coding tasks / OOD generalization | No real Harness evaluation | Missing |

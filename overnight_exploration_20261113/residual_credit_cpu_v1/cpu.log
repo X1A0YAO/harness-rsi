@@ -1,0 +1,1 @@
+{"status": "PASS_COMPLETE_FINITE_RESIDUAL_GATE_NOT_LEARNING", "controls": 5863, "weighted_outcome_vectors": 1060864, "max_mean_error": 4.9404924595819466e-15, "max_archived_covariance_error": 0.0, "elapsed_seconds_before_json_write": 7.238820563000001, "peak_RSS_KiB": 58036}

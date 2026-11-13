@@ -463,6 +463,28 @@ learning improvement is claimed. Full exact atoms and independent centered-momen
 checks are released with the
 [sequence report](../overnight_exploration_20261113/sequence_credit_cpu_v1/REPORT.md).
 
+### 6.5 Residual prediction must face its cheap control
+
+A further offline gate enumerates all G4 groups and deletion choices at the seven
+cached binary policies. All 13 estimators match the analytic raw gradient within
+4.95e-15; the archived O/F/S covariance matrices are reproduced. No predictor is
+fitted. Residual prediction from factual returns reduces Sparse variance by
+24.75–30.66%, but its nominal variance-times-evaluation product is 1.48–1.84 times
+that of directly using the same factual returns without a deletion query.
+RLOO-based prediction increases Sparse variance. State-table predictions charge
+16 initial labels and retain the corresponding cheap baseline; oracle-scaled
+deletion predictions pay the Full query cost. Favorable and unfavorable setup
+amortization cases are both disclosed.
+
+Planned group-horizon products and post-enumeration derived common-budget panels
+are distinct. Shared state-selection noise can reverse a conditional-cost ranking,
+while the historical changing-policy round-robin updates do not implement that
+IID panel. Two-dimensional radial clipping is reported separately, without claims
+about Qwen parameter clipping or AdamW. The evidence argues for stronger cheap
+controls and calibrated query value, rather than establishing a learned residual
+method or actual Harness improvement. See the
+[complete residual gate](../overnight_exploration_20261113/residual_credit_cpu_v1/REPORT.md).
+
 ## 7. Limitations, reproducibility and completion gaps
 
 The action space, task distribution and reward are synthetic and tiny. Training has

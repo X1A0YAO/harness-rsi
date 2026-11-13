@@ -1,0 +1,185 @@
+{
+  "reference_policy": "initial",
+  "state_baselines": [
+    [
+      0.19919829650177323,
+      -0.03859991511241956
+    ],
+    [
+      -0.135345064479017,
+      0.017643646876840446
+    ],
+    [
+      -0.0007850633806526508,
+      -0.011431774693943242
+    ],
+    [
+      0.00344990047243271,
+      0.011531135885438693
+    ]
+  ],
+  "labels": [
+    {
+      "state": [
+        0,
+        0
+      ],
+      "component": 0,
+      "other_action": 0,
+      "deletion_return": -0.35,
+      "reference_weight": 0.21543100499746676
+    },
+    {
+      "state": [
+        0,
+        0
+      ],
+      "component": 0,
+      "other_action": 1,
+      "deletion_return": 0.35,
+      "reference_weight": 0.7845689950025332
+    },
+    {
+      "state": [
+        0,
+        0
+      ],
+      "component": 1,
+      "other_action": 0,
+      "deletion_return": 0.35,
+      "reference_weight": 0.4448572641251149
+    },
+    {
+      "state": [
+        0,
+        0
+      ],
+      "component": 1,
+      "other_action": 1,
+      "deletion_return": -0.35,
+      "reference_weight": 0.555142735874885
+    },
+    {
+      "state": [
+        0,
+        1
+      ],
+      "component": 0,
+      "other_action": 0,
+      "deletion_return": 0.35,
+      "reference_weight": 0.30664990788711854
+    },
+    {
+      "state": [
+        0,
+        1
+      ],
+      "component": 0,
+      "other_action": 1,
+      "deletion_return": -0.35,
+      "reference_weight": 0.6933500921128815
+    },
+    {
+      "state": [
+        0,
+        1
+      ],
+      "component": 1,
+      "other_action": 0,
+      "deletion_return": -0.35,
+      "reference_weight": 0.47479479017594217
+    },
+    {
+      "state": [
+        0,
+        1
+      ],
+      "component": 1,
+      "other_action": 1,
+      "deletion_return": 0.35,
+      "reference_weight": 0.5252052098240577
+    },
+    {
+      "state": [
+        1,
+        0
+      ],
+      "component": 0,
+      "other_action": 0,
+      "deletion_return": -0.35,
+      "reference_weight": 0.5011215191152181
+    },
+    {
+      "state": [
+        1,
+        0
+      ],
+      "component": 0,
+      "other_action": 1,
+      "deletion_return": 0.35,
+      "reference_weight": 0.4988784808847819
+    },
+    {
+      "state": [
+        1,
+        0
+      ],
+      "component": 1,
+      "other_action": 0,
+      "deletion_return": -0.35,
+      "reference_weight": 0.5163311067056332
+    },
+    {
+      "state": [
+        1,
+        0
+      ],
+      "component": 1,
+      "other_action": 1,
+      "deletion_return": 0.35,
+      "reference_weight": 0.4836688932943668
+    },
+    {
+      "state": [
+        1,
+        1
+      ],
+      "component": 0,
+      "other_action": 0,
+      "deletion_return": 0.35,
+      "reference_weight": 0.5049284292463324
+    },
+    {
+      "state": [
+        1,
+        1
+      ],
+      "component": 0,
+      "other_action": 1,
+      "deletion_return": -0.35,
+      "reference_weight": 0.4950715707536676
+    },
+    {
+      "state": [
+        1,
+        1
+      ],
+      "component": 1,
+      "other_action": 0,
+      "deletion_return": 0.35,
+      "reference_weight": 0.5164730512649124
+    },
+    {
+      "state": [
+        1,
+        1
+      ],
+      "component": 1,
+      "other_action": 1,
+      "deletion_return": -0.35,
+      "reference_weight": 0.4835269487350876
+    }
+  ],
+  "hypothetical_cold_setup_conditions": 16,
+  "actual_new_executor_calls": 0
+}

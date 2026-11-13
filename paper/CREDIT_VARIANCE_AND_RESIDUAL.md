@@ -63,7 +63,7 @@ samples. [Tucker et al.](https://proceedings.mlr.press/v80/tucker18a.html) is a 
 warning against inferring learning benefits from the baseline story alone; their
 benchmark findings are not claimed to prove this particular toy's cause.
 
-## 3. Candidate: model-assisted residual credit, not yet executed
+## 3. Candidate: residual credit, CPU gate completed; learned method untested
 
 Let `tilde_delta_ij` be a frozen, detached prediction for each component, available
 **before** choosing J_i. It may depend on the state, sampled parent actions and
@@ -111,7 +111,9 @@ unbiased under the actual intended information flow, whether residual error redu
 conditional variance after accounting for data acquisition, and whether any benefit
 survives norm clipping/optimizer dynamics. Oracle predictions may verify identities
 but cannot be used as free information in a deployable method comparison. No training
-or additional reward queries have been run for this proposal.
+or additional real reward queries have been run for this proposal. The finite CPU
+identity/cost/logit-clipping gate is now completed; see section 6 below. This does not
+make a learned surrogate or actual model-gradient path validated.
 
 ## 5. Sequence actions and deterministic fallback
 
@@ -138,3 +140,22 @@ the required sum over all raw preimages. The induced-score result is an oracle
 identity, not a free language-model marginalization method or novelty claim.
 See the [proposed score contract](../overnight_exploration_20261113/sequence_credit_cpu_v1/SCORE_CONTRACT.md).
 No Qwen score/gradient implementation, PPO/KL, surrogate or learning result is added.
+
+## 6. The cheap estimator is a necessary control
+
+The [residual information/cost gate](../overnight_exploration_20261113/residual_credit_cpu_v1/REPORT.md)
+reuses seven fixed policies and checks all G4 action/deletion configurations for
+13 estimators. Residual-zero equals Sparse; the perfect oracle equals Full; oracle
+error scaling and conditional covariance identities pass. All oracle controls pay
+Full information cost. A frozen initial-state deletion-return table pays 16 setup
+labels per hypothetical arm, including its cheap no-deletion control.
+
+At these points, factual-return residual prediction reduces Sparse variance but
+has a higher nominal variance-times-cost product than the same factual score
+estimator with no deletion query. RLOO-based prediction instead increases Sparse
+variance. State-table residuals have some favorable setup-dominated product cases,
+but they do not become the best scheme in the disclosed derived common-budget
+panels. These are fixed logit moments, not learned predictor or training results.
+The result requires keeping cheap controls, not promoting every successful
+conditional-mean check to a cost-efficient method. It also does not imply that
+RLOO is universally inferior, or explain the old clipped/AdamW learning trajectory.
