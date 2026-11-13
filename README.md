@@ -1,33 +1,54 @@
-# Harness RSI — Executor 冻结前提下的组件级反事实归因 + credit-informed proposer 训练
+# Harness-RSI
 
-> Repository layout: this branch carries the **Harness RSI** project only.
-> The earlier `weight-space-rsi` project lives in a separate repo
-> (X1A0YAO/recursive-self-improvement) and is NOT part of this history.
-> History was rewritten to exclude it (filter-repo, phase-0 sync).
+This project is located at `D:\Proj\harness-rsi`
+(`/mnt/d/Proj/harness-rsi` in WSL2). Its sibling `weight-space-rsi` is a separate project.
 
-## Status: Phase 0 complete — Gate A pending adjudication (2/3)
+The goal is a reproducible ACL research paper on reinforcement learning for harness
+improvement. Current evidence is a **synthetic pilot**, not a completed paper or a
+validated real-Harness method. The recommendation remains **MODIFY**.
 
-- Literature side: 19+ papers first-hand verified (`harness-rsi-survey/`)
-- Theory: 4 math fixes (`THEORY_APPENDIX.md`) — stratified CATE, reward
-  decorrelation proof (Prop 2), segment-level double-baseline advantage,
-  2^(5-1)_V factorial + TOST
-- Synthetic Monte Carlo: preregistered (`prereg_sim.md` committed before any
-  run), 0$ cost, all deviations disclosed (`OBJECTIONS.md`)
-- Budget: closed at MVP $10-30 [est] (`BUDGET_AND_SURFACE.md`)
+Round 3 verified exact credit-estimator gradients at seven frozen policy points.
+All three estimators are unbiased; Full-LOO has lower logit-space variance than
+Sparse-LOO. Only seed 42 completed all five training arms. At 576 training evaluator
+conditions, final J was Outcome-RLOO=0.154365, Sparse-LOO=0.112279 and Full-LOO=0.091516.
+Seed43 stopped after46/48 steps of its first arm during interruption; seed44 did
+not start. Partial logs are preserved, without claiming a multi-seed result.
 
-## Key docs
+- [Current evidence and claim audit](paper/EVIDENCE_LEDGER.md)
+- [Working manuscript, explicitly incomplete](paper/MANUSCRIPT.md)
+- [Variance proof and proposed residual-credit estimator](paper/CREDIT_VARIANCE_AND_RESIDUAL.md)
+- [Next-stage review protocol, not executed](paper/NEXT_STAGE_REVIEW.md)
+- [Round-3 oracle report](round3_credit_assignment/GRADIENT_ORACLE_REPORT.md)
+- [Round-3 learning comparison](round3_credit_assignment/LEARNING_COMPARISON.md)
+- [Round-3 conclusion and interruption disclosure](round3_credit_assignment/RESEARCH_CONCLUSION.md)
 
-| File | Content |
-|---|---|
-| `REVIEW_RESPONSE.md` | Phase-0 receipt, per-item status, Gate A self-assessment |
-| `THEORY_APPENDIX.md` | T1.1-T1.4 math corrections with propositions & proofs |
-| `BUDGET_AND_SURFACE.md` | Budget closure table, 5-component re-cut, OOD plan |
-| `OBJECTIONS.md` | 3 deviation disclosures + 2 substantive objections + 1 pending decision |
-| `prereg_sim.md` | Frozen simulation preregistration (committed pre-run) |
-| `sim/`, `sim_results/` | Reproducible Monte Carlo + raw outputs + figures |
-| `harness-rsi-survey/` | LITERATURE_REVIEW / NOVELTY_ANALYSIS / MATRIX / ALGORITHM / EXPERIMENT_PLAN / RECOMMENDATION + 25 evidence notes |
+No additional training, paid API call or real Harness execution is authorized by
+this README. Large experiments require the human researcher's approval. Model
+caches, adapters and credentials are never included in the publication snapshot.
 
-## GitHub sync channel
+- [Stability pilot report](round2_ppo_kl_pilot/COMPARISON.md)
+- [Reviewed findings](round2_ppo_kl_pilot/REVIEWED_FINDINGS.md)
+- [Artifact index](round2_ppo_kl_pilot/ARTIFACTS.md)
+- [Pilot method](round2_ppo_kl_pilot/METHOD.md)
+- [Round-1 results](round1_results/REPORT.md)
+- [Round-1 read-only diagnosis](round1_results/DIAGNOSTIC_REPORT.md)
+- [Directory relocation and historical path mapping](DIRECTORY_LAYOUT.md)
 
-Direct `git push` (443) is blocked from this machine; sync goes through
-`gh api` (tarball upload). Run `sync/verify_remote.ps1` after any sync.
+All raw logs, saved adapters, reference probabilities, mathematical checks and
+reported failures are preserved. The current results concern synthetic policy
+optimization, not real Harness edits or out-of-distribution generalization.
+Model-capacity limits have not been established by an upper-bound control.
+
+### Figures
+
+![Exact gradient quality](round3_credit_assignment/gradient_quality.png)
+
+![Equal training-evaluator budget, seed42 only](round3_credit_assignment/equal_budget.png)
+
+Older literature/design documents are historical hypotheses. Their novelty and
+success claims must not be treated as established by the pilots or as an up-to-date
+comprehensive literature review. See the claim audit before reusing them in a paper.
+
+Initial literature/design documents remain in this directory. Phase-0 simulations
+are under `sim/` and `sim_results/`; conflicting older root files were preserved
+under `legacy_root/` rather than overwriting the experimental implementation.

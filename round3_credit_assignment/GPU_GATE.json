@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "groups_each": 4,
+  "O_conditions": 16,
+  "F_conditions": 48,
+  "S_conditions": 32
+}

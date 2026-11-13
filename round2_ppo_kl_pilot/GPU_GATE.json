@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "arms": [
+    "S0",
+    "S3"
+  ],
+  "groups_each": 2,
+  "conditions_each": 16
+}

@@ -1,0 +1,144 @@
+{
+  "timestamp": "2026-11-13T15:22:29.3883766+08:00",
+  "old_project": "D:\\Proj\\harness-rsi-survey",
+  "new_project": "D:\\Proj\\harness-rsi",
+  "plan": [
+    {
+      "source": "D:\\Proj\\_remote-snapshot",
+      "target": "D:\\Proj\\harness-rsi\\legacy_root\\_remote-snapshot",
+      "relative": "legacy_root\\_remote-snapshot"
+    },
+    {
+      "source": "D:\\Proj\\.git",
+      "target": "D:\\Proj\\harness-rsi\\.git",
+      "relative": ".git"
+    },
+    {
+      "source": "D:\\Proj\\sim",
+      "target": "D:\\Proj\\harness-rsi\\sim",
+      "relative": "sim"
+    },
+    {
+      "source": "D:\\Proj\\sim_results",
+      "target": "D:\\Proj\\harness-rsi\\sim_results",
+      "relative": "sim_results"
+    },
+    {
+      "source": "D:\\Proj\\sync",
+      "target": "D:\\Proj\\harness-rsi\\sync",
+      "relative": "sync"
+    },
+    {
+      "source": "D:\\Proj\\.gitignore",
+      "target": "D:\\Proj\\harness-rsi\\legacy_root\\.gitignore",
+      "relative": "legacy_root\\.gitignore"
+    },
+    {
+      "source": "D:\\Proj\\BUDGET_AND_SURFACE.md",
+      "target": "D:\\Proj\\harness-rsi\\BUDGET_AND_SURFACE.md",
+      "relative": "BUDGET_AND_SURFACE.md"
+    },
+    {
+      "source": "D:\\Proj\\harness_rsi_4060_smoke.py",
+      "target": "D:\\Proj\\harness-rsi\\legacy_root\\harness_rsi_4060_smoke.original.py",
+      "relative": "legacy_root\\harness_rsi_4060_smoke.original.py"
+    },
+    {
+      "source": "D:\\Proj\\OBJECTIONS.md",
+      "target": "D:\\Proj\\harness-rsi\\OBJECTIONS.md",
+      "relative": "OBJECTIONS.md"
+    },
+    {
+      "source": "D:\\Proj\\prereg_sim.md",
+      "target": "D:\\Proj\\harness-rsi\\prereg_sim.md",
+      "relative": "prereg_sim.md"
+    },
+    {
+      "source": "D:\\Proj\\README.md",
+      "target": "D:\\Proj\\harness-rsi\\legacy_root\\README_PHASE0.md",
+      "relative": "legacy_root\\README_PHASE0.md"
+    },
+    {
+      "source": "D:\\Proj\\REVIEW_RESPONSE.md",
+      "target": "D:\\Proj\\harness-rsi\\REVIEW_RESPONSE.md",
+      "relative": "REVIEW_RESPONSE.md"
+    },
+    {
+      "source": "D:\\Proj\\THEORY_APPENDIX.md",
+      "target": "D:\\Proj\\harness-rsi\\THEORY_APPENDIX.md",
+      "relative": "THEORY_APPENDIX.md"
+    }
+  ],
+  "completed": [
+    {
+      "source": "D:\\Proj\\_remote-snapshot",
+      "target": "D:\\Proj\\harness-rsi\\legacy_root\\_remote-snapshot",
+      "relative": "legacy_root\\_remote-snapshot"
+    },
+    {
+      "source": "D:\\Proj\\.git",
+      "target": "D:\\Proj\\harness-rsi\\.git",
+      "relative": ".git"
+    },
+    {
+      "source": "D:\\Proj\\sim",
+      "target": "D:\\Proj\\harness-rsi\\sim",
+      "relative": "sim"
+    },
+    {
+      "source": "D:\\Proj\\sim_results",
+      "target": "D:\\Proj\\harness-rsi\\sim_results",
+      "relative": "sim_results"
+    },
+    {
+      "source": "D:\\Proj\\sync",
+      "target": "D:\\Proj\\harness-rsi\\sync",
+      "relative": "sync"
+    },
+    {
+      "source": "D:\\Proj\\.gitignore",
+      "target": "D:\\Proj\\harness-rsi\\legacy_root\\.gitignore",
+      "relative": "legacy_root\\.gitignore"
+    },
+    {
+      "source": "D:\\Proj\\BUDGET_AND_SURFACE.md",
+      "target": "D:\\Proj\\harness-rsi\\BUDGET_AND_SURFACE.md",
+      "relative": "BUDGET_AND_SURFACE.md"
+    },
+    {
+      "source": "D:\\Proj\\harness_rsi_4060_smoke.py",
+      "target": "D:\\Proj\\harness-rsi\\legacy_root\\harness_rsi_4060_smoke.original.py",
+      "relative": "legacy_root\\harness_rsi_4060_smoke.original.py"
+    },
+    {
+      "source": "D:\\Proj\\OBJECTIONS.md",
+      "target": "D:\\Proj\\harness-rsi\\OBJECTIONS.md",
+      "relative": "OBJECTIONS.md"
+    },
+    {
+      "source": "D:\\Proj\\prereg_sim.md",
+      "target": "D:\\Proj\\harness-rsi\\prereg_sim.md",
+      "relative": "prereg_sim.md"
+    },
+    {
+      "source": "D:\\Proj\\README.md",
+      "target": "D:\\Proj\\harness-rsi\\legacy_root\\README_PHASE0.md",
+      "relative": "legacy_root\\README_PHASE0.md"
+    },
+    {
+      "source": "D:\\Proj\\REVIEW_RESPONSE.md",
+      "target": "D:\\Proj\\harness-rsi\\REVIEW_RESPONSE.md",
+      "relative": "REVIEW_RESPONSE.md"
+    },
+    {
+      "source": "D:\\Proj\\THEORY_APPENDIX.md",
+      "target": "D:\\Proj\\harness-rsi\\THEORY_APPENDIX.md",
+      "relative": "THEORY_APPENDIX.md"
+    }
+  ],
+  "environment_path_repairs": [],
+  "git_HEAD_before": "d25fd280459ac8a47c386b18de3f564108107d0d",
+  "git_index_before": "42DD0B19D8C3ED2F32BE098B15981FB8CC79A955E750EE5539D6F7D56DB20999",
+  "weight_space_moved": false,
+  "remote_push": false
+}

@@ -1,0 +1,334 @@
+{
+  "timestamp": "2026-11-13T15:22:29.3883766+08:00",
+  "old_project": "D:\\Proj\\harness-rsi-survey",
+  "new_project": "D:\\Proj\\harness-rsi",
+  "plan": [
+    {
+      "source": "D:\\Proj\\_remote-snapshot",
+      "target": "D:\\Proj\\harness-rsi\\legacy_root\\_remote-snapshot",
+      "relative": "legacy_root\\_remote-snapshot"
+    },
+    {
+      "source": "D:\\Proj\\.git",
+      "target": "D:\\Proj\\harness-rsi\\.git",
+      "relative": ".git"
+    },
+    {
+      "source": "D:\\Proj\\sim",
+      "target": "D:\\Proj\\harness-rsi\\sim",
+      "relative": "sim"
+    },
+    {
+      "source": "D:\\Proj\\sim_results",
+      "target": "D:\\Proj\\harness-rsi\\sim_results",
+      "relative": "sim_results"
+    },
+    {
+      "source": "D:\\Proj\\sync",
+      "target": "D:\\Proj\\harness-rsi\\sync",
+      "relative": "sync"
+    },
+    {
+      "source": "D:\\Proj\\.gitignore",
+      "target": "D:\\Proj\\harness-rsi\\legacy_root\\.gitignore",
+      "relative": "legacy_root\\.gitignore"
+    },
+    {
+      "source": "D:\\Proj\\BUDGET_AND_SURFACE.md",
+      "target": "D:\\Proj\\harness-rsi\\BUDGET_AND_SURFACE.md",
+      "relative": "BUDGET_AND_SURFACE.md"
+    },
+    {
+      "source": "D:\\Proj\\harness_rsi_4060_smoke.py",
+      "target": "D:\\Proj\\harness-rsi\\legacy_root\\harness_rsi_4060_smoke.original.py",
+      "relative": "legacy_root\\harness_rsi_4060_smoke.original.py"
+    },
+    {
+      "source": "D:\\Proj\\OBJECTIONS.md",
+      "target": "D:\\Proj\\harness-rsi\\OBJECTIONS.md",
+      "relative": "OBJECTIONS.md"
+    },
+    {
+      "source": "D:\\Proj\\prereg_sim.md",
+      "target": "D:\\Proj\\harness-rsi\\prereg_sim.md",
+      "relative": "prereg_sim.md"
+    },
+    {
+      "source": "D:\\Proj\\README.md",
+      "target": "D:\\Proj\\harness-rsi\\legacy_root\\README_PHASE0.md",
+      "relative": "legacy_root\\README_PHASE0.md"
+    },
+    {
+      "source": "D:\\Proj\\REVIEW_RESPONSE.md",
+      "target": "D:\\Proj\\harness-rsi\\REVIEW_RESPONSE.md",
+      "relative": "REVIEW_RESPONSE.md"
+    },
+    {
+      "source": "D:\\Proj\\THEORY_APPENDIX.md",
+      "target": "D:\\Proj\\harness-rsi\\THEORY_APPENDIX.md",
+      "relative": "THEORY_APPENDIX.md"
+    }
+  ],
+  "completed": [
+    {
+      "source": "D:\\Proj\\_remote-snapshot",
+      "target": "D:\\Proj\\harness-rsi\\legacy_root\\_remote-snapshot",
+      "relative": "legacy_root\\_remote-snapshot"
+    },
+    {
+      "source": "D:\\Proj\\.git",
+      "target": "D:\\Proj\\harness-rsi\\.git",
+      "relative": ".git"
+    },
+    {
+      "source": "D:\\Proj\\sim",
+      "target": "D:\\Proj\\harness-rsi\\sim",
+      "relative": "sim"
+    },
+    {
+      "source": "D:\\Proj\\sim_results",
+      "target": "D:\\Proj\\harness-rsi\\sim_results",
+      "relative": "sim_results"
+    },
+    {
+      "source": "D:\\Proj\\sync",
+      "target": "D:\\Proj\\harness-rsi\\sync",
+      "relative": "sync"
+    },
+    {
+      "source": "D:\\Proj\\.gitignore",
+      "target": "D:\\Proj\\harness-rsi\\legacy_root\\.gitignore",
+      "relative": "legacy_root\\.gitignore"
+    },
+    {
+      "source": "D:\\Proj\\BUDGET_AND_SURFACE.md",
+      "target": "D:\\Proj\\harness-rsi\\BUDGET_AND_SURFACE.md",
+      "relative": "BUDGET_AND_SURFACE.md"
+    },
+    {
+      "source": "D:\\Proj\\harness_rsi_4060_smoke.py",
+      "target": "D:\\Proj\\harness-rsi\\legacy_root\\harness_rsi_4060_smoke.original.py",
+      "relative": "legacy_root\\harness_rsi_4060_smoke.original.py"
+    },
+    {
+      "source": "D:\\Proj\\OBJECTIONS.md",
+      "target": "D:\\Proj\\harness-rsi\\OBJECTIONS.md",
+      "relative": "OBJECTIONS.md"
+    },
+    {
+      "source": "D:\\Proj\\prereg_sim.md",
+      "target": "D:\\Proj\\harness-rsi\\prereg_sim.md",
+      "relative": "prereg_sim.md"
+    },
+    {
+      "source": "D:\\Proj\\README.md",
+      "target": "D:\\Proj\\harness-rsi\\legacy_root\\README_PHASE0.md",
+      "relative": "legacy_root\\README_PHASE0.md"
+    },
+    {
+      "source": "D:\\Proj\\REVIEW_RESPONSE.md",
+      "target": "D:\\Proj\\harness-rsi\\REVIEW_RESPONSE.md",
+      "relative": "REVIEW_RESPONSE.md"
+    },
+    {
+      "source": "D:\\Proj\\THEORY_APPENDIX.md",
+      "target": "D:\\Proj\\harness-rsi\\THEORY_APPENDIX.md",
+      "relative": "THEORY_APPENDIX.md"
+    }
+  ],
+  "environment_path_repairs": [
+    {
+      "file": ".venv-round1\\bin\\accelerate",
+      "before_sha256": "6E991A5E019CB7677CD224C5B78D0B0683D5B02A52443F103BAE0D228181DB3B",
+      "after_sha256": "0D73944F8316626BAB8C95C66770E4FD63F863C50C17607DAEEBE9C4715B2282"
+    },
+    {
+      "file": ".venv-round1\\bin\\accelerate-config",
+      "before_sha256": "8463001A5647A2E601FB25AFD11AB7D8E1804FF9BBA9DFD6924C86305BB1DB2D",
+      "after_sha256": "765B6BE48DFF4BE24770298696BC876DBECD2A7E5BD90C1E18AAF1AE60E82236"
+    },
+    {
+      "file": ".venv-round1\\bin\\accelerate-estimate-memory",
+      "before_sha256": "4438398F4411F389126DD3D69EFFA9E0CC194870D4ECF63363FF1B068AD06BCA",
+      "after_sha256": "92A20B9D43E503C25C025A2D19DD253DFAA6956420EBB3EA7D43BC05C4C393A0"
+    },
+    {
+      "file": ".venv-round1\\bin\\accelerate-launch",
+      "before_sha256": "7EA9863D278664BBBBB675E02B16431BF490418F89134C22FCCFCA4401E2115B",
+      "after_sha256": "ACEF91306F767EDF0D31F6AE96019829774C09F67491C899863EEA0BB7EF7731"
+    },
+    {
+      "file": ".venv-round1\\bin\\accelerate-merge-weights",
+      "before_sha256": "3BF1C3B48312055EAE4AB98E0BAAFB4CB62340C01A7E0A4D57BA08ABDC640217",
+      "after_sha256": "F458DD62E884D251432063FE0AD460ABF1D4D600F46B08B4798BBB5A1CF25DD8"
+    },
+    {
+      "file": ".venv-round1\\bin\\activate",
+      "before_sha256": "037FD9C6DA1EA1DE659113558BE52008E121244B0E196989179C7F9BC39BE01E",
+      "after_sha256": "414DA2AB0126EEF3DD35C9CED0BBAE50E6C78AE9B756BC146A59E5B5221A23ED"
+    },
+    {
+      "file": ".venv-round1\\bin\\activate.bat",
+      "before_sha256": "10410C9EF97F0E7A65570E72579438F4950C0F9519F032372A64BD05FC6FD739",
+      "after_sha256": "66D51119809737CACC498F4429AF1608E01A9605D93861D5B09E9D28B5BC0D5C"
+    },
+    {
+      "file": ".venv-round1\\bin\\activate.csh",
+      "before_sha256": "B99188E9D449A9F2F3A74E6317792A11719227FE91C91591CDA0A2AA453DA1C8",
+      "after_sha256": "B7319410C1190CD2C3903AFEFB4A1D1C98B027A9B5AF897004C4A08E1596A5C7"
+    },
+    {
+      "file": ".venv-round1\\bin\\activate.fish",
+      "before_sha256": "DA0CB861E60B96D31DB7927B3286C0E0BDAC7C3649AF699595F0BA5A9429A708",
+      "after_sha256": "55B66F1903EBDF42B84A3E9F59CA560B94254E7B763763378CF918EF7371542C"
+    },
+    {
+      "file": ".venv-round1\\bin\\activate.nu",
+      "before_sha256": "9E52F8E0831060343D8D07CD36A3CD1891431CF0DA411CD4929A043145AD4C53",
+      "after_sha256": "D252CA3802D864AF3EFA9AF8E023D286E1B8AAF097126A1B2F41A52D17CF3C17"
+    },
+    {
+      "file": ".venv-round1\\bin\\f2py",
+      "before_sha256": "1B958FCA7B1DBC263E4D7123D76B94F38F803097C652B174B80873911DE7F008",
+      "after_sha256": "FB50DE8B21675F7B6A0E0FB97DB06C90D7832DA05F5211E08C636E975A2E6B2F"
+    },
+    {
+      "file": ".venv-round1\\bin\\hf",
+      "before_sha256": "ED46E487018F975A1B07BC4453ADB122C97DCCF2F48CD10D97E5024D9ED7B5BD",
+      "after_sha256": "259B417B7F2598A4B9F3551F80641ADD7784268874E96EDFF257F2603A069885"
+    },
+    {
+      "file": ".venv-round1\\bin\\huggingface-cli",
+      "before_sha256": "61EF41A277E85349427EB55B3A77453E37512FCC070A01E21CB26570FE3BA8C9",
+      "after_sha256": "CCF5052E6F1F8201FB1A8B5301E0D86B75BBBF9B3345BF97AE6D1F05CB4E598B"
+    },
+    {
+      "file": ".venv-round1\\bin\\idna",
+      "before_sha256": "98AEC0B597605D5F063CF3A205FA43573AC6FE10126ED6BBBA46FD7069B2B343",
+      "after_sha256": "A456DA187681F58D726F27EE291174FAD4403385720BFE748D689028DA8CEC86"
+    },
+    {
+      "file": ".venv-round1\\bin\\isympy",
+      "before_sha256": "BA73F48F22C3A9537E3FE8475BF63B3E28C28A393D90F8710F0533C2EDE249EC",
+      "after_sha256": "B3B84996D3CDA018EDBBE34F002A5802CB675694E157C05AFAC797AB8B376F7E"
+    },
+    {
+      "file": ".venv-round1\\bin\\normalizer",
+      "before_sha256": "7D1ED4A122A22ED26CA2D3DABEE6344AC560F084F1FDF77ECB995175A3DA4867",
+      "after_sha256": "BEEF6936E52B17A9506F999555208302FE305ECDA6CE82B9E05565D95004C142"
+    },
+    {
+      "file": ".venv-round1\\bin\\numpy-config",
+      "before_sha256": "BC5EE201B3AB7F85527D3CCA5D165061BCD0D72F604898A07BDCA97E2CBFA0AD",
+      "after_sha256": "A7E5CFD4B1415BD9EC571D550BD93141F85B829A3A914D11E79B10DCC71A2B47"
+    },
+    {
+      "file": ".venv-round1\\bin\\proton",
+      "before_sha256": "BEA00C8419D8B9D79DB5BC21647D2189E88F89184920382EDEDDDA2526C4A6BB",
+      "after_sha256": "655D3382164C0F076C53A4647EDE804C067BFE39DD3A1822E3456F66BB282955"
+    },
+    {
+      "file": ".venv-round1\\bin\\proton-viewer",
+      "before_sha256": "37043A39328FF9DDEC017A7C115D3BE4DB08A9940F2E0F561146C83BC54B41A5",
+      "after_sha256": "C1F1D2729776DF93A1161D44445E8B12676DD05BA0A70DEC4B9672FEC02BFA98"
+    },
+    {
+      "file": ".venv-round1\\bin\\tiny-agents",
+      "before_sha256": "A3310AC9BE94E91775F69B61D9C87FC7C0527A26E0F1FF602EF5230DF8FE45CE",
+      "after_sha256": "EC4FA1CCD1A4DF98FF1F27D6DD78D8F2AAC2A3ABBA5665B2C7BD25EFCE4CA449"
+    },
+    {
+      "file": ".venv-round1\\bin\\torchfrtrace",
+      "before_sha256": "8FBCA9E2FFEF2B25525F5C965215F1F67B862FCF0C61AA4974611698FA8C2A2D",
+      "after_sha256": "E63A1C624984D407FDCF5F9C3C39C5F4D9F512F0E2427F7AB0DC4FF559DC6934"
+    },
+    {
+      "file": ".venv-round1\\bin\\torchrun",
+      "before_sha256": "CCF54A5239311AA149FE833AADDEFA9AE4554B9C7249677296CE770BC036FA7C",
+      "after_sha256": "BE10A8EADA126422C1D780EBCA8A7A0472BC7825CFFD6B49D076563142124F67"
+    },
+    {
+      "file": ".venv-round1\\bin\\tqdm",
+      "before_sha256": "3B138DF4BEF13DECD99967E90DC034759F38A78CBE767D11AFDB60F1819980B3",
+      "after_sha256": "BA0EB9E81D9D82FB6CD290B8A764F372286B8CEA817AF24B86F12F86C15C470A"
+    },
+    {
+      "file": ".venv-round1\\bin\\transformers",
+      "before_sha256": "5A2F178E13AADFF5B62851789CCB154BACC72E5BEF39FF84FE46D2541A46EF63",
+      "after_sha256": "B37C58E5F5F40C7CCE7130366AA53D4300381BE02DEF9C54720F671A7F440226"
+    },
+    {
+      "file": ".venv-round1\\bin\\transformers-cli",
+      "before_sha256": "10EA5D097CB23A0A4A6ED716668E2DFE4D5D0093DDE41356CA7A2F2B227699E0",
+      "after_sha256": "D6B96FFE43D761E3BC3C7DD424464A5552DDDE01C22EAB2E23539363AA2C715C"
+    },
+    {
+      "file": "round2_ppo_kl_pilot\\.venv-plots\\bin\\activate",
+      "before_sha256": "2C639F8BE803AA0A5E6354971E0D1D2C5E0FDE1ED8D28A6525D56D5C842EB880",
+      "after_sha256": "020E682AADD09D96D2D2A029324280B52D0DB3EB319D832E64C82642ABC9AF3B"
+    },
+    {
+      "file": "round2_ppo_kl_pilot\\.venv-plots\\bin\\activate.bat",
+      "before_sha256": "76F30C278A8C7B07FF8473244453DEAD84C2D4281B4392924EE614CBF1FB993E",
+      "after_sha256": "8A8C1AC77EEAD833901031141C1A166E1D90F97E0CA53CE71F55994CD453547F"
+    },
+    {
+      "file": "round2_ppo_kl_pilot\\.venv-plots\\bin\\activate.csh",
+      "before_sha256": "7F3FFFC5380B8CE3F02BB06C5307F18891E5D94F995FD5FB72BFDA5C811D118C",
+      "after_sha256": "0EC6EF74964239BF074454BA84E757AF1D5E8C4D7A576BC321C995FBDFB4381E"
+    },
+    {
+      "file": "round2_ppo_kl_pilot\\.venv-plots\\bin\\activate.fish",
+      "before_sha256": "293B809DAA82B9F4BF50C83734EB1B8CCC732DDB1B452DD2FF73CCADDBBB5B9A",
+      "after_sha256": "D923DD24D75510F1A3864AD67F88EE6488EC23F3753AC3B9CC5AC8863FBE25C4"
+    },
+    {
+      "file": "round2_ppo_kl_pilot\\.venv-plots\\bin\\activate.nu",
+      "before_sha256": "1303B4CB4B02C690FCB7144CEBF417B356D1649D940D02243BADC81D6A429B8E",
+      "after_sha256": "67F4B186510EA17AAF444260EC7A66FB159064DD67710D7ABB181CBF3243D99F"
+    },
+    {
+      "file": "round2_ppo_kl_pilot\\.venv-plots\\bin\\f2py",
+      "before_sha256": "4F601A3B9666D8881C804BABB115EBF7E1D2C71D1B368754197F41DCCA49D056",
+      "after_sha256": "DBBBA5D0085D6336817CE7E19087D653D7DFB26D28F27BC73BFA9B8AC9843541"
+    },
+    {
+      "file": "round2_ppo_kl_pilot\\.venv-plots\\bin\\fonttools",
+      "before_sha256": "C56D869D49A2B71B881995C1740DA58EFB87BE6A5F6F92372C46D7D61B60F3E9",
+      "after_sha256": "B2D5B6CD9B27327F10524109225F6B0AD20305BED5104F8B5A5F8FEE422B3801"
+    },
+    {
+      "file": "round2_ppo_kl_pilot\\.venv-plots\\bin\\numpy-config",
+      "before_sha256": "4DC59C53152D659DDE2C37C4453E4672C328BE4AE2B22965C4D353CC00CA4ED6",
+      "after_sha256": "D8B142480FFFDCD766D11E51C39A5BDF380E1410A42564353E6C3258B07B07C7"
+    },
+    {
+      "file": "round2_ppo_kl_pilot\\.venv-plots\\bin\\pyftmerge",
+      "before_sha256": "E3A71965FE2B75C8FD3A031BF7B765BB65393CE0FC1EDDCA8FCA568406B3B4C3",
+      "after_sha256": "19E726159BFC0AFD7CCC1FE0D8F17C04E0BEF63E2E29D6707AF4D2DBED5A8F8B"
+    },
+    {
+      "file": "round2_ppo_kl_pilot\\.venv-plots\\bin\\pyftsubset",
+      "before_sha256": "642E79BB65F2A9D8F754D6A24CB6C891590EB629930083222C167C8D8780A2E5",
+      "after_sha256": "CA34A0D74EF1E2F2F8EDAC6D0A6279648ED45BB7AA6A73C684D21704C724EC2A"
+    },
+    {
+      "file": "round2_ppo_kl_pilot\\.venv-plots\\bin\\ttx",
+      "before_sha256": "87D5B4FB03E1857522D70BCE85255E983EA2FDED283EA402C9EE208030B9833B",
+      "after_sha256": "CF1B6D3533A849B95C376380E141FF109A14606BB2CCE037DC0CEA8A8C535F24"
+    }
+  ],
+  "git_HEAD_before": "d25fd280459ac8a47c386b18de3f564108107d0d",
+  "git_index_before": "42DD0B19D8C3ED2F32BE098B15981FB8CC79A955E750EE5539D6F7D56DB20999",
+  "weight_space_moved": false,
+  "remote_push": false,
+  "git_HEAD_after": "d25fd280459ac8a47c386b18de3f564108107d0d",
+  "git_index_after": "42DD0B19D8C3ED2F32BE098B15981FB8CC79A955E750EE5539D6F7D56DB20999",
+  "git_staging_preserved": true,
+  "root_items_after": [
+    "harness-rsi",
+    "weight-space-rsi"
+  ],
+  "status": "COMPLETE",
+  "frozen_research_files_verified": 514
+}

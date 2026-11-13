@@ -1,0 +1,22 @@
+{
+  "status": "READY_FOR_RELOCATION_AND_REVIEW",
+  "recommendation": "MODIFY",
+  "completed_main_runs": 18,
+  "completed_smoke_runs": 2,
+  "training_optimizer_updates": 1744,
+  "training_evaluator_conditions": 2912,
+  "preserved_original_files": 235,
+  "plot_visual_review": "PASS",
+  "no_more_training": true,
+  "source_and_deliverable_hashes": {
+    "harness_rsi_ppo_kl_pilot.py": "60cfa4cd2f0ab3ce553fa98a6a87d1071498283888d96ddb42e3dd188304de8f",
+    "round2_ppo_kl_pilot/COMPARISON.md": "e4991aacd23e7904200e175cc9093a6b6b342cd3dfdc028b23d9a720f1b23652",
+    "round2_ppo_kl_pilot/METHOD.md": "e099579b76a8c4732a2ff9dbbb4ff13c1cc605cb13453bb01e3166e2e5b7de3d",
+    "round2_ppo_kl_pilot/REVIEWED_FINDINGS.md": "1519f3a03378be8e135e91a0531e8910d2135a63f9d8cc8633648b06fa900040",
+    "round2_ppo_kl_pilot/learning_curves.png": "a5a4c8e07c815fb58575d152ca1c1f00adb2e34c1984dcccc085c7a6834aa34c",
+    "round2_ppo_kl_pilot/confidence_curves.png": "e83c9de225471e189cb869dcf3c0c40cf9444ccde211d37b0147a5b88b295520",
+    "round2_ppo_kl_pilot/J_vs_optimizer_updates.png": "9f84fbce5fc0646b9c2a123838d8b075d0ff20737c169153a7e22d9526b49a73"
+  },
+  "original_path": "D:/Proj/harness-rsi-survey",
+  "requested_final_path": "D:/Proj/harness-rsi"
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "seed": 42,
+    "contrast": "equal48updates_F-O",
+    "common_conditions": 192,
+    "delta_final_J": 0.0045493148430992,
+    "delta_common_nAUC": -0.01334437481626577
+  },
+  {
+    "seed": 42,
+    "contrast": "equal48updates_F-S",
+    "common_conditions": 384,
+    "delta_final_J": -0.001379705437833209,
+    "delta_common_nAUC": -0.012249634889991728
+  },
+  {
+    "seed": 42,
+    "contrast": "equal576conditions_F-O",
+    "common_conditions": 576,
+    "delta_final_J": -0.06284848540871295,
+    "delta_common_nAUC": -0.024034564984229928
+  },
+  {
+    "seed": 42,
+    "contrast": "equal576conditions_F-S",
+    "common_conditions": 576,
+    "delta_final_J": -0.02076327616592967,
+    "delta_common_nAUC": -0.015748289403949484
+  }
+]

@@ -1,0 +1,19 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:20<00:20, 20.88s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:24<00:00, 10.71s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:24<00:00, 12.23s/it]
+trainable params: 1,605,632 || all params: 1,722,180,608 || trainable%: 0.0932
+/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/_dynamo/eval_frame.py:1044: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/autograd/graph.py:841: UserWarning: Memory Efficient attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/attention_backward.cu:897.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/peft/utils/save_and_load.py:286: UserWarning: Could not find a config file in Qwen/Qwen3-1.7B - will assume that the vocabulary was not modified.
+  warnings.warn(
+PASS 42 O smoke J 0.06540862500278764 seconds 7.307236429999989
+PASS 42 F smoke J 0.06198088599980353 seconds 5.882921003000007
+PASS 42 S smoke J 0.06605128403360366 seconds 5.980168090999996
+PASS 42 O48 main J 0.08696679875711429 seconds 61.721844403000006
+PASS 42 S48 main J 0.0928958190380467 seconds 56.28093850100001
+PASS 42 F48 main J 0.09151611360021349 seconds 54.17788200199999
+PASS 42 O144 main J 0.15436459900892643 seconds 173.387367161
+PASS 42 S72 main J 0.11227938976614316 seconds 77.58637046899997
+SEED COMPLETE 42
+[W1113 16:31:07.989489735 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

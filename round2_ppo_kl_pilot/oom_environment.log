@@ -1,0 +1,5 @@
+name, memory.total [MiB], memory.free [MiB], driver_version
+NVIDIA GeForce RTX 4060 Ti, 8188 MiB, 5473 MiB, 621.14
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       828Mi        14Gi       4.1Mi       701Mi        14Gi
+Swap:          4.0Gi          0B       4.0Gi

@@ -1,0 +1,11 @@
+{
+  "reason": "First OOM at seed44 initialization before any seed44 optimizer update",
+  "maximum_recovery_attempts": 1,
+  "seed": 44,
+  "completed_arms_repeated": 0,
+  "change": "fresh process plus PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True",
+  "training_hyperparameters_unchanged": true,
+  "model_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "original_driver_exit_code": "1",
+  "original_completed_manifest_sha256": "29a13c95cd1c8c128b334b5db323e7524d85c7152043bd5bdccfa9608c3e40d0"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "seed": 42,
+    "state_matches": true,
+    "bundle_matches": 24,
+    "returns_matches": 24,
+    "loss_max_abs_diff": 0.0,
+    "gradient_norm_max_abs_diff": 0.0
+  },
+  {
+    "seed": 43,
+    "state_matches": true,
+    "bundle_matches": 24,
+    "returns_matches": 24,
+    "loss_max_abs_diff": 0.0,
+    "gradient_norm_max_abs_diff": 0.0
+  },
+  {
+    "seed": 44,
+    "state_matches": true,
+    "bundle_matches": 24,
+    "returns_matches": 24,
+    "loss_max_abs_diff": 0.0,
+    "gradient_norm_max_abs_diff": 0.0
+  }
+]

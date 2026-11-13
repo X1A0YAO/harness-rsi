@@ -1,0 +1,149 @@
+{
+  "status": "PASS",
+  "runs": [
+    {
+      "seed": 42,
+      "arm": "S0",
+      "kind": "smoke",
+      "status": "PASS",
+      "epochs": 8
+    },
+    {
+      "seed": 42,
+      "arm": "S3",
+      "kind": "smoke",
+      "status": "PASS",
+      "epochs": 8
+    },
+    {
+      "seed": 42,
+      "arm": "S0",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    },
+    {
+      "seed": 42,
+      "arm": "S1",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    },
+    {
+      "seed": 42,
+      "arm": "S2",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    },
+    {
+      "seed": 42,
+      "arm": "S3",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    },
+    {
+      "seed": 42,
+      "arm": "O0",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    },
+    {
+      "seed": 42,
+      "arm": "O3",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    },
+    {
+      "seed": 43,
+      "arm": "S0",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    },
+    {
+      "seed": 43,
+      "arm": "S1",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    },
+    {
+      "seed": 43,
+      "arm": "S2",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    },
+    {
+      "seed": 43,
+      "arm": "S3",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    },
+    {
+      "seed": 43,
+      "arm": "O0",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    },
+    {
+      "seed": 43,
+      "arm": "O3",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    },
+    {
+      "seed": 44,
+      "arm": "S0",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    },
+    {
+      "seed": 44,
+      "arm": "S1",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    },
+    {
+      "seed": 44,
+      "arm": "S2",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    },
+    {
+      "seed": 44,
+      "arm": "S3",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    },
+    {
+      "seed": 44,
+      "arm": "O0",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    },
+    {
+      "seed": 44,
+      "arm": "O3",
+      "kind": "main",
+      "status": "PASS",
+      "epochs": 96
+    }
+  ],
+  "preservation_unchanged": true,
+  "adapter_files_verified": 40,
+  "total_optimizer_updates": 1744,
+  "total_evaluator_conditions": 2912
+}

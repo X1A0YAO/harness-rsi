@@ -1,0 +1,20 @@
+READONLY INPUT SNAPSHOT 166 files
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:28<00:28, 28.64s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:33<00:00, 14.83s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:33<00:00, 16.91s/it]
+trainable params: 1,605,632 || all params: 1,722,180,608 || trainable%: 0.0932
+POLICY initial expected 0.07467462021197377 greedy 0.0625
+POLICY initial_disabled_adapter_check expected 0.07467462021197377 greedy 0.0625
+POLICY seed42_outcome_smoke expected 0.05617069927148984 greedy 0.0
+POLICY seed42_scloo_smoke expected 0.0658124427642219 greedy 0.0
+POLICY seed42_outcome_24 expected 0.07400286020009855 greedy 0.0625
+POLICY seed42_scloo_24 expected 0.061196788558458975 greedy 0.0625
+POLICY seed42_outcome_48_budget_matched expected 0.09194577522280811 greedy 0.0625
+POLICY seed43_outcome_24 expected 0.07255984480815925 greedy 0.0
+POLICY seed43_scloo_24 expected 0.0771492342306746 greedy 0.0
+POLICY seed43_outcome_48_budget_matched expected 0.09890567143858467 greedy 0.0
+POLICY seed44_outcome_24 expected 0.07509706763890248 greedy -0.175
+POLICY seed44_scloo_24 expected 0.044660414118716324 greedy 0.0625
+POLICY seed44_outcome_48_budget_matched expected 0.09066008402684492 greedy 0.3
+POLICY initial_end_stability_check expected 0.07467462021197377 greedy 0.0625
+LOG ESTIMATOR RECONSTRUCTION PASS 11 runs
+READONLY INTEGRITY PASS 166 files

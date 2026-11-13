@@ -1,0 +1,20 @@
+ONE RECOVERY ATTEMPT: SEED44 ONLY; fixed optimizer/reward/model
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:39<00:39, 39.64s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:47<00:00, 20.88s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:47<00:00, 23.69s/it]
+trainable params: 1,605,632 || all params: 1,722,180,608 || trainable%: 0.0932
+/mnt/d/Proj/harness-rsi-survey/.venv-round1/lib/python3.10/site-packages/torch/_dynamo/eval_frame.py:1044: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/mnt/d/Proj/harness-rsi-survey/.venv-round1/lib/python3.10/site-packages/torch/utils/checkpoint.py:85: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+/mnt/d/Proj/harness-rsi-survey/.venv-round1/lib/python3.10/site-packages/torch/autograd/graph.py:841: UserWarning: Memory Efficient attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/attention_backward.cu:897.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/mnt/d/Proj/harness-rsi-survey/.venv-round1/lib/python3.10/site-packages/peft/utils/save_and_load.py:286: UserWarning: Could not find a config file in Qwen/Qwen3-1.7B - will assume that the vocabulary was not modified.
+  warnings.warn(
+PASS 44 S0 main J 0.12205810454820058 nAUC 0.08188209602641984 clip_epochs 0 seconds 224.303202585
+PASS 44 S1 main J 0.10923425099541703 nAUC 0.08335863116407932 clip_epochs 2 seconds 222.42741007900003
+PASS 44 S2 main J 0.10285607140587148 nAUC 0.0824217327500108 clip_epochs 0 seconds 249.22247192500004
+PASS 44 S3 main J 0.11494876029711147 nAUC 0.09086655880243287 clip_epochs 1 seconds 236.82947936899996
+PASS 44 O0 main J 0.11257367384636617 nAUC 0.08630140331461444 clip_epochs 0 seconds 218.188164401
+PASS 44 O3 main J 0.10278449728137903 nAUC 0.08367733134911942 clip_epochs 2 seconds 204.52574438099987
+RECOVERY COMPLETE: all six seed44 arms
+[W1113 15:10:32.820588129 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

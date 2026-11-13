@@ -1,0 +1,86 @@
+PASS: exact sparse-LOO policy gradient == finite-difference objective gradient
+{
+  "status": "PASS",
+  "checks": [
+    "signed clip values and finite-difference gradients: 10 cases",
+    "analytic restricted categorical KL: identity, nonnegativity, nonzero/FD gradient, detached reference",
+    "ratio=1 clipped/unclipped loss and full logit gradient equality",
+    "four toy optimization epochs: old cache unchanged, ratios move after first step, no new evaluator calls",
+    "exact J vs all-combination enumeration; deletion None != 0; original sparse-LOO identity",
+    "KL acts on both components, including unselected component"
+  ],
+  "toy_multiepoch_ratios": [
+    [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    [
+      [
+        0.9405262275332317,
+        1.0031552798518815
+      ],
+      [
+        0.9405262275332317,
+        0.9980862260298604
+      ],
+      [
+        1.0980556737147404,
+        1.0031552798518815
+      ],
+      [
+        1.0980556737147404,
+        0.9980862260298604
+      ]
+    ],
+    [
+      [
+        0.877681181429902,
+        1.0063064437440998
+      ],
+      [
+        0.877681181429902,
+        0.9961749485154505
+      ],
+      [
+        1.2016696379834304,
+        1.0063064437440998
+      ],
+      [
+        1.2016696379834304,
+        0.9961749485154505
+      ]
+    ],
+    [
+      [
+        0.9380734895982958,
+        1.0094533870876263
+      ],
+      [
+        0.9380734895982958,
+        0.9942662308932233
+      ],
+      [
+        1.1020995549195227,
+        1.0094533870876263
+      ],
+      [
+        1.1020995549195227,
+        0.9942662308932233
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,56 @@
+# Evidence ledger — 2026-11-13
+
+This is the current claim register, not a declaration that an ACL paper is ready.
+The latest empirical evidence is the saved local artifact, not earlier research intent.
+No new training or reward queries were run to prepare this ledger.
+
+| Claim | Current evidence | Status / limit |
+|---|---|---|
+| 1.7B QLoRA can run on the available 8GB GPU | Round1 hardware/gates/logs; subsequent complete adapters | Supported engineering feasibility; no capacity upper bound |
+| Greedy reward can conceal policy changes | Round1 read-only exact enumeration vs greedy | Supported in four-state restricted-action toy |
+| Clip+KL reliably improves S-CLOO | Round2 paired results: S3−S0 mean final J +0.000499, nAUC +0.002431; seed44 final regression | Not supported as a reliable improvement |
+| O-RLOO, Full, Sparse share a population gradient | Round3 exact enumeration, maximum mean error1.915e-15; finite differences and840000 MC samples | Supported under prescribed independent action/rollout sampling, before optimizer transformation |
+| Sparse random deletion adds noise relative to Full | Exact conditional expectation and covariance decomposition | Supported; does not mean biased expectation |
+| Full has better learning per training evaluator budget | Seed42 F48 vs O144/S72 at576conditions: final J .091516 vs .154365/.112279, nAUC .079572 vs .103606/.095320 | Negative observed result; only one complete training seed |
+| Better logit trace implies better parameter-gradient variance than Outcome | No measured shared Jacobian; trace order alone insufficient | Not supported |
+| Full raw-gradient covariance is no greater than Sparse at fixed policy | Conditional expectation proof in CREDIT_VARIANCE_AND_RESIDUAL.md | Mathematical refinement; no numerical parameter-variance reduction factor measured |
+| Correct gradients imply better AdamW/clipped learning | No such theorem; actual budget pilot contradicts the naive implication | Not supported |
+| Proposed residual-credit estimator works empirically | Algebraic identity only; no learned surrogate experiment | Unexecuted hypothesis |
+| Method improves real Harness / coding tasks / OOD generalization | No real Harness evaluation | Missing |
+| Novel ACL-level method or publishable empirical result | Prior baselines overlap; synthetic-only evidence, one complete round3 seed | Not established |
+
+## Frozen empirical sources
+
+- [Round1 diagnosis](../round1_results/DIAGNOSTIC_REPORT.md), [report](../round1_results/REPORT.md).
+- [Round2 reviewed findings](../round2_ppo_kl_pilot/REVIEWED_FINDINGS.md), [paired effects](../round2_ppo_kl_pilot/paired_effects.json), [audit](../round2_ppo_kl_pilot/AUDIT.json).
+- [Round3 exact gradient moments](../round3_credit_assignment/gradient_exact.json), [MC checks](../round3_credit_assignment/gradient_mc.json), [policy/cache hashes](../round3_credit_assignment/policy_points.json).
+- [Round3 complete learning results](../round3_credit_assignment/learning_results.csv), [paired results](../round3_credit_assignment/paired_results.json), [combined audit](../round3_credit_assignment/AUDIT.json), [interruption](../round3_credit_assignment/INTERRUPTION_STATUS.json).
+
+Round3 training completed3smoke+5main runs for seed42 (372updates/2400training conditions).
+The partial seed43 run adds46observed updates/184conditions, yielding418/2584observed overall.
+These partial observations do not constitute an additional complete seed.
+Round3 original preservation audit covers774historical files. Monitor enumerations are
+separate from the prescribed training-condition budgets. Do not label equal conditions as equal GPU compute.
+
+Cross-round comparisons change K, advantage normalization and state sampling; they do
+not isolate Clip, KL, credit, training duration or model capacity. The prior draft's
+claim that credit-informed training should outperform outcome-only is a hypothesis,
+not a result. Historical literature claims of an unoccupied niche are not renewed here.
+
+[Read-only recount](VERIFIED_EVIDENCE.json) confirms48/48raw gradients exceeded norm1
+in both F48and S48, versus46/48in O48. This is direct evidence of frequent nonlinear
+optimizer preprocessing, not a causal explanation of the performance gap. It adds
+no new training or reward samples and hashes the original numerical inputs.
+
+## Work remaining before paper completion
+
+1. Researcher review of interrupted pilot and the next precise protocol.
+2. A clearly differentiated method and novelty check against primary sources.
+3. Repeated matched-cost learning evidence; any additional runs need an approved scope.
+4. Actual harness-edit task, frozen executor, train/validation/test split, leakage checks,
+   outcome/search baselines and an OOD evaluation. None are implemented or approved here.
+5. End-to-end cost accounting including critic learning, extra evaluations, inference,
+   monitoring and wall time; no oracle labels credited as free method information.
+6. Complete manuscript, reproducibility package and claim-by-claim verification.
+
+Large-scale experiments and paid APIs are not started. The overarching paper goal remains active.

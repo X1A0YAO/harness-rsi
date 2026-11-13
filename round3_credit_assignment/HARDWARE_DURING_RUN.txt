@@ -1,0 +1,2 @@
+name, driver_version, memory.total [MiB], memory.used [MiB], temperature.gpu
+NVIDIA GeForce RTX 4060 Ti, 621.14, 8188 MiB, 5061 MiB, 50.89

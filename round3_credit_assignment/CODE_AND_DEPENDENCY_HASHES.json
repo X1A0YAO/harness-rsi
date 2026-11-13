@@ -1,0 +1,10 @@
+{
+  "harness_rsi_round3_credit.py": "1241bd82eadbf1729841d7611dc709f9b9e16cfbcfda1365c6a36136d3e97f33",
+  "round3_credit_assignment/estimators.py": "646db5d43127b36bb81de99d85fcfd3a0348fd204ea1a9aabbdce03443b1ed98",
+  "round3_credit_assignment/gradient_oracle.py": "88d7de7816dfe87ff955eeb7fbe4ec9296ccb4068cd2ce55fb784b548214d8fd",
+  "round3_credit_assignment/analyze_learning.py": "6af4d1c28e187004e260a6c62f46b1cd4efa656dee5a16197be319bdc5fac371",
+  "round3_credit_assignment/finalize_metadata.py": "b931ae5ea6756c602fca18771917cf5de1fc4d7d54f9d4be8653b619d3fb4223",
+  "round3_credit_assignment/launch.sh": "da5d08a2b05b1086f42bee86ee900f9abf62dcf643fd415505024fb115b01222",
+  "round3_credit_assignment/TRAINING_DEPENDENCIES.txt": "df55338956b405309339b33557bb918c94a53202a021de24679fe1b53ccbf0ad",
+  "round3_credit_assignment/PLOTTING_DEPENDENCIES.txt": "04d67af1d55fc8426780ea568c2cfd986b3c512502d4d0f737226aad10ee6a5c"
+}

@@ -1,0 +1,25 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "method": "scloo",
+  "seed": 42,
+  "initial": {
+    "mean_reward": 0.0625,
+    "num_tasks": 8
+  },
+  "final": {
+    "mean_reward": 0.0625,
+    "num_tasks": 8
+  },
+  "total_executor_conditions": 192,
+  "updates": 24,
+  "training_wall_seconds_including_monitoring": 44.10333080199962,
+  "update_wall_seconds": 28.03630973500094,
+  "wall_seconds_including_load_eval_save": 151.48794106100013,
+  "peak_allocated_bytes": 2595710464,
+  "peak_reserved_bytes": 3735027712,
+  "zero_variance_groups": 2,
+  "cuda_used": true,
+  "initial_adapter_sha256": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+  "model_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "source_sha256": "0af043c0fb9c0bc0b4380b96702f502b68bd59bd41f819cb692da03d31f28f98"
+}

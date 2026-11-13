@@ -1,0 +1,4622 @@
+[
+  {
+    "policy": "initial",
+    "state": [
+      0,
+      0
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261113,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0006093933463378887,
+        "standard_error": 0.0013642505421469324,
+        "tolerance": 0.008185503253881595
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0007864945088226216,
+        "standard_error": 0.0014495238403536787,
+        "tolerance": 0.008697143043122073
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00017226615601615217,
+        "standard_error": 0.00021111708864506352,
+        "tolerance": 0.001266702532870381
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 1.6961350655255933e-05,
+        "standard_error": 0.00023016468558000226,
+        "tolerance": 0.0013809881144800137
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 1.6961350655255933e-05,
+        "standard_error": 0.00023016468558000226,
+        "tolerance": 0.0013809881144800137
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 9.926279440896496e-05,
+        "standard_error": 0.00023549085300135844,
+        "tolerance": 0.0014129451190081506
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0010018169663524867,
+        "standard_error": 0.002877197101232079,
+        "tolerance": 0.01726318260839247
+      }
+    ]
+  },
+  {
+    "policy": "initial",
+    "state": [
+      0,
+      0
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261114,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.00035519845806872286,
+        "standard_error": 0.00041292311661509707,
+        "tolerance": 0.0024775387006905824
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0003383997804445038,
+        "standard_error": 0.0003792241746573655,
+        "tolerance": 0.002275345048944193
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 1.988810594550543e-06,
+        "standard_error": 2.155641126190964e-05,
+        "tolerance": 0.00012933846857145784
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 5.624239142716862e-06,
+        "standard_error": 1.4586065946897513e-05,
+        "tolerance": 8.751639668138508e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 5.624239142716862e-06,
+        "standard_error": 1.4586065946897513e-05,
+        "tolerance": 8.751639668138508e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 4.373141409386139e-05,
+        "standard_error": 1.971465675984554e-05,
+        "tolerance": 0.00011828794155907324
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0001958003162615407,
+        "standard_error": 0.00012968230070290382,
+        "tolerance": 0.0007780938052174229
+      }
+    ]
+  },
+  {
+    "policy": "initial",
+    "state": [
+      0,
+      0
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261115,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0006290613891851704,
+        "standard_error": 0.0012511878443820896,
+        "tolerance": 0.0075071270672925385
+      },
+      {
+        "quantity": "mean1",
+        "error": 2.34328635102532e-05,
+        "standard_error": 0.0008704098792724524,
+        "tolerance": 0.005222459276634715
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.0005373295330099101,
+        "standard_error": 0.00020802465552435616,
+        "tolerance": 0.001248147934146137
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00026852902219520487,
+        "standard_error": 0.00012038455219259467,
+        "tolerance": 0.000722307314155568
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00026852902219520487,
+        "standard_error": 0.00012038455219259467,
+        "tolerance": 0.000722307314155568
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 7.293888185026451e-05,
+        "standard_error": 0.00011119150427127574,
+        "tolerance": 0.0006671490266276544
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0026684786670786442,
+        "standard_error": 0.0011972023235497517,
+        "tolerance": 0.007183213942298511
+      }
+    ]
+  },
+  {
+    "policy": "initial",
+    "state": [
+      0,
+      1
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261116,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0010205368835688733,
+        "standard_error": 0.001362349720168796,
+        "tolerance": 0.008174098322012777
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0004498264807794028,
+        "standard_error": 0.001539775435156184,
+        "tolerance": 0.009238652611937105
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00018415327435369194,
+        "standard_error": 0.00021682188237229715,
+        "tolerance": 0.001300931295233783
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.0001319425964566804,
+        "standard_error": 0.0002324155597903536,
+        "tolerance": 0.0013944933597421216
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.0001319425964566804,
+        "standard_error": 0.0002324155597903536,
+        "tolerance": 0.0013944933597421216
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00016147413702607277,
+        "standard_error": 0.00022292731322227414,
+        "tolerance": 0.001337563880333645
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.000957480845388381,
+        "standard_error": 0.002721516873832552,
+        "tolerance": 0.016329101243995312
+      }
+    ]
+  },
+  {
+    "policy": "initial",
+    "state": [
+      0,
+      1
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261117,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.00016501556379400206,
+        "standard_error": 0.00020377893873366944,
+        "tolerance": 0.0012226736334020167
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0002864730478098765,
+        "standard_error": 0.0005743240278933688,
+        "tolerance": 0.0034459441683602128
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 7.220352363592245e-07,
+        "standard_error": 6.268934107189827e-06,
+        "tolerance": 3.7613605643138966e-05
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 6.178051684292392e-06,
+        "standard_error": 1.6847396345987846e-05,
+        "tolerance": 0.00010108437907592707
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 6.178051684292392e-06,
+        "standard_error": 1.6847396345987846e-05,
+        "tolerance": 0.00010108437907592707
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 3.210516957344225e-05,
+        "standard_error": 4.705466271113083e-05,
+        "tolerance": 0.000282327977266785
+      },
+      {
+        "quantity": "cosine",
+        "error": 8.347491194782286e-05,
+        "standard_error": 7.216016721906877e-05,
+        "tolerance": 0.0004329610043144126
+      }
+    ]
+  },
+  {
+    "policy": "initial",
+    "state": [
+      0,
+      1
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261118,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0005334439124484447,
+        "standard_error": 0.001010333990541216,
+        "tolerance": 0.0060620039442472965
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.001170778008287715,
+        "standard_error": 0.001200287588757051,
+        "tolerance": 0.007201725533542306
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 7.541643882001334e-06,
+        "standard_error": 0.00013071337528467296,
+        "tolerance": 0.0007842802527080377
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 4.121040834823529e-05,
+        "standard_error": 0.000135022264156345,
+        "tolerance": 0.00081013358593807
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 4.121040834823529e-05,
+        "standard_error": 0.000135022264156345,
+        "tolerance": 0.00081013358593807
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00018054299402958662,
+        "standard_error": 0.00022569435022034084,
+        "tolerance": 0.0013541661023220451
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0004056617040539834,
+        "standard_error": 0.0009393610534311109,
+        "tolerance": 0.005636166321586666
+      }
+    ]
+  },
+  {
+    "policy": "initial",
+    "state": [
+      1,
+      0
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261119,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.00021453150419359357,
+        "standard_error": 0.001472242422631638,
+        "tolerance": 0.008833454536789827
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0006511899436732749,
+        "standard_error": 0.0014667808554815703,
+        "tolerance": 0.008800685133889423
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 1.5396039077068824e-06,
+        "standard_error": 0.0002249897260558835,
+        "tolerance": 0.001349938357335301
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 7.665099265575376e-06,
+        "standard_error": 0.00022681316667258082,
+        "tolerance": 0.0013608790010354848
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 7.665099265575376e-06,
+        "standard_error": 0.00022681316667258082,
+        "tolerance": 0.0013608790010354848
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00020332086809665348,
+        "standard_error": 0.000225272213770317,
+        "tolerance": 0.001351633283621902
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0018944921881854926,
+        "standard_error": 0.002618062203655973,
+        "tolerance": 0.015708373222935838
+      }
+    ]
+  },
+  {
+    "policy": "initial",
+    "state": [
+      1,
+      0
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261120,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0003091138091710077,
+        "standard_error": 0.00029371369405605766,
+        "tolerance": 0.001762282165336346
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00023835991798296097,
+        "standard_error": 0.0002691308807282223,
+        "tolerance": 0.0016147852853693337
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 4.162479682003799e-07,
+        "standard_error": 1.1767452392693728e-05,
+        "tolerance": 7.060471535616237e-05
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 5.363777463845022e-07,
+        "standard_error": 1.0777110087469985e-05,
+        "tolerance": 6.46626615248199e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 5.363777463845022e-07,
+        "standard_error": 1.0777110087469985e-05,
+        "tolerance": 6.46626615248199e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 7.422436106096315e-07,
+        "standard_error": 9.893107884806198e-06,
+        "tolerance": 5.935864830883719e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 7.308950293882788e-07,
+        "standard_error": 4.478074134197035e-07,
+        "tolerance": 2.686845480518221e-06
+      }
+    ]
+  },
+  {
+    "policy": "initial",
+    "state": [
+      1,
+      0
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261121,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0006527430017130298,
+        "standard_error": 0.0011104156764093784,
+        "tolerance": 0.006662494059456271
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0002086378204122774,
+        "standard_error": 0.001094453729368967,
+        "tolerance": 0.006566722377213802
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 5.8368193065818155e-05,
+        "standard_error": 0.00016175250012374882,
+        "tolerance": 0.0009705150017424929
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 3.3857958849199676e-05,
+        "standard_error": 0.0001424440534927043,
+        "tolerance": 0.0008546643219562258
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 3.3857958849199676e-05,
+        "standard_error": 0.0001424440534927043,
+        "tolerance": 0.0008546643219562258
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.0001584624503210754,
+        "standard_error": 0.00015562984162234176,
+        "tolerance": 0.0009337790507340506
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0007263703706050784,
+        "standard_error": 0.0009237669879964737,
+        "tolerance": 0.005542601928978843
+      }
+    ]
+  },
+  {
+    "policy": "initial",
+    "state": [
+      1,
+      1
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261122,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0016309026450113118,
+        "standard_error": 0.0014683060343566414,
+        "tolerance": 0.008809836207139848
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.000574426906623321,
+        "standard_error": 0.0014707307633189867,
+        "tolerance": 0.00882438458091392
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00039543889535070473,
+        "standard_error": 0.00022555002615547534,
+        "tolerance": 0.0013533001579328521
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.0005455494819036587,
+        "standard_error": 0.00022799467770654076,
+        "tolerance": 0.0013679680672392446
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.0005455494819036587,
+        "standard_error": 0.00022799467770654076,
+        "tolerance": 0.0013679680672392446
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.0004981233460129991,
+        "standard_error": 0.00022522216139408982,
+        "tolerance": 0.001351332969364539
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0017866066290332938,
+        "standard_error": 0.0026174278100899394,
+        "tolerance": 0.015704566861539634
+      }
+    ]
+  },
+  {
+    "policy": "initial",
+    "state": [
+      1,
+      1
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261123,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0004647841673394437,
+        "standard_error": 0.00024992883975783826,
+        "tolerance": 0.0014995730395470294
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.000491013535972612,
+        "standard_error": 0.00026672738994873077,
+        "tolerance": 0.0016003643406923846
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 6.614265795220741e-06,
+        "standard_error": 8.362397020154608e-06,
+        "tolerance": 5.0174383120927654e-05
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 7.081944487554066e-06,
+        "standard_error": 8.90876133465885e-06,
+        "tolerance": 5.34525690079531e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 7.081944487554066e-06,
+        "standard_error": 8.90876133465885e-06,
+        "tolerance": 5.34525690079531e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 7.475922680293123e-06,
+        "standard_error": 9.535548101842744e-06,
+        "tolerance": 5.7213289611056466e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 4.847453690670633e-07,
+        "standard_error": 4.558463499440339e-07,
+        "tolerance": 2.735079099664203e-06
+      }
+    ]
+  },
+  {
+    "policy": "initial",
+    "state": [
+      1,
+      1
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261124,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 6.386443046640933e-05,
+        "standard_error": 0.001090536553573058,
+        "tolerance": 0.006543219322438349
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.000754089538909819,
+        "standard_error": 0.0011028140152080372,
+        "tolerance": 0.006616884092248224
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 1.0041165412132472e-05,
+        "standard_error": 0.00015283141529512433,
+        "tolerance": 0.000916988492770746
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 4.9361275332083024e-05,
+        "standard_error": 0.00014189605145413425,
+        "tolerance": 0.0008513763097248055
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 4.9361275332083024e-05,
+        "standard_error": 0.00014189605145413425,
+        "tolerance": 0.0008513763097248055
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 9.663792281271698e-05,
+        "standard_error": 0.0001572929347639839,
+        "tolerance": 0.0009437576095839034
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0006320737000519161,
+        "standard_error": 0.0009223483127801984,
+        "tolerance": 0.005534089877681191
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed42",
+    "state": [
+      0,
+      0
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261125,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0005577733979432453,
+        "standard_error": 0.0013752713356830495,
+        "tolerance": 0.008251628015098296
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00026997798105160564,
+        "standard_error": 0.0012866216996977864,
+        "tolerance": 0.0077197301991867185
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 4.590623482316619e-05,
+        "standard_error": 0.0002619741208711868,
+        "tolerance": 0.0015718447262271207
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00021027576900953162,
+        "standard_error": 0.0002316980554579212,
+        "tolerance": 0.0013901883337475271
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00021027576900953162,
+        "standard_error": 0.0002316980554579212,
+        "tolerance": 0.0013901883337475271
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00019570926719470957,
+        "standard_error": 0.00019987933307249968,
+        "tolerance": 0.001199275999434998
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0021977726452199198,
+        "standard_error": 0.0030273266225907514,
+        "tolerance": 0.018163959736544506
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed42",
+    "state": [
+      0,
+      0
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261126,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0004504606878057704,
+        "standard_error": 0.0004086409726962029,
+        "tolerance": 0.0024518458371772175
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00033964678361356193,
+        "standard_error": 0.00013703362247356296,
+        "tolerance": 0.0008222017358413777
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 9.312996677911462e-06,
+        "standard_error": 2.645331682508253e-05,
+        "tolerance": 0.00015871990195049518
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 6.152863106365992e-06,
+        "standard_error": 8.01375002095322e-06,
+        "tolerance": 4.8082501125719315e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 6.152863106365992e-06,
+        "standard_error": 8.01375002095322e-06,
+        "tolerance": 4.8082501125719315e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 3.8108665037463922e-06,
+        "standard_error": 3.1478791373935345e-06,
+        "tolerance": 1.8887275824361205e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.00012748061432155122,
+        "standard_error": 0.00017031687216855683,
+        "tolerance": 0.001021901234011341
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed42",
+    "state": [
+      0,
+      0
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261127,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 2.5748915360127023e-05,
+        "standard_error": 0.0007688751171148649,
+        "tolerance": 0.0046132507036891895
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0005653369341823422,
+        "standard_error": 0.001112693706180569,
+        "tolerance": 0.006676162238083414
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 1.5873652757636587e-05,
+        "standard_error": 0.00010633730960198794,
+        "tolerance": 0.0006380238586119276
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 8.927101153851161e-05,
+        "standard_error": 9.397700404064297e-05,
+        "tolerance": 0.0005638620252438578
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 8.927101153851161e-05,
+        "standard_error": 9.397700404064297e-05,
+        "tolerance": 0.0005638620252438578
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00025434270064496334,
+        "standard_error": 0.00015253545513960656,
+        "tolerance": 0.0009152127318376394
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.002083977018139338,
+        "standard_error": 0.0014213021881932446,
+        "tolerance": 0.008527813130159467
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed42",
+    "state": [
+      0,
+      1
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261128,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0008191634987332885,
+        "standard_error": 0.00149045653627329,
+        "tolerance": 0.00894273921863974
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0006520471180899712,
+        "standard_error": 0.0011905895388456254,
+        "tolerance": 0.007143537234073753
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 4.450116915629548e-06,
+        "standard_error": 0.0002451756804173491,
+        "tolerance": 0.0014710540835040945
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 3.14596774638274e-05,
+        "standard_error": 0.00023466439100353002,
+        "tolerance": 0.0014079863470211802
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 3.14596774638274e-05,
+        "standard_error": 0.00023466439100353002,
+        "tolerance": 0.0014079863470211802
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 1.2132603552260021e-05,
+        "standard_error": 0.00019156854475241042,
+        "tolerance": 0.0011494112695144625
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0013576766966079123,
+        "standard_error": 0.0029063010118024167,
+        "tolerance": 0.0174378060718145
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed42",
+    "state": [
+      0,
+      1
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261129,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0002304753726840858,
+        "standard_error": 0.0006899733901353898,
+        "tolerance": 0.004139840341812339
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00018941787303822233,
+        "standard_error": 0.000171845177579779,
+        "tolerance": 0.001031071066478674
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 8.131661822458319e-05,
+        "standard_error": 7.756831727175291e-05,
+        "tolerance": 0.0004654099046305175
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 1.7114616384691266e-05,
+        "standard_error": 1.6493090678544978e-05,
+        "tolerance": 9.895854507126987e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 1.7114616384691266e-05,
+        "standard_error": 1.6493090678544978e-05,
+        "tolerance": 9.895854507126987e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 6.261282749490352e-06,
+        "standard_error": 4.082533589845247e-06,
+        "tolerance": 2.4495202539071477e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.00025591719406714564,
+        "standard_error": 0.00016494925688924675,
+        "tolerance": 0.0009896955423354804
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed42",
+    "state": [
+      0,
+      1
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261130,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0007992343430908294,
+        "standard_error": 0.0011471406098224762,
+        "tolerance": 0.006882843659934858
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0008375801018050411,
+        "standard_error": 0.0009420111060669589,
+        "tolerance": 0.005652066637401754
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.0003950472561381861,
+        "standard_error": 0.00026262945873784725,
+        "tolerance": 0.0015757767534270834
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 2.5808299921058903e-05,
+        "standard_error": 0.00011420829373091001,
+        "tolerance": 0.0006852497633854601
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 2.5808299921058903e-05,
+        "standard_error": 0.00011420829373091001,
+        "tolerance": 0.0006852497633854601
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00013488459632409779,
+        "standard_error": 0.0001116684611153952,
+        "tolerance": 0.0006700107676923712
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.00018185007560211908,
+        "standard_error": 0.0011165602124711303,
+        "tolerance": 0.0066993612758267825
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed42",
+    "state": [
+      1,
+      0
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261131,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0011635133789020258,
+        "standard_error": 0.0014032404076435977,
+        "tolerance": 0.008419442446861587
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0009715419384602741,
+        "standard_error": 0.0011943045612954812,
+        "tolerance": 0.007165827368772888
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 4.647789538268429e-05,
+        "standard_error": 0.0002754244343834335,
+        "tolerance": 0.0016525466073006008
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00015671858262849073,
+        "standard_error": 0.0002460877075189246,
+        "tolerance": 0.0014765262461135477
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00015671858262849073,
+        "standard_error": 0.0002460877075189246,
+        "tolerance": 0.0014765262461135477
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 5.553590929300439e-07,
+        "standard_error": 0.00019424398103422426,
+        "tolerance": 0.0011654638872053455
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.00025459998844656884,
+        "standard_error": 0.0029187098290283904,
+        "tolerance": 0.017512258975170343
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed42",
+    "state": [
+      1,
+      0
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261132,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0006237442428934509,
+        "standard_error": 0.0006189705483559942,
+        "tolerance": 0.0037138232911359654
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00024304085882195792,
+        "standard_error": 0.000305287445355046,
+        "tolerance": 0.0018317246731302758
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 2.5408099365754975e-05,
+        "standard_error": 6.702601459148117e-05,
+        "tolerance": 0.00040215608854888706
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 2.030631703855588e-05,
+        "standard_error": 3.00882584175392e-05,
+        "tolerance": 0.0001805295515052352
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 2.030631703855588e-05,
+        "standard_error": 3.00882584175392e-05,
+        "tolerance": 0.0001805295515052352
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 2.6169213691402287e-05,
+        "standard_error": 1.557160075898388e-05,
+        "tolerance": 9.342960555390329e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0001493187528124329,
+        "standard_error": 0.00016428348530254496,
+        "tolerance": 0.0009857009128152697
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed42",
+    "state": [
+      1,
+      0
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261133,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0006957296929969436,
+        "standard_error": 0.0010200570439167687,
+        "tolerance": 0.006120342264500612
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0001451561386438538,
+        "standard_error": 0.0009766667595931275,
+        "tolerance": 0.005860000558558766
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00023736019257310052,
+        "standard_error": 0.00022319617184439244,
+        "tolerance": 0.0013391770320663548
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 2.9515174268882234e-05,
+        "standard_error": 0.00010305654756609357,
+        "tolerance": 0.0006183392863965614
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 2.9515174268882234e-05,
+        "standard_error": 0.00010305654756609357,
+        "tolerance": 0.0006183392863965614
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00024549755229837274,
+        "standard_error": 0.00013368795248930502,
+        "tolerance": 0.0008021277159358301
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.001485136173712931,
+        "standard_error": 0.0012226430234011346,
+        "tolerance": 0.007335858141406808
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed42",
+    "state": [
+      1,
+      1
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261134,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0006097579850648099,
+        "standard_error": 0.0014112358192892697,
+        "tolerance": 0.00846741491673562
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0020370454229080293,
+        "standard_error": 0.0013381715827840924,
+        "tolerance": 0.008029029497704555
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00016136781723867163,
+        "standard_error": 0.00025397274642287586,
+        "tolerance": 0.0015238364795372552
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 1.5611004264082587e-05,
+        "standard_error": 0.0002448796777064767,
+        "tolerance": 0.0014692780672388602
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 1.5611004264082587e-05,
+        "standard_error": 0.0002448796777064767,
+        "tolerance": 0.0014692780672388602
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00023325682917254772,
+        "standard_error": 0.00019976883986972543,
+        "tolerance": 0.0011986130402183526
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.004453204379440634,
+        "standard_error": 0.0030796889706744737,
+        "tolerance": 0.01847813382504684
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed42",
+    "state": [
+      1,
+      1
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261135,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0006421458868788726,
+        "standard_error": 0.000401064159742031,
+        "tolerance": 0.002406384959452186
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0003352887700062701,
+        "standard_error": 0.00014365282906534283,
+        "tolerance": 0.000861916975392057
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 4.500251419431575e-05,
+        "standard_error": 2.452763447053268e-05,
+        "tolerance": 0.00014716580782319608
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 1.7389007116660647e-05,
+        "standard_error": 8.530311118468305e-06,
+        "tolerance": 5.118186771080984e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 1.7389007116660647e-05,
+        "standard_error": 8.530311118468305e-06,
+        "tolerance": 5.118186771080984e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 4.860462210058209e-06,
+        "standard_error": 3.6459387445679547e-06,
+        "tolerance": 2.1875633467407727e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.000295777075951964,
+        "standard_error": 0.00016879187819220388,
+        "tolerance": 0.0010127512701532232
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed42",
+    "state": [
+      1,
+      1
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261136,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.001127829734490729,
+        "standard_error": 0.0007991951060472203,
+        "tolerance": 0.004795170637283322
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0013509037195638396,
+        "standard_error": 0.0010628463847595663,
+        "tolerance": 0.006377078309557398
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.0001486940275845991,
+        "standard_error": 0.00010772606967260607,
+        "tolerance": 0.0006463564190356364
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 5.169593219440764e-06,
+        "standard_error": 9.43773648669851e-05,
+        "tolerance": 0.0005662641902019106
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 5.169593219440764e-06,
+        "standard_error": 9.43773648669851e-05,
+        "tolerance": 0.0005662641902019106
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00016348221897367725,
+        "standard_error": 0.00013909125990623273,
+        "tolerance": 0.0008345475604373963
+      },
+      {
+        "quantity": "cosine",
+        "error": 3.8588505289816055e-05,
+        "standard_error": 0.0012866372640664406,
+        "tolerance": 0.007719823585398643
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed42",
+    "state": [
+      0,
+      0
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261137,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0015941457537240467,
+        "standard_error": 0.0014526588348510656,
+        "tolerance": 0.008715953010106393
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0004930917002715918,
+        "standard_error": 0.0013490869478713686,
+        "tolerance": 0.008094521688228213
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 9.799530552417543e-05,
+        "standard_error": 0.00024609371827707027,
+        "tolerance": 0.0014765623106624216
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 9.424317622552369e-05,
+        "standard_error": 0.00024484505629463084,
+        "tolerance": 0.001469070338767785
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 9.424317622552369e-05,
+        "standard_error": 0.00024484505629463084,
+        "tolerance": 0.001469070338767785
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 6.779712660644199e-06,
+        "standard_error": 0.00020488941218298946,
+        "tolerance": 0.0012293364740979368
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0012015744747460033,
+        "standard_error": 0.002904615969883851,
+        "tolerance": 0.017427695820303103
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed42",
+    "state": [
+      0,
+      0
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261138,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.00015202600942021416,
+        "standard_error": 0.00038770204961949294,
+        "tolerance": 0.0023262122987169577
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00019514892087757474,
+        "standard_error": 0.0001453698846265274,
+        "tolerance": 0.0008722193087591643
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 4.232148994718732e-05,
+        "standard_error": 2.1688417001036006e-05,
+        "tolerance": 0.00013013050300621603
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 7.580026102715237e-06,
+        "standard_error": 7.767677123700011e-06,
+        "tolerance": 4.660606374220007e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 7.580026102715237e-06,
+        "standard_error": 7.767677123700011e-06,
+        "tolerance": 4.660606374220007e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 4.1139809150360254e-07,
+        "standard_error": 3.584595124287177e-06,
+        "tolerance": 2.150757174572306e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.00025193416312085937,
+        "standard_error": 0.00014175221437176582,
+        "tolerance": 0.0008505132872305949
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed42",
+    "state": [
+      0,
+      0
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261139,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0006269658535837663,
+        "standard_error": 0.0008413179224124843,
+        "tolerance": 0.0050479075354749065
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0010769164318775726,
+        "standard_error": 0.0010857710545285448,
+        "tolerance": 0.006514626328171269
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.0001659131929359339,
+        "standard_error": 0.0001098597667875348,
+        "tolerance": 0.0006591586017252088
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00014698121395175998,
+        "standard_error": 0.00010308636243485856,
+        "tolerance": 0.0006185181756091513
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00014698121395175998,
+        "standard_error": 0.00010308636243485856,
+        "tolerance": 0.0006185181756091513
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00015008687732146267,
+        "standard_error": 0.00014519806641845922,
+        "tolerance": 0.0008711883995107554
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0007612688086294783,
+        "standard_error": 0.001193344171346603,
+        "tolerance": 0.007160065029079618
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed42",
+    "state": [
+      0,
+      1
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261140,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.00032359582349320015,
+        "standard_error": 0.0015389027230028108,
+        "tolerance": 0.009233416339016866
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0003722818842665232,
+        "standard_error": 0.0012842229819714542,
+        "tolerance": 0.0077053378928287255
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00010173119873795738,
+        "standard_error": 0.00023169770610665017,
+        "tolerance": 0.001390186237639901
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00011413930612021346,
+        "standard_error": 0.00023628000372816882,
+        "tolerance": 0.001417680023369013
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00011413930612021346,
+        "standard_error": 0.00023628000372816882,
+        "tolerance": 0.001417680023369013
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00011070395845370201,
+        "standard_error": 0.0002069148272959189,
+        "tolerance": 0.0012414889647755134
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.001426120922154106,
+        "standard_error": 0.002748913646898735,
+        "tolerance": 0.01649348188239241
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed42",
+    "state": [
+      0,
+      1
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261141,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 7.978444466077983e-05,
+        "standard_error": 0.0006451474479352984,
+        "tolerance": 0.0038708846886117906
+      },
+      {
+        "quantity": "mean1",
+        "error": 5.82389478863965e-05,
+        "standard_error": 0.0001870479816649972,
+        "tolerance": 0.0011222878909899832
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 3.0127441424391416e-05,
+        "standard_error": 6.27246832081298e-05,
+        "tolerance": 0.0003763481002487788
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 1.0813307350841534e-05,
+        "standard_error": 1.8561613738065605e-05,
+        "tolerance": 0.00011136968342839363
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 1.0813307350841534e-05,
+        "standard_error": 1.8561613738065605e-05,
+        "tolerance": 0.00011136968342839363
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 4.3179132143037575e-06,
+        "standard_error": 5.750127762412866e-06,
+        "tolerance": 3.4500767574477196e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 2.0708481526576783e-05,
+        "standard_error": 0.00011851893041994132,
+        "tolerance": 0.0007111135835196479
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed42",
+    "state": [
+      0,
+      1
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261142,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0017568926112828676,
+        "standard_error": 0.0011830697318384953,
+        "tolerance": 0.007098418392030972
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.001551497836723842,
+        "standard_error": 0.0009838882262718277,
+        "tolerance": 0.005903329358630967
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.0002479451715177716,
+        "standard_error": 0.0002445103317336822,
+        "tolerance": 0.0014670619914020932
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00019744795650833164,
+        "standard_error": 0.00012629546308163265,
+        "tolerance": 0.0007577727794897959
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00019744795650833164,
+        "standard_error": 0.00012629546308163265,
+        "tolerance": 0.0007577727794897959
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 3.524525245916267e-05,
+        "standard_error": 0.00012385868275378994,
+        "tolerance": 0.0007431520975227396
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.001745075118796957,
+        "standard_error": 0.0009847088543012213,
+        "tolerance": 0.005908253126807328
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed42",
+    "state": [
+      1,
+      0
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261143,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.003564955522716101,
+        "standard_error": 0.001485623560046265,
+        "tolerance": 0.00891374136127759
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0018267971297075136,
+        "standard_error": 0.001285736651715805,
+        "tolerance": 0.0077144199112948305
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00020716457209978,
+        "standard_error": 0.0002503516766364168,
+        "tolerance": 0.001502110060818501
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.0002152216119932597,
+        "standard_error": 0.00024552727836138705,
+        "tolerance": 0.0014731636711683223
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.0002152216119932597,
+        "standard_error": 0.00024552727836138705,
+        "tolerance": 0.0014731636711683223
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00014526876446309053,
+        "standard_error": 0.00020747820564256868,
+        "tolerance": 0.001244869234855412
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0046978054605752995,
+        "standard_error": 0.0027565126531749777,
+        "tolerance": 0.016539075920049863
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed42",
+    "state": [
+      1,
+      0
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261144,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.00013319267962377812,
+        "standard_error": 0.000612977997975205,
+        "tolerance": 0.00367786798885123
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00013221017634965082,
+        "standard_error": 0.00031514963176162026,
+        "tolerance": 0.0018908977915697216
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 4.504950104133702e-05,
+        "standard_error": 5.960483353664453e-05,
+        "tolerance": 0.0003576290022198672
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 3.525488823249447e-05,
+        "standard_error": 2.9159309005848812e-05,
+        "tolerance": 0.00017495585503509288
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 3.525488823249447e-05,
+        "standard_error": 2.9159309005848812e-05,
+        "tolerance": 0.00017495585503509288
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 1.5067360653029478e-05,
+        "standard_error": 1.615663584005438e-05,
+        "tolerance": 9.693981604032628e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 3.7804472445834847e-06,
+        "standard_error": 0.00013345959494071973,
+        "tolerance": 0.0008007575706443184
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed42",
+    "state": [
+      1,
+      0
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261145,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0009934752196313068,
+        "standard_error": 0.0011012292378918267,
+        "tolerance": 0.006607375428350961
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0006338191205826071,
+        "standard_error": 0.0010101639056603804,
+        "tolerance": 0.006060983434962282
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.0003259366192583813,
+        "standard_error": 0.00022371312895274733,
+        "tolerance": 0.001342278774716484
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00019529875554158936,
+        "standard_error": 0.00011788463198898068,
+        "tolerance": 0.000707307792933884
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00019529875554158936,
+        "standard_error": 0.00011788463198898068,
+        "tolerance": 0.000707307792933884
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00014126510575042384,
+        "standard_error": 0.00014251428188102395,
+        "tolerance": 0.0008550856922861437
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.001101739955256864,
+        "standard_error": 0.0010292976676018826,
+        "tolerance": 0.006175786006611296
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed42",
+    "state": [
+      1,
+      1
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261146,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0013601633850297556,
+        "standard_error": 0.0014743115539173426,
+        "tolerance": 0.008845869324504057
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00010331893176648843,
+        "standard_error": 0.0013901530815213425,
+        "tolerance": 0.008340918490128055
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 8.549040532577698e-05,
+        "standard_error": 0.00023672931628705818,
+        "tolerance": 0.0014203758987223491
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.0001546225210874684,
+        "standard_error": 0.0002526201697677616,
+        "tolerance": 0.0015157210196065697
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.0001546225210874684,
+        "standard_error": 0.0002526201697677616,
+        "tolerance": 0.0015157210196065697
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.0002922415008311946,
+        "standard_error": 0.0002068579877386761,
+        "tolerance": 0.0012411479274320567
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.00016479499126509367,
+        "standard_error": 0.0029029050491783674,
+        "tolerance": 0.017417430296070204
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed42",
+    "state": [
+      1,
+      1
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261147,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 7.427320422070949e-05,
+        "standard_error": 0.00036493059645833717,
+        "tolerance": 0.002189583579750023
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0002109340165618312,
+        "standard_error": 0.00016444473452783523,
+        "tolerance": 0.0009866684081670115
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 4.20476518354705e-05,
+        "standard_error": 1.852953819305499e-05,
+        "tolerance": 0.00011117723015832993
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 1.2865559455804091e-05,
+        "standard_error": 8.03574013504381e-06,
+        "tolerance": 4.821444181026287e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 1.2865559455804091e-05,
+        "standard_error": 8.03574013504381e-06,
+        "tolerance": 4.821444181026287e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 4.502806458922461e-06,
+        "standard_error": 4.311058201213404e-06,
+        "tolerance": 2.586635020728042e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0002924499726065788,
+        "standard_error": 0.00013431742447100666,
+        "tolerance": 0.00080590454782604
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed42",
+    "state": [
+      1,
+      1
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261148,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.000492332256893907,
+        "standard_error": 0.0008749257274400623,
+        "tolerance": 0.005249554365640374
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00039508124937986944,
+        "standard_error": 0.001050766940028371,
+        "tolerance": 0.006304601641170226
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 3.968409060241002e-05,
+        "standard_error": 0.00011150419284907956,
+        "tolerance": 0.0006690251580944774
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 4.3243816443193535e-05,
+        "standard_error": 0.0001050546939525282,
+        "tolerance": 0.0006303281647151692
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 4.3243816443193535e-05,
+        "standard_error": 0.0001050546939525282,
+        "tolerance": 0.0006303281647151692
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 4.6358303762194034e-05,
+        "standard_error": 0.00013626245305459062,
+        "tolerance": 0.0008175747193275437
+      },
+      {
+        "quantity": "cosine",
+        "error": 8.660935880366871e-05,
+        "standard_error": 0.0010820109524266018,
+        "tolerance": 0.0064920657155596116
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed43",
+    "state": [
+      0,
+      0
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261149,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0009129586392093436,
+        "standard_error": 0.0014842597600893878,
+        "tolerance": 0.008905558561536327
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0009920453996070666,
+        "standard_error": 0.0014603122347270879,
+        "tolerance": 0.008761873409362528
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00022130966704859978,
+        "standard_error": 0.00022318804794708644,
+        "tolerance": 0.0013391282886825186
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.0001680618288286244,
+        "standard_error": 0.00024833920784595153,
+        "tolerance": 0.001490035248075709
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.0001680618288286244,
+        "standard_error": 0.00024833920784595153,
+        "tolerance": 0.001490035248075709
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 7.740561802060952e-05,
+        "standard_error": 0.00021948135514330378,
+        "tolerance": 0.0013168881318598228
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0012001858827531686,
+        "standard_error": 0.002697896358384408,
+        "tolerance": 0.01618737815130645
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed43",
+    "state": [
+      0,
+      0
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261150,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0002356233900082938,
+        "standard_error": 0.0002354282856883383,
+        "tolerance": 0.0014125697151300299
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0003021533200230353,
+        "standard_error": 0.0001937900774226078,
+        "tolerance": 0.0011627404655356467
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 7.291900842059675e-06,
+        "standard_error": 7.352231222881683e-06,
+        "tolerance": 4.41133883372901e-05
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 1.9962269886347425e-06,
+        "standard_error": 5.108810072578056e-06,
+        "tolerance": 3.065286143546834e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 1.9962269886347425e-06,
+        "standard_error": 5.108810072578056e-06,
+        "tolerance": 3.065286143546834e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 6.030534681729035e-06,
+        "standard_error": 5.31080197407511e-06,
+        "tolerance": 3.186481284445066e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 6.471615676795217e-06,
+        "standard_error": 7.144188360214957e-05,
+        "tolerance": 0.00042865130261289747
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed43",
+    "state": [
+      0,
+      0
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261151,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0017200313645727994,
+        "standard_error": 0.0009933134875167898,
+        "tolerance": 0.0059598809261007385
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0014552851050314008,
+        "standard_error": 0.0010320174136358154,
+        "tolerance": 0.006192104482814893
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00010512867045606167,
+        "standard_error": 0.0001240277418178574,
+        "tolerance": 0.0007441664519071444
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 8.523235114615488e-05,
+        "standard_error": 0.00012174940138490462,
+        "tolerance": 0.0007304964093094277
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 8.523235114615488e-05,
+        "standard_error": 0.00012174940138490462,
+        "tolerance": 0.0007304964093094277
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 8.162718566537622e-05,
+        "standard_error": 0.0001320420672434676,
+        "tolerance": 0.0007922524044608056
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.00046370515169757986,
+        "standard_error": 0.0009309804368093194,
+        "tolerance": 0.005585882621855917
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed43",
+    "state": [
+      0,
+      1
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261152,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0014645257534834366,
+        "standard_error": 0.0015013815973422887,
+        "tolerance": 0.009008289585053732
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00016904484514607132,
+        "standard_error": 0.0014323328700393831,
+        "tolerance": 0.0085939972212363
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00029068748936487976,
+        "standard_error": 0.00022406546256250505,
+        "tolerance": 0.0013443927763750303
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 4.865925935987163e-05,
+        "standard_error": 0.0002270871010755157,
+        "tolerance": 0.001362522607453094
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 4.865925935987163e-05,
+        "standard_error": 0.0002270871010755157,
+        "tolerance": 0.001362522607453094
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 3.7452325799845754e-05,
+        "standard_error": 0.00022308864076847756,
+        "tolerance": 0.0013385318456108654
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.004133295460446829,
+        "standard_error": 0.0026406279471177818,
+        "tolerance": 0.01584376768370669
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed43",
+    "state": [
+      0,
+      1
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261153,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0004613156211272784,
+        "standard_error": 0.000436270254211466,
+        "tolerance": 0.002617621526268796
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0002762417957773433,
+        "standard_error": 0.00026195534855151135,
+        "tolerance": 0.001571732092309068
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 3.0311120868305045e-05,
+        "standard_error": 2.659284027928103e-05,
+        "tolerance": 0.00015955704267568618
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 1.3268995672938936e-05,
+        "standard_error": 1.596549085631176e-05,
+        "tolerance": 9.579294613787056e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 1.3268995672938936e-05,
+        "standard_error": 1.596549085631176e-05,
+        "tolerance": 9.579294613787056e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 4.379170295805879e-06,
+        "standard_error": 9.963225664086304e-06,
+        "tolerance": 5.9779354984517826e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 3.38063002528477e-05,
+        "standard_error": 2.0824197484754833e-05,
+        "tolerance": 0.000124945185908529
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed43",
+    "state": [
+      0,
+      1
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261154,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.001569569160309564,
+        "standard_error": 0.0011578968636437482,
+        "tolerance": 0.00694738118286249
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0003551849112072847,
+        "standard_error": 0.001063612803037341,
+        "tolerance": 0.006381676819224047
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 8.731988400284378e-05,
+        "standard_error": 0.00019027744218974558,
+        "tolerance": 0.0011416646541384736
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00026332379140529827,
+        "standard_error": 0.0001407419599276138,
+        "tolerance": 0.0008444517605656828
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00026332379140529827,
+        "standard_error": 0.0001407419599276138,
+        "tolerance": 0.0008444517605656828
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00037681400147783484,
+        "standard_error": 0.0001481517950626946,
+        "tolerance": 0.0008889107713761675
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0023976346305885077,
+        "standard_error": 0.0009300443236771792,
+        "tolerance": 0.005580265943063076
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed43",
+    "state": [
+      1,
+      0
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261155,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0006177311015866382,
+        "standard_error": 0.0014793228523755533,
+        "tolerance": 0.00887593711525332
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.000789279611284166,
+        "standard_error": 0.001443367473573919,
+        "tolerance": 0.008660204842443515
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 9.841560666399435e-05,
+        "standard_error": 0.00022520881748773217,
+        "tolerance": 0.001351252905926393
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.0003491060423898417,
+        "standard_error": 0.00023044130878117282,
+        "tolerance": 0.001382647853687037
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.0003491060423898417,
+        "standard_error": 0.00023044130878117282,
+        "tolerance": 0.001382647853687037
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.0001701332299751425,
+        "standard_error": 0.00022302453700304148,
+        "tolerance": 0.0013381472230182489
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.00022337610714573408,
+        "standard_error": 0.0026329434248551454,
+        "tolerance": 0.01579766055013087
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed43",
+    "state": [
+      1,
+      0
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261156,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.000645912356436823,
+        "standard_error": 0.00044292534139646616,
+        "tolerance": 0.002657552049378797
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0007643946110958144,
+        "standard_error": 0.00037640331707716556,
+        "tolerance": 0.0022584199034629934
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 3.060253984417567e-05,
+        "standard_error": 2.8463673964723414e-05,
+        "tolerance": 0.00017078204478834048
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 2.1930182153943488e-05,
+        "standard_error": 2.3199768264647306e-05,
+        "tolerance": 0.00013919861058788385
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 2.1930182153943488e-05,
+        "standard_error": 2.3199768264647306e-05,
+        "tolerance": 0.00013919861058788385
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 1.064727738714008e-05,
+        "standard_error": 2.088106633779236e-05,
+        "tolerance": 0.00012528639902675416
+      },
+      {
+        "quantity": "cosine",
+        "error": 2.3897590765153964e-05,
+        "standard_error": 4.219177406271631e-05,
+        "tolerance": 0.00025315064537629787
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed43",
+    "state": [
+      1,
+      0
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261157,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0007836411274292909,
+        "standard_error": 0.00112332783111884,
+        "tolerance": 0.00673996698771304
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.002430063728636467,
+        "standard_error": 0.001092464100885718,
+        "tolerance": 0.006554784606314309
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.0003681590537332625,
+        "standard_error": 0.00018429670406464027,
+        "tolerance": 0.0011057802253878416
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.0001521804850694742,
+        "standard_error": 0.00013689000507552978,
+        "tolerance": 0.0008213400314531787
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.0001521804850694742,
+        "standard_error": 0.00013689000507552978,
+        "tolerance": 0.0008213400314531787
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 1.422087862865476e-06,
+        "standard_error": 0.0001678736316442498,
+        "tolerance": 0.0010072417908654988
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.00020003886885189281,
+        "standard_error": 0.0009365541464887269,
+        "tolerance": 0.0056193248799323615
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed43",
+    "state": [
+      1,
+      1
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261158,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0006216980061580779,
+        "standard_error": 0.0014816522540691513,
+        "tolerance": 0.008889913525414909
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00010204942214092627,
+        "standard_error": 0.0014629315398142757,
+        "tolerance": 0.008777589239885655
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 9.937507553361632e-05,
+        "standard_error": 0.00022389310123678024,
+        "tolerance": 0.0013433586084206815
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 4.728382296150663e-05,
+        "standard_error": 0.00024451474799259824,
+        "tolerance": 0.0014670884889555894
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 4.728382296150663e-05,
+        "standard_error": 0.00024451474799259824,
+        "tolerance": 0.0014670884889555894
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00028597793568837723,
+        "standard_error": 0.00022119954870441217,
+        "tolerance": 0.001327197293226473
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.001863276741756681,
+        "standard_error": 0.002661379651890438,
+        "tolerance": 0.015968277912342628
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed43",
+    "state": [
+      1,
+      1
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261159,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0001035275709704575,
+        "standard_error": 0.00021553067910821686,
+        "tolerance": 0.0012931840756493012
+      },
+      {
+        "quantity": "mean1",
+        "error": 8.052878918865525e-05,
+        "standard_error": 0.0001881738792472784,
+        "tolerance": 0.0011290432764836703
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 1.0309176452613872e-05,
+        "standard_error": 6.2503154825753126e-06,
+        "tolerance": 3.750189389545188e-05
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 5.310730458034325e-06,
+        "standard_error": 4.155027097229214e-06,
+        "tolerance": 2.4930163583375283e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 5.310730458034325e-06,
+        "standard_error": 4.155027097229214e-06,
+        "tolerance": 2.4930163583375283e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 1.2054052251767424e-05,
+        "standard_error": 4.984493014879451e-06,
+        "tolerance": 2.9906959089276705e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.00011633263252475157,
+        "standard_error": 5.604592182255434e-05,
+        "tolerance": 0.00033627553193532606
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed43",
+    "state": [
+      1,
+      1
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261160,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0005976674854250297,
+        "standard_error": 0.0010108437256889538,
+        "tolerance": 0.006065062355133723
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0002003430349134805,
+        "standard_error": 0.0010432942889537613,
+        "tolerance": 0.006259765734722568
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00023359956762594204,
+        "standard_error": 0.00012739135728698887,
+        "tolerance": 0.0007643481447219332
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00016237514579673686,
+        "standard_error": 0.00012582511339469918,
+        "tolerance": 0.000754950681368195
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00016237514579673686,
+        "standard_error": 0.00012582511339469918,
+        "tolerance": 0.000754950681368195
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 8.956409717865432e-05,
+        "standard_error": 0.0001348335826823268,
+        "tolerance": 0.0008090014970939608
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0010793932149466556,
+        "standard_error": 0.0009268999496669144,
+        "tolerance": 0.005561399699001487
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed43",
+    "state": [
+      0,
+      0
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261161,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.00156961357599128,
+        "standard_error": 0.0014728525007695933,
+        "tolerance": 0.00883711500561756
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0013437901917406347,
+        "standard_error": 0.0014741236950696526,
+        "tolerance": 0.008844742171417916
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 8.215670414896126e-05,
+        "standard_error": 0.00022125434261621173,
+        "tolerance": 0.0013275260566972705
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.0001840027965567502,
+        "standard_error": 0.0002483342581028267,
+        "tolerance": 0.0014900055496169604
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.0001840027965567502,
+        "standard_error": 0.0002483342581028267,
+        "tolerance": 0.0014900055496169604
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 3.488173814114939e-05,
+        "standard_error": 0.00022144812650650602,
+        "tolerance": 0.0013286887600390362
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0024815636047732514,
+        "standard_error": 0.00269496065078692,
+        "tolerance": 0.01616976390572152
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed43",
+    "state": [
+      0,
+      0
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261162,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 9.877244237305183e-05,
+        "standard_error": 0.0002110215387429768,
+        "tolerance": 0.0012661292334578609
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0001860528772476555,
+        "standard_error": 0.00021323388478058342,
+        "tolerance": 0.0012794033096835006
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 4.556180438372646e-06,
+        "standard_error": 6.089522348292389e-06,
+        "tolerance": 3.653713508975434e-05
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 4.302597555481849e-06,
+        "standard_error": 5.004947706456346e-06,
+        "tolerance": 3.0029687238738075e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 4.302597555481849e-06,
+        "standard_error": 5.004947706456346e-06,
+        "tolerance": 3.0029687238738075e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 3.4786207132980447e-06,
+        "standard_error": 6.19583887368671e-06,
+        "tolerance": 3.7175034242120264e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 6.0176656580313015e-05,
+        "standard_error": 6.968601789098664e-05,
+        "tolerance": 0.0004181161083459198
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed43",
+    "state": [
+      0,
+      0
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261163,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0004384521084035975,
+        "standard_error": 0.0010144495425671056,
+        "tolerance": 0.006086697256402634
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0002893016027260553,
+        "standard_error": 0.0010124007686860195,
+        "tolerance": 0.006074404613116117
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00016545911312088393,
+        "standard_error": 0.0001281710926390507,
+        "tolerance": 0.0007690265568343043
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00016914805870688054,
+        "standard_error": 0.00012213826454523087,
+        "tolerance": 0.0007328295882713852
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00016914805870688054,
+        "standard_error": 0.00012213826454523087,
+        "tolerance": 0.0007328295882713852
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00021148838451604847,
+        "standard_error": 0.0001277436795384197,
+        "tolerance": 0.0007664620782305181
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0014548662922014843,
+        "standard_error": 0.0009262862302497907,
+        "tolerance": 0.005557717382498745
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed43",
+    "state": [
+      0,
+      1
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261164,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0008540181101105715,
+        "standard_error": 0.0014903775530738306,
+        "tolerance": 0.008942265319442984
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00011908197103005502,
+        "standard_error": 0.001446666606314588,
+        "tolerance": 0.008679999638887529
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00048748877749210315,
+        "standard_error": 0.00022422969940640936,
+        "tolerance": 0.0013453781974384561
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.0005316994538456833,
+        "standard_error": 0.0002263807268881806,
+        "tolerance": 0.0013582843623290836
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.0005316994538456833,
+        "standard_error": 0.0002263807268881806,
+        "tolerance": 0.0013582843623290836
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00024904103510296413,
+        "standard_error": 0.0002241724279510907,
+        "tolerance": 0.0013450345687065443
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0022848054426808373,
+        "standard_error": 0.0026306104057849653,
+        "tolerance": 0.01578366243570979
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed43",
+    "state": [
+      0,
+      1
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261165,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0005163598205368825,
+        "standard_error": 0.0003917327858376886,
+        "tolerance": 0.0023503967160261314
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0004691485335271972,
+        "standard_error": 0.00026591380164726886,
+        "tolerance": 0.0015954828108836131
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 3.945606624022814e-05,
+        "standard_error": 2.1307562912736502e-05,
+        "tolerance": 0.000127845378476419
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 2.48417256108822e-05,
+        "standard_error": 1.4435343756863591e-05,
+        "tolerance": 8.661206354118154e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 2.48417256108822e-05,
+        "standard_error": 1.4435343756863591e-05,
+        "tolerance": 8.661206354118154e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 1.4939801668444681e-05,
+        "standard_error": 1.0058740940505859e-05,
+        "tolerance": 6.035244664303515e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 1.0408084681889918e-05,
+        "standard_error": 1.1180648002407402e-05,
+        "tolerance": 6.708388901444441e-05
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed43",
+    "state": [
+      0,
+      1
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261166,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.00082185275868496,
+        "standard_error": 0.0011451778930181285,
+        "tolerance": 0.006871067359108771
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0006137975161354392,
+        "standard_error": 0.0010739826261094338,
+        "tolerance": 0.006443895757656604
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00022326428601053376,
+        "standard_error": 0.00018109100882471806,
+        "tolerance": 0.0010865460539483084
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00013593936246390943,
+        "standard_error": 0.00014177813897709867,
+        "tolerance": 0.000850668834862592
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00013593936246390943,
+        "standard_error": 0.00014177813897709867,
+        "tolerance": 0.000850668834862592
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00015116308069875427,
+        "standard_error": 0.00015079126509365476,
+        "tolerance": 0.0009047475915619286
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0006263590721178325,
+        "standard_error": 0.0009280052250789747,
+        "tolerance": 0.005568031351473849
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed43",
+    "state": [
+      1,
+      0
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261167,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0004247796394483694,
+        "standard_error": 0.0014881978548418454,
+        "tolerance": 0.008929187130051074
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0010910421946059567,
+        "standard_error": 0.001440328702971752,
+        "tolerance": 0.008641972218830512
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00014909768603884113,
+        "standard_error": 0.00022486176090402086,
+        "tolerance": 0.0013491705664241253
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 3.850240267914626e-05,
+        "standard_error": 0.00022825773217625953,
+        "tolerance": 0.0013695463940575571
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 3.850240267914626e-05,
+        "standard_error": 0.00022825773217625953,
+        "tolerance": 0.0013695463940575571
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00011018599203498763,
+        "standard_error": 0.00022276754416352695,
+        "tolerance": 0.0013366052659811616
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0010060964278054696,
+        "standard_error": 0.0026264215991411693,
+        "tolerance": 0.015758529595847014
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed43",
+    "state": [
+      1,
+      0
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261168,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.00010897364471737503,
+        "standard_error": 0.0004363955087264574,
+        "tolerance": 0.0026183730533587443
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.000160174326611362,
+        "standard_error": 0.00033888740453873515,
+        "tolerance": 0.002033324428232411
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 4.8419120306957605e-06,
+        "standard_error": 2.7277711584480308e-05,
+        "tolerance": 0.00016366627050688184
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 1.1566529194904874e-05,
+        "standard_error": 2.0598636771581605e-05,
+        "tolerance": 0.00012359182162948964
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 1.1566529194904874e-05,
+        "standard_error": 2.0598636771581605e-05,
+        "tolerance": 0.00012359182162948964
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 1.0815670644536389e-05,
+        "standard_error": 1.6865437951096702e-05,
+        "tolerance": 0.00010119262870658021
+      },
+      {
+        "quantity": "cosine",
+        "error": 6.809603916324569e-05,
+        "standard_error": 3.089561343228926e-05,
+        "tolerance": 0.00018537368159373557
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed43",
+    "state": [
+      1,
+      0
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261169,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0012817297788480508,
+        "standard_error": 0.0011341306297011162,
+        "tolerance": 0.0068047837792066974
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00027552672731626093,
+        "standard_error": 0.001086539582328281,
+        "tolerance": 0.006519237494969686
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00019509175520700077,
+        "standard_error": 0.00018541773496192024,
+        "tolerance": 0.0011125064107715215
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 4.932885277450158e-05,
+        "standard_error": 0.000138819530650044,
+        "tolerance": 0.000832917184900264
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 4.932885277450158e-05,
+        "standard_error": 0.000138819530650044,
+        "tolerance": 0.000832917184900264
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 3.2765427845925926e-05,
+        "standard_error": 0.0001617578934827982,
+        "tolerance": 0.0009705473618967892
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0008937470829006866,
+        "standard_error": 0.0009338580136970976,
+        "tolerance": 0.005603148083182586
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed43",
+    "state": [
+      1,
+      1
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261170,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.001767977508661478,
+        "standard_error": 0.0014802560992118734,
+        "tolerance": 0.008881536596271241
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00019026159641449825,
+        "standard_error": 0.00146309222821497,
+        "tolerance": 0.00877855337028982
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00019480881542950287,
+        "standard_error": 0.00022471764171588308,
+        "tolerance": 0.0013483058512952985
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.0003705539334668533,
+        "standard_error": 0.00024131478835951676,
+        "tolerance": 0.0014478887311571006
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.0003705539334668533,
+        "standard_error": 0.00024131478835951676,
+        "tolerance": 0.0014478887311571006
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00022443153940539945,
+        "standard_error": 0.00022225135573205918,
+        "tolerance": 0.001333508135392355
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.00048181727187479595,
+        "standard_error": 0.002639511184312197,
+        "tolerance": 0.01583706710687318
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed43",
+    "state": [
+      1,
+      1
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261171,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 3.1415125654965514e-05,
+        "standard_error": 0.0002044929147188554,
+        "tolerance": 0.0012269574893131324
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00022603544614563376,
+        "standard_error": 0.0001860762433439561,
+        "tolerance": 0.0011164574610637366
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 7.346048835417027e-07,
+        "standard_error": 5.654658131170905e-06,
+        "tolerance": 3.392794978702543e-05
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 3.9807199778367345e-06,
+        "standard_error": 3.583001368111834e-06,
+        "tolerance": 2.1498009208671003e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 3.9807199778367345e-06,
+        "standard_error": 3.583001368111834e-06,
+        "tolerance": 2.1498009208671003e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 4.874241735041253e-08,
+        "standard_error": 4.78145799252588e-06,
+        "tolerance": 2.8688748955155283e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 2.6921950908587178e-05,
+        "standard_error": 4.371137439916855e-05,
+        "tolerance": 0.0002622682473950113
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed43",
+    "state": [
+      1,
+      1
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261172,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0002542319683847549,
+        "standard_error": 0.0010226376924037692,
+        "tolerance": 0.006135826155422615
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00018810071545713458,
+        "standard_error": 0.0010560185720670354,
+        "tolerance": 0.006336111433402213
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 9.567223013546254e-05,
+        "standard_error": 0.0001299837901569342,
+        "tolerance": 0.0007799027419416052
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 6.10518463573205e-05,
+        "standard_error": 0.00012914950759286792,
+        "tolerance": 0.0007748970465572075
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 6.10518463573205e-05,
+        "standard_error": 0.00012914950759286792,
+        "tolerance": 0.0007748970465572075
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 1.035664085193358e-05,
+        "standard_error": 0.0001382890415812658,
+        "tolerance": 0.0008297342504875948
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0004488774444658672,
+        "standard_error": 0.0009250320161774439,
+        "tolerance": 0.005550192098064664
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed44",
+    "state": [
+      0,
+      0
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261173,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0019314885334761611,
+        "standard_error": 0.001393415318593292,
+        "tolerance": 0.008360491912559753
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.002574457224378962,
+        "standard_error": 0.0014908313482612419,
+        "tolerance": 0.008944988090567452
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 6.867897413382132e-05,
+        "standard_error": 0.0002150869780962543,
+        "tolerance": 0.0012905218695775256
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00021925129612814127,
+        "standard_error": 0.0002361209169552744,
+        "tolerance": 0.0014167255027316464
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00021925129612814127,
+        "standard_error": 0.0002361209169552744,
+        "tolerance": 0.0014167255027316464
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 6.169375003555605e-05,
+        "standard_error": 0.00023243587807591116,
+        "tolerance": 0.001394615269455467
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.005993170317373231,
+        "standard_error": 0.0027096589570024185,
+        "tolerance": 0.01625795374301451
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed44",
+    "state": [
+      0,
+      0
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261174,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 5.673944630138483e-05,
+        "standard_error": 0.00027804059508169666,
+        "tolerance": 0.00166824357149018
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00016721773413269636,
+        "standard_error": 0.00032063172297561805,
+        "tolerance": 0.0019237903388537084
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 1.4842589242255186e-05,
+        "standard_error": 9.672687212190208e-06,
+        "tolerance": 5.803612427314125e-05
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 8.01517176431778e-06,
+        "standard_error": 8.502313752595108e-06,
+        "tolerance": 5.1013883515570655e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 8.01517176431778e-06,
+        "standard_error": 8.502313752595108e-06,
+        "tolerance": 5.1013883515570655e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 1.9822008118035826e-06,
+        "standard_error": 1.3385532975129989e-05,
+        "tolerance": 8.031319885077993e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 6.234389263637397e-05,
+        "standard_error": 7.882914159280878e-05,
+        "tolerance": 0.0004729748505568527
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed44",
+    "state": [
+      0,
+      0
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261175,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0001041569876815418,
+        "standard_error": 0.0011717564652808134,
+        "tolerance": 0.007030538792684881
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00022755670666230188,
+        "standard_error": 0.0009260001254421022,
+        "tolerance": 0.005556000753652614
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00015887700079219962,
+        "standard_error": 0.0001752877198130573,
+        "tolerance": 0.0010517263198783437
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00010203991626683666,
+        "standard_error": 0.00012515973845484614,
+        "tolerance": 0.0007509584317290769
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00010203991626683666,
+        "standard_error": 0.00012515973845484614,
+        "tolerance": 0.0007509584317290769
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 5.918986753107418e-05,
+        "standard_error": 0.0001145044127426191,
+        "tolerance": 0.0006870264774557146
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0006752455539729141,
+        "standard_error": 0.0010464028559513193,
+        "tolerance": 0.0062784171367079155
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed44",
+    "state": [
+      0,
+      1
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261176,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.00026369492945430006,
+        "standard_error": 0.0014396093284673541,
+        "tolerance": 0.008637655971804126
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0011986176571313067,
+        "standard_error": 0.0014974778385825943,
+        "tolerance": 0.008984867032495566
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00044515836653783933,
+        "standard_error": 0.0002250375592267968,
+        "tolerance": 0.0013502253563607808
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.0003431482711194096,
+        "standard_error": 0.00022860960614370145,
+        "tolerance": 0.0013716576378622087
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.0003431482711194096,
+        "standard_error": 0.00022860960614370145,
+        "tolerance": 0.0013716576378622087
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 9.639779993911302e-05,
+        "standard_error": 0.0002228730604921362,
+        "tolerance": 0.0013372383639528172
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0031515910067440034,
+        "standard_error": 0.0026753067982944736,
+        "tolerance": 0.01605184079076684
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed44",
+    "state": [
+      0,
+      1
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261177,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 2.501061798074189e-05,
+        "standard_error": 0.00020663749426564663,
+        "tolerance": 0.0012398249665938799
+      },
+      {
+        "quantity": "mean1",
+        "error": 2.9991651125133023e-05,
+        "standard_error": 0.0004185548695021855,
+        "tolerance": 0.002511329218013113
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 1.068318364876638e-05,
+        "standard_error": 5.74813658873629e-06,
+        "tolerance": 3.448882053241775e-05
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 1.9305827115644373e-05,
+        "standard_error": 1.1440569209383936e-05,
+        "tolerance": 6.864341625630361e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 1.9305827115644373e-05,
+        "standard_error": 1.1440569209383936e-05,
+        "tolerance": 6.864341625630361e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 3.507178549593958e-05,
+        "standard_error": 2.3793743074517032e-05,
+        "tolerance": 0.0001427624594471022
+      },
+      {
+        "quantity": "cosine",
+        "error": 2.6098855255729525e-05,
+        "standard_error": 2.017435802516597e-05,
+        "tolerance": 0.00012104614915099581
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed44",
+    "state": [
+      0,
+      1
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261178,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0002890450784553966,
+        "standard_error": 0.001035819074646363,
+        "tolerance": 0.006214914448878178
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0001494550431938857,
+        "standard_error": 0.0011763591805097019,
+        "tolerance": 0.007058155084058212
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00010351187463836578,
+        "standard_error": 0.0001358330890006469,
+        "tolerance": 0.0008149985350038814
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 6.769454532032024e-05,
+        "standard_error": 0.00014097962743141935,
+        "tolerance": 0.0008458777655885161
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 6.769454532032024e-05,
+        "standard_error": 0.00014097962743141935,
+        "tolerance": 0.0008458777655885161
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 9.243503617075918e-06,
+        "standard_error": 0.0001915282611616174,
+        "tolerance": 0.0011491695679697045
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0005655160103470447,
+        "standard_error": 0.0009305554903723326,
+        "tolerance": 0.005583332943233996
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed44",
+    "state": [
+      1,
+      0
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261179,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0020952261615636847,
+        "standard_error": 0.001467307862743563,
+        "tolerance": 0.008803847177461377
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00018583120057313884,
+        "standard_error": 0.0014717284141605635,
+        "tolerance": 0.008830370485963381
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00020678076930365913,
+        "standard_error": 0.0002255060764272041,
+        "tolerance": 0.0013530364595632247
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 3.49449552860745e-05,
+        "standard_error": 0.00022752529437828107,
+        "tolerance": 0.0013651517672696864
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 3.49449552860745e-05,
+        "standard_error": 0.00022752529437828107,
+        "tolerance": 0.0013651517672696864
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 8.500718206498267e-05,
+        "standard_error": 0.00022509324526878778,
+        "tolerance": 0.0013505594726127266
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.002090901798573408,
+        "standard_error": 0.0026181056239315574,
+        "tolerance": 0.01570863374458934
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed44",
+    "state": [
+      1,
+      0
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261180,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.00022095069305277937,
+        "standard_error": 0.00025425862358097575,
+        "tolerance": 0.0015255517424858545
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.00022325418398344565,
+        "standard_error": 0.00027954620710499573,
+        "tolerance": 0.0016772772436299743
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 1.0772144664786048e-05,
+        "standard_error": 8.718191151905853e-06,
+        "tolerance": 5.230914791143512e-05
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 1.2764284650905238e-05,
+        "standard_error": 9.582116909532239e-06,
+        "tolerance": 5.749270245719344e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 1.2764284650905238e-05,
+        "standard_error": 9.582116909532239e-06,
+        "tolerance": 5.749270245719344e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 1.5097338300596786e-05,
+        "standard_error": 1.0545240398151596e-05,
+        "tolerance": 6.327144338890957e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 1.0530411707065923e-06,
+        "standard_error": 3.062911791381103e-07,
+        "tolerance": 1.837748074828662e-06
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed44",
+    "state": [
+      1,
+      0
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261181,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.000813096269990432,
+        "standard_error": 0.0010901729048615417,
+        "tolerance": 0.0065410374301692505
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0010368169582999909,
+        "standard_error": 0.0011077858371335654,
+        "tolerance": 0.006646715023801392
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00022480453871066494,
+        "standard_error": 0.00015317173073702708,
+        "tolerance": 0.0009190303854221624
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00010880015836035005,
+        "standard_error": 0.00014214682777576672,
+        "tolerance": 0.0008528809676546003
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00010880015836035005,
+        "standard_error": 0.00014214682777576672,
+        "tolerance": 0.0008528809676546003
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 6.353751441278734e-05,
+        "standard_error": 0.00015970236487220248,
+        "tolerance": 0.0009582141902332148
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.00017464759408214459,
+        "standard_error": 0.0009228883693439243,
+        "tolerance": 0.005537330217063546
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed44",
+    "state": [
+      1,
+      1
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261182,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0023243646405617657,
+        "standard_error": 0.0014701007288316311,
+        "tolerance": 0.008820604373989788
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0026536293159471758,
+        "standard_error": 0.0014688030268569336,
+        "tolerance": 0.008812818162141602
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.0002713260831306401,
+        "standard_error": 0.0002246475034540833,
+        "tolerance": 0.0013478850217244999
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00039493185981630263,
+        "standard_error": 0.00022997886978669884,
+        "tolerance": 0.001379873219720193
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00039493185981630263,
+        "standard_error": 0.00022997886978669884,
+        "tolerance": 0.001379873219720193
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.0003093115478347286,
+        "standard_error": 0.00022632058846816996,
+        "tolerance": 0.0013579235318090198
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0024479817451315,
+        "standard_error": 0.0026209243136064765,
+        "tolerance": 0.01572554588263886
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed44",
+    "state": [
+      1,
+      1
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261183,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0002504262072845209,
+        "standard_error": 0.0002614658556151118,
+        "tolerance": 0.001568795134690671
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0002814624014080003,
+        "standard_error": 0.00021186633546945073,
+        "tolerance": 0.0012711980138167044
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 9.64396421267047e-06,
+        "standard_error": 8.980330317434096e-06,
+        "tolerance": 5.388198290460458e-05
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 6.916362646613734e-06,
+        "standard_error": 6.964979876903798e-06,
+        "tolerance": 4.178988026142279e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 6.916362646613734e-06,
+        "standard_error": 6.964979876903798e-06,
+        "tolerance": 4.178988026142279e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 3.41389934403047e-06,
+        "standard_error": 5.855057319201028e-06,
+        "tolerance": 3.513034491520617e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 3.5234653191773546e-06,
+        "standard_error": 4.921619068219364e-06,
+        "tolerance": 2.9529715409316184e-05
+      }
+    ]
+  },
+  {
+    "policy": "round2_S0_seed44",
+    "state": [
+      1,
+      1
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261184,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.000556974092931678,
+        "standard_error": 0.0011112072757893982,
+        "tolerance": 0.0066672436557363894
+      },
+      {
+        "quantity": "mean1",
+        "error": 7.306318626204567e-05,
+        "standard_error": 0.0010655510307889886,
+        "tolerance": 0.006393306185733932
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 5.5969158024376034e-05,
+        "standard_error": 0.0001587602444250348,
+        "tolerance": 0.0009525614675502088
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 9.024141259281887e-06,
+        "standard_error": 0.00014046268084028904,
+        "tolerance": 0.0008427760860417342
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 9.024141259281887e-06,
+        "standard_error": 0.00014046268084028904,
+        "tolerance": 0.0008427760860417342
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 1.9815522676169123e-05,
+        "standard_error": 0.00014322922754327318,
+        "tolerance": 0.000859375366259639
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.00040391349760160455,
+        "standard_error": 0.0009225851056393697,
+        "tolerance": 0.005535510634836219
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed44",
+    "state": [
+      0,
+      0
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261185,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0029424511658035224,
+        "standard_error": 0.0014432092081811756,
+        "tolerance": 0.008659255250087055
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0023364852948886405,
+        "standard_error": 0.0014899913176378754,
+        "tolerance": 0.008939947906827252
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 5.4265731762315195e-06,
+        "standard_error": 0.00022046546807977393,
+        "tolerance": 0.0013227928094786436
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.0002670837691469575,
+        "standard_error": 0.00023802060082644014,
+        "tolerance": 0.0014281236059586408
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.0002670837691469575,
+        "standard_error": 0.00023802060082644014,
+        "tolerance": 0.0014281236059586408
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00011633911828068388,
+        "standard_error": 0.00022772701389495005,
+        "tolerance": 0.0013663620843697003
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0039673508719781925,
+        "standard_error": 0.002641436410686788,
+        "tolerance": 0.01584861846512073
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed44",
+    "state": [
+      0,
+      0
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261186,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.00035903710103341036,
+        "standard_error": 0.00021108842377390863,
+        "tolerance": 0.0012665305436434517
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0001753608505965787,
+        "standard_error": 0.00022994041312401317,
+        "tolerance": 0.001379642479744079
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 6.707886161519221e-06,
+        "standard_error": 5.703915234148113e-06,
+        "tolerance": 3.422349240488868e-05
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 4.493913550684229e-06,
+        "standard_error": 4.557088931412451e-06,
+        "tolerance": 2.7342534588474708e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 4.493913550684229e-06,
+        "standard_error": 4.557088931412451e-06,
+        "tolerance": 2.7342534588474708e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 1.3803017909457937e-07,
+        "standard_error": 6.87964406561197e-06,
+        "tolerance": 4.127786539367182e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 4.066768320232228e-05,
+        "standard_error": 4.0359453168216186e-05,
+        "tolerance": 0.00024215672000929713
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed44",
+    "state": [
+      0,
+      0
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261187,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.002347104336876321,
+        "standard_error": 0.001107636378471206,
+        "tolerance": 0.006645818271827236
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0019381888856735696,
+        "standard_error": 0.0009962543603796534,
+        "tolerance": 0.005977526163277921
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.0002146950651572277,
+        "standard_error": 0.00015390654221646334,
+        "tolerance": 0.00092343925429878
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00017385181309222814,
+        "standard_error": 0.00013114079509924368,
+        "tolerance": 0.0007868447715954621
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00017385181309222814,
+        "standard_error": 0.00013114079509924368,
+        "tolerance": 0.0007868447715954621
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00017133408279019005,
+        "standard_error": 0.00012432801236448524,
+        "tolerance": 0.0007459680751869114
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0017250881113881622,
+        "standard_error": 0.0009433684589919314,
+        "tolerance": 0.005660210754951589
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed44",
+    "state": [
+      0,
+      1
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261188,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.002624226818218778,
+        "standard_error": 0.0014634114037492885,
+        "tolerance": 0.008780468423495731
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0011044264784857982,
+        "standard_error": 0.0014755545184362425,
+        "tolerance": 0.008853327111617456
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.0003654110680703475,
+        "standard_error": 0.0002253638046233283,
+        "tolerance": 0.0013521828287399698
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.0009454536723825929,
+        "standard_error": 0.0002268329571507506,
+        "tolerance": 0.0013609977439045036
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.0009454536723825929,
+        "standard_error": 0.0002268329571507506,
+        "tolerance": 0.0013609977439045036
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.0005290343116241825,
+        "standard_error": 0.0002247794945809732,
+        "tolerance": 0.001348676968485839
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.00014501733611027579,
+        "standard_error": 0.002620682814373432,
+        "tolerance": 0.01572409688724059
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed44",
+    "state": [
+      0,
+      1
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261189,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 9.473189426037476e-05,
+        "standard_error": 0.00025768650314233197,
+        "tolerance": 0.0015461190198539918
+      },
+      {
+        "quantity": "mean1",
+        "error": 9.780157367705877e-05,
+        "standard_error": 0.00031078536680152925,
+        "tolerance": 0.0018647122018091754
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 4.293692369824716e-06,
+        "standard_error": 9.083446521860474e-06,
+        "tolerance": 5.4500680131162845e-05
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 4.973589021672604e-06,
+        "standard_error": 1.091741794667244e-05,
+        "tolerance": 6.550450868003463e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 4.973589021672604e-06,
+        "standard_error": 1.091741794667244e-05,
+        "tolerance": 6.550450868003463e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 5.584924915958485e-06,
+        "standard_error": 1.317335984414409e-05,
+        "tolerance": 7.904016006486454e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 8.323104934149228e-07,
+        "standard_error": 1.3747001781426649e-06,
+        "tolerance": 8.248202068855988e-06
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed44",
+    "state": [
+      0,
+      1
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261190,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0014731070494662102,
+        "standard_error": 0.001085761596858015,
+        "tolerance": 0.006514569582148091
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0018935775854969361,
+        "standard_error": 0.001120078415497476,
+        "tolerance": 0.0067204704939848574
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.0002533175420727819,
+        "standard_error": 0.00015251796470462637,
+        "tolerance": 0.0009151077892277582
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00026913547018864344,
+        "standard_error": 0.0001423983797423766,
+        "tolerance": 0.0008543902794542597
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00026913547018864344,
+        "standard_error": 0.0001423983797423766,
+        "tolerance": 0.0008543902794542597
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.0002838728571320226,
+        "standard_error": 0.0001657418568134254,
+        "tolerance": 0.0009944511418805524
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.001757589309733576,
+        "standard_error": 0.0009242119346734335,
+        "tolerance": 0.005545271609040601
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed44",
+    "state": [
+      1,
+      0
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261191,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0020136507136368498,
+        "standard_error": 0.0014531543364511281,
+        "tolerance": 0.00871892601970677
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0018464416250144333,
+        "standard_error": 0.001484345212918696,
+        "tolerance": 0.008906071278512177
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00010766034605572822,
+        "standard_error": 0.000224304514320458,
+        "tolerance": 0.001345827086922748
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00023396185037420116,
+        "standard_error": 0.00022604558279342747,
+        "tolerance": 0.0013562734977605648
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00023396185037420116,
+        "standard_error": 0.00022604558279342747,
+        "tolerance": 0.0013562734977605648
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.00023103819368781864,
+        "standard_error": 0.0002244000424366402,
+        "tolerance": 0.0013464002556198413
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0014137196754250292,
+        "standard_error": 0.0026232834078213276,
+        "tolerance": 0.015739700447927964
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed44",
+    "state": [
+      1,
+      0
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261192,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.00018401509025367524,
+        "standard_error": 0.0002838202863692087,
+        "tolerance": 0.001702921719215252
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0003034170110112755,
+        "standard_error": 0.00037319142033709595,
+        "tolerance": 0.0022391485230225756
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 7.835630260319068e-07,
+        "standard_error": 1.143386925825884e-05,
+        "tolerance": 6.860321654955304e-05
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 6.80434400285139e-07,
+        "standard_error": 1.4663033386972142e-05,
+        "tolerance": 8.797820132183285e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 6.80434400285139e-07,
+        "standard_error": 1.4663033386972142e-05,
+        "tolerance": 8.797820132183285e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 8.169821062894034e-06,
+        "standard_error": 1.9407065319117017e-05,
+        "tolerance": 0.0001164423929147021
+      },
+      {
+        "quantity": "cosine",
+        "error": 1.8299410904698554e-05,
+        "standard_error": 8.854645494431046e-06,
+        "tolerance": 5.312787396658628e-05
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed44",
+    "state": [
+      1,
+      0
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261193,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0004509450940871351,
+        "standard_error": 0.001084565675903085,
+        "tolerance": 0.00650739405641851
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0006042496634798555,
+        "standard_error": 0.001134741087820687,
+        "tolerance": 0.006808446527924122
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00015952147831825927,
+        "standard_error": 0.0001549956519028572,
+        "tolerance": 0.0009299739124171431
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 0.00016976898488077832,
+        "standard_error": 0.00014197217541748428,
+        "tolerance": 0.0008518330535049057
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 0.00016976898488077832,
+        "standard_error": 0.00014197217541748428,
+        "tolerance": 0.0008518330535049057
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 0.0001740135618916363,
+        "standard_error": 0.00017638161807328318,
+        "tolerance": 0.001058289709439699
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0007928009195495855,
+        "standard_error": 0.0009276839103804192,
+        "tolerance": 0.005566103463282516
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed44",
+    "state": [
+      1,
+      1
+    ],
+    "method": "O",
+    "N": 10000,
+    "seed": 20261194,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 2.6138353317078922e-05,
+        "standard_error": 0.0014609074431216952,
+        "tolerance": 0.008765444659730172
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0014372547084808007,
+        "standard_error": 0.001477322880472359,
+        "tolerance": 0.008863937283834155
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 0.00021083968213684787,
+        "standard_error": 0.0002232387794829247,
+        "tolerance": 0.0013394326778975482
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 4.6851902614530525e-05,
+        "standard_error": 0.00023370777482500428,
+        "tolerance": 0.0014022466499500257
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 4.6851902614530525e-05,
+        "standard_error": 0.00023370777482500428,
+        "tolerance": 0.0014022466499500257
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 4.2876681268878836e-05,
+        "standard_error": 0.000227058196569861,
+        "tolerance": 0.001362349180419166
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0019928535359672317,
+        "standard_error": 0.002625955390126994,
+        "tolerance": 0.015755732341761964
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed44",
+    "state": [
+      1,
+      1
+    ],
+    "method": "F",
+    "N": 10000,
+    "seed": 20261195,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0003804257184644444,
+        "standard_error": 0.00023511255835242755,
+        "tolerance": 0.0014106753511145653
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.0002734427605372569,
+        "standard_error": 0.0001981740332984287,
+        "tolerance": 0.0011890442007905723
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 7.868959608455699e-06,
+        "standard_error": 7.085946681082061e-06,
+        "tolerance": 4.251568108649237e-05
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 4.562744752447051e-06,
+        "standard_error": 4.870283200559818e-06,
+        "tolerance": 2.922170020335891e-05
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 4.562744752447051e-06,
+        "standard_error": 4.870283200559818e-06,
+        "tolerance": 2.922170020335891e-05
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 3.7779698910450827e-06,
+        "standard_error": 5.14385244402254e-06,
+        "tolerance": 3.0863115664135244e-05
+      },
+      {
+        "quantity": "cosine",
+        "error": 2.1575742568336054e-05,
+        "standard_error": 1.8133124904663236e-05,
+        "tolerance": 0.00010879875042797941
+      }
+    ]
+  },
+  {
+    "policy": "round2_S3_seed44",
+    "state": [
+      1,
+      1
+    ],
+    "method": "S",
+    "N": 10000,
+    "seed": 20261196,
+    "status": "PASS",
+    "checks": [
+      {
+        "quantity": "mean0",
+        "error": 0.0017429323114993012,
+        "standard_error": 0.0011096480928503587,
+        "tolerance": 0.006657888558102152
+      },
+      {
+        "quantity": "mean1",
+        "error": 0.001880809766709457,
+        "standard_error": 0.0010344722250817317,
+        "tolerance": 0.006206833351490391
+      },
+      {
+        "quantity": "cov00_about_exact_mean",
+        "error": 9.2967381201162e-05,
+        "standard_error": 0.0001561324968745762,
+        "tolerance": 0.0009367949822474571
+      },
+      {
+        "quantity": "cov01_about_exact_mean",
+        "error": 6.870245758673448e-05,
+        "standard_error": 0.00013679074397758093,
+        "tolerance": 0.0008207444648654855
+      },
+      {
+        "quantity": "cov10_about_exact_mean",
+        "error": 6.870245758673448e-05,
+        "standard_error": 0.00013679074397758093,
+        "tolerance": 0.0008207444648654855
+      },
+      {
+        "quantity": "cov11_about_exact_mean",
+        "error": 4.846873711022992e-05,
+        "standard_error": 0.00013328316375287152,
+        "tolerance": 0.0007996989835172292
+      },
+      {
+        "quantity": "cosine",
+        "error": 0.0005059487976714072,
+        "standard_error": 0.0009269879558193107,
+        "tolerance": 0.005561927735915865
+      }
+    ]
+  }
+]

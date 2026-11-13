@@ -1,0 +1,202 @@
+[
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed42/S0_smoke/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed42/S0_smoke/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "35ae3c5bc2216c59379704ea97f08b0dd4999d3d396d4615e0e965135c0a644a"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed42/S3_smoke/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed42/S3_smoke/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "8bb36f312adfe931527d7ab23a0276323b32b3abb82fb930f63cb3110bec73ee"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed42/S0_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed42/S0_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "e5d93d6db48bd13fffef082d746f14c830ca69de053619e31dd2208cd5cc6f51"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed42/S1_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed42/S1_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "c18c672d5ae1fe7415b570b9ad4f52445a5cb51c8ccb65ed76034c7fac866765"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed42/S2_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed42/S2_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "a2d28893e571899b02249d8a8243a11e0dfb7c3506984ca9413a2eb9b5f971c8"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed42/S3_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed42/S3_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "47158bc99bd43dad642f36339fde2e07be9e64829a1b9a9578e25e4b6a92d4bb"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed42/O0_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed42/O0_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "0be0d743049cb971e2fe834059175bb139c0f53c558aeac77bde0211b03117e1"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed42/O3_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed42/O3_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "285a74763d44635781966d2a61cf7eb73784aa9946bf34cbe183e3ed5476230e"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed43/S0_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed43/S0_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "96adcbe80a81d0f40ab68775c6f7cd1264fe189b320cb0d95f2a9c7405c27ca9"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed43/S1_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed43/S1_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "b1467acc4df79e23608b8806a51b4c132b542a1742e68d1fc844c4af03680db7"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed43/S2_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed43/S2_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "dee7d31e652726d0b1fb314fa235ca6467f06d6ad6bc789d32f7e306336009aa"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed43/S3_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed43/S3_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "2bafc4210e4f9765f9deb26c051458c8055d0108cc06b514978589f3ba3e6991"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed43/O0_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed43/O0_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "acd0e58dace30a043934a33cde91af348290e2480bf9ca20020965fc75f961f5"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed43/O3_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed43/O3_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "fe46a752710e7437284c87d3c9d9b432d49668393d16a4df6a86e91c1fdde019"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed44/S0_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "2b7da0149e55408e7d078b3f2222dec84adfd38b26d28598c279ac75854ab1c9"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed44/S0_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "657bc54858affbb7f5c4e7a4f65f77dff587128c75fb2bdd97d44e027a330611"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed44/S1_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "2b7da0149e55408e7d078b3f2222dec84adfd38b26d28598c279ac75854ab1c9"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed44/S1_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "ceb017e6296c38835668248dad2cc06d25206a202c04033c7bb8bb7fec9c687e"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed44/S2_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "2b7da0149e55408e7d078b3f2222dec84adfd38b26d28598c279ac75854ab1c9"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed44/S2_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "e47dcef185a008dbc15ec57821510ba745a95ed25c15e849e8bc112bbf38e068"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed44/S3_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "2b7da0149e55408e7d078b3f2222dec84adfd38b26d28598c279ac75854ab1c9"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed44/S3_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "d04c4f681145e0a816d5d0c8428c1fb929123511bc81b8b3055a6c87edebeb2d"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed44/O0_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "2b7da0149e55408e7d078b3f2222dec84adfd38b26d28598c279ac75854ab1c9"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed44/O0_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "7b5e8c5cb7fa715ed017e7eaecc1d0bf4d785853a0766fd68c50d6d450f1a923"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed44/O3_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "2b7da0149e55408e7d078b3f2222dec84adfd38b26d28598c279ac75854ab1c9"
+  },
+  {
+    "path": "round2_ppo_kl_pilot/runs/seed44/O3_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "f275307d41a1e86b376276c75c6705785c425021405eb1e5065e8ec5b312175f"
+  }
+]

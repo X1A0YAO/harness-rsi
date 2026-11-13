@@ -1,0 +1,39 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:22<00:22, 22.76s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:26<00:00, 11.74s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:26<00:00, 13.40s/it]
+trainable params: 1,605,632 || all params: 1,722,180,608 || trainable%: 0.0932
+/mnt/d/Proj/harness-rsi-survey/.venv-round1/lib/python3.10/site-packages/torch/_dynamo/eval_frame.py:1044: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/mnt/d/Proj/harness-rsi-survey/.venv-round1/lib/python3.10/site-packages/torch/utils/checkpoint.py:85: UserWarning: None of the inputs have requires_grad=True. Gradients will be None
+  warnings.warn(
+/mnt/d/Proj/harness-rsi-survey/.venv-round1/lib/python3.10/site-packages/torch/autograd/graph.py:841: UserWarning: Memory Efficient attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/attention_backward.cu:897.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/mnt/d/Proj/harness-rsi-survey/.venv-round1/lib/python3.10/site-packages/peft/utils/save_and_load.py:286: UserWarning: Could not find a config file in Qwen/Qwen3-1.7B - will assume that the vocabulary was not modified.
+  warnings.warn(
+PASS 42 S0 smoke J 0.03562891990871478 nAUC 0.05515177006034429 clip_epochs 0 seconds 18.151634524000002
+PASS 42 S3 smoke J 0.04319022116841125 nAUC 0.05893242069019253 clip_epochs 1 seconds 17.057380310000013
+GPU GATE PASS
+PASS 42 S0 main J 0.11881400133824206 nAUC 0.09474291323625143 clip_epochs 0 seconds 187.00898095100004
+PASS 42 S1 main J 0.11862568002585415 nAUC 0.09619882313924734 clip_epochs 1 seconds 188.65857601699997
+PASS 42 S2 main J 0.11296516109405902 nAUC 0.09240968309316583 clip_epochs 0 seconds 209.46548519099997
+PASS 42 S3 main J 0.1217588545209638 nAUC 0.09212748333996361 clip_epochs 2 seconds 207.75098229000014
+PASS 42 O0 main J 0.10251017187235202 nAUC 0.07991670046186335 clip_epochs 0 seconds 192.38890170700006
+PASS 42 O3 main J 0.09535863806328491 nAUC 0.07491358706698593 clip_epochs 3 seconds 202.7096488719999
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:25<00:25, 25.21s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:29<00:00, 13.10s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:29<00:00, 14.92s/it]
+trainable params: 1,605,632 || all params: 1,722,180,608 || trainable%: 0.0932
+PASS 43 S0 main J 0.12169137892180801 nAUC 0.08370072181205822 clip_epochs 0 seconds 224.98689743499995
+PASS 43 S1 main J 0.11819205697956744 nAUC 0.0892624183238389 clip_epochs 4 seconds 213.37954985199985
+PASS 43 S2 main J 0.11198249381445918 nAUC 0.08018922015836155 clip_epochs 0 seconds 210.82932179099976
+PASS 43 S3 main J 0.1273529466330507 nAUC 0.08462538269784901 clip_epochs 3 seconds 222.80543516599982
+PASS 43 O0 main J 0.07112596911117303 nAUC 0.06010359632413753 clip_epochs 0 seconds 237.2197846859999
+PASS 43 O3 main J 0.09430391516970636 nAUC 0.07640951528720648 clip_epochs 3 seconds 206.00536780499988
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:29<00:29, 29.44s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 17.24s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:38<00:00, 19.07s/it]
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi-survey/harness_rsi_ppo_kl_pilot.py", line 313, in <module>
+    if __name__=="__main__":main()
+  File "/mnt/d/Proj/harness-rsi-survey/harness_rsi_ppo_kl_pilot.py", line 274, in main
+    model,tok=original.init_model("Qwen/Qwen3-1.7B",8,REV);ids=original.action_ids(tok)
+  File "/mnt/d/Proj/harness-rsi-survey/harness_rsi_4060_smoke.py", line 138, in init_model
+    model = prepare_model_for_kbit_training(model, use_gradient_checkpointing=True)
+  File "/mnt/d/Proj/harness-rsi-survey/.venv-round1/lib/python3.10/site-packages/peft/utils/other.py", line 156, in prepare_model_for_kbit_training
+    param.data = param.data.to(torch.float32)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.16 GiB. GPU 0 has a total capacity of 8.00 GiB of which 5.12 GiB is free. Of the allocated memory 1.32 GiB is allocated by PyTorch, and 370.54 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

@@ -1,0 +1,22 @@
+{
+  "artifact_status": "COMPLETE_AND_INDEPENDENTLY_AUDITED",
+  "completed_seed44_arms": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "O0",
+    "O3"
+  ],
+  "python_process_exit_code": null,
+  "launcher_exit_code": 1,
+  "original_exit_code_file_preserved_blank": true,
+  "evidence": [
+    "recovery_manifest_seed44.json",
+    "recovery_seed44.log final marker",
+    "AUDIT.json",
+    "adapter_inventory.json",
+    "side_verification_20261113/audit_final.json"
+  ],
+  "additional_training_attempts": 0
+}

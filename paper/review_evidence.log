@@ -1,0 +1,77 @@
+{
+  "status": "PASS_EXISTING_EVIDENCE_ONLY",
+  "read_only": true,
+  "new_training": false,
+  "new_reward_queries": 0,
+  "initial_conditional_variances": {
+    "O": 0.04206779868490196,
+    "F": 0.0024449937757398356,
+    "S": 0.02405217528748838
+  },
+  "initial_variance_ratios": {
+    "O_over_F": 17.205687434591763,
+    "S_over_F": 9.837315549079623
+  },
+  "complete_training_seeds": [
+    42
+  ],
+  "equal576_final_J": {
+    "O144": 0.15436459900892643,
+    "S72": 0.11227938976614316,
+    "F48": 0.09151611360021349
+  },
+  "equal576_nAUC": {
+    "O144": 0.10360608470296571,
+    "S72": 0.09531980912268527,
+    "F48": 0.07957151971873579
+  },
+  "raw_gradient_diagnostics": [
+    {
+      "arm": "O48",
+      "updates": 48,
+      "norm_clip_active_updates": 46,
+      "zero_immediate_gradient_updates": 2,
+      "raw_norm_min": 0.0,
+      "raw_norm_max": 22.50385856628418
+    },
+    {
+      "arm": "S48",
+      "updates": 48,
+      "norm_clip_active_updates": 48,
+      "zero_immediate_gradient_updates": 0,
+      "raw_norm_min": 4.965929985046387,
+      "raw_norm_max": 18.135831832885742
+    },
+    {
+      "arm": "F48",
+      "updates": 48,
+      "norm_clip_active_updates": 48,
+      "zero_immediate_gradient_updates": 0,
+      "raw_norm_min": 5.2141828536987305,
+      "raw_norm_max": 13.932624816894531
+    },
+    {
+      "arm": "O144",
+      "updates": 144,
+      "norm_clip_active_updates": 133,
+      "zero_immediate_gradient_updates": 9,
+      "raw_norm_min": 0.0,
+      "raw_norm_max": 27.865694046020508
+    },
+    {
+      "arm": "S72",
+      "updates": 72,
+      "norm_clip_active_updates": 72,
+      "zero_immediate_gradient_updates": 0,
+      "raw_norm_min": 4.965929985046387,
+      "raw_norm_max": 18.135831832885742
+    }
+  ],
+  "input_sha256": {
+    "round3_credit_assignment/gradient_exact.json": "e4e8ad3036e7592308c8d5ce9354034e23d325026b876dfe2d8d801b0176cdc1",
+    "round3_credit_assignment/learning_results.csv": "0ac1f4d41a729aff574ddd3cf14c3d72a880b367bc3de82c0f0d60b386133eba",
+    "round3_credit_assignment/AUDIT.json": "7da244749570216559b84b0449c54d46213f69e993e5710a563fdb2745b4010c",
+    "round3_credit_assignment/INTERRUPTION_STATUS.json": "6359efa593cff69ff9da3acc34429189f6aa8f4b4e7d3126510481ca060b5545",
+    "round2_ppo_kl_pilot/paired_effects.json": "622ef7636dcfa1fa3b57663f76e6385d6bbf5f63513026f5cbcdf60c965727ca"
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "path": "round3_credit_assignment/runs/seed42/O_smoke/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/O_smoke/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "7ee620375d34d05412c71a3e29c91e51aed65b6cd263edfb0e00a675cde98d92"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/O_smoke/adapter/README.md",
+    "bytes": 5184,
+    "sha256": "cceef457421fb9623f3e1766da9431f57d25f22deec953e13b07ca5790a38829"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/F_smoke/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/F_smoke/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "bec054c42079878d7034f5a59676d6f291c7ae8a1ea819d2811e39963b0cca86"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/F_smoke/adapter/README.md",
+    "bytes": 5184,
+    "sha256": "cceef457421fb9623f3e1766da9431f57d25f22deec953e13b07ca5790a38829"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/S_smoke/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/S_smoke/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "6ee277d69784635cd4d524cc8282f138209311ef670780253599d070f74e000a"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/S_smoke/adapter/README.md",
+    "bytes": 5184,
+    "sha256": "cceef457421fb9623f3e1766da9431f57d25f22deec953e13b07ca5790a38829"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/O48_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/O48_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "265a019a6864f74252ca11cca53b2fbed11b1d798696559a0afcd519fa6ef089"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/O48_main/adapter/README.md",
+    "bytes": 5184,
+    "sha256": "cceef457421fb9623f3e1766da9431f57d25f22deec953e13b07ca5790a38829"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/S48_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/S48_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "cbd13558ae59f1e3dde0add7d03d04db69258d019b686bd734d3f67f4ee86e1e"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/S48_main/adapter/README.md",
+    "bytes": 5184,
+    "sha256": "cceef457421fb9623f3e1766da9431f57d25f22deec953e13b07ca5790a38829"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/F48_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/F48_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "3c6bc76de8726278e28aeb32938fdebe2ece26a9d593162efc740cf55a64eb23"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/F48_main/adapter/README.md",
+    "bytes": 5184,
+    "sha256": "cceef457421fb9623f3e1766da9431f57d25f22deec953e13b07ca5790a38829"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/O144_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/O144_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "5e4d8871b301315d25a372197cf3461f615eeb5d0c8a4d87bd12b4394aa309ae"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/O144_main/adapter/README.md",
+    "bytes": 5184,
+    "sha256": "cceef457421fb9623f3e1766da9431f57d25f22deec953e13b07ca5790a38829"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/S72_main/adapter/adapter_config.json",
+    "bytes": 848,
+    "sha256": "8998869ebd39d7811b25d5d9d96de22aa64fa599ebed4f9242fa73b122d0360a"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/S72_main/adapter/adapter_model.safetensors",
+    "bytes": 6437272,
+    "sha256": "de98ba5fe5296ab23f3a554d15ec86fbf833b63e62bcb3496624c9091fec3037"
+  },
+  {
+    "path": "round3_credit_assignment/runs/seed42/S72_main/adapter/README.md",
+    "bytes": 5184,
+    "sha256": "cceef457421fb9623f3e1766da9431f57d25f22deec953e13b07ca5790a38829"
+  }
+]

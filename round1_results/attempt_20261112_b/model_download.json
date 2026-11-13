@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/mnt/d/Proj/harness-rsi-survey/.venv-round1/bin/python",
+    "-u",
+    "-c",
+    "from huggingface_hub import snapshot_download; snapshot_download('Qwen/Qwen3-1.7B', revision='70d244cc86ccca08cf5af4e1e306ecf908b1ad5e', token=False, allow_patterns=['*.json','*.safetensors','*.model','*.txt','*.jinja'], max_workers=4)"
+  ],
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "wall_seconds": 1100.6576388849999,
+  "timeout_seconds": 1800,
+  "status": "PASS"
+}

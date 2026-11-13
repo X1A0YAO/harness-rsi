@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "additional_seeds_allowed": true,
+  "seed42_seconds": 1189.47433822,
+  "resource_rule": "six main runs <=2700s and peak reserved <7GiB; unchanged fixed parameters"
+}

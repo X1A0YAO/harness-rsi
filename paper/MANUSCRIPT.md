@@ -1,0 +1,165 @@
+# From Credit Quality to Learning Efficiency in Budgeted Harness Policy Optimization
+
+**Working manuscript / synthetic pilot, incomplete.** No real harness benchmark,
+confirmed method advantage, comprehensive novelty claim or ACL-ready submission is
+asserted. Authors, venue/year and final title remain unset.
+
+## Abstract
+
+Component-level counterfactual feedback is an appealing learning signal for harness
+improvement, but it requires additional evaluations. We study the distinction
+between credit-estimator quality and learning efficiency in a restricted four-state,
+two-component policy optimization pilot. Exact enumeration verifies that outcome
+leave-one-rollout-out, full component leave-one-out and sparse component leave-one-out
+estimate the same population gradient. At initialization, full component credit has
+substantially lower logit-gradient variance, while sparse selection adds conditional
+deletion variance. This advantage does not translate into superior evaluation-budget
+learning in the one complete neural-training seed: at576training evaluator conditions,
+expected return is0.154365for outcome-RLOO,0.112279for sparse and0.091516for full credit.
+We report all incomplete runs and distinguish fixed-policy covariance, optimizer
+transformations and evaluation costs. These observations motivate testing cost-aware
+residual credit rather than assuming that finer attribution necessarily improves RL.
+They do not establish performance on actual harness edits.
+
+## 1. Research question and contribution boundary
+
+Harness optimization seeks changes to prompts, memory, tool interfaces or control
+logic around an executor. Our long-term goal is a reinforcement-learning proposer
+that learns useful harness edits under a finite evaluation budget. The current
+implementation is much narrower: two independently sampled binary configuration
+choices whose rewards are computed by a deterministic toy function. No generated
+code patch or execution of a real agent harness is studied.
+
+The present contribution is an auditable mechanism diagnostic: compare correct
+credit estimators, quantify the extra noise from evaluating one random component,
+and ask whether a lower-noise estimator is better under the same evaluation budget.
+The estimator identity itself is not novel. An eventual ACL contribution still
+requires a differentiated method and credible real-task evidence.
+
+## 2. Related work
+
+[Ahmadian et al. (ACL2024)](https://aclanthology.org/2024.acl-long.662/) revisit
+REINFORCE-style RLHF; their RLOO baseline motivates our non-standardized outcome
+control. Their LLM preference-alignment results are not evidence for harness editing.
+[COMA](https://arxiv.org/abs/1705.08926) marginalizes a single agent action in a
+centralized critic. Our literal None-deletion reward is an action-independent
+component baseline under the toy factorization, not an implementation of that critic.
+[Wu et al.](https://arxiv.org/abs/1803.07246) study unbiased action-dependent
+factorized baselines, so we do not claim that using policy structure to reduce
+variance is new. [Tucker et al.](https://proceedings.mlr.press/v80/tucker18a.html)
+show why baseline variance arguments and implementation choices require separate
+empirical scrutiny. These are a focused primary-source context check, not a complete
+or current novelty review of harness-RSI.
+
+## 3. Environment and estimators
+
+States are00,01,10,11with uniform target distribution. Correct actions are
+`t0=x XOR y` and `t1=1-y`. Each present component receives+0.35if correct and−0.35
+otherwise, with a+0.25bonus when both are correct. Deletion is None, distinct from0.
+For correct-action probabilities q0,q1,
+
+`J_s=0.7(q0+q1)-0.7+0.25q0q1`.
+
+For relative action logits z_j, its derivative is
+`(2t_j-1)q_j(1-q_j)(0.7+0.25q_other)`.
+The initial uniform-state return is0.0746746202; a uniform random policy has0.0625
+and the fully correct policy0.95.
+
+For G=4bundles, O uses `A_i=R_i-sum_{k!=i}R_k/3` with both component scores.
+F uses `delta_ij=R_i-R_deleted_ij` for both components. S selects one J_i uniformly,
+uses `2delta_i,J_i`, and leaves the other policy-credit term zero. Every estimator
+is averaged by G, with no group standard-deviation normalization. All primary neural
+arms use one fresh group per step (K=1), without PPO ratio clipping or KL regularization.
+
+## 4. Exact-gradient analysis
+
+We use saved probabilities from the initial policy and the second-round S0/S3
+endpoints for three seeds, seven fixed policies in total. Each state has256ordered
+G=4action groups. For S,16deletion configurations per group give4096weighted cases.
+Expected gradients, covariance, bias, MSE and expected cosine are calculated exactly;
+zero-estimate cosine is defined as0. Independent fixed-seed MC checks use10000samples
+per state, policy and method,840000estimates in total, with predeclared six-standard-error
+bounds for means, second moments and cosine.
+
+All estimators match the analytic mean within1.915e-15. At initialization:
+
+| Estimator | Mean conditional trace variance | Mean cosine | Variance × training conditions/group |
+|---|---:|---:|---:|
+| O | 0.04206780 | 0.833887 | 0.16827119 |
+| F | 0.00244499 | 0.995717 | 0.02933993 |
+| S | 0.02405218 | 0.903790 | 0.19241740 |
+
+Full is the conditional expectation of Sparse given the parent bundles. The
+covariance decomposition gives a positive-semidefinite difference, including for
+fixed-policy **raw parameter** gradients under the fixed shared Jacobian. This
+qualitative result does not quantify LoRA variance, compare F with O from trace
+alone, or survive arbitrary nonlinear norm clipping. See the separate proof note.
+
+![Exact gradient quality](../round3_credit_assignment/gradient_quality.png)
+
+## 5. Neural learning pilot
+
+We retain the fixed Qwen3-1.7B revision, NF4/BF16 QLoRA r8/alpha16 on q_proj/v_proj,
+AdamW lr1e-5and global gradient norm cap1. States follow a balanced seed-controlled
+round-robin order; proposal and deletion draws use separate RNG streams. Initial
+LoRA tensors are restored before every arm and the optimizer is recreated. Exact
+J, each state's correctness probabilities and entropy are monitored every4groups.
+
+Only seed42has a complete five-arm comparison. The interrupted seed43O48trace has
+46steps but no final adapter or completion status; seed44was not started. It is not
+a second completed replication. Three smoke runs preceded the main arms.
+
+| Arm | Updates | Training evaluator conditions | Final J | nAUC over own observed budget |
+|---|---:|---:|---:|---:|
+| O48 | 48 | 192 | 0.086967 | 0.079168 |
+| S48 | 48 | 384 | 0.092896 | 0.085201 |
+| F48 | 48 | 576 | 0.091516 | 0.079572 |
+| O144 | 144 | 576 | 0.154365 | 0.103606 |
+| S72 | 72 | 576 | 0.112279 | 0.095320 |
+
+Across equal48updates, F's final advantage over O is0.004549but it uses three times
+the training conditions; F trails S by0.001380. At the same576conditions, F trails
+O144and S72both in final J and whole-interval nAUC. The cost-matched comparison is
+not matched GPU compute or matched update count. Own-budget nAUC must not be compared
+across unequal interval endpoints; the released paired results also use actual
+common intervals with piecewise-linear interpolation, without extrapolation.
+
+![Equal evaluation budget, one seed](../round3_credit_assignment/equal_budget.png)
+
+## 6. Interpretation and prospective method
+
+The observed pattern separates three propositions: component baselines can improve
+fixed-policy gradient quality; random deletion sacrifices some of that quality;
+neither fact guarantees better nonstationary, norm-clipped AdamW learning per
+evaluation. The current pilot does not identify the cause of the learning gap.
+Possible mechanisms require measurements of optimizer transformation, parameter
+geometry, fresh-group exposure and capacity/interface limits.
+
+A read-only recount of saved raw norms finds that all48F48and all48S48updates
+activate the global norm cap, compared with46of48O48updates. This confirms that a
+nonlinear transformation is routinely applied; it does not identify clipping as
+the cause of the learning gap. The recount makes no new model or reward calls and
+its input hashes are saved in VERIFIED_EVIDENCE.json.
+
+A prospective model-assisted residual estimator predicts both component credits
+cheaply and importance-corrects one selected residual. It conditionally recovers Full's
+mean while targeting Sparse-like evaluation cost. This is a standard control-variate
+idea whose harness-specific efficacy and novelty remain unproven. No surrogate was
+trained or evaluated in this manuscript; zero/perfect predictions are algebraic
+boundaries, not deployable algorithm results.
+
+## 7. Limitations, reproducibility and completion gaps
+
+The action space, task distribution and reward are synthetic and tiny. Training has
+only one complete round3seed, no significance claim, no OOD tasks, no real harness
+execution and no direct parameter-gradient covariance measurement. The three rounds
+change multiple factors and cannot support single-factor cross-round attribution.
+SDPA backward nondeterminism limits bitwise replication. Monitoring enumeration,
+training conditions and wall time are separate accounting quantities. All historical
+results and failures are preserved, and incomplete traces are disclosed.
+
+The implementation, raw logs, exact-gradient arrays, source/dependency hashes and
+adapter inventories are released without model caches, adapter weights or secrets.
+The paper remains incomplete until a reviewed next protocol, differentiated method,
+repeated cost-matched learning results and actual harness-task evidence exist.
+Large experiments require explicit human authorization; none were run for this draft.

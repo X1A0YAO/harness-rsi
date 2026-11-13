@@ -1,0 +1,9 @@
+Observed at session 46920 completion (no training rerun):
+Unified exec wrapper exit_code: 1
+Wrapper stderr: bash: line 1: exit: : numeric argument required
+recovery_seed44.exit_code exists, length 1 byte, containing only a newline.
+The recovery Python process exit status was not captured correctly by this wrapper.
+Do not replace the blank record with an inferred zero.
+recovery_seed44.log ends with all six PASS summaries and RECOVERY COMPLETE.
+All six adapters, summaries, and 96-epoch logs are checked independently by analyze.py.
+This is an exit-status collection defect after training completion, separate from the initial CUDA OOM.

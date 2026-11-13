@@ -1,0 +1,104 @@
+{
+  "S0": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "mean_active_advantage_rms": 0.8426645720998446,
+    "mean_all_entries_advantage_rms": 0.5958538461062644,
+    "gradient_clipped_epochs_total": 288,
+    "zero_gradient_epochs_total": 0,
+    "zero_advantage_groups_total": 0,
+    "raw_norm_min": 3.203091859817505,
+    "raw_norm_max": 29.14391326904297,
+    "final_q_min_across_seeds": 0.15573513897312888,
+    "max_wrong_confidence_mass": 0.15714004056761507,
+    "max_global_KL": 0.18575483560562134
+  },
+  "S1": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "mean_active_advantage_rms": 0.8414046631919013,
+    "mean_all_entries_advantage_rms": 0.5949629570047061,
+    "gradient_clipped_epochs_total": 288,
+    "zero_gradient_epochs_total": 0,
+    "zero_advantage_groups_total": 0,
+    "raw_norm_min": 2.6913695335388184,
+    "raw_norm_max": 26.075313568115234,
+    "final_q_min_across_seeds": 0.20398581586796113,
+    "max_wrong_confidence_mass": 0.12374574767194274,
+    "max_global_KL": 0.15217016637325287
+  },
+  "S2": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "mean_active_advantage_rms": 0.8297088121374449,
+    "mean_all_entries_advantage_rms": 0.586692738864157,
+    "gradient_clipped_epochs_total": 288,
+    "zero_gradient_epochs_total": 0,
+    "zero_advantage_groups_total": 0,
+    "raw_norm_min": 3.7718911170959473,
+    "raw_norm_max": 29.968334197998047,
+    "final_q_min_across_seeds": 0.2507772994396579,
+    "max_wrong_confidence_mass": 0.1612181264601116,
+    "max_global_KL": 0.15407028794288635
+  },
+  "S3": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "mean_active_advantage_rms": 0.843201997379462,
+    "mean_all_entries_advantage_rms": 0.5962338637974527,
+    "gradient_clipped_epochs_total": 288,
+    "zero_gradient_epochs_total": 0,
+    "zero_advantage_groups_total": 0,
+    "raw_norm_min": 2.6299870014190674,
+    "raw_norm_max": 27.583106994628906,
+    "final_q_min_across_seeds": 0.21657960432184084,
+    "max_wrong_confidence_mass": 0.122050250418967,
+    "max_global_KL": 0.1389363408088684
+  },
+  "O0": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "mean_active_advantage_rms": 0.9027755914462937,
+    "mean_all_entries_advantage_rms": 0.9027755914462937,
+    "gradient_clipped_epochs_total": 260,
+    "zero_gradient_epochs_total": 28,
+    "zero_advantage_groups_total": 7,
+    "raw_norm_min": 0.0,
+    "raw_norm_max": 34.23794937133789,
+    "final_q_min_across_seeds": 0.034688259663098776,
+    "max_wrong_confidence_mass": 0.13972727744509403,
+    "max_global_KL": 0.1574999988079071
+  },
+  "O3": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "mean_active_advantage_rms": 0.9027755897906091,
+    "mean_all_entries_advantage_rms": 0.9027755897906091,
+    "gradient_clipped_epochs_total": 260,
+    "zero_gradient_epochs_total": 0,
+    "zero_advantage_groups_total": 7,
+    "raw_norm_min": 0.004593448713421822,
+    "raw_norm_max": 28.61020851135254,
+    "final_q_min_across_seeds": 0.28784678914999723,
+    "max_wrong_confidence_mass": 0.12039952069048794,
+    "max_global_KL": 0.10642245411872864
+  }
+}

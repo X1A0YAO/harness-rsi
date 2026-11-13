@@ -1,0 +1,98 @@
+{
+  "status": "PASS_FOR_COMPLETED_RUNS_WITH_PARTIAL_EXECUTION_DISCLOSED",
+  "completed_runs": [
+    {
+      "seed": 42,
+      "arm": "O",
+      "kind": "smoke",
+      "status": "PASS"
+    },
+    {
+      "seed": 42,
+      "arm": "F",
+      "kind": "smoke",
+      "status": "PASS"
+    },
+    {
+      "seed": 42,
+      "arm": "S",
+      "kind": "smoke",
+      "status": "PASS"
+    },
+    {
+      "seed": 42,
+      "arm": "O48",
+      "kind": "main",
+      "status": "PASS"
+    },
+    {
+      "seed": 42,
+      "arm": "S48",
+      "kind": "main",
+      "status": "PASS"
+    },
+    {
+      "seed": 42,
+      "arm": "F48",
+      "kind": "main",
+      "status": "PASS"
+    },
+    {
+      "seed": 42,
+      "arm": "O144",
+      "kind": "main",
+      "status": "PASS"
+    },
+    {
+      "seed": 42,
+      "arm": "S72",
+      "kind": "main",
+      "status": "PASS"
+    }
+  ],
+  "complete_seeds": [
+    42
+  ],
+  "history_unchanged": true,
+  "historical_files": 774,
+  "stage_A": {
+    "status": "PASS",
+    "fixed_policy_points": 7,
+    "state_policy_points": 28,
+    "MC_samples_per_state_method": 10000,
+    "MC_total_estimates": 840000,
+    "MC_tolerance": "6 exact-distribution standard errors + 1e-12, mean/covariance moments/cosine; fixed seed, no retries",
+    "max_finite_difference_error": 1.0393547134057712e-11,
+    "max_oracle_mean_error": 1.915134717478395e-15,
+    "conditional_sparse_mean_equals_full_all_groups": true,
+    "cov_sparse_equals_cov_full_plus_deletion_variance": true,
+    "zero_cosine_rule": "norm <= 1e-14 maps cosine to 0; oracle-zero would also map to 0; report zero-vector probability"
+  },
+  "optimizer_updates": 372,
+  "evaluator_conditions": 2400,
+  "separate_monitor_reward_enumerations": 1616,
+  "interruption": {
+    "execution": "STOPPED_AFTER_USER_INTERRUPTION",
+    "complete_seed": 42,
+    "complete_smoke_runs": 3,
+    "complete_main_runs": 5,
+    "partial_seed": 43,
+    "partial_arm": "O48",
+    "observed_partial_updates": 46,
+    "observed_partial_training_conditions": 184,
+    "last_partial_monitor_group": 44,
+    "last_partial_monitor_J": 0.08771827178625502,
+    "partial_monitor_reward_enumerations": 192,
+    "partial_python_exit_code": null,
+    "seed44_started": false,
+    "retraining_attempts": 0,
+    "reason_not_resumed": "no live process/checkpoint+optimizer state; task requires stopping on incomplete run, no silent rerun",
+    "all_observed_updates_including_partial": 418,
+    "all_observed_training_conditions_including_partial": 2584,
+    "partial_files_sha256": {
+      "round3_credit_assignment/runs/seed43/O48_main/config.json": "ef63292a21574f1f529705e73f6a5ae7cc58b11dc3f184f5caf3af583e2dda93",
+      "round3_credit_assignment/runs/seed43/O48_main/curve.jsonl": "7f0a00b52eafcd51d4c6721841b8623c3e92a9272a0c65639cd60ae6bf660393",
+      "round3_credit_assignment/runs/seed43/O48_main/steps.jsonl": "59d2c93c069fb5441ca1ec3c812d56984307104b3d89158f3246ebf0121071c9"
+    }
+  }
+}

@@ -58,3 +58,19 @@ sim_results/__pycache__/
 weight-space-rsi/
 
 _remote-snapshot/
+
+.venv-round1/
+
+.cache-round1/
+
+**/__pycache__/
+
+runs/**/adapter/
+
+round1_results/.sync-tmp/
+
+**/adapter/
+
+**/.venv-plots/
+
+sync/.publication*/

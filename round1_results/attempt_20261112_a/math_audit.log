@@ -1,0 +1,2 @@
+PASS: exact sparse-LOO policy gradient == finite-difference objective gradient
+PASS: 24 gradient coordinates; all four contexts; full and sparse PG; deletion differs from zero

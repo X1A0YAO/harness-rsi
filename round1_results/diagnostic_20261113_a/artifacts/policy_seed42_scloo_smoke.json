@@ -1,0 +1,350 @@
+{
+  "label": "seed42_scloo_smoke",
+  "seed": 42,
+  "name": "scloo_smoke",
+  "states": [
+    {
+      "state": [
+        0,
+        0
+      ],
+      "components": [
+        {
+          "component": 0,
+          "correct_action": 0,
+          "logits": [
+            23.688814163208008,
+            23.939655303955078
+          ],
+          "probabilities": [
+            0.4376164765472868,
+            0.5623835234527133
+          ],
+          "sampling_softmax_fp32": [
+            0.4376164674758911,
+            0.5623835325241089
+          ],
+          "correct_probability": 0.4376164765472868,
+          "entropy_bits": 0.988741599433451,
+          "greedy_action": 1
+        },
+        {
+          "component": 1,
+          "correct_action": 1,
+          "logits": [
+            29.373947143554688,
+            31.27029800415039
+          ],
+          "probabilities": [
+            0.13052204267654147,
+            0.8694779573234587
+          ],
+          "sampling_softmax_fp32": [
+            0.13052204251289368,
+            0.8694779872894287
+          ],
+          "correct_probability": 0.8694779573234587,
+          "entropy_bits": 0.5588681528386508,
+          "greedy_action": 1
+        }
+      ],
+      "combinations": [
+        {
+          "actions": [
+            0,
+            0
+          ],
+          "probability": 0.057118596427862676,
+          "reward": 0.0
+        },
+        {
+          "actions": [
+            0,
+            1
+          ],
+          "probability": 0.3804978801194242,
+          "reward": 0.95
+        },
+        {
+          "actions": [
+            1,
+            0
+          ],
+          "probability": 0.0734034462486788,
+          "reward": -0.7
+        },
+        {
+          "actions": [
+            1,
+            1
+          ],
+          "probability": 0.4889800772040345,
+          "reward": 0.0
+        }
+      ],
+      "expected_reward": 0.3100905737393778,
+      "greedy_reward": 0.0
+    },
+    {
+      "state": [
+        0,
+        1
+      ],
+      "components": [
+        {
+          "component": 0,
+          "correct_action": 1,
+          "logits": [
+            22.576255798339844,
+            22.607982635498047
+          ],
+          "probabilities": [
+            0.49206895597654016,
+            0.5079310440234599
+          ],
+          "sampling_softmax_fp32": [
+            0.49206894636154175,
+            0.5079310536384583
+          ],
+          "correct_probability": 0.5079310440234599,
+          "entropy_bits": 0.9998184971415571,
+          "greedy_action": 1
+        },
+        {
+          "component": 1,
+          "correct_action": 0,
+          "logits": [
+            28.682947158813477,
+            30.02049446105957
+          ],
+          "probabilities": [
+            0.20791369316881414,
+            0.7920863068311859
+          ],
+          "sampling_softmax_fp32": [
+            0.20791368186473846,
+            0.7920863628387451
+          ],
+          "correct_probability": 0.20791369316881414,
+          "entropy_bits": 0.7374758688597576,
+          "greedy_action": 1
+        }
+      ],
+      "combinations": [
+        {
+          "actions": [
+            0,
+            0
+          ],
+          "probability": 0.10230787393080508,
+          "reward": 0.0
+        },
+        {
+          "actions": [
+            0,
+            1
+          ],
+          "probability": 0.38976108204573506,
+          "reward": -0.7
+        },
+        {
+          "actions": [
+            1,
+            0
+          ],
+          "probability": 0.10560581923800907,
+          "reward": 0.95
+        },
+        {
+          "actions": [
+            1,
+            1
+          ],
+          "probability": 0.40232522478545085,
+          "reward": 0.0
+        }
+      ],
+      "expected_reward": -0.17250722915590588,
+      "greedy_reward": 0.0
+    },
+    {
+      "state": [
+        1,
+        0
+      ],
+      "components": [
+        {
+          "component": 0,
+          "correct_action": 1,
+          "logits": [
+            20.94675636291504,
+            20.836246490478516
+          ],
+          "probabilities": [
+            0.5275993858561412,
+            0.4724006141438588
+          ],
+          "sampling_softmax_fp32": [
+            0.5275993943214417,
+            0.47240063548088074
+          ],
+          "correct_probability": 0.4724006141438588,
+          "entropy_bits": 0.9978010055844202,
+          "greedy_action": 0
+        },
+        {
+          "component": 1,
+          "correct_action": 1,
+          "logits": [
+            29.41234016418457,
+            29.809783935546875
+          ],
+          "probabilities": [
+            0.4019266559242308,
+            0.5980733440757692
+          ],
+          "sampling_softmax_fp32": [
+            0.4019266664981842,
+            0.5980733633041382
+          ],
+          "correct_probability": 0.5980733440757692,
+          "entropy_bits": 0.9720664650087727,
+          "greedy_action": 1
+        }
+      ],
+      "combinations": [
+        {
+          "actions": [
+            0,
+            0
+          ],
+          "probability": 0.21205625682483675,
+          "reward": -0.7
+        },
+        {
+          "actions": [
+            0,
+            1
+          ],
+          "probability": 0.31554312903130444,
+          "reward": 0.0
+        },
+        {
+          "actions": [
+            1,
+            0
+          ],
+          "probability": 0.18987039909939407,
+          "reward": 0.0
+        },
+        {
+          "actions": [
+            1,
+            1
+          ],
+          "probability": 0.28253021504446474,
+          "reward": 0.95
+        }
+      ],
+      "expected_reward": 0.11996432451485575,
+      "greedy_reward": 0.0
+    },
+    {
+      "state": [
+        1,
+        1
+      ],
+      "components": [
+        {
+          "component": 0,
+          "correct_action": 0,
+          "logits": [
+            20.873910903930664,
+            20.719181060791016
+          ],
+          "probabilities": [
+            0.5386054693290169,
+            0.4613945306709831
+          ],
+          "sampling_softmax_fp32": [
+            0.5386054515838623,
+            0.4613945484161377
+          ],
+          "correct_probability": 0.5386054693290169,
+          "entropy_bits": 0.9956953828200965,
+          "greedy_action": 0
+        },
+        {
+          "component": 1,
+          "correct_action": 0,
+          "logits": [
+            29.679292678833008,
+            30.11069679260254
+          ],
+          "probabilities": [
+            0.3937910920565345,
+            0.6062089079434655
+          ],
+          "sampling_softmax_fp32": [
+            0.3937910795211792,
+            0.6062089204788208
+          ],
+          "correct_probability": 0.3937910920565345,
+          "entropy_bits": 0.9672025445979229,
+          "greedy_action": 1
+        }
+      ],
+      "combinations": [
+        {
+          "actions": [
+            0,
+            0
+          ],
+          "probability": 0.21209803595469587,
+          "reward": 0.95
+        },
+        {
+          "actions": [
+            0,
+            1
+          ],
+          "probability": 0.32650743337432103,
+          "reward": 0.0
+        },
+        {
+          "actions": [
+            1,
+            0
+          ],
+          "probability": 0.18169305610183864,
+          "reward": 0.0
+        },
+        {
+          "actions": [
+            1,
+            1
+          ],
+          "probability": 0.27970147456914446,
+          "reward": -0.7
+        }
+      ],
+      "expected_reward": 0.005702101958559969,
+      "greedy_reward": 0.0
+    }
+  ],
+  "mean_expected_reward": 0.0658124427642219,
+  "mean_greedy_reward": 0.0,
+  "mean_correct_probability": [
+    0.4891384010109056,
+    0.5173140216561442
+  ],
+  "mean_entropy_bits": [
+    0.9955141212448813,
+    0.808903257826276
+  ],
+  "recorded_final_greedy_reward": 0.0,
+  "greedy_replay_matches": true,
+  "updates": 4,
+  "training_conditions": 32,
+  "training_update_wall_seconds": 4.87762198100063
+}
