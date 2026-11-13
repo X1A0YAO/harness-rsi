@@ -7,6 +7,12 @@ The goal is a reproducible ACL research paper on reinforcement learning for harn
 improvement. Current evidence is a **synthetic pilot**, not a completed paper or a
 validated real-Harness method. The recommendation remains **MODIFY**.
 
+The current [research route v2](RESEARCH_ROUTE.md) asks **when component attribution
+is worth its cost, and whether the Proposer learns transferable harness improvement**.
+It does not presume S-CLOO must win. The next proposed step is a reviewed
+[same-model/interface bottleneck diagnosis](paper/BOTTLENECK_DIAGNOSTICS_PREREG.md),
+not an automatically launched method experiment. No new training is approved.
+
 Round 3 verified exact credit-estimator gradients at seven frozen policy points.
 All three estimators are unbiased; Full-LOO has lower logit-space variance than
 Sparse-LOO. Only seed 42 completed all five training arms. At 576 training evaluator

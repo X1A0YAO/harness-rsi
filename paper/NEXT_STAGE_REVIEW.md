@@ -1,5 +1,11 @@
 # Next-stage review package — not executed
 
+**Route update v2 (2026-11-13):** the human-directed RESEARCH_ROUTE.md places
+same-model/interface supervised and exact-reward positive controls first; see
+BOTTLENECK_DIAGNOSTICS_PREREG.md. The residual-credit CPU gate below remains a
+candidate for later review, not the next selected or authorized phase. No new run
+is approved by this document.
+
 Status: proposal only. Prior task stops on the interrupted run; do not rerun seed43,
 silently restart an output directory, launch a new training arm or enter real Harness.
 Large experiments always require explicit human approval. No paid API is requested.

@@ -67,11 +67,88 @@
       "raw_norm_max": 18.135831832885742
     }
   ],
+  "state_component_diagnostics": [
+    {
+      "arm": "O48",
+      "improved_correct_probability_pairs": 4,
+      "total_pairs": 8,
+      "PROMPT_probability_zero_shifts_by_state": [
+        0.05289255651664149,
+        0.036240290464108815,
+        0.02847123501007265,
+        0.027317814598511347
+      ],
+      "PROMPT_discrimination_initial": -0.014897790745774131,
+      "PROMPT_discrimination_final": -0.007148367925288335
+    },
+    {
+      "arm": "S48",
+      "improved_correct_probability_pairs": 4,
+      "total_pairs": 8,
+      "PROMPT_probability_zero_shifts_by_state": [
+        0.25504054710796537,
+        0.20240743841111186,
+        0.17344284735084758,
+        0.17003083459022983
+      ],
+      "PROMPT_discrimination_initial": -0.014897790745774131,
+      "PROMPT_discrimination_final": 0.009712757222343882
+    },
+    {
+      "arm": "F48",
+      "improved_correct_probability_pairs": 4,
+      "total_pairs": 8,
+      "PROMPT_probability_zero_shifts_by_state": [
+        0.11736759091101995,
+        0.06257948256792734,
+        0.06484292265563962,
+        0.055570934082840084
+      ],
+      "PROMPT_discrimination_initial": -0.014897790745774131,
+      "PROMPT_discrimination_final": 0.0078602691393726
+    },
+    {
+      "arm": "O144",
+      "improved_correct_probability_pairs": 4,
+      "total_pairs": 8,
+      "PROMPT_probability_zero_shifts_by_state": [
+        0.2323866575736276,
+        0.09505739370769783,
+        0.07764851619462954,
+        0.12120403346583797
+      ],
+      "PROMPT_discrimination_initial": -0.014897790745774131,
+      "PROMPT_discrimination_final": 0.07554459982279493
+    },
+    {
+      "arm": "S72",
+      "improved_correct_probability_pairs": 4,
+      "total_pairs": 8,
+      "PROMPT_probability_zero_shifts_by_state": [
+        0.2679191719893003,
+        0.1710143184099272,
+        0.1367664231838871,
+        0.17191395755423522
+      ],
+      "PROMPT_discrimination_initial": -0.014897790745774131,
+      "PROMPT_discrimination_final": 0.05112840322908646
+    }
+  ],
   "input_sha256": {
     "round3_credit_assignment/gradient_exact.json": "e4e8ad3036e7592308c8d5ce9354034e23d325026b876dfe2d8d801b0176cdc1",
     "round3_credit_assignment/learning_results.csv": "0ac1f4d41a729aff574ddd3cf14c3d72a880b367bc3de82c0f0d60b386133eba",
     "round3_credit_assignment/AUDIT.json": "7da244749570216559b84b0449c54d46213f69e993e5710a563fdb2745b4010c",
     "round3_credit_assignment/INTERRUPTION_STATUS.json": "6359efa593cff69ff9da3acc34429189f6aa8f4b4e7d3126510481ca060b5545",
-    "round2_ppo_kl_pilot/paired_effects.json": "622ef7636dcfa1fa3b57663f76e6385d6bbf5f63513026f5cbcdf60c965727ca"
+    "round2_ppo_kl_pilot/paired_effects.json": "622ef7636dcfa1fa3b57663f76e6385d6bbf5f63513026f5cbcdf60c965727ca",
+    "round3_credit_assignment/runs/seed42/O48_main/config.json": "3b55fbdd15853099587571b0fd6146a3034c0fc03c9dd12739ec620c42dcb5b8",
+    "round3_credit_assignment/runs/seed42/O48_main/summary.json": "765937e03edb401bcb64638a0f53dec7211dce7635ec9ed1a23c0af45fab7796",
+    "round3_credit_assignment/runs/seed42/S48_main/config.json": "c3f73a3aaf2621711052b5847f6febc522c704004c7f153f98678af492398756",
+    "round3_credit_assignment/runs/seed42/S48_main/summary.json": "c689447e6132c4b48d7a7ab86f73fe412ff1080dbb38ea17b6592945e29cce36",
+    "round3_credit_assignment/runs/seed42/F48_main/config.json": "375f24fe0f0a7a32cf7547b32ed0e3e10e8ddd829d9e47b258fd23a40c4372c9",
+    "round3_credit_assignment/runs/seed42/F48_main/summary.json": "2bbb9e9646a6feaeb355fc0198057081d62b905fdc96e36cadb06df08937a130",
+    "round3_credit_assignment/runs/seed42/O144_main/config.json": "0ad0852671ed3a3882d0f3b48a556ad8ae2eef173c4cecd34e472674b999340c",
+    "round3_credit_assignment/runs/seed42/O144_main/summary.json": "6905f71af837d9e5e8074f2671610afa2bc2a678c21a2be1417fb45e586e0668",
+    "round3_credit_assignment/runs/seed42/S72_main/config.json": "5650ac12c61c01013656c458e2172ad6be465d127fbecaff16b366e94286d825",
+    "round3_credit_assignment/runs/seed42/S72_main/summary.json": "3839a5abcbb90728b2274af22d5478d17073e5ff96c4be533047eb4c8bfb5abc"
   }
 }

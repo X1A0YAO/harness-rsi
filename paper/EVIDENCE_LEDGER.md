@@ -1,5 +1,9 @@
 # Evidence ledger — 2026-11-13
 
+Current decision framework: [research route v2](../RESEARCH_ROUTE.md), updated at
+the researcher's request without starting another experiment. Bottleneck positive
+controls are the next review proposal; residual credit remains an untested candidate.
+
 This is the current claim register, not a declaration that an ACL paper is ready.
 The latest empirical evidence is the saved local artifact, not earlier research intent.
 No new training or reward queries were run to prepare this ledger.
@@ -41,6 +45,17 @@ not a result. Historical literature claims of an unoccupied niche are not renewe
 in both F48and S48, versus46/48in O48. This is direct evidence of frequent nonlinear
 optimizer preprocessing, not a causal explanation of the performance gap. It adds
 no new training or reward samples and hashes the original numerical inputs.
+
+The same recount verifies that each of the five complete arms improves only4of8
+state-component correct-action probabilities. For every arm, PROMPT's probability
+of output0increases in all four states. This is compatible with a common response
+preference rather than reliable conditional rule learning. It does not exclude some
+conditional improvement (the contrast also changes), or identify a capacity limit.
+
+Publication note: root PUBLICATION_MANIFEST.json identifies the first complete pilot
+snapshot (commit d7f0260). The later goal/route update is a separate additive commit
+with paper/ROUTE_V2_MANIFEST.json; the old publication manifest is historical, not a
+claim that mutable research documents can never change.
 
 ## Work remaining before paper completion
 

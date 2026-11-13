@@ -1,0 +1,39 @@
+{
+    "kind":  "route_v2_additive_update",
+    "base_commit":  "d7f0260ed808d9f9c8a8f2bd53181d0f94a52cb1",
+    "training_started":  false,
+    "files":  [
+                  {
+                      "path":  "README.md",
+                      "sha256":  "80c7bdb8e7c31d3e0b7db75d2132e1b1b7375f9305eb42f77b9cbe66b3b16c7d"
+                  },
+                  {
+                      "path":  "RESEARCH_ROUTE.md",
+                      "sha256":  "41cea47b6de25185290238c8df35789828f3c2ef544e82e2fffe720f6db6f43e"
+                  },
+                  {
+                      "path":  "paper/BOTTLENECK_DIAGNOSTICS_PREREG.md",
+                      "sha256":  "24815b20c2d5307a3a607335ee6e2682fff87e1769b0c500a4e3a2a8a4644d1a"
+                  },
+                  {
+                      "path":  "paper/NEXT_STAGE_REVIEW.md",
+                      "sha256":  "937cac8f9cc12774679480919d460403eec794559ec85624b2fb051351762afb"
+                  },
+                  {
+                      "path":  "paper/EVIDENCE_LEDGER.md",
+                      "sha256":  "e1e3eeadb4a405882c68a97eec74aef7ff92907f4861188778fd075f9d669884"
+                  },
+                  {
+                      "path":  "paper/VERIFIED_EVIDENCE.json",
+                      "sha256":  "54e1849eafcac236ee9e0d49b8530316a808e5b17d8d78af2e6806088823a3bd"
+                  },
+                  {
+                      "path":  "paper/review_evidence.py",
+                      "sha256":  "592b7d80f070d51bd9795f37a555e73b640844ed5e2526750dbf78d8c69d6e3a"
+                  },
+                  {
+                      "path":  "paper/review_evidence.log",
+                      "sha256":  "f4f1395fce9e971c25acde29276f4917ca1240ea9c8e698d835e63c5a4a7023f"
+                  }
+              ]
+}
