@@ -1,0 +1,12 @@
+{
+  "status": "PASS_SYNTAX_AND_ADMISSION_ONLY",
+  "torch_imported": false,
+  "gpu_allocations": 0,
+  "real_model_loads": 0,
+  "false_approval_denied": true,
+  "uint64_not_available_sentinel": 18446744073709551615,
+  "sentinel_format_result": "17179869184.00 GiB",
+  "sentinel_interpretation": "Consistent with logged value;raw NVML field was not captured in failed process.",
+  "plan_sha256": "0c8c944ecb247911525644367578b18d52ef7cf810efed9cff7fe18851e1e058",
+  "rejection_stderr": "Traceback (most recent call last):\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/allocator_probe_v1/probe.py\", line 125, in <module>\n    raise SystemExit(main())\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/allocator_probe_v1/probe.py\", line 91, in main\n    validate(json.loads(approval_path.read_text()))\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/allocator_probe_v1/probe.py\", line 34, in validate\n    raise PermissionError('Separate explicit approval of this allocation-only plan required')\nPermissionError: Separate explicit approval of this allocation-only plan required\n"
+}

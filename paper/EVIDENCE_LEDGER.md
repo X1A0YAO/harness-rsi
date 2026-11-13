@@ -103,3 +103,12 @@ non-PyTorch usage figure; that figure is not accepted as measured memory use.
 No retry occurred. This establishes a captured allocation failure, not the original
 SIGBUS root cause or a model-capacity bound. See load_diagnostic_v1/REPORT.md and
 EXECUTION_AUDIT.json; the audit PASS concerns failure accounting, not model success.
+
+Further read-only source inspection: the installed Torch git commit formats the
+NVML process memory field directly. NVIDIA documents an unavailable WDDM value;
+formatting unsigned64(-1)asGiB reproduces17179869184.00exactly in aCPU check. This is
+consistent with a sentinel-display explanation, not measured hidden memory, and
+does not explain the allocation failure. No rawNVML return was captured from the
+failed process. Primary-source links and an unexecuted minimal allocator contrast
+are recorded in bottleneck_diagnostics/allocator_probe_v1/REVIEW.md; no newGPU or
+model call accompanies this source investigation.

@@ -6,6 +6,10 @@ Follow-up: the separately approved load-only diagnostic completed threeCPU readi
 probes, then failed its singleGPU load in caching_allocator_warmup with CUDA OOM.
 No forward or training update occurred. See [the execution report](load_diagnostic_v1/REPORT.md).
 The [original review](load_diagnostic_v1/REVIEW.md) is preserved as pre-execution context.
+
+Read-only source follow-up explains why the enormous reported memory number is
+consistent with an unavailable NVML sentinel. A separately reviewable, unexecuted
+[allocation-only contrast](allocator_probe_v1/REVIEW.md) uses no models or training.
 On2026-11-13the researcher explicitly approved the98-update scope. The single attempt
 terminated with Bus error during checkpoint loading, before any gate or update.
 No retry, learning curve or model-performance conclusion is available. Raw manifest

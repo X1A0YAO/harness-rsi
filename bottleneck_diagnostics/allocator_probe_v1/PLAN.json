@@ -1,0 +1,28 @@
+{
+  "status": "PENDING_NEW_HUMAN_APPROVAL",
+  "modes": [
+    "False",
+    "True"
+  ],
+  "sizes_bytes": [
+    65536,
+    67108864,
+    1719664640
+  ],
+  "maximum_live_tensor_payload_bytes": 1719664640,
+  "maximum_workers": 2,
+  "maximum_explicit_tensor_allocation_requests": 6,
+  "model_loads": 0,
+  "training_updates": 0,
+  "backward_calls": 0,
+  "paid_api_calls": 0,
+  "worker_timeout_seconds": 240,
+  "overall_timeout_seconds": 600,
+  "kill_grace_seconds": 30,
+  "source_sha256": {
+    "probe.py": "df226c4aaf1fde792690d474166ffaaf49857330a3e5b7efab12f245ed8648e9",
+    "launch.sh": "907adc975e06fccb0c3510770fddab25981b56a44dc7447980f613a9c4346102",
+    "prepare_and_validate.py": "489750f6ea76374f34218e0e973b9f17297b96d0650ca01c4d6448b3afa84d29"
+  },
+  "note": "Tensor requests only;CUDA context,allocator granularity and internal retries are additional.Each size released before next;first exception stops that arm;signal/timeout stops whole sequence."
+}
