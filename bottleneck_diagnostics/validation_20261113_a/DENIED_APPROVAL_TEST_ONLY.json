@@ -1,0 +1,7 @@
+{
+  "approved": false,
+  "contract_sha256": "64de40de4863e58ab43091c747635269626e2b3a6f58fc0dc7f1920cffed7903",
+  "run_id": "bottleneck_v1_seed42_20261113",
+  "max_total_updates": 98,
+  "human_message_reference": "CPU denial test only; NOT consent"
+}

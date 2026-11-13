@@ -13,6 +13,11 @@ It does not presume S-CLOO must win. The next proposed step is a reviewed
 [same-model/interface bottleneck diagnosis](paper/BOTTLENECK_DIAGNOSTICS_PREREG.md),
 not an automatically launched method experiment. No new training is approved.
 
+The diagnostic now has a [reviewable implementation and CPU validation](bottleneck_diagnostics/IMPLEMENTATION_REVIEW.md).
+Its frozen contract remains pending human approval: seed42only, at most98updates
+including two gates, with a30-minute timeout. No Qwen/GPU run has been performed
+for this implementation; CPU gradient/admission checks are not positive-control results.
+
 Round 3 verified exact credit-estimator gradients at seven frozen policy points.
 All three estimators are unbiased; Full-LOO has lower logit-space variance than
 Sparse-LOO. Only seed 42 completed all five training arms. At 576 training evaluator

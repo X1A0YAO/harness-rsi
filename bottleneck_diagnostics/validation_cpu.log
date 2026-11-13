@@ -1,0 +1,28 @@
+/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/test_cpu.py:68: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  assert abs(float(objective(shifted, method)-value)) < 1e-12
+{
+  "status": "PASS",
+  "scope": "CPU_OBJECTIVE_AND_ADMISSION_ONLY",
+  "cuda_initialized": false,
+  "Qwen_loaded": false,
+  "optimizer_updates": 0,
+  "logit_tables": 10,
+  "finite_difference_coordinates": 320,
+  "max_finite_difference_error": 2.8390505224518137e-11,
+  "max_enumeration_value_or_gradient_error": 9.71445146547012e-17,
+  "checks": [
+    "canonical labels and original None deletion semantics",
+    "both objectives:10 CPU logit tables, analytic/FD gradients, sign, shift invariance, exact reward enumeration",
+    "shared CPU parameter Jacobian chain rule and loss averaging /8 versus /4",
+    "success requires all8 correct probabilities; common output bias has zero discrimination",
+    "fixed seed/98updates, approval denial, mismatched scope rejection, no overwrite",
+    "unapproved CLI rejects before importing Torch or GPU runtime in a fresh process"
+  ],
+  "unapproved_child": {
+    "rejected": true,
+    "error": "FileNotFoundError",
+    "torch_imported": false,
+    "gpu_runtime_imported": false
+  }
+}

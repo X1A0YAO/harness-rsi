@@ -1,0 +1,3 @@
+runs/**/adapter/
+__pycache__/
+human_approval*.json

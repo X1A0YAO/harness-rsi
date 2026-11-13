@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "run_id": "bottleneck_v1_seed42_20261113",
+  "seed": 42,
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "model": "Qwen/Qwen3-1.7B",
+  "rank": 8,
+  "alpha": 16,
+  "learning_rate": 1e-05,
+  "grad_norm_cap": 1.0,
+  "max_total_updates": 98,
+  "wall_timeout_seconds": 1800,
+  "run_order": [
+    [
+      "CE_gate",
+      "CE",
+      1
+    ],
+    [
+      "CE_main",
+      "CE",
+      48
+    ],
+    [
+      "EXACT_J_gate",
+      "EXACT_J",
+      1
+    ],
+    [
+      "EXACT_J_main",
+      "EXACT_J",
+      48
+    ]
+  ],
+  "joint_forward_pairs_per_update": 8,
+  "monitor_every_updates": 4,
+  "cuda_required": true,
+  "clip_ratio": null,
+  "beta": 0,
+  "permission_state": "PENDING_HUMAN_APPROVAL",
+  "source_sha256": {
+    "harness_rsi_bottleneck_diagnostics.py": "2df7d552f15eab0d92bbb9e9234c46a13928f68e298d96135708f95d85a844d7",
+    "bottleneck_diagnostics/contract.py": "f68d7e211cf0b3fe22adfcecf1045c204cd8b06de1e5d482f774cd2a66f43442",
+    "bottleneck_diagnostics/objectives.py": "1f665a661fdc874bb4e6ad40866d3c6250b1208b92c27cd8885cd9e2cbb5fc76",
+    "bottleneck_diagnostics/runtime.py": "f77af1746bd1ed280b2326845e7dcf25d3939608a30690578d06a6e052f118b5",
+    "bottleneck_diagnostics/test_cpu.py": "bd580241c5ff55b4e3d5998629540f5929823c8d9ef48f06dc06eab677860e64",
+    "bottleneck_diagnostics/launch_approved.sh": "ee5208150456ec3b9baba055328c26c1b150684b30524f6562295c62ca48ef50",
+    "bottleneck_diagnostics/prepare_contract.py": "052fe11dc136c72ca693a3b65bca17d785dd9dff055b40a4859e4bb55f5638df",
+    "bottleneck_diagnostics/validate_cpu.sh": "a6f2b46d51267b843f304618d94f684c57681485397042adca7b83252b71faf6",
+    "harness_rsi_4060_smoke.py": "0af043c0fb9c0bc0b4380b96702f502b68bd59bd41f819cb692da03d31f28f98",
+    "paper/BOTTLENECK_DIAGNOSTICS_PREREG.md": "24815b20c2d5307a3a607335ee6e2682fff87e1769b0c500a4e3a2a8a4644d1a"
+  },
+  "cpu_gate_path": "bottleneck_diagnostics/validation_20261113_a/CPU_GATE.json",
+  "cpu_gate_sha256": "521d3b8df8bdfd733916b54b5391e4c7f32bba2df9223cac5186852af067c725"
+}

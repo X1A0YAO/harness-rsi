@@ -4,6 +4,12 @@ Current decision framework: [research route v2](../RESEARCH_ROUTE.md), updated a
 the researcher's request without starting another experiment. Bottleneck positive
 controls are the next review proposal; residual credit remains an untested candidate.
 
+Implementation progress: the [positive-control runner](../bottleneck_diagnostics/IMPLEMENTATION_REVIEW.md)
+now has CPU numerical/admission validation (320finite-difference coordinates; no
+model loaded or updated). Its frozen98-update/30-minute contract is still pending
+human approval. This engineering gate is not a positive-control training result
+and does not resolve any empirical capacity or optimization question below.
+
 This is the current claim register, not a declaration that an ACL paper is ready.
 The latest empirical evidence is the saved local artifact, not earlier research intent.
 No new training or reward queries were run to prepare this ledger.

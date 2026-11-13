@@ -1,0 +1,118 @@
+{
+  "status": "CPU_VALIDATED_GPU_PENDING_REVIEW",
+  "new_model_updates": 0,
+  "contract_sha256": "64de40de4863e58ab43091c747635269626e2b3a6f58fc0dc7f1920cffed7903",
+  "scope": "seed42;98updates including2gates;1800seconds max if approved",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3869,
+      "sha256": "207190aa99984b85c4861d62f0fc0812106ae412bb092f61af9280e618b8f4e6"
+    },
+    {
+      "path": "bottleneck_diagnostics/IMPLEMENTATION_REVIEW.md",
+      "bytes": 5611,
+      "sha256": "228cf4240d68ef042cddc9e2ede667465e8fe721e2ee3f15e0c3a092039a502a"
+    },
+    {
+      "path": "bottleneck_diagnostics/README.md",
+      "bytes": 1309,
+      "sha256": "a4252ae2127edb0e29245ff814ea95dfda35ca39329653634ff5edf1d406decb"
+    },
+    {
+      "path": "bottleneck_diagnostics/RUN_CONTRACT.json",
+      "bytes": 2035,
+      "sha256": "64de40de4863e58ab43091c747635269626e2b3a6f58fc0dc7f1920cffed7903"
+    },
+    {
+      "path": "bottleneck_diagnostics/check_preflight.py",
+      "bytes": 1811,
+      "sha256": "afd8736f56c24c62ecdba82538791419524755791f4548fe6769d2dd3a411210"
+    },
+    {
+      "path": "bottleneck_diagnostics/check_preflight.sh",
+      "bytes": 225,
+      "sha256": "51a91cf762756cd34ba87b3d7801598f4803968da5c36f854b6bacb40b9b541a"
+    },
+    {
+      "path": "bottleneck_diagnostics/contract.py",
+      "bytes": 3221,
+      "sha256": "f68d7e211cf0b3fe22adfcecf1045c204cd8b06de1e5d482f774cd2a66f43442"
+    },
+    {
+      "path": "bottleneck_diagnostics/launch_approved.sh",
+      "bytes": 481,
+      "sha256": "ee5208150456ec3b9baba055328c26c1b150684b30524f6562295c62ca48ef50"
+    },
+    {
+      "path": "bottleneck_diagnostics/objectives.py",
+      "bytes": 3038,
+      "sha256": "1f665a661fdc874bb4e6ad40866d3c6250b1208b92c27cd8885cd9e2cbb5fc76"
+    },
+    {
+      "path": "bottleneck_diagnostics/prepare_contract.py",
+      "bytes": 859,
+      "sha256": "052fe11dc136c72ca693a3b65bca17d785dd9dff055b40a4859e4bb55f5638df"
+    },
+    {
+      "path": "bottleneck_diagnostics/record_package.py",
+      "bytes": 1646,
+      "sha256": "112f09bf88ac9e935df3d6f423f54dae4654afec2f1eb67a28c51ddcfe260eb7"
+    },
+    {
+      "path": "bottleneck_diagnostics/record_package.sh",
+      "bytes": 127,
+      "sha256": "db186f78d523ed0f8f5c8944c7920998cfc2186087e74a669d9e4eefbf2e04a8"
+    },
+    {
+      "path": "bottleneck_diagnostics/runtime.py",
+      "bytes": 10213,
+      "sha256": "f77af1746bd1ed280b2326845e7dcf25d3939608a30690578d06a6e052f118b5"
+    },
+    {
+      "path": "bottleneck_diagnostics/test_cpu.py",
+      "bytes": 9025,
+      "sha256": "bd580241c5ff55b4e3d5998629540f5929823c8d9ef48f06dc06eab677860e64"
+    },
+    {
+      "path": "bottleneck_diagnostics/validate_cpu.sh",
+      "bytes": 465,
+      "sha256": "a6f2b46d51267b843f304618d94f684c57681485397042adca7b83252b71faf6"
+    },
+    {
+      "path": "bottleneck_diagnostics/validation_20261113_a/CPU_GATE.json",
+      "bytes": 3359,
+      "sha256": "521d3b8df8bdfd733916b54b5391e4c7f32bba2df9223cac5186852af067c725"
+    },
+    {
+      "path": "bottleneck_diagnostics/validation_20261113_a/DENIED_APPROVAL_TEST_ONLY.json",
+      "bytes": 250,
+      "sha256": "0c3e64b7d4c7bfa2e21aefca934ca3c7ae9e02f1bc1b3dd0370631316d0e24aa"
+    },
+    {
+      "path": "bottleneck_diagnostics/validation_20261113_a/ENVIRONMENT.json",
+      "bytes": 234,
+      "sha256": "7462cb86cda7f5a31acb0f40cdeb808fd2360321b441b37a9bf354dc1fc461dd"
+    },
+    {
+      "path": "bottleneck_diagnostics/validation_20261113_a/PREFLIGHT_GATE.json",
+      "bytes": 386,
+      "sha256": "817b5e9d178d80a90fc516be384d8f8e309659bcd4aa407f1378c92d62c86c7a"
+    },
+    {
+      "path": "bottleneck_diagnostics/validation_20261113_a/VALIDATION_REPORT.md",
+      "bytes": 1116,
+      "sha256": "bac34875d2b8bdc8575139d34d26f01760b297652a7e07bfc9ff87db9923823c"
+    },
+    {
+      "path": "bottleneck_diagnostics/validation_cpu.log",
+      "bytes": 1390,
+      "sha256": "ecc57125320a49f454bddeae38e310700cb1bc6cff071850d404d27f6f82460b"
+    },
+    {
+      "path": "harness_rsi_bottleneck_diagnostics.py",
+      "bytes": 1376,
+      "sha256": "2df7d552f15eab0d92bbb9e9234c46a13928f68e298d96135708f95d85a844d7"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS_POST_CONTRACT_DENIAL",
+  "contract_sha256": "64de40de4863e58ab43091c747635269626e2b3a6f58fc0dc7f1920cffed7903",
+  "historical_input_hashes_unchanged": true,
+  "child": {
+    "exception": "PermissionError",
+    "message": "Human approval is not recorded",
+    "torch_imported": false,
+    "runtime_imported": false
+  },
+  "new_GPU_runs": 0,
+  "new_model_updates": 0
+}
