@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/gradient_mismatch_cpu_v1/analyze.py", line 31, in <module>
+    assert abs(rel-gate['relative_l2'])<1e-12 and abs(cos-gate['cosine'])<1e-12
+AssertionError

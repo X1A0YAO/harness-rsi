@@ -1,0 +1,15 @@
+{
+  "scope": "Read existing saved CPU arrays only; do not retry stopped experiment",
+  "checkpoints": [0, 16],
+  "max_input_checkpoints": 2,
+  "timeout_seconds": 300,
+  "model_loads": 0,
+  "model_forwards": 0,
+  "model_backwards": 0,
+  "optimizer_creations": 0,
+  "optimizer_updates": 0,
+  "new_history_maps": 0,
+  "paid_api_calls": 0,
+  "automatic_retries": 0,
+  "stop_conditions": "hash/shape/nonfinite/audit mismatch or timeout; preserve failure; never change original 5% gate"
+}

@@ -1,0 +1,5 @@
+# Deterministic audit correction, preserved failed attempt
+
+The first saved-array script stopped at an audit assertion, before writing RESULTS.json. It cast the recorded float32 raw gradient to float64 and then required its recomputed norm/cosine to equal the original float32-norm-based gate scalars to 1e-12. That comparison mixes arithmetic definitions. Its analysis.log and source are preserved. The inline WSL shell wrapper also failed to capture the exit code correctly; its empty exit_code file is not evidence of success.
+
+The corrected script separately reproduces the original dtype gate and performs float64 error decomposition. The original gate still must match at 1e-12; the original 5% training threshold is unchanged. A script-file wrapper captures the actual corrected exit code. This is a deterministic software-audit correction on the same two saved arrays, not a model experiment retry or new evidence generation. The total preparation permits two CPU analysis invocations (300 seconds each), four snapshot reads in total, zero model operations, zero new history mappings. No further invocation follows failure of the corrected audit.

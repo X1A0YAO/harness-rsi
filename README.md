@@ -177,3 +177,11 @@ gradient relative L2 was 0.060385, above the frozen 0.05 cap (cosine 0.998219 pa
 Update17, CE and seeds43/44 were not run. No retry or threshold relaxation occurred.
 Step16 weights and full optimizer state, partial curves and all logs were preserved;
 the run supplies no complete paired long-training or nonzero-history comparison.
+
+A subsequent [CPU-only saved-array decomposition](bottleneck_diagnostics/gradient_mismatch_cpu_v1/REPORT.md)
+finds nearly unchanged absolute mismatch but a smaller joint gradient and stronger
+cancellation at t=16. Error is concentrated in LoRA B; simple global rescaling and
+float32 versus float64 saved-array summation do not explain it. A [zero-update backward-scaling path diagnostic](bottleneck_diagnostics/gradient_mismatch_cpu_v1/PATH_REVIEW.md)
+is proposed, not executed. The [updated mechanism evidence status](paper/MECHANISM_STATUS_20261113.md)
+separates measured toy/geometry findings from missing optimizer-history, real-Harness
+and transfer evidence. No model operations or training resumed for this follow-up.
