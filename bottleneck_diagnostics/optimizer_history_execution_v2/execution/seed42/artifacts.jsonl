@@ -1,0 +1,8 @@
+{"path": "seed42/initial.pt", "bytes": 6479387, "sha256": "90225dcb999f1e59a435600fa886428dccbcc3d38d356b906bb2dade2e726434"}
+{"path": "seed42/EXACT_J/checkpoint0.pt", "bytes": 6479963, "sha256": "143203b518d05966dd5f40c38a6aa912eb93c831180a4c67a883c2e12c050145"}
+{"path": "seed42/EXACT_J/probe0/before.pt", "bytes": 14277851, "sha256": "e422540c90132c658e0fc0c773a2c43aed67f3d424ad892b994b6f46106cb16a"}
+{"path": "seed42/EXACT_J/probe0/gradients.pt", "bytes": 70180141, "sha256": "938f40446b471d88415e702383b282568b8400d26cbb5cba36f95e501093ae1f"}
+{"path": "seed42/EXACT_J/probe0/clipped_and_maps.pt", "bytes": 86898925, "sha256": "88d18cbf6534e7fe562e8096ba2b663c80d0d9593e782922fa665f8b281ef5e2"}
+{"path": "seed42/EXACT_J/probe0/after.pt", "bytes": 19415803, "sha256": "aa970ed2fac858501ed8fbb30d626666e41603b000debad834cd1aa27c0c0115"}
+{"path": "seed42/EXACT_J/probe16/before.pt", "bytes": 29043003, "sha256": "5e5da1d61d430c742c355eaff0cb4f271f943c4977c0079efb04feed8436dcd4"}
+{"path": "seed42/EXACT_J/probe16/gradients.pt", "bytes": 86681773, "sha256": "08841d8bc3b649fe2aec4fc060fdad586272a9c380bbb0e889e8d17648f3bc48"}

@@ -1,0 +1,7 @@
+{
+  "status": "STOP_NO_RETRY",
+  "completed_seeds": [],
+  "error": "AssertionError('Worker failure or cleanup failure')",
+  "traceback": "Traceback (most recent call last):\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/optimizer_history_execution_v2/controller.py\", line 34, in main\n    assert sup['status']=='WORKER_EXITED_OK' and not sup['cleanup']['owned_group_present_after_cleanup'],'Worker failure or cleanup failure'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Worker failure or cleanup failure\n",
+  "elapsed_seconds": 243.17298329600004
+}

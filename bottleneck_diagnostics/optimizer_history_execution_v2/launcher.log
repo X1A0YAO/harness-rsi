@@ -1,0 +1,7 @@
+START seed 42 headroom 54.68147659301758
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/optimizer_history_execution_v2/controller.py", line 34, in main
+    assert sup['status']=='WORKER_EXITED_OK' and not sup['cleanup']['owned_group_present_after_cleanup'],'Worker failure or cleanup failure'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Worker failure or cleanup failure
+

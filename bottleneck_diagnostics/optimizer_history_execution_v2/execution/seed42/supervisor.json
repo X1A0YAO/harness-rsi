@@ -1,0 +1,12 @@
+{
+  "status": "STOP_WORKER_FAILURE",
+  "worker_started": true,
+  "pid": 444,
+  "pgid": 444,
+  "returncode": 1,
+  "cleanup": {
+    "signals": [],
+    "returncode": 1,
+    "owned_group_present_after_cleanup": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "traceback": "Traceback (most recent call last):\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/optimizer_history_execution_v2/worker.py\", line 123, in main\n    assert error<=.05 and cosine>=.995,'Combined / per-pair gradient gate failed'\nAssertionError: Combined / per-pair gradient gate failed\n",
+  "counts": {
+    "model_load_attempts": 1,
+    "model_loads": 1,
+    "optimizer_creations": 1,
+    "forward_attempts": 200,
+    "forwards": 200,
+    "backward_attempts": 33,
+    "backwards": 33,
+    "logit_derivatives": 17,
+    "update_attempts": 16,
+    "updates": 16,
+    "monitor_points": 6,
+    "reward_enumerations": 96,
+    "input_tokens": 14700,
+    "cpu_history_maps": 4
+  },
+  "no_retry": true
+}

@@ -1,0 +1,12 @@
+{
+  "pid": 444,
+  "pgid": 444,
+  "command": [
+    "/mnt/d/Proj/harness-rsi/.venv-round1/bin/python",
+    "-u",
+    "-m",
+    "bottleneck_diagnostics.optimizer_history_execution_v2.worker",
+    "42"
+  ],
+  "started_unix": 1794577414.16399
+}

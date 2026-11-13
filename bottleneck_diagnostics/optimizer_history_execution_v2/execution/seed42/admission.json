@@ -1,0 +1,12 @@
+{
+  "snapshot": {
+    "observed_utc": "2026-11-13T13:43:33.9999777Z",
+    "committed_bytes": 26528149504,
+    "commit_limit_bytes": 85241937920,
+    "available_physical_mib": 13797,
+    "headroom_gib": 54.68147659301758
+  },
+  "seed": 42,
+  "deadline": 7251.192719712,
+  "global_deadline": 21621.976813866
+}

@@ -170,3 +170,10 @@ therefore supersedes the single-seed budget: seeds42/43/44 run sequentially, eac
 (3072 total updates). Each seed must pass execution/integrity checks before the next;
 scientifically negative results are retained. The old proposal remains intact.
 This resource preference is not execution approval; no model or training work has started.
+
+The subsequently approved [six-hour execution stopped at a prespecified numerical gate](bottleneck_diagnostics/optimizer_history_execution_v2/REPORT.md).
+Seed42 completed 16 Exact-J updates; at pre-update t=16 the reconstructed-vs-joint
+gradient relative L2 was 0.060385, above the frozen 0.05 cap (cosine 0.998219 passed).
+Update17, CE and seeds43/44 were not run. No retry or threshold relaxation occurred.
+Step16 weights and full optimizer state, partial curves and all logs were preserved;
+the run supplies no complete paired long-training or nonzero-history comparison.

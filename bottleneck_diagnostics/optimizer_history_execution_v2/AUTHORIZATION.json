@@ -1,0 +1,18 @@
+{
+  "approved": true,
+  "recorded_unix": 1794577362.172139,
+  "plan_sha256": "4daf033eaf24c637258227c1a698f5a2ebf919ff514f4da08f54e97de25b081f",
+  "human_message_reference": "\u6279\u51c6\u6267\u884c\u516d\u5c0f\u65f6\u591a seed \u65b9\u6848\uff1a\u6309 seed 42\u300143\u300144 \u987a\u5e8f\uff0c\u6bcf\u4e2a seed \u7684 Exact-J \u548c CE \u5404512\u6b21\u66f4\u65b0\uff0c\u603b\u8ba1\u6700\u591a3072\u6b21\uff0c\u6bcf\u4e2aseed\u6700\u591a2\u5c0f\u65f6\u3001\u5168\u8f6e\u6700\u591a6\u5c0f\u65f6\u3002\u5148\u5b8c\u6210\u5b9e\u73b0\u4e0eCPU\u68c0\u67e5\uff0c\u518d\u68c0\u67e5\u5185\u5b58\u51c6\u5165\uff1bseed42\u68c0\u67e5\u901a\u8fc7\u540e\u518d\u8fd0\u884c\u540e\u7eedseed\u3002\u5931\u8d25\u505c\u6b62\u6574\u8f6e\u3001\u4e0d\u91cd\u8bd5\uff0c\u4fdd\u7559\u65e7\u6570\u636e\uff0c\u4fdd\u5b58\u5b8c\u6574\u65e5\u5fd7\u3001\u6743\u91cd\u548c\u62a5\u544a\u5e76\u540c\u6b65GitHub\uff0c\u4e0d\u6269\u5927\u89c4\u6a21\u3001\u4e0d\u8c03\u7528\u4ed8\u8d39API\u3002",
+  "source_sha256": {
+    "bottleneck_diagnostics/optimizer_history_execution_v2/common.py": "e30c8655c726d866c5d04c78f660bc181af66a626886648fa968d7a201b26d1c",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/controller.py": "6614a8178bb27679d7a1abe29cf88ca1c9775f142cd6f67c58b541b2f3687d90",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/math_cpu.py": "6f8c82eb9d7cb3c8a8d06017489797f2b18306813780bb57ae573def3b04ac91",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/prepare.py": "e4a9983e0a08027623455364f9b1121c9b3602c4808f271c2f1fabdbeb221d1c",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/worker.py": "74465df6115bce5965ba56bf35f59e37355266d771eb73d808ef7bd60fdae4cd",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/launch.sh": "c6cdfda443f5c86d9aa424a23382996d7b0f30812a05ad6e528b3b399deea382",
+    "bottleneck_diagnostics/resource_load_v1/controller.py": "773eb32b14d9e5505dd02da93c91278bfc9bfd7db8ec2029088ecbac6c137eb3",
+    "bottleneck_diagnostics/resource_load_v1/host_snapshot.ps1": "1954d9e32d3e1537a0b4507e406a88417a33bf0e4efc59f9ff5cfd11368874ab",
+    "bottleneck_diagnostics/objectives.py": "1f665a661fdc874bb4e6ad40866d3c6250b1208b92c27cd8885cd9e2cbb5fc76",
+    "harness_rsi_4060_smoke.py": "0af043c0fb9c0bc0b4380b96702f502b68bd59bd41f819cb692da03d31f28f98"
+  }
+}
