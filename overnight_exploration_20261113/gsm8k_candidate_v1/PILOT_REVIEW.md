@@ -103,3 +103,10 @@ watchdog与实际Qwen概率/KV/显存/吞吐门槛仍需具体化，不能直接
 2子孙/1哨兵清理、低/未知准入拒绝、超时pidfd收尾和单次加载门闩通过。04:43的
 只读Windows提交余量57.30GiB仅作观测，未授权/启动模型。实际worker和最外层
 watchdog组合、Qwen分支与具体额外验证预算仍待完成，本候选继续NOT_READY。
+
+05:31附注：[组合worker](../frozen_pilot_ready_v1/REPORT.md)已一次通过CPU集成，103
+控制含来源核对，52脚本生成+4原始score回放、28合成评分，实际tokenizer1次、模型0。
+两种REAL拒绝、重复CPU门闩、single callback及owned清理通过。实际Qwen的概率/KV/
+能力/显存速度仍未验证，近点质量夹具零差不能外推。新的[实现评审](../frozen_pilot_ready_v1/IMPLEMENTATION_REVIEW.md)
+显式另计4回放，完整预算64高层请求/131072输入/28932根forward；非原60生成预算
+下的隐藏验证。REAL默认批准false，仍NOT_AUTHORIZED_TONIGHT，不能自动进入GPU/RL。

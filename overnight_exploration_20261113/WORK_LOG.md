@@ -186,3 +186,18 @@ GitHub连接器两次提交传输失败，远端分支未移动。改用隔离ba
 - 保存8个终态/拥有身份/信号与marker；只读审计43成员日志包2948字节，SHA一致。
   实际框架/tokenizer/模型/GPU/训练均0。仍缺真实worker和最外层硬超时/实际CUDA
   验证，下一项只准备组合代码与清晰预算；旧失败/夜间GPU0保持。
+
+## 2026-11-14 05:31 Asia/Shanghai
+
+- 另存frozen_pilot_ready_v1，scope绑定固定mode/输出、run ID、源码/依赖hash与全预算。
+  REAL授权默认false，CPU授权明确不能审批REAL；controller和组件均先消费独占marker。
+- 一次CPU集成90.29秒、707.77MiB、103控制（含hash）；实际tokenizer1次，人工题目/
+  参数为空callable52生成+4回放，630调用、28合成评分、4cache命中，不补预算。
+- 原始序列含EOS位置/score回放、完整parent/context、先支持选择持久化再query通过。
+  人工近点质量logits差0不能证明真实Qwen数值精度；没有实际模型或基准成绩。
+- 两种REAL入口及重复CPU controller在重库导入前拒绝；CUDA未初始化，权重open与
+  网络被拒。监督终态确认无活跃拥有进程，05:30只读清单未见项目worker。
+- 只读审计重导出185账本与所有token/请求费用，73,570字节完整日志无损归档SHA通过，
+  不重跑生成/评分/tokenizer。今夜tokenizer累计4，GPU/模型加载/更新/付费仍0。
+- 新待审范围最多60生成+4回放、131072输入/28928输出、28932根forward、1800秒+10清理；
+  0更新。旧60生成设计原件保留，默认批准仍false，不自动运行GPU或恢复旧失败。

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-14T04:54:54.9892760+08:00",
+  "updated_at": "2026-11-14T05:31:55.4662679+08:00",
   "phase": "OFFLINE_ONLY_ORIGINAL_EXPERIMENT_FAILED",
   "original_execution_status": "STOP_NO_RETRY",
   "original_updates_completed": 16,
@@ -39,7 +39,7 @@
     "stage_cache_retries": 0,
     "stage_cache_mock_backend_calls": 16002,
     "input_contract_CPU_attempts": 1,
-    "CPU_tokenizer_loads": 3,
+    "CPU_tokenizer_loads": 4,
     "input_contract_retries": 0,
     "gsm8k_audit_retries": 0,
     "gsm8k_connector_reads": 4,
@@ -70,7 +70,13 @@
     "pilot_supervision_fake_loader_callbacks": 2,
     "pilot_supervision_retries": 0,
     "pilot_supervision_real_host_queries": 1,
-    "pilot_supervision_dummy_processes": 9
+    "pilot_supervision_dummy_processes": 9,
+    "frozen_pilot_assembly_CPU_attempts": 1,
+    "frozen_pilot_assembly_retries": 0,
+    "frozen_pilot_assembly_scripted_root_forwards": 630,
+    "frozen_pilot_assembly_mock_generations": 52,
+    "frozen_pilot_assembly_score_replays": 4,
+    "frozen_pilot_assembly_synthetic_scores": 28
   },
   "terminal_attempts": [
     {
@@ -90,8 +96,8 @@
   "live_handles": [],
   "next_actions": [
     "Keep old failed experiments terminal; no overnight GPU/model/real Harness inference",
-    "Assemble single-load real-worker source and outer timeout with unapproved default; verify only CPU/denied fixtures",
-    "Freeze complete future pilot budget including every probability replay/validation call before asking for GPU scope review",
+    "Prepared bounded worker and new explicit64-request proposal remain unapproved; no automatic REAL launch",
+    "Use remaining offline time for scientific cost/credit validity checks, not more unbounded engineering",
     "No new experiments after08:00; final morning report by08:30 then pause existing heartbeat"
   ],
   "new_experiment_cutoff": "2026-11-14T08:00:00+08:00",
@@ -112,12 +118,12 @@
       "paper/MECHANISM_STATUS_20261113.md",
       "paper/MANUSCRIPT.md"
     ],
-    "tracked_bytes_before_state_refresh": 196205727.0,
-    "conservative_reserved_bytes": 197254303.0,
+    "tracked_bytes_before_state_refresh": 198852591,
+    "conservative_reserved_bytes": 199901167,
     "limit_bytes": 2147483648,
     "note": "Full file sizes counted conservatively; 1MiB reserved for mutable records."
   },
-  "last_live_process_snapshot": "overnight_exploration_20261113/RUNTIME_SNAPSHOT_0454.json",
+  "last_live_process_snapshot": "overnight_exploration_20261113/RUNTIME_SNAPSHOT_0535.json",
   "completed_offline_steps": [
     {
       "scope": "ifeval_metadata_v1",
@@ -262,13 +268,29 @@
       "saved_host_headroom_gib": 57.29933166503906,
       "actual_model_tokenizer_GPU_training": 0,
       "actual_model_worker_ready": false
+    },
+    {
+      "scope": "frozen_pilot_ready_v1",
+      "status": "PASS_SAVED_CPU_ASSEMBLY_AUDIT_NOT_REAL_QWEN",
+      "terminal_exit_code": 0,
+      "controls": 103,
+      "elapsed_seconds": 90.290231385,
+      "tokenizer_loads": 1,
+      "mock_generations": 52,
+      "score_replays": 4,
+      "scripted_root_forwards": 630,
+      "logical_episodes": 28,
+      "synthetic_scores": 28,
+      "cache_hits": 4,
+      "actual_model_GPU_training": 0,
+      "real_approval": false
     }
   ],
   "historical_initial_publication_receipt": "overnight_exploration_20261113/PUBLICATION_RECEIPT_001.json",
   "publication_baseline": {
-    "verified_commit": "93d4cfece8d881919d4e02453e4548082c57a2fd",
-    "tree": "d31191ae82a0f58cabb6ec338b221d5d46dcbb24",
-    "receipt_local": "sync/GENERATION_BACKEND_CPU_PUBLICATION_20261114.json",
+    "verified_commit": "d488d5bf37178b538937ee0bd3daf3af03924096",
+    "tree": "05e7b4705817ab0daee185ab54fbc83efc8a13b4",
+    "receipt_local": "sync/PILOT_SUPERVISION_CPU_PUBLICATION_20261114.json",
     "recorded_before_current_snapshot_publication": true
   }
 }

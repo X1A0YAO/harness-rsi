@@ -16,7 +16,7 @@ The subsequent [six-hour comparison](bottleneck_diagnostics/optimizer_history_ex
 stopped after 16 Exact-J updates at its frozen numerical gate, with no complete
 paired long-training seed; it has not been resumed.
 
-As of 2026-11-14 04:52, overnight work remains CPU-only. The
+As of 2026-11-14 05:31, overnight work remains CPU-only. The
 [feedback-v2 input contract](overnight_exploration_20261113/gsm8k_feedback_v2/REPORT.md)
 has a 933-token actor envelope and preserves the earlier overflow evidence. The
 [generation core](overnight_exploration_20261113/generation_backend_cpu_v1/REPORT.md)
@@ -24,6 +24,10 @@ passes 60 controls on parameter-free CPU logits, with complete context/RNG trace
 The [supervisor](overnight_exploration_20261113/pilot_supervision_cpu_v1/REPORT.md)
 passes 45 dummy-process controls for admission, single-attempt latching and pidfd
 cleanup. Its read-only memory observation grants no GPU execution permission.
+The [assembled worker](overnight_exploration_20261113/frozen_pilot_ready_v1/REPORT.md)
+passes one real-tokenizer/scripted-logit CPU workflow: 52 mock generations plus
+4 score replays, with denied REAL defaults and no model/GPU load. The proposed
+future budget explicitly includes those replays; its approval remains false.
 Real Qwen inference and probability/KV validation, RL and transfer
 remain incomplete. Bounded small work follows the
 [updated authorization](paper/AUTHORIZATION_UPDATE_20261113.md); large experiments

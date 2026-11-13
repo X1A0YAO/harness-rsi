@@ -1,0 +1,7 @@
+{
+  "approved": true,
+  "kind": "CPU_TEST_ONLY_NOT_GPU_APPROVAL",
+  "scope_sha256": "d2f2fb14ab32b3184e3961006021e51b0c28cc9318cc7019fbb1025451ec4cf1",
+  "approval_reference": null,
+  "note": "Artificial CPU fixture permission; cannot approve REAL execution."
+}

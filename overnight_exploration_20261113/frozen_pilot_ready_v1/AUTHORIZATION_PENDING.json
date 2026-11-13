@@ -1,0 +1,7 @@
+{
+  "approved": false,
+  "kind": "USER_EXPLICIT_NEW_GPU_SCOPE",
+  "scope_sha256": "1832a221ee2427d87bc3638e644fda4bc12965fb75d573850d9bc77894479544",
+  "approval_reference": null,
+  "note": "NOT_APPROVED. Overnight GPU allowance is zero."
+}
