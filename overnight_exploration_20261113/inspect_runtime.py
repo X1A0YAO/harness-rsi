@@ -18,7 +18,10 @@ for p in Path('/proc').iterdir():
     except PermissionError:unreadable.append(int(p.name));continue
     found=any((x.startswith('bottleneck_diagnostics.') and x.endswith('.worker')) or
               (x.startswith(str(ROOT)) and Path(x).name in names) or
-              x.endswith('/optimizer_maps_cpu_v1/analyze.py') for x in args)
+              x.endswith('/optimizer_maps_cpu_v1/analyze.py') or
+              x.endswith(('/verifier_semantics_v1/setup.py','/contract_v2/test_journal.py',
+                          '/ifeval_metadata_v1/analyze.py','/contract_v1/test_contract.py')) or
+              x.startswith(str(B/'verifier_semantics_v1/.venv/bin/python')) for x in args)
     if found:matches.append({'pid':int(p.name),'argv':args})
 now=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8)))
 cutoff=datetime.datetime.fromisoformat(state['new_experiment_cutoff'])

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-14T00:14:43.2013666+08:00",
+  "updated_at": "2026-11-14T00:47:00.7761374+08:00",
   "phase": "OFFLINE_ONLY_ORIGINAL_EXPERIMENT_FAILED",
   "original_execution_status": "STOP_NO_RETRY",
   "original_updates_completed": 16,
@@ -24,7 +24,12 @@
     "source_acquisition_attempts": 1,
     "metadata_audit_attempts": 1,
     "contract_test_attempts": 1,
-    "source_file_download_bytes": 308885
+    "source_file_download_bytes": 308885,
+    "verifier_environment_attempts": 1,
+    "verifier_environment_retries": 0,
+    "dynamic_verifier_calls": 0,
+    "contract_v2_test_attempts": 1,
+    "verifier_readonly_admission_checks": 1
   },
   "terminal_attempts": [
     {
@@ -32,14 +37,21 @@
       "status": "STOP_NO_RETRY_CPU_GATE",
       "log": "bottleneck_diagnostics/optimizer_maps_cpu_v1/cpu.log",
       "session_id": 86430
+    },
+    {
+      "scope": "verifier_semantics_v1",
+      "status": "STOP_NO_RETRY_VENV_BOOTSTRAP",
+      "log": "overnight_exploration_20261113/verifier_semantics_v1/01_venv.log",
+      "environment_packages_downloaded": 0,
+      "verifier_calls": 0
     }
   ],
   "live_handles": [],
   "next_actions": [
-    "Keep original/CPU optimizer attempts terminal; no retries or GPU",
-    "Plan and validate checker semantics/degenerate responses offline before model optimization",
-    "Harden persistence and real task-ID access in the contract prototype",
-    "Update morning report; do not start new experiments after 08:00"
+    "Keep long-training, optimizer and verifier-environment attempts terminal without retries",
+    "Preserve bootstrap failure; no dynamic checker or task-performance result exists",
+    "Use validated contracts for further offline cost and protocol design; no model execution",
+    "Update morning report and propose concrete next review; no new experiments after 08:00"
   ],
   "new_experiment_cutoff": "2026-11-14T08:00:00+08:00",
   "report_deadline": "2026-11-14T08:30:00+08:00",
@@ -59,12 +71,12 @@
       "paper/MECHANISM_STATUS_20261113.md",
       "paper/MANUSCRIPT.md"
     ],
-    "tracked_bytes_before_state_refresh": 8146587.0,
-    "conservative_reserved_bytes": 9195163.0,
+    "tracked_bytes_before_state_refresh": 64899844.0,
+    "conservative_reserved_bytes": 65948420.0,
     "limit_bytes": 2147483648,
     "note": "Full file sizes counted conservatively; 1MiB reserved for mutable records."
   },
-  "last_live_process_snapshot": "overnight_exploration_20261113/RUNTIME_SNAPSHOT_0005.json",
+  "last_live_process_snapshot": "overnight_exploration_20261113/RUNTIME_SNAPSHOT_0040.json",
   "completed_offline_steps": [
     {
       "scope": "ifeval_metadata_v1",
@@ -86,6 +98,14 @@
       "affected_OOD_support_items": 33,
       "total_OOD_support_items": 48,
       "verifier_calls": 0
+    },
+    {
+      "scope": "contract_v2",
+      "status": "PASS_CPU_JOURNAL_CONTRACT_ONLY",
+      "boundary_groups": 6,
+      "fixture_receipts": 16,
+      "actual_model_or_verifier_calls": 0,
+      "execution_ready": false
     }
   ],
   "latest_publication_receipt": "overnight_exploration_20261113/PUBLICATION_RECEIPT_001.json"

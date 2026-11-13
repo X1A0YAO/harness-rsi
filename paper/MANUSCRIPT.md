@@ -353,10 +353,15 @@ and invalidate the simple deletion-baseline argument. Task and slot bounds must
 therefore be enforced without conditioning one component on the sampled other.
 
 A pure-Python contract prototype checks restoration, declared split access and
-reservation-before-call budget boundaries on handwritten fixtures. It has no model
-runner, tokenizer validation, persistent audit journal or proved sampler/adapter
-isolation. These engineering and data checks are prospective preparation, not
-additional empirical evidence that proposer RL improves a language-task harness.
+reservation-before-call budget boundaries on handwritten fixtures. A subsequent
+[v2 journal contract](../overnight_exploration_20261113/contract_v2/REPORT.md) binds
+actual frozen task IDs, persists fsync-backed snapshots and checks receipt-derived
+resource conservation on mock calls. It has no model runner, tokenizer validation,
+proved sampler/adapter isolation or physical crash/concurrency validation. An
+attempt to prepare an isolated verifier environment stops at venv/ensurepip before
+dependency downloads, leaving the planned dynamic checker tests unexecuted. These
+engineering and data checks are preparation, not additional empirical evidence
+that proposer RL improves a language-task harness.
 
 ## 7. Limitations, reproducibility and completion gaps
 

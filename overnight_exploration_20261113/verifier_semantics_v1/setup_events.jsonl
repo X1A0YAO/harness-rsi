@@ -1,0 +1,1 @@
+{"stage": "01_venv", "command": ["/mnt/d/Proj/harness-rsi/.venv-round1/bin/python", "-m", "venv", "--copies", "/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_semantics_v1/.venv"], "pid": 430, "started_unix": 1794587131.699673}

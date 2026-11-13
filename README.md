@@ -247,3 +247,11 @@ also requires a degenerate-output audit before any optimization. A
 [CPU contract prototype](overnight_exploration_20261113/contract_v1/REPORT.md) passes
 eight boundary groups but is not an execution-ready runner or persistent ledger.
 No verifier, model, GPU or real Harness was executed in either check.
+
+The [v2 CPU contract](overnight_exploration_20261113/contract_v2/REPORT.md) adds actual
+task-ID binding, persistent state snapshots and receipt-derived budget recovery;
+its six boundary groups pass on mock calls. The separate
+[checker environment setup stopped](overnight_exploration_20261113/verifier_semantics_v1/REPORT.md)
+during venv/ensurepip bootstrap before dependency downloads or any verifier call.
+No alternative install, model run or training retry followed. Dynamic checker
+semantics and the real-task capability gate remain unresolved.

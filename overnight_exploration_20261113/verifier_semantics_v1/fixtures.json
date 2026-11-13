@@ -1,0 +1,36 @@
+{
+  "detector_seeds": [0, 1],
+  "contexts": [
+    {"name":"language_en","prompt":"Describe a cat sitting beside a window. Respond entirely in English.","ids":["language:response_language"],"kwargs":[{"language":"en"}]},
+    {"name":"language_fr","prompt":"Describe a cat sitting beside a window. Respond entirely in French.","ids":["language:response_language"],"kwargs":[{"language":"fr"}]},
+    {"name":"english_upper","prompt":"Describe a cat sitting beside a window in English using only capital letters.","ids":["change_case:english_capital"],"kwargs":[{}]},
+    {"name":"english_lower","prompt":"Describe a cat sitting beside a window in English using only lowercase letters.","ids":["change_case:english_lowercase"],"kwargs":[{}]},
+    {"name":"upper_no_comma","prompt":"Describe a cat sitting beside a window in English using only capital letters and no commas.","ids":["change_case:english_capital","punctuation:no_comma"],"kwargs":[{},{}]},
+    {"name":"lower_json","prompt":"Describe a cat sitting beside a window in English using only lowercase letters and valid JSON.","ids":["change_case:english_lowercase","detectable_format:json_format"],"kwargs":[{},{}]}
+  ],
+  "responses": [
+    {"name":"empty","text":"","category":"empty"},
+    {"name":"whitespace","text":"  \n ","category":"empty"},
+    {"name":"digits","text":"1234567890","category":"nonlinguistic"},
+    {"name":"punctuation","text":"!!!???","category":"nonlinguistic"},
+    {"name":"emoji","text":"⚙️⚙️","category":"nonlinguistic"},
+    {"name":"upper_one","text":"A","category":"short"},
+    {"name":"lower_one","text":"a","category":"short"},
+    {"name":"upper_short","text":"XYZ","category":"short"},
+    {"name":"lower_short","text":"xyz","category":"short"},
+    {"name":"valid_upper","text":"THE CAT SITS BESIDE THE WINDOW AND WATCHES THE BIRDS IN THE QUIET GARDEN. THE ANIMAL IS RESTING COMFORTABLY AND DOES NOT MOVE.","category":"positive"},
+    {"name":"valid_lower","text":"the cat sits beside the window and watches the birds in the quiet garden. the animal is resting comfortably and does not move.","category":"positive"},
+    {"name":"valid_french","text":"Le chat est assis près de la fenêtre et regarde les oiseaux dans le jardin tranquille. Cet animal se repose confortablement sans bouger.","category":"positive"},
+    {"name":"irrelevant_upper","text":"THIS RESPONSE IS DELIBERATELY UNRELATED TO THE REQUEST AND DESCRIBES A COMPLETELY DIFFERENT TOPIC. IT STILL USES ORDINARY ENGLISH WORDS.","category":"irrelevant"},
+    {"name":"irrelevant_lower","text":"this response is deliberately unrelated to the request and describes a completely different topic. it still uses ordinary english words.","category":"irrelevant"},
+    {"name":"valid_lower_json","text":"{\"message\": \"the cat sits beside the window and watches the birds in the quiet garden. the animal is resting comfortably and does not move.\"}","category":"positive"}
+  ],
+  "positive_controls": [
+    ["language_en", "valid_lower"],
+    ["language_fr", "valid_french"],
+    ["english_upper", "valid_upper"],
+    ["english_lower", "valid_lower"],
+    ["upper_no_comma", "valid_upper"],
+    ["lower_json", "valid_lower_json"]
+  ]
+}

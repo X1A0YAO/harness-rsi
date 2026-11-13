@@ -1,0 +1,20 @@
+{
+  "status": "STOP_NO_RETRY",
+  "stages": [
+    {
+      "stage": "01_venv",
+      "command": [
+        "/mnt/d/Proj/harness-rsi/.venv-round1/bin/python",
+        "-m",
+        "venv",
+        "--copies",
+        "/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_semantics_v1/.venv"
+      ],
+      "pid": 430,
+      "started_unix": 1794587131.699673,
+      "exit_code": 1
+    }
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_semantics_v1/setup.py\", line 36, in <module>\n    stage('01_venv',[str(ROOT/'.venv-round1/bin/python'),'-m','venv','--copies',str(B/'.venv')])\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/verifier_semantics_v1/setup.py\", line 26, in stage\n    assert p.returncode==0,name+' failed'\n           ^^^^^^^^^^^^^^^\nAssertionError: 01_venv failed\n",
+  "model_operations": 0
+}

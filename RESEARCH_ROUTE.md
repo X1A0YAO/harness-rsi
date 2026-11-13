@@ -51,6 +51,12 @@ S-CLOO、Full-LOO和残差信用都是可被否证的候选；不以保住某一
 分支提示必须先做退化输出有效性检查。持久账本、实际task-ID权限和模型隔离也
 尚未通过。今夜原长实验失败后只有离线权限，不据此开启阶段B模型探针。
 
+00:36补充：[合同v2](overnight_exploration_20261113/contract_v2/REPORT.md)在模拟调用
+上通过了真实task-ID绑定、持久快照与预算守恒检查；真实断电/并发和模型路径仍
+未验证。[checker环境引导](overnight_exploration_20261113/verifier_semantics_v1/REPORT.md)
+在ensurepip阶段停止，未执行判分，未换安装工具或版本重试。不能把这次安装失败
+写成checker本身通过/失败，也不借合同PASS恢复模型工作。
+
 ## 验收口径
 
 主指标：共同**总评价预算**区间上的独立测试收益曲线，以及达到预注册性能的成本。

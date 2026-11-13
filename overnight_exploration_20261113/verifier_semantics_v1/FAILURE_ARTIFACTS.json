@@ -1,0 +1,23 @@
+{
+  "status": "FROZEN_FAILED_ENVIRONMENT_ATTEMPT",
+  "recorded_at": "2026-11-14T00:38:46.7010159+08:00",
+  "sha256": {
+    "setup.sh": "c08b1016e794437e775ca0c12206f59314298f61d8e9909ec05712d9309f2cfb",
+    "fixtures.json": "d07b6ad95a1dbca2b845235eb09d3e60c422b3665af4c79fdf7eb858a38ea1e4",
+    "requirements.in": "bc1bb478788eeb201d6595587fd643303aa367fd267fca496f1ae7d8a43acb47",
+    "PLAN.md": "c007d98eb6c264c8bed2acbb7a79792f81a2c63d077965ed908be5006368cdc6",
+    "setup.exit_code": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "setup.py": "56610ea4de78799c151a8f25c1fcfb3c2b4b90ac2b69d81ab1b787f0dcb20a0b",
+    "setup.log": "0dfe0c08a2a70d4f9dad796b579423953396032e82610da3b894281823d0606e",
+    "SETUP_FAILURE.json": "d236148cb54c5b67a64513b7b320d5d67d4b01ee2f27de7dd8060b7333e2ab66",
+    "01_venv.log": "a7c1d7b105672bc7df062f06d8a406937496a532ca63c7e6f587998911af2b6f",
+    "setup_events.jsonl": "626e6d9cb4e33e42f20ca9500df4c7737e1d68367011b5003d1545472dd1acfa"
+  },
+  "completed_stage_attempts": 1,
+  "venv_stage_exit_code": 1,
+  "distribution_files": 0,
+  "verifier_calls": 0,
+  "model_calls": 0,
+  "retry_count": 0,
+  "inner_ensurepip_error_available": false
+}

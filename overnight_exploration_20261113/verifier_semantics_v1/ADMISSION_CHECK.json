@@ -1,0 +1,9 @@
+{
+  "status": "STOP_SETUP_NOT_READY",
+  "planned_direct_detector_calls": 30,
+  "planned_strict_calls": 180,
+  "verifier_imported": false,
+  "fixture_sha256": "d07b6ad95a1dbca2b845235eb09d3e60c422b3665af4c79fdf7eb858a38ea1e4",
+  "fixture_execution_started": false,
+  "setup_failure_present": true
+}

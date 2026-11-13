@@ -1,0 +1,19 @@
+{
+  "status": "PASS_CPU_JOURNAL_CONTRACT_ONLY",
+  "checks": [
+    "Actual query IDs rejected despite spoofed train label; immutable paired request bytes",
+    "Fsync-backed reservation visible before mock start; two-pass/cache totals and old snapshots conserved; duplicate writer denied",
+    "Pending/failed read-only recovery retains worst-case resources and never restarts inference",
+    "Torn/hash-tampered journals rejected; recomputed hash cannot hide receipt-budget mismatch",
+    "Injected fsync failure poisons writer and blocks calls while retaining reservation",
+    "Canonical receipt-key hashing remains valid beyond single-digit IDs"
+  ],
+  "counts": {
+    "fixture_reference_receipts": 16,
+    "model_or_verifier_calls": 0,
+    "GPU_calls": 0,
+    "training_updates": 0,
+    "paid_API_calls": 0
+  },
+  "limitations": "Single-process fixture persistence only, not actual power-loss, concurrency, model/tokenizer/adapter isolation, semantic leakage protection or a production experiment runner."
+}

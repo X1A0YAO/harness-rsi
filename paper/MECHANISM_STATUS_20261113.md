@@ -35,3 +35,9 @@
 tokenizer与Executor隔离尚未实现/验证。当前优先补这些离线基础，而不是重复
 旧优化器失败或开始GPU；见[数据准备报告](../overnight_exploration_20261113/ifeval_metadata_v1/REPORT.md)
 和[合同原型边界](../overnight_exploration_20261113/contract_v1/REPORT.md)。
+
+00:36更新：[合同v2](../overnight_exploration_20261113/contract_v2/REPORT.md)已在模拟
+调用上验证真实task-ID绑定、持久快照和预算守恒，仍无实际模型/断电/并发证据。
+[判分环境准备](../overnight_exploration_20261113/verifier_semantics_v1/REPORT.md)在
+venv/ensurepip阶段停止，未下载依赖、未执行checker、无动态风险率。按范围不重试，
+不要把合同PASS或安装失败解释为语言任务效果或checker已经通过/失败。

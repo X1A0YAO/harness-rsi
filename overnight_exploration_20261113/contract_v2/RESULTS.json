@@ -1,0 +1,183 @@
+{
+  "status": "PASS_CPU_JOURNAL_CONTRACT_ONLY",
+  "checks": [
+    "Actual query IDs rejected despite spoofed train label; immutable paired request bytes",
+    "Fsync-backed reservation visible before mock start; two-pass/cache totals and old snapshots conserved; duplicate writer denied",
+    "Pending/failed read-only recovery retains worst-case resources and never restarts inference",
+    "Torn/hash-tampered journals rejected; recomputed hash cannot hide receipt-budget mismatch",
+    "Injected fsync failure poisons writer and blocks calls while retaining reservation",
+    "Canonical receipt-key hashing remains valid beyond single-digit IDs"
+  ],
+  "registry_sha256": "bd948ed9bdb3f099f06736bec317172afffc8c97ab2175fd6bc5807c2e7cd126",
+  "two_pass_and_cache": {
+    "records": 9,
+    "last_hash": "0bbb80ddbcdba3f453c5501e4f1e6f06de77e409063a2f2048731652b715a321",
+    "state": {
+      "charged": {
+        "calls": 2,
+        "episodes": 2,
+        "input_tokens": 10,
+        "output_tokens": 6
+      },
+      "episodes": {
+        "0": {
+          "cache_hit": false,
+          "complete": true,
+          "key": "fixture",
+          "phase": "initial",
+          "split": "pilot",
+          "stages": {
+            "draft": 0,
+            "review": 1
+          },
+          "task_id": 3682
+        },
+        "1": {
+          "cache_hit": true,
+          "complete": true,
+          "key": "fixture",
+          "phase": "initial",
+          "split": "pilot",
+          "stages": {},
+          "task_id": 3682
+        }
+      },
+      "limits": {
+        "calls": 2,
+        "episodes": 3,
+        "input_tokens": 20,
+        "output_tokens": 20
+      },
+      "receipts": {
+        "0": {
+          "episode": 0,
+          "input_tokens": 5,
+          "max_output_tokens": 7,
+          "measured_input": 5,
+          "measured_output": 3,
+          "phase": "initial",
+          "role": "executor",
+          "split": "pilot",
+          "stage": "draft",
+          "status": "complete"
+        },
+        "1": {
+          "episode": 0,
+          "input_tokens": 5,
+          "max_output_tokens": 7,
+          "measured_input": 5,
+          "measured_output": 3,
+          "phase": "initial",
+          "role": "executor",
+          "split": "pilot",
+          "stage": "review",
+          "status": "complete"
+        }
+      },
+      "registry_sha256": "bd948ed9bdb3f099f06736bec317172afffc8c97ab2175fd6bc5807c2e7cd126"
+    },
+    "pending_or_failed_receipts": [],
+    "mode": "READ_ONLY_NO_CALL_RESUMPTION"
+  },
+  "pending_recovery": {
+    "records": 3,
+    "last_hash": "22e702166a94adee86b25e9faf449a4e4c6f8585249f7515f9d89911254b1c6e",
+    "state": {
+      "charged": {
+        "calls": 1,
+        "episodes": 0,
+        "input_tokens": 3,
+        "output_tokens": 5
+      },
+      "episodes": {},
+      "limits": {
+        "calls": 2,
+        "episodes": 1,
+        "input_tokens": 10,
+        "output_tokens": 10
+      },
+      "receipts": {
+        "0": {
+          "episode": null,
+          "input_tokens": 3,
+          "max_output_tokens": 5,
+          "phase": "train",
+          "role": "proposer",
+          "split": "train",
+          "stage": null,
+          "status": "started",
+          "task_ids": [
+            2035
+          ]
+        }
+      },
+      "registry_sha256": "bd948ed9bdb3f099f06736bec317172afffc8c97ab2175fd6bc5807c2e7cd126"
+    },
+    "pending_or_failed_receipts": [
+      "0"
+    ],
+    "mode": "READ_ONLY_NO_CALL_RESUMPTION"
+  },
+  "failed_recovery": {
+    "records": 4,
+    "last_hash": "6ee4f62ae8eb175c1cafbc85c92fed14794522dd2aae2cf4ab1d5b8fa6d295d7",
+    "state": {
+      "charged": {
+        "calls": 1,
+        "episodes": 0,
+        "input_tokens": 3,
+        "output_tokens": 5
+      },
+      "episodes": {},
+      "limits": {
+        "calls": 2,
+        "episodes": 1,
+        "input_tokens": 10,
+        "output_tokens": 10
+      },
+      "receipts": {
+        "0": {
+          "episode": null,
+          "failure": "synthetic unknown usage",
+          "input_tokens": 3,
+          "max_output_tokens": 5,
+          "phase": "train",
+          "role": "proposer",
+          "split": "train",
+          "stage": null,
+          "status": "failed_unknown_usage",
+          "task_ids": [
+            2035
+          ]
+        }
+      },
+      "registry_sha256": "bd948ed9bdb3f099f06736bec317172afffc8c97ab2175fd6bc5807c2e7cd126"
+    },
+    "pending_or_failed_receipts": [
+      "0"
+    ],
+    "mode": "READ_ONLY_NO_CALL_RESUMPTION"
+  },
+  "counts": {
+    "fixture_reference_receipts": 16,
+    "model_or_verifier_calls": 0,
+    "GPU_calls": 0,
+    "training_updates": 0,
+    "paid_API_calls": 0
+  },
+  "source_sha256": {
+    "PLAN.md": "003a8ef4160a89635cf40af38d3683c822b81500238138e69c2199ecb818b422",
+    "journal.py": "43249f622cec1e06a31618618c13c3fa72fdef2e8dcb105a3b454fdbbaa3d51f",
+    "test_journal.py": "41fc71fd9ea22d4cb58c2be88fc67cb2ff55fdafba29ca6c9fa5abd2eebe3399"
+  },
+  "artifact_sha256": {
+    "fsync_failure.jsonl": "5d84f15fd6f81c2a2978335a9d2c350d4999a64e29ac6f05a3e9d9c50287da0a",
+    "pending.jsonl": "3cac25cf3d8e38efab10dc514b3016206f1dd6a552c70c96cec7e79be5e9adbe",
+    "rehashed_bad_budget.jsonl": "b7cd07a9804e78d0678ce064a84d186d633cca29e67a86ced35a5de996bdfdcd",
+    "tampered.jsonl": "e66708933a9d2c0c15b1433838026d80d5e70a8836619bb7372384f78d7b57ef",
+    "torn.jsonl": "738e6216da78a7615fe9b8eb9822aad70e2b04a81b289682328b454b753a6008",
+    "twelve_receipts.jsonl": "efa3df7eec5cfdf0b7876e6897abd21352e87db469759dc7e7488b6df08a8ffa",
+    "two_pass.jsonl": "ebe4760f5655034d4e47eff53ebe4738b1a41e4aa1a5df7028ba5645267f8c87"
+  },
+  "limitations": "Single-process fixture persistence only, not actual power-loss, concurrency, model/tokenizer/adapter isolation, semantic leakage protection or a production experiment runner."
+}
