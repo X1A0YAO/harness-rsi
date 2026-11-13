@@ -9,14 +9,19 @@ validated real-Harness method. The recommendation remains **MODIFY**.
 
 The current [research route v2](RESEARCH_ROUTE.md) asks **when component attribution
 is worth its cost, and whether the Proposer learns transferable harness improvement**.
-It does not presume S-CLOO must win. The next proposed step is a reviewed
-[same-model/interface bottleneck diagnosis](paper/BOTTLENECK_DIAGNOSTICS_PREREG.md),
-not an automatically launched method experiment. No new training is approved.
+It does not presume S-CLOO must win. The approved
+[same-model/interface bottleneck diagnosis](paper/BOTTLENECK_DIAGNOSTICS_PREREG.md)
+stopped during loading before any of its 98 planned updates. Subsequent bounded
+loading diagnostics also failed; Windows commit pressure is recorded below.
+CPU checks are not successful model positive controls. Bounded small work follows
+the [updated authorization](paper/AUTHORIZATION_UPDATE_20261113.md); large experiments
+require approval, and specifically stopped runs are not automatically resumed.
 
-The diagnostic now has a [reviewable implementation and CPU validation](bottleneck_diagnostics/IMPLEMENTATION_REVIEW.md).
-Its frozen contract remains pending human approval: seed42only, at most98updates
-including two gates, with a30-minute timeout. No Qwen/GPU run has been performed
-for this implementation; CPU gradient/admission checks are not positive-control results.
+The latest [CPU allocation-bound diagnostic](credit_allocation_diagnostic_v1/REPORT.md)
+finds that even oracle component sampling reduces uniform Sparse conditional
+logit variance by only 1.92–24.50% at the seven frozen policies. Its remaining
+variance is 4.36–16.07 times Full's. Oracle acquisition costs are excluded, so these
+are optimistic estimator bounds, not a deployed method or new training results.
 
 Round 3 verified exact credit-estimator gradients at seven frozen policy points.
 All three estimators are unbiased; Full-LOO has lower logit-space variance than
@@ -74,7 +79,7 @@ but failed its sole native-pathGPU load during allocator warmup (CUDA OOM).
 [Detailed evidence](bottleneck_diagnostics/load_diagnostic_v1/REPORT.md); zero policy
 forwards or training updates, no further retry.
 
-Latest: an approved minimal CUDA allocation contrast passed all6requests across
+An approved minimal CUDA allocation contrast passed all6requests across
 expandable_segments False/True, with no model loading or training.
 [Results and limits](bottleneck_diagnostics/allocator_probe_v1/REPORT.md): the earlier
 model-loading OOM was not reproduced by this simpler test and remains unresolved.

@@ -97,6 +97,35 @@ alone, or survive arbitrary nonlinear norm clipping. See the separate proof note
 
 ![Exact gradient quality](../round3_credit_assignment/gradient_quality.png)
 
+### 4.1 How much can component allocation alone recover?
+
+A subsequent finite CPU diagnostic holds the seven policies and deletion credits
+fixed. Write h_j for the scalar score-times-credit in logit coordinate j. Independent
+one-component importance sampling with probabilities rho has conditional selection
+trace `h0^2/rho0 + h1^2/rho1 - h0^2 - h1^2`. Its parent-conditional optimum is
+`rho_j proportional |h_j|`, leaving trace `2|h0*h1|`; a state-fixed optimum instead
+uses `rho_j proportional sqrt(E[h_j^2])`. Group covariance adds the expected
+selection covariance divided by G. This is established importance-sampling algebra,
+not a new estimator; see [Katharopoulos and Fleuret](https://proceedings.mlr.press/v80/katharopoulos18a.html).
+
+The parent oracle reduces uniform Sparse's mean conditional trace by 1.92–24.50%
+across the seven points. Its remaining trace is 4.36–16.07 times Full's. Even charging
+only the nominal eight conditions and ignoring oracle-information acquisition,
+its conditional variance-cost product beats Outcome only at the two seed42
+endpoints. These optimistic bounds do not evaluate an implementable adaptive rule.
+They apply only to independent single-index HT selection in these coordinates,
+excluding correlated sampling, altered baselines and residual control variates.
+
+State design also matters: adding the common state-selection covariance for an
+IID uniform-state eight-logit policy table makes Outcome cheapest at all seven
+points. This is a counterfactual design, not the historical training protocol,
+which used balanced round-robin states. For fixed-policy averaging of one group
+per state, trace divides by four while cost multiplies by four, recovering the
+conditional product. Neither calculation models sequential AdamW learning.
+See the [complete allocation report](../credit_allocation_diagnostic_v1/REPORT.md)
+for exact matrices, paired endpoints, hashes and validation. No new model inference
+or training accompanies this extension.
+
 ## 5. Neural learning pilot
 
 We retain the fixed Qwen3-1.7B revision, NF4/BF16 QLoRA r8/alpha16 on q_proj/v_proj,

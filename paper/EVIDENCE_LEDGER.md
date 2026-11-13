@@ -142,3 +142,31 @@ and repeated temporal association, not an intervention proving sole CUDA causali
 See warmup_bypass_v1/REPORT.md,raw events and AUDIT.json. No apps were terminated,
 pagefiles changed, or OS restarted. A conservative12GiBhost-commit-headroom admission
 check is added before any further model load; it is not a measured minimum or success guarantee.
+
+## Exact component-allocation ceiling — 2026-11-13
+
+The bounded CPU diagnostic in credit_allocation_diagnostic_v1 reuses all seven
+frozen policies. It independently reproduces O/F/S covariances (maximum absolute
+error 7.286e-17) and validates unbiased state-fixed and parent-conditional oracle
+importance sampling. Parent-oracle sampling removes only 1.92–24.50% of uniform
+Sparse's conditional trace, leaving 4.36–16.07 times Full's trace. It removes
+2.04–29.63% of the *extra selection* noise. These are different denominators.
+
+The scope is independent single-component Horvitz–Thompson sampling in relative
+logit coordinates before optimization, not a bound on residual control variates,
+correlated selections or all one-query methods. Parent-oracle information is not
+available for free; nominal cost products are optimistic. Even under this favorable
+accounting, parent-oracle conditional cost beats Outcome only at the two seed42
+endpoints, not the initial point or seed43/44 endpoints. Full is cheapest by the
+conditional variance-times-cost metric at all seven points.
+
+An additional IID uniform-state, eight-coordinate diagnostic reverses that cost
+ordering: Outcome has the lowest total variance-times-cost at all seven points.
+Historical training used balanced round-robin states, so this hypothetical state
+design is explicitly NOT an explanation of its learning gap. Fixed-policy balanced
+four-state averaging recovers the conditional cost comparison. The report records
+all per-state moments, allocations, validation hashes and paired endpoint results.
+Zero model loads, GPU calls or training updates; 336 counted deterministic toy
+reward calls validate semantics, not new Executor evaluations. This evidence lowers
+the priority of allocation-only modifications without establishing an alternative
+method, neural learning improvement or real Harness transfer.
