@@ -1,0 +1,8 @@
+{
+  "approved": true,
+  "scope": "backward_scaling_probe_v1",
+  "manifest_sha256": "28423d2d0017a074afa0c1e36390044376ee9e6541eb0f88311d043501e89a05",
+  "human_message_reference": "Explicit user reply to questionItemId call_69589a5cc57f4c0ca80d85b3a396b32b: 批准这一次零更新诊断",
+  "approved_question_scope": "仅seed42、加载第16步快照一次，最多24次前向、17次反向、0次更新，10分钟上限；先检查内存准入，失败即停、不重试、不恢复长训练。",
+  "no_automatic_retry": true
+}

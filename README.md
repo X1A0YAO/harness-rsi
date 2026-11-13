@@ -205,3 +205,10 @@ study, narrowing novelty claims in the manuscript. An [exact CPU boundary check]
 also shows why a deletion baseline valid for independently sampled components need
 not remain valid for autoregressive dependent edits. These are literature and scalar
 arithmetic updates; no model or GPU experiment resumed.
+
+Following a separate explicit approval, the [three-path zero-update measurement completed](bottleneck_diagnostics/backward_scaling_probe_v1/REPORT.md)
+in 109.71 seconds with 24 forwards and 17 backwards. Scaling before backward gave relative
+L2 mismatch 0.039697 versus 0.060383 after backward: a 34.26% reduction, below the prespecified
+halving criterion. All probabilities reproduced exactly and parameters were unchanged.
+The measurement/audit passed, while the scaling-only signal was not met. Full arrays
+remain local with hashes. No long training, optimizer updates or extra paths followed.

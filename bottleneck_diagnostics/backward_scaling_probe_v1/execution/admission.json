@@ -1,0 +1,13 @@
+{
+  "snapshot": {
+    "observed_utc": "2026-11-13T14:35:34.6545807Z",
+    "committed_bytes": 28744093696,
+    "commit_limit_bytes": 85241937920,
+    "available_physical_mib": 14630,
+    "headroom_gib": 52.61771774291992
+  },
+  "deadline": 632.530193951,
+  "approval_path": "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/backward_scaling_probe_v1/AUTHORIZATION.json",
+  "approval_sha256": "b76b541bd8423870554f2a91a1b54f7f5c02fa7d18161608e45b1767f12e60ee",
+  "manifest_sha256": "28423d2d0017a074afa0c1e36390044376ee9e6541eb0f88311d043501e89a05"
+}

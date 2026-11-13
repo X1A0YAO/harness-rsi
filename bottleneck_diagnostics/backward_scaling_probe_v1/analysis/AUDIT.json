@@ -1,0 +1,79 @@
+{
+  "status": "PASS_SAVED_ARRAY_PATH_AUDIT",
+  "accounting": {
+    "model_load_attempts": 1,
+    "model_loads": 1,
+    "checkpoint_installs": 1,
+    "forward_attempts": 24,
+    "forwards": 24,
+    "backward_attempts": 17,
+    "backwards": 17,
+    "logit_derivatives": 1,
+    "input_tokens": 1764,
+    "optimizer_creations": 0,
+    "optimizer_updates": 0,
+    "reward_calls": 0,
+    "paid_api_calls": 0
+  },
+  "metrics": {
+    "B_vs_A": {
+      "absolute_l2": 0.039656924980864094,
+      "relative_l2": 0.03969678579239139,
+      "cosine": 0.9992208038292358
+    },
+    "C_vs_A": {
+      "absolute_l2": 0.06032189957096891,
+      "relative_l2": 0.06038253160108539,
+      "cosine": 0.9981755507177434
+    },
+    "B_vs_C": {
+      "absolute_l2": 0.05865791821884339,
+      "relative_l2": 0.05878339135146764,
+      "cosine": 0.9982731279290669
+    }
+  },
+  "B_C_error_ratio": 0.6574216870310523,
+  "prespecified_halving_signal_met": false,
+  "groups": {
+    "A/q_proj": {
+      "A_energy": 0.003517687702233029,
+      "B_error_energy": 6.132003994483438e-07,
+      "C_error_energy": 1.302846136085772e-06,
+      "B_relative_l2": 0.013202998510960925,
+      "C_relative_l2": 0.019245000397852312
+    },
+    "B/q_proj": {
+      "A_energy": 0.27491598127809974,
+      "B_error_energy": 0.0003640594570212783,
+      "C_error_energy": 0.0008988765122276688,
+      "B_relative_l2": 0.03639034434449265,
+      "C_relative_l2": 0.05718077309629544
+    },
+    "A/v_proj": {
+      "A_energy": 0.010598254937795575,
+      "B_error_energy": 5.395776088635775e-07,
+      "C_error_energy": 7.848614053157576e-07,
+      "B_relative_l2": 0.0071352596001193385,
+      "C_relative_l2": 0.008605563345085724
+    },
+    "B/v_proj": {
+      "A_energy": 0.7089608204325707,
+      "B_error_energy": 0.0012074594639082533,
+      "C_error_energy": 0.0027377673480809897,
+      "B_relative_l2": 0.04126911562370159,
+      "C_relative_l2": 0.06214227551909094
+    }
+  },
+  "max_probability_error": 0.0,
+  "minimum_sampled_commit_headroom_gib": 44.55695724487305,
+  "parameter_hash_unchanged": true,
+  "owned_group_absent": true,
+  "no_model_operations_in_audit": true,
+  "old_inputs_and_frozen_sources_unchanged": true,
+  "raw_sha256": {
+    "A.npy": "7ec957a57cc286878a7683add3875dd30aa9044bf07819cf602f915b45994ba3",
+    "B_rows.npy": "4b0a028b96e4fb7c7c6e99844d316d0e8f09fd2c66d735aa882c0b39f555a5c5",
+    "C_rows.npy": "4fe6a5f73647391b6e63d9bcc06ea414fda8bc9e4353653f88ce2911f5d1f379"
+  },
+  "audit_source_sha256": "6defaec056d132f03e22e5e7354901b39e48750999167f1785c6c3bf7b261cc4"
+}

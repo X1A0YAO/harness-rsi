@@ -1,0 +1,17 @@
+{
+  "status": "PASS_DIAGNOSTIC",
+  "supervisor": {
+    "status": "WORKER_EXITED_OK",
+    "worker_started": true,
+    "pid": 434,
+    "pgid": 434,
+    "returncode": 0,
+    "cleanup": {
+      "signals": [],
+      "returncode": 0,
+      "owned_group_present_after_cleanup": false
+    }
+  },
+  "elapsed_seconds": 109.706455318,
+  "optimizer_updates": 0
+}

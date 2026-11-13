@@ -1,0 +1,11 @@
+{
+  "pid": 434,
+  "pgid": 434,
+  "command": [
+    "/mnt/d/Proj/harness-rsi/.venv-round1/bin/python",
+    "-u",
+    "-m",
+    "bottleneck_diagnostics.backward_scaling_probe_v1.worker"
+  ],
+  "started_unix": 1794580534.8441284
+}

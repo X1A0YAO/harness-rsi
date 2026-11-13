@@ -258,6 +258,21 @@ High aggregate cosine does not establish the sign of every small response. The
 [failure report](../bottleneck_diagnostics/optimizer_history_execution_v2/REPORT.md)
 retain the full distinction between exact identities, measured vectors and training.
 
+A separately approved, zero-update follow-up compares three backward paths at the
+saved t=16 parameters. A is the joint loss backward; B applies the same detached
+float32 upstream weights before individual margin backwards; C applies them after
+unweighted backwards. All 24 pair probabilities reproduce the saved point exactly,
+and the LoRA parameter hash is unchanged. B and C have relative L2 discrepancies
+0.039697 and 0.060383 from A. Their ratio 0.657422 fails the predeclared criterion that
+B should have at most half C's mismatch. Thus before-backward weighting improves
+agreement in this measurement but does not isolate the entire source or provide
+an exact reusable Jacobian. B also enforces opposite two-logit derivatives through
+the margin representation, whereas the original float32 derivatives satisfy that
+relation only numerically; their residual and other backward-path differences were
+not independently isolated. The 17-backward, 24-forward measurement includes no
+optimizer update, repetition or kernel change; it does not restore the stopped
+long-run comparison. See the [audited path report](../bottleneck_diagnostics/backward_scaling_probe_v1/REPORT.md).
+
 ## 6. Interpretation and prospective method
 
 The observed pattern separates three propositions: component baselines can improve
