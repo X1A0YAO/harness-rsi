@@ -68,3 +68,8 @@ Latest diagnostic execution: the explicitly approved seed42 positive controls
 stopped during model loading with Bus error, before any of98planned updates.
 See [failure evidence and research limits](bottleneck_diagnostics/REPORT.md).
 No retry or new learning claim is included.
+
+A separately approved load-only diagnostic subsequently passed threeCPU file probes
+but failed its sole native-pathGPU load during allocator warmup (CUDA OOM).
+[Detailed evidence](bottleneck_diagnostics/load_diagnostic_v1/REPORT.md); zero policy
+forwards or training updates, no further retry.

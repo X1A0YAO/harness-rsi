@@ -1,0 +1,45 @@
+{
+  "process": {
+    "command": [
+      "pgrep",
+      "-af",
+      "run_load_probe.py"
+    ],
+    "exit_code": 1,
+    "observed_unix_time": 1794563605.587463
+  },
+  "gpu": {
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=name,memory.total,memory.used,memory.free,driver_version",
+      "--format=csv"
+    ],
+    "exit_code": 0,
+    "observed_unix_time": 1794563605.66912
+  },
+  "memory": {
+    "command": [
+      "free",
+      "-h"
+    ],
+    "exit_code": 0,
+    "observed_unix_time": 1794563605.674374
+  },
+  "kernel": {
+    "command": [
+      "dmesg",
+      "--ctime"
+    ],
+    "exit_code": 0,
+    "observed_unix_time": 1794563605.6809888
+  },
+  "source": {
+    "relative_path": ".venv-round1/lib/python3.10/site-packages/transformers/modeling_utils.py",
+    "sha256": "bf1c6b2a43cf7c36fb79f37c981424dd6ae78eb863fcaa5d2a37e76c9828611d",
+    "excerpt_lines": [
+      6025,
+      6105
+    ]
+  },
+  "limitation": "After-failure snapshots, not peak resource measurements; local source excerpt does not identify why CUDA allocation failed."
+}

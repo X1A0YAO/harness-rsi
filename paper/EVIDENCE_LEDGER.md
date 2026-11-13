@@ -93,3 +93,13 @@ safetensors0.8.0matches the historical round1/round3dependency records. These ch
 do not verify runtime mmap or GPU behavior. A separate, unexecuted load-only proposal
 and CPU admission tests are in bottleneck_diagnostics/load_diagnostic_v1/REVIEW.md;
 no model reload, cache migration or additional training has occurred in that follow-up.
+
+Subsequently, the researcher explicitly approved the separate load-only protocol
+("批准该加载诊断，不训练"). All threeCPU full-file/hash probes passed and a4.08GB
+native ext4copy was verified. The oneGPU initialization attempt then raised CUDA OOM
+in Transformers caching_allocator_warmup before any policy forward or training.
+Its message reports1.60GiB requested with6.90GiB free, plus a physically impossible
+non-PyTorch usage figure; that figure is not accepted as measured memory use.
+No retry occurred. This establishes a captured allocation failure, not the original
+SIGBUS root cause or a model-capacity bound. See load_diagnostic_v1/REPORT.md and
+EXECUTION_AUDIT.json; the audit PASS concerns failure accounting, not model success.

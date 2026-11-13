@@ -1,0 +1,33 @@
+{
+  "status": "PASS_RECORDED_EXECUTION_ACCOUNTING",
+  "execution_status": "STOP_GPU_LOAD_FAILURE",
+  "source_hashes_unchanged": true,
+  "model_loaded_and_initial_policy_checked": false,
+  "no_training_authorized_or_implemented": true,
+  "new_model_loads_in_audit": 0,
+  "new_evaluator_calls_in_audit": 0,
+  "initial_probability_comparison": null,
+  "files_sha256": {
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/admission.json": "757f32babae2ed6237380be4f19f8493a59cbab22d73eeeab8f00d8d4d7067b7",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/buffered_original.exit.json": "16f510c40b222526bd946e5a020f784ed83bab826b44279173b4a66ab0e85f59",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/buffered_original.json": "7a3530c1d49ca52b81c432135038232d4552b8f32adbef7db9e3b28e3b632738",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/buffered_original.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/buffered_original.started.json": "f12746a484ee48f4f12d3f6245133e111a8431749b31113eee87a175610aef55",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/copy.json": "248b4c4c1eaf7fb5db848d92417e87130752a3c196bfe43207a1819558840686",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/environment_before_load.json": "7abedfbb00c357e50a8f2b93f131264c457923b99e9d5fa6906bf58f82eb1889",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/gpu_native.exit.json": "157aa8ca42ecaedb8ee58ef8f8e6495292e781131a096fd3f460bdae3ef52f63",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/gpu_native.log": "374a09c529bb9ee6104ba7c3ca9e0476b6c043735e3a427be2a01f2ef4a59949",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/gpu_native.started.json": "120eb75ba036a375aec9d4716bf90b2380577deec1a5e8a2522fa3b385c9cf91",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/mmap_native.exit.json": "4ae7f7be5bb4f263e486957fc58ae1ea7f577b36b615e3a24fa224236e303413",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/mmap_native.json": "7a3530c1d49ca52b81c432135038232d4552b8f32adbef7db9e3b28e3b632738",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/mmap_native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/mmap_native.started.json": "290a81e6387c1428717a6ad7899210b9b8b6ef35eaa28e38e91f09d20f4846bc",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/mmap_original.exit.json": "feaad53fefe9a709366ff447e68304b9e6aae7b45deb462a4365225d91a58908",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/mmap_original.json": "7a3530c1d49ca52b81c432135038232d4552b8f32adbef7db9e3b28e3b632738",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/mmap_original.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/mmap_original.started.json": "e7508bb427af61df962eae16032d92bc496903d60f5f9be38e042849d76fa93c",
+    "bottleneck_diagnostics/load_diagnostic_v1/execution/summary.json": "2930a9ec81608d06ded8df5e0c98fdcc874556cec2e10ae8de63aad4c429125e",
+    "bottleneck_diagnostics/load_diagnostic_v1/launcher/driver.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bottleneck_diagnostics/load_diagnostic_v1/launcher/exit_code": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  }
+}

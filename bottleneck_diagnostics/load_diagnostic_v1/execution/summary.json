@@ -1,0 +1,28 @@
+{
+  "status": "STOP_GPU_LOAD_FAILURE",
+  "original_mmap_passed": true,
+  "workers": [
+    {
+      "mode": "buffered_original",
+      "exit_code": 0,
+      "elapsed_total_seconds": 22.505746766
+    },
+    {
+      "mode": "mmap_original",
+      "exit_code": 0,
+      "elapsed_total_seconds": 51.686399112000004
+    },
+    {
+      "mode": "mmap_native",
+      "exit_code": 0,
+      "elapsed_total_seconds": 87.28120858099999
+    },
+    {
+      "mode": "gpu_native",
+      "exit_code": 1,
+      "elapsed_total_seconds": 190.558220176
+    }
+  ],
+  "optimizer_updates": 0,
+  "limitation": "One sequence only; a successful native load does not establish the prior crash root cause."
+}
