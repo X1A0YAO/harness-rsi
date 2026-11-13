@@ -155,3 +155,11 @@ negative cross-gradient contributions; CE and NoQ weights reverse those two sign
 but introduce other local tradeoffs. The third prespecified degraded pair has a
 positive J response. This is local gradient geometry, not historical AdamW replay
 or a verified training intervention. Raw gradients remain local with a published hash.
+
+A [first longer mechanism experiment is now proposed for review](bottleneck_diagnostics/optimizer_history_round1/REVIEW.md):
+seed42 only, Exact-J and CE at 512 updates each, a two-hour maximum, and six fixed
+Exact-J checkpoints carrying full gradients, optimizer moments and actual parameter
+displacements. CPU-only history-state counterfactuals share the same parameter point,
+gradient and step counter; only the two normal trajectories update the model.
+[Required logging](bottleneck_diagnostics/optimizer_history_round1/LOG_SCHEMA.md) and an
+explicit call budget are frozen. This is design-only, not authorized or started.
