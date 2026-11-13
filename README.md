@@ -109,3 +109,8 @@ at 6.49 GiB commit headroom; no model/GPU execution or training was started.
 A subsequently [explicitly authorized single-load attempt](bottleneck_diagnostics/resource_load_v1/REPORT.md)
 stopped at its fresh admission check: 11.012 GiB headroom, below the frozen 12 GiB
 gate. Zero model loads or forwards occurred; no retry, threshold change or training.
+
+The next [explicitly authorized attempt](bottleneck_diagnostics/resource_load_v1/attempt2/REPORT.md)
+also stopped before loading at 10.995 GiB headroom. A read-only postmortem observed
+the automatically managed C-drive pagefile had shrunk from 38,399 to 28,757 MiB
+since the earlier host snapshot. No system settings were changed and no retry ran.

@@ -1,0 +1,24 @@
+{
+  "status": "PASS_DENIED_ATTEMPT_ACCOUNTING_NOT_MODEL_SUCCESS",
+  "model_loads": 0,
+  "forwards": 0,
+  "training_updates": 0,
+  "fresh_preflight_headroom_gib": 10.99515151977539,
+  "frozen_sources_and_prior_artifacts_unchanged": true,
+  "original_launcher_not_invoked": true,
+  "pagefile_allocated_mib_previous": 38399,
+  "pagefile_allocated_mib_postmortem": 28757,
+  "pagefile_reduction_gib": 9.416015625,
+  "pagefile_causality_limit": "Observed capacity reduction; trigger and prior CUDA causality not established.",
+  "inputs_sha256": {
+    "attempt2/REPORT.md": "a21009f25623e04f4b4f13c668ea1854b2759335e7fef6af4190c5be2e2273e8",
+    "attempt2/authorization.json": "445cd6d055193c30e74f45f619781b891a6cc4d6b342795b0723b50b84761e85",
+    "attempt2/driver_summary.json": "a468147e2ef9c56f12be8e4be262b23f119379836d450ad447c44066b79c60d4",
+    "attempt2/postmortem_host.json": "e49e820720bc649402d84e726ae6cfa9510d05b0d5b91f189a574846d7f6f227",
+    "attempt2/preflight.exit.json": "84101433c37364f7b553b9144b90074caa241b29a42f1670d00b55564649ee97",
+    "attempt2/preflight.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attempt2/preflight.stdout.json": "48e6d4f1ada989d149556b4838862f50092e42a9c9ff8d97f976aae8c9b9bf72",
+    "attempt2/worker_check.json": "99e608ebe80e908e305366dd93a35274cdc42f5724d50a877e15bdcaa388ac6c"
+  },
+  "audit_source_sha256": "23037474e8214fdffb99f046eea8f616d931af5912f539742297a9bcd1905e4f"
+}

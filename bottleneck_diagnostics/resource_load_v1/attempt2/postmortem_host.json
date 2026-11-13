@@ -1,0 +1,25 @@
+{
+    "observed_utc":  "2026-11-13T11:12:07.2821073Z",
+    "purpose":  "postmortem_only_no_readmission",
+    "committed_bytes":  51433246720,
+    "commit_limit_bytes":  64185118720,
+    "total_physical_bytes":  34031034368,
+    "automatic_managed_pagefile":  true,
+    "pagefile_usage":  [
+                           {
+                               "Name":  "C:\\pagefile.sys",
+                               "AllocatedBaseSize":  28757,
+                               "CurrentUsage":  311,
+                               "PeakUsage":  3071
+                           }
+                       ],
+    "wsl_host_process":  [
+                             {
+                                 "Id":  25028,
+                                 "WorkingSet64":  1099378688,
+                                 "PrivateMemorySize64":  1157160960
+                             }
+                         ],
+    "os_changes":  0,
+    "gpu_calls":  0
+}

@@ -1,0 +1,13 @@
+{
+  "status": "STOP_ADMISSION",
+  "snapshot": {
+    "observed_utc": "2026-11-13T11:11:29.3982597Z",
+    "committed_bytes": 52379164672,
+    "commit_limit_bytes": 64185118720,
+    "available_physical_mib": 17748,
+    "headroom_gib": 10.99515151977539
+  },
+  "model_loads": 0,
+  "training_updates": 0,
+  "plan_sha256": "64c49809266293e1d3160ffc6c4477308cef87a6457e2829eb8116dc83e12f80"
+}

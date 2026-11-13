@@ -1,0 +1,8 @@
+{
+  "user_instruction": "现在重新检查内存准入，通过后按原方案做一次加载诊断，最多加载一次模型、做8个无梯度前向，不训练。失败就停止，保存日志并同步GitHub。",
+  "recorded_unix": 1794568287.0360503,
+  "plan_sha256": "64c49809266293e1d3160ffc6c4477308cef87a6457e2829eb8116dc83e12f80",
+  "driver_sha256": "ed22b44f57f0f413e0665a071a5e91cecc409520d420a972609f0e0892b65b3c",
+  "new_attempt": 2,
+  "prior_attempt": "PREFLIGHT_AUTHORIZED.json: denied before any load"
+}
