@@ -1,0 +1,19 @@
+{
+    "observed_utc":  "2026-11-13T11:22:12.5886853Z",
+    "automatic":  true,
+    "registry":  [
+                     "?:\\pagefile.sys"
+                 ],
+    "settings":  [
+
+                 ],
+    "runtime":  [
+                    {
+                        "Name":  "C:\\pagefile.sys",
+                        "AllocatedBaseSize":  28757,
+                        "CurrentUsage":  311,
+                        "PeakUsage":  3071
+                    }
+                ],
+    "boot_utc":  "2026-11-09T04:57:13.5000000Z"
+}

@@ -1,0 +1,29 @@
+{
+    "observed_utc":  "2026-11-13T11:24:16.9552332Z",
+    "automatic":  false,
+    "registry":  [
+                     "C:\\pagefile.sys 0 0",
+                     "D:\\pagefile.sys 16384 16384"
+                 ],
+    "settings":  [
+                     {
+                         "Name":  "C:\\pagefile.sys",
+                         "InitialSize":  0,
+                         "MaximumSize":  0
+                     },
+                     {
+                         "Name":  "D:\\pagefile.sys",
+                         "InitialSize":  16384,
+                         "MaximumSize":  16384
+                     }
+                 ],
+    "runtime":  [
+                    {
+                        "Name":  "C:\\pagefile.sys",
+                        "AllocatedBaseSize":  28757,
+                        "CurrentUsage":  311,
+                        "PeakUsage":  3071
+                    }
+                ],
+    "boot_utc":  "2026-11-09T04:57:13.5000000Z"
+}

@@ -114,3 +114,8 @@ The next [explicitly authorized attempt](bottleneck_diagnostics/resource_load_v1
 also stopped before loading at 10.995 GiB headroom. A read-only postmortem observed
 the automatically managed C-drive pagefile had shrunk from 38,399 to 28,757 MiB
 since the earlier host snapshot. No system settings were changed and no retry ran.
+
+The user subsequently authorized a [pagefile configuration change](bottleneck_diagnostics/pagefile_change_v1/REPORT.md).
+C remains system-managed; D is configured at a fixed 16 GiB. Independent registry
+and WMI checks passed. No restart occurred; D was not yet present in runtime pagefile
+usage, so additional commit capacity and model-load recovery remain unverified.

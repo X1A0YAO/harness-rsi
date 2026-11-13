@@ -1,0 +1,29 @@
+{
+    "note":  "Configuration read-back passed. Runtime activation is separate and may require user-managed restart.",
+    "runtime_after":  [
+                          {
+                              "Name":  "C:\\pagefile.sys",
+                              "AllocatedBaseSize":  28757,
+                              "CurrentUsage":  311,
+                              "PeakUsage":  3071
+                          }
+                      ],
+    "restarts":  0,
+    "boot_utc":  "2026-11-09T04:57:13.5000000Z",
+    "source_sha256":  "3726a971309bcc379e23aad8695ae02a193107391f41d96da598f41e31d0de5f",
+    "training_updates":  0,
+    "model_loads":  0,
+    "status":  "PASS_CONFIGURED_NO_RESTART",
+    "desired":  [
+                    {
+                        "InitialSize":  0,
+                        "MaximumSize":  0,
+                        "Name":  "C:\\pagefile.sys"
+                    },
+                    {
+                        "InitialSize":  16384,
+                        "MaximumSize":  16384,
+                        "Name":  "D:\\pagefile.sys"
+                    }
+                ]
+}

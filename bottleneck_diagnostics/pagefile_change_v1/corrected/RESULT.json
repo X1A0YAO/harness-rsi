@@ -1,0 +1,8 @@
+{
+    "rollback":  "ORIGINAL_CONFIGURATION_RESTORED_NO_RESTART",
+    "error":  "System.InvalidOperationException: 对象的当前状态使该操作无效。\r\n   在 System.Management.Automation.MshCommandRuntime.ThrowTerminatingError(ErrorRecord errorRecord)",
+    "training_updates":  0,
+    "restarts":  0,
+    "model_loads":  0,
+    "status":  "STOP_CONFIGURATION_ERROR"
+}

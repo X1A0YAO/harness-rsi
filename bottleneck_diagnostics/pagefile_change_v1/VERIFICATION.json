@@ -1,0 +1,35 @@
+{
+    "status":  "PASS_INDEPENDENT_CONFIGURATION_CHECK_PENDING_RUNTIME_ACTIVATION",
+    "observed_utc":  "2026-11-13T11:25:22.0365808Z",
+    "automatic_managed_all_drives":  false,
+    "settings":  [
+                     {
+                         "Name":  "C:\\pagefile.sys",
+                         "InitialSize":  0,
+                         "MaximumSize":  0
+                     },
+                     {
+                         "Name":  "D:\\pagefile.sys",
+                         "InitialSize":  16384,
+                         "MaximumSize":  16384
+                     }
+                 ],
+    "registry":  [
+                     "C:\\pagefile.sys 0 0",
+                     "D:\\pagefile.sys 16384 16384"
+                 ],
+    "registry_value_kind":  "MultiString",
+    "runtime":  [
+                    {
+                        "Name":  "C:\\pagefile.sys",
+                        "AllocatedBaseSize":  28757,
+                        "CurrentUsage":  311,
+                        "PeakUsage":  3071
+                    }
+                ],
+    "d_pagefile_active":  false,
+    "boot_unchanged":  true,
+    "no_restart_performed":  true,
+    "model_loads":  0,
+    "training_updates":  0
+}

@@ -1,0 +1,51 @@
+{
+    "observed_utc":  "2026-11-13T11:19:23.7392859Z",
+    "status":  "STOP_INSUFFICIENT_HOST_COMMIT_HEADROOM",
+    "windows_caption":  "Microsoft Windows 11 家庭版 中文版",
+    "windows_version":  "10.0.26200",
+    "last_boot_utc":  "2026-11-09T04:57:13.5000000Z",
+    "total_physical_bytes":  34031034368,
+    "committed_bytes":  52176801792,
+    "commit_limit_bytes":  64185118720,
+    "headroom_gib":  11.183616638183594,
+    "minimum_headroom_gib":  12,
+    "gap_to_gate_gib":  0.81638336181640625,
+    "available_physical_mib":  18489,
+    "nonpaged_pool_bytes":  1306730496,
+    "paged_pool_bytes":  1217216512,
+    "automatic_managed_pagefile":  true,
+    "paging_files_registry":  [
+                                  "?:\\pagefile.sys"
+                              ],
+    "pagefile_usage":  [
+                           {
+                               "Name":  "C:\\pagefile.sys",
+                               "AllocatedBaseSize":  28757,
+                               "CurrentUsage":  311,
+                               "PeakUsage":  3071
+                           }
+                       ],
+    "pagefile_settings":  [
+
+                          ],
+    "disks":  [
+                  {
+                      "DeviceID":  "C:",
+                      "Size":  322122543104,
+                      "FreeSpace":  71920840704
+                  },
+                  {
+                      "DeviceID":  "D:",
+                      "Size":  699699032064,
+                      "FreeSpace":  507378593792
+                  }
+              ],
+    "is_administrator":  false,
+    "source_sha256":  "9d614c9322cfed674c3d9372df4ef6ab4d77879d6930c87698e5684ebe9df2f3",
+    "system_settings_changed":  0,
+    "applications_terminated":  0,
+    "gpu_calls":  0,
+    "model_loads":  0,
+    "training_updates":  0,
+    "note":  "Read-only snapshot. Pagefile configuration differs from runtime allocation. No automatic launch follows a passing gate."
+}
