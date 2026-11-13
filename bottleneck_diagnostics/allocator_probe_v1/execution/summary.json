@@ -1,0 +1,16 @@
+{
+  "status": "ALLOCATION_DIAGNOSTIC_ENDED",
+  "arms": [
+    {
+      "expandable_segments": "False",
+      "exit_code": 0
+    },
+    {
+      "expandable_segments": "True",
+      "exit_code": 0
+    }
+  ],
+  "model_loads": 0,
+  "training_updates": 0,
+  "interpretation": "Two fresh processes, fixed order, no repeated runs; not a model-fit or causal driver diagnosis."
+}

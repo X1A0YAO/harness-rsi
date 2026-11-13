@@ -112,3 +112,12 @@ does not explain the allocation failure. No rawNVML return was captured from the
 failed process. Primary-source links and an unexecuted minimal allocator contrast
 are recorded in bottleneck_diagnostics/allocator_probe_v1/REVIEW.md; no newGPU or
 model call accompanies this source investigation.
+
+The researcher subsequently approved the minimal allocation contrast only.
+Both native-backend configurations (expandable_segments False/True) passed64KiB,
+64MiB and1640MiB allocation, zero-write, synchronization, endpoint checks and release
+in two fresh sequential processes. Sixexplicit requests, no models or training.
+Thus the minimal test did not reproduce OOM and provides no observed False/True
+failure contrast. It is not a matched replay of the earlier float16 model warmup:
+dtype, prior small allocations and library context differ. The failure root cause
+remains unresolved. See allocator_probe_v1/REPORT.md and its saved execution audit.

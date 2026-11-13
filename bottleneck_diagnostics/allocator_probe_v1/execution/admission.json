@@ -1,0 +1,9 @@
+{
+  "plan_sha256": "0c8c944ecb247911525644367578b18d52ef7cf810efed9cff7fe18851e1e058",
+  "approval_sha256": "671a056dbc5d441c7b5e28e27a444c38f5e94046f676452fc0bf34c38864f69c",
+  "inherited_allocator_variables": {
+    "PYTORCH_ALLOC_CONF": null,
+    "PYTORCH_CUDA_ALLOC_CONF": null,
+    "CUDA_VISIBLE_DEVICES": null
+  }
+}

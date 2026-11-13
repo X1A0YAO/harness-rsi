@@ -1,0 +1,20 @@
+{
+    "checked_utc":  "2026-11-13T10:05:04.9703784Z",
+    "command":  "wsl -e pgrep -af allocator_probe_v1/probe.py",
+    "processes":  [
+
+                  ],
+    "launcher_file_times":  [
+                                {
+                                    "modified_utc":  "2026-11-13T10:01:38.3897153Z",
+                                    "name":  "driver.log",
+                                    "created_utc":  "2026-11-13T10:01:38.3897153Z"
+                                },
+                                {
+                                    "modified_utc":  "2026-11-13T10:02:24.7594711Z",
+                                    "name":  "exit_code",
+                                    "created_utc":  "2026-11-13T10:02:24.7594711Z"
+                                }
+                            ],
+    "exit_code":  1
+}

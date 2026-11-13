@@ -8,8 +8,10 @@ No forward or training update occurred. See [the execution report](load_diagnost
 The [original review](load_diagnostic_v1/REVIEW.md) is preserved as pre-execution context.
 
 Read-only source follow-up explains why the enormous reported memory number is
-consistent with an unavailable NVML sentinel. A separately reviewable, unexecuted
-[allocation-only contrast](allocator_probe_v1/REVIEW.md) uses no models or training.
+consistent with an unavailable NVML sentinel. The separately approved
+[allocation-only contrast](allocator_probe_v1/REPORT.md) completed all6requests
+successfully in both configurations. It did not reproduce OOM, load a model or train.
+The original model-loading failure remains unresolved.
 On2026-11-13the researcher explicitly approved the98-update scope. The single attempt
 terminated with Bus error during checkpoint loading, before any gate or update.
 No retry, learning curve or model-performance conclusion is available. Raw manifest

@@ -64,7 +64,7 @@ Initial literature/design documents remain in this directory. Phase-0 simulation
 are under `sim/` and `sim_results/`; conflicting older root files were preserved
 under `legacy_root/` rather than overwriting the experimental implementation.
 
-Latest diagnostic execution: the explicitly approved seed42 positive controls
+The explicitly approved seed42 positive-control attempt
 stopped during model loading with Bus error, before any of98planned updates.
 See [failure evidence and research limits](bottleneck_diagnostics/REPORT.md).
 No retry or new learning claim is included.
@@ -73,3 +73,8 @@ A separately approved load-only diagnostic subsequently passed threeCPU file pro
 but failed its sole native-pathGPU load during allocator warmup (CUDA OOM).
 [Detailed evidence](bottleneck_diagnostics/load_diagnostic_v1/REPORT.md); zero policy
 forwards or training updates, no further retry.
+
+Latest: an approved minimal CUDA allocation contrast passed all6requests across
+expandable_segments False/True, with no model loading or training.
+[Results and limits](bottleneck_diagnostics/allocator_probe_v1/REPORT.md): the earlier
+model-loading OOM was not reproduced by this simpler test and remains unresolved.
