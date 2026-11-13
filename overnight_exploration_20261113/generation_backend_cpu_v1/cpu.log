@@ -1,0 +1,38 @@
+{
+  "status": "PASS_CPU_SCRIPTED_LOGITS_BACKEND_ONLY",
+  "controls_passed": 60,
+  "scripted_callable_forward_attempts": 20,
+  "max_scalar_reference_logprob_error": 2.173874191768732e-08,
+  "global_CPU_rng_preserved": true,
+  "CUDA_initialized": false,
+  "counts": {
+    "CPU_torch_imports": 1,
+    "language_model_loads": 0,
+    "tokenizer_loads": 0,
+    "actual_model_forwards": 0,
+    "GPU_calls": 0,
+    "backwards": 0,
+    "updates": 0,
+    "real_Executor_calls": 0,
+    "paid_API_calls": 0
+  },
+  "dependency_anchors": {
+    "gsm8k_pilot_cpu_v1/protocol.py": "5b8eb42252b07199f307e1d7aa817a05811e7ca60dcc2c8b013adc94efcdabb5",
+    "gsm8k_pilot_cpu_v1/runner.py": "f4eb33d27f85a2a8a410350e8dae543f4584784e42539cc0c392ca985a6bf9d6",
+    "gsm8k_feedback_v2/feedback.py": "3dc3afe9be6f5877332f92983facafde5e380a69f518856b8d06d5f7eadf0359"
+  },
+  "source_contract_sha256": "1b6032b9f38cf4188a3aa9bef9b370277adec9b180e7f78c4c0a9393b2bccd54",
+  "prepared_sha256": "8dcb34e0a4a3c72fb459cf8398d36a8e56be93929056467b4411369e75e1bbdd",
+  "source_sha256": {
+    "PLAN.md": "bc29788720ade7c51d35aa3fc9b03019f4f342fe192ae41914e4c4c513f95f45",
+    "decoder.py": "45df9f8c2406b09153f35f33c372378e8db2fd1199cfe3f04e223bf7fc331e89",
+    "logging_feedback.py": "04cb445972b2313048201e21cdfcc598a7b250e42fc3a8c53eab8063ef7961f3",
+    "verify.py": "acec6d6b3cf8230421bab52725c6322ce09c2cc66ceac5a1a7f679b6876ac8cb",
+    "run.sh": "42d7e574ada30cbe084d66f4e2f86402f22c737f5c8e654144f1d999e60dfbc4",
+    "SOURCE_CONTRACT.json": "1b6032b9f38cf4188a3aa9bef9b370277adec9b180e7f78c4c0a9393b2bccd54"
+  },
+  "torch_version": "2.9.1+cu128",
+  "elapsed_seconds": 23.216014659000002,
+  "peak_RSS_KiB": 487720,
+  "limits": "Parameter-free CPU callable fixtures only. No Qwen/QLoRA/CUDA numerical, RNG/KV/memory, latency, task quality, learning or transfer validation."
+}

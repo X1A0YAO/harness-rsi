@@ -1,0 +1,83 @@
+{
+  "archive": "execution.tar.gz",
+  "bytes": 18320,
+  "sha256": "f985fa8bea9ce56a6620174e74694cc5c3ef09eb757a8c7fba697e254cd72d4a",
+  "all_member_hashes_match": true,
+  "files": [
+    {
+      "path": "execution/actor_cap65/trace.jsonl",
+      "bytes": 443,
+      "sha256": "efe30ad46cec9fcb77d5a54ed2074f2535fd15297ed363034312cd2358311d61"
+    },
+    {
+      "path": "execution/actor_query/trace.jsonl",
+      "bytes": 450,
+      "sha256": "83b1476da72d78288d9f060ab8b6e335019657de973c215abd9577e4cd853a71"
+    },
+    {
+      "path": "execution/expired/trace.jsonl",
+      "bytes": 221,
+      "sha256": "a1fc5a3f7e289442dc2767ded2734005360e6fa0884f519d9d6cbaa7f451b962"
+    },
+    {
+      "path": "execution/first_eos/trace.jsonl",
+      "bytes": 7704,
+      "sha256": "97c10a2fc423beaff21d7af78c5e9f94b3be30c2d2ad691fa4f48dc522a264ff"
+    },
+    {
+      "path": "execution/length_stop/trace.jsonl",
+      "bytes": 8008,
+      "sha256": "887dd2f8f5f2ee27fa613e3a71fad118b3c0f79cbd1a3ebb52532771d83d24c1"
+    },
+    {
+      "path": "execution/nonfinite_in_Engine/engine/ledger.jsonl",
+      "bytes": 3612,
+      "sha256": "f0ad3834490d71a37b82420ee4d8e532b7e05ef2338f1498acf5491c28cbcab6"
+    },
+    {
+      "path": "execution/nonfinite_in_Engine/engine/requests.jsonl",
+      "bytes": 267,
+      "sha256": "fe5dcf6907a1efda44aa08d029b1ea71adaad390340180d1ca27f43303e5253e"
+    },
+    {
+      "path": "execution/nonfinite_in_Engine/trace.jsonl",
+      "bytes": 7695,
+      "sha256": "7d7bef8e0064cb0610dad0f66aabcc01de632fcf28d81b15d6449562029f85cd"
+    },
+    {
+      "path": "execution/padding_input_ID/trace.jsonl",
+      "bytes": 446,
+      "sha256": "1611768abaa5a7355d533b343b2ddc6624a58ac7732aa92720904b6b013988ac"
+    },
+    {
+      "path": "execution/shared_context/trace.jsonl",
+      "bytes": 2176,
+      "sha256": "db5f8f9107c6fb7309b7135f393dfbf799c8a05e4ff0658d8d5363a825f8c174"
+    },
+    {
+      "path": "execution/stream_replay/trace.jsonl",
+      "bytes": 52959,
+      "sha256": "2c83973343b02e50f4b6d980b128dddc5a31dbb8f7d6ec672de1fb973667e5b9"
+    },
+    {
+      "path": "execution/trace_begin_failure/trace.jsonl",
+      "bytes": 229,
+      "sha256": "1f7dfe98ca0aa5a07b5ea4e68a00f5be3bc9b7107691fedf75a3794bd3368771"
+    },
+    {
+      "path": "execution/trace_step_failure/trace.jsonl",
+      "bytes": 7471,
+      "sha256": "a092975705535d2d50340129e62572e878dc1b9b8401e34cec5d14ca38e09aba"
+    },
+    {
+      "path": "execution/wrong_EOS/trace.jsonl",
+      "bytes": 455,
+      "sha256": "458bc887795bedecbe3d1fc8b9301a7d4ee53780b58d09ccb823725283326412"
+    },
+    {
+      "path": "execution/wrong_top_k/trace.jsonl",
+      "bytes": 455,
+      "sha256": "af9764d250bbe0469630da7b0115db83690a41e2b29acbf0e4ee887a446b6016"
+    }
+  ]
+}

@@ -206,6 +206,11 @@ Executor方法和28episode/60请求预算不变。实际tokenizer+脚本后端�
 通过，不构成GSM8K成绩。下一项为真实生成后端/概率、完整共享metadata日志与准入
 的实现及CPU验证，今夜仍不启用GPU；多臂训练与真正跨任务迁移尚未执行。
 
+[生成核心](generation_backend_cpu_v1/REPORT.md)随后完成60项CPU控制，明确mask/
+logprob/EOS、KV和独立generator，并补完整shared日志包装器。20次callable均为
+脚本小词表，无模型/CUDA。外部准入、一次加载、owned进程硬超时与实际Qwen分支
+仍待完成；这些工程检查不能替代真实同成本学习与未见父/任务的改进能力证据。
+
 **GO：离线接口、合法删除、数据划分与预算账本验证。**
 **MODIFY：用真实联合方向的有限响应替代未验证的任意权重Jacobian推断；相应CPU
 参考门槛仍需解决，不能按旧实现直接执行。**

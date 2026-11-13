@@ -1,0 +1,13 @@
+{
+  "observed_at": "2026-11-14T04:22:08.495634+08:00",
+  "original_status": "STOP_NO_RETRY",
+  "completed_paired_seeds": 0,
+  "CPU_map_attempt_exit": 1,
+  "matching_live_processes": [],
+  "unreadable_processes": [],
+  "process_inventory_complete": true,
+  "GPU_allowed": false,
+  "allowed_work": "OFFLINE_ANALYSIS_AND_PREPARATION_ONLY",
+  "no_worker_launch_performed": true,
+  "late_wake_must_not_backfill": true
+}

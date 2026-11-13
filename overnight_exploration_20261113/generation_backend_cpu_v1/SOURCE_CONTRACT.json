@@ -1,0 +1,31 @@
+{
+  "scope": "SOURCE_INSPECTION_ONLY_NO_TORCH_IMPORT",
+  "torch_version": "2.9.1+cu128",
+  "transformers_version": "4.57.1",
+  "qwen_forward_arguments": [
+    "self",
+    "input_ids",
+    "attention_mask",
+    "position_ids",
+    "past_key_values",
+    "inputs_embeds",
+    "labels",
+    "use_cache",
+    "cache_position",
+    "logits_to_keep"
+  ],
+  "files": {
+    "qwen3_forward": {
+      "path": ".venv-round1/lib/python3.10/site-packages/transformers/models/qwen3/modeling_qwen3.py",
+      "sha256": "4b95c371fd26d40c69083dab36ac1eafd8cf82b415a0bb827275097c5ad2305b"
+    },
+    "torch_fork_rng": {
+      "path": ".venv-round1/lib/python3.10/site-packages/torch/random.py",
+      "sha256": "eb448c131beccaf865b52927bdb620bafccaf765f65912e1f46f7f30cc433ceb"
+    },
+    "cache": {
+      "path": ".venv-round1/lib/python3.10/site-packages/transformers/cache_utils.py",
+      "sha256": "f4e11caf14c75bdefa5e3003b93ef0e8b97fb6103375705ad944b0b344d7da8a"
+    }
+  }
+}

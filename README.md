@@ -16,10 +16,12 @@ The subsequent [six-hour comparison](bottleneck_diagnostics/optimizer_history_ex
 stopped after 16 Exact-J updates at its frozen numerical gate, with no complete
 paired long-training seed; it has not been resumed.
 
-As of 2026-11-14 03:38, overnight work remains CPU-only. The
+As of 2026-11-14 04:20, overnight work remains CPU-only. The
 [feedback-v2 input contract](overnight_exploration_20261113/gsm8k_feedback_v2/REPORT.md)
-has a 933-token actor envelope and preserves the earlier overflow evidence.
-Real Harness inference, model probability/backend validation, RL and transfer
+has a 933-token actor envelope and preserves the earlier overflow evidence. The
+[generation core](overnight_exploration_20261113/generation_backend_cpu_v1/REPORT.md)
+passes 60 controls on parameter-free CPU logits, with complete context/RNG traces.
+Real Qwen inference and probability/KV validation, RL and transfer
 remain incomplete. Bounded small work follows the
 [updated authorization](paper/AUTHORIZATION_UPDATE_20261113.md); large experiments
 require approval, and specifically stopped runs are not automatically resumed.

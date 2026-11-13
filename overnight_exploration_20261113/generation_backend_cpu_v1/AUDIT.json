@@ -1,0 +1,87 @@
+{
+  "status": "PASS_SAVED_CPU_BACKEND_TRACE_AUDIT",
+  "trace_files": [
+    {
+      "path": "execution/actor_cap65/trace.jsonl",
+      "events": 2,
+      "sha256": "efe30ad46cec9fcb77d5a54ed2074f2535fd15297ed363034312cd2358311d61"
+    },
+    {
+      "path": "execution/actor_query/trace.jsonl",
+      "events": 2,
+      "sha256": "83b1476da72d78288d9f060ab8b6e335019657de973c215abd9577e4cd853a71"
+    },
+    {
+      "path": "execution/expired/trace.jsonl",
+      "events": 1,
+      "sha256": "a1fc5a3f7e289442dc2767ded2734005360e6fa0884f519d9d6cbaa7f451b962"
+    },
+    {
+      "path": "execution/first_eos/trace.jsonl",
+      "events": 3,
+      "sha256": "97c10a2fc423beaff21d7af78c5e9f94b3be30c2d2ad691fa4f48dc522a264ff"
+    },
+    {
+      "path": "execution/length_stop/trace.jsonl",
+      "events": 5,
+      "sha256": "887dd2f8f5f2ee27fa613e3a71fad118b3c0f79cbd1a3ebb52532771d83d24c1"
+    },
+    {
+      "path": "execution/nonfinite_in_Engine/trace.jsonl",
+      "events": 3,
+      "sha256": "7d7bef8e0064cb0610dad0f66aabcc01de632fcf28d81b15d6449562029f85cd"
+    },
+    {
+      "path": "execution/padding_input_ID/trace.jsonl",
+      "events": 2,
+      "sha256": "1611768abaa5a7355d533b343b2ddc6624a58ac7732aa92720904b6b013988ac"
+    },
+    {
+      "path": "execution/shared_context/trace.jsonl",
+      "events": 1,
+      "sha256": "db5f8f9107c6fb7309b7135f393dfbf799c8a05e4ff0658d8d5363a825f8c174"
+    },
+    {
+      "path": "execution/stream_replay/trace.jsonl",
+      "events": 22,
+      "sha256": "2c83973343b02e50f4b6d980b128dddc5a31dbb8f7d6ec672de1fb973667e5b9"
+    },
+    {
+      "path": "execution/trace_begin_failure/trace.jsonl",
+      "events": 1,
+      "sha256": "1f7dfe98ca0aa5a07b5ea4e68a00f5be3bc9b7107691fedf75a3794bd3368771"
+    },
+    {
+      "path": "execution/trace_step_failure/trace.jsonl",
+      "events": 2,
+      "sha256": "a092975705535d2d50340129e62572e878dc1b9b8401e34cec5d14ca38e09aba"
+    },
+    {
+      "path": "execution/wrong_EOS/trace.jsonl",
+      "events": 2,
+      "sha256": "458bc887795bedecbe3d1fc8b9301a7d4ee53780b58d09ccb823725283326412"
+    },
+    {
+      "path": "execution/wrong_top_k/trace.jsonl",
+      "events": 2,
+      "sha256": "af9764d250bbe0469630da7b0115db83690a41e2b29acbf0e4ee887a446b6016"
+    }
+  ],
+  "begun_requests": 8,
+  "completed_requests": 6,
+  "recorded_token_events": 18,
+  "failure_events": 15,
+  "scripted_forward_attempts": 20,
+  "scalar_trace_logprob_max_error": 1.72423820776757e-08,
+  "failed_Engine_reservation": 512,
+  "Torch_tokenizer_backend_reloads": 0,
+  "source_sha256": "4694096e560807b921962fabfe176705829865f74654725a400d23dfb0a874fd",
+  "input_sha256": {
+    "RESULTS.json": "dbc1b4ba7ad3adcbe7f2125f4e6736e9bad0ed830af50b02bedbd5be50543118",
+    "PREPARED.json": "8dcb34e0a4a3c72fb459cf8398d36a8e56be93929056467b4411369e75e1bbdd",
+    "SOURCE_CONTRACT.json": "1b6032b9f38cf4188a3aa9bef9b370277adec9b180e7f78c4c0a9393b2bccd54",
+    "cpu.log": "61be2769ab5a7e3373d53edb6f55f082e7587129cc5350cb2b7eb51b05028ec2",
+    "exit_code": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  "archive_sha256": "f985fa8bea9ce56a6620174e74694cc5c3ef09eb757a8c7fba697e254cd72d4a"
+}

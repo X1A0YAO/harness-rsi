@@ -92,3 +92,9 @@ UTF8原始字节控制补齐。旧实现/证据未改，28episode/60模拟调用
 Proposer系统角色与反馈表示已明确改变，不作单因素学习归因或统一省token声明。
 当前仍NOT_READY/NOT_AUTHORIZED_TONIGHT：真实backend、mask概率、RNG/KV、准入/
 watchdog与完整shared元数据持久化尚缺；下一项只准备这些代码与CPU验证。
+
+04:20附注：[生成核心CPU验证](../generation_backend_cpu_v1/REPORT.md)已通过60控制、
+20次参数为空的脚本callable调用，补齐显式mask/logprob/EOS、KV入口、局部generator
+与完整shared/截断日志包装器。CUDA未初始化，未实例化Qwen，也未验证实际模型
+或GPU分支。仍NOT_READY/NOT_AUTHORIZED_TONIGHT：宿主准入/一次加载/owned进程
+watchdog与实际Qwen概率/KV/显存/吞吐门槛仍需具体化，不能直接按旧预算启动GPU。

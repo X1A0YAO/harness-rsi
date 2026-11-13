@@ -78,3 +78,7 @@ guard拒绝。反馈合同需修改；这不是模型失败率、训练机制或
 03:38更新：[反馈v2](../overnight_exploration_20261113/gsm8k_feedback_v2/REPORT.md)补齐
 可加933-token上界及UTF8边界。53控制和60调用完整模拟通过，仍为CPU准备。任务
 收益、真实序列概率、训练必要性和改进能力迁移没有新证据，原长期研究问题不变。
+
+04:20更新：[生成核心CPU检查](../overnight_exploration_20261113/generation_backend_cpu_v1/REPORT.md)
+补齐参数为空的脚本logits概率、KV与日志合同，60控制/20次fixture调用。无Qwen/
+CUDA/训练，不能将小词表数值误差当实际模型梯度/学习瓶颈已经修复；原科学缺口不变。

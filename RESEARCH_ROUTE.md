@@ -121,3 +121,8 @@ canonical全文重分词或模型能力验证。下一优先级是预先明确�
 53控制通过；模型/GPU/训练0。仍待真实backend、概率/RNG/KV与准入，不用本项输入
 合同PASS替代真实学习与迁移。下一项只做这些代码/CPU验证，主实验预算需另审。
 
+04:20更新：[生成核心](overnight_exploration_20261113/generation_backend_cpu_v1/REPORT.md)
+完成60项CPU概率/缓存/随机流/日志控制，20次脚本callable而非模型调用。无CUDA
+初始化，host准入、一次加载、外部硬超时与实际Qwen/QLoRA分支仍需验证。保持夜间
+GPU0和原失败终态；后续真实预检与主实验须有具体资源预算，不宣称学习/迁移已证实。
+

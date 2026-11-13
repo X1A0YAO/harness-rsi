@@ -157,3 +157,18 @@ GitHub连接器两次提交传输失败，远端分支未移动。改用隔离ba
   哈希不变。假设的query更差仍不倒选。实际模型、GPU、forward/backward/训练均0。
 - 只读审计重导出209日志链和全部receipt费用；完整四文件归档39199字节，成员
   SHA一致。下一项准备真实backend/概率、完整shared日志与host准入，尚不运行GPU。
+
+## 2026-11-14 04:20 Asia/Shanghai
+
+- 读取/hash本地Qwen3 forward、cache与torch fork_rng源码，未import模型；明确
+  logits_to_keep=1及位置/KV接口。新增注入已冻结callable的生成核心，无模型加载入口。
+- 一次CPU Torch验证23.22秒、476.29MiB，60控制通过；20次调用均为无参数脚本
+  logits夹具，actual语言模型/tokenizer/forward/GPU/训练为0，CUDA未初始化。
+- 固定mask条件概率与标量参考最大logprob差2.17e-8；BF16按已舍入输入对比。
+  EOS/长度、冷KV、连续位置/mask、流重放、全局CPU RNG恢复与终态拒绝通过。
+- NaN的Engine故障负控保留512预留；策略/任务/超限在callable前拒绝，日志写盘
+  故障停止。以上故障注入和终态API拒绝不属于实验重试，无实际GPU动作。
+- 独立包装器在采样前持久化完整shared/截断metadata，不修改反馈v2。只读审计
+  不importTorch，重算trace概率/状态hash/失败账本；日志归档18320字节，成员SHA通过。
+- 实际Qwen/QLoRA/CUDA分支与host准入/加载/外部硬超时仍未运行/未完成；下一步
+  仅准备这些代码及预算，不把小词表概率检查当模型能力或训练/迁移结果。

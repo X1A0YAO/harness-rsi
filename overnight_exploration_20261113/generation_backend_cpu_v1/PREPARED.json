@@ -1,0 +1,33 @@
+{
+  "prepared_at": "2026-11-14T04:13:35.5542712+08:00",
+  "files": [
+    {
+      "file": "PLAN.md",
+      "sha256": "bc29788720ade7c51d35aa3fc9b03019f4f342fe192ae41914e4c4c513f95f45"
+    },
+    {
+      "file": "decoder.py",
+      "sha256": "45df9f8c2406b09153f35f33c372378e8db2fd1199cfe3f04e223bf7fc331e89"
+    },
+    {
+      "file": "logging_feedback.py",
+      "sha256": "04cb445972b2313048201e21cdfcc598a7b250e42fc3a8c53eab8063ef7961f3"
+    },
+    {
+      "file": "verify.py",
+      "sha256": "acec6d6b3cf8230421bab52725c6322ce09c2cc66ceac5a1a7f679b6876ac8cb"
+    },
+    {
+      "file": "run.sh",
+      "sha256": "42d7e574ada30cbe084d66f4e2f86402f22c737f5c8e654144f1d999e60dfbc4"
+    },
+    {
+      "file": "SOURCE_CONTRACT.json",
+      "sha256": "1b6032b9f38cf4188a3aa9bef9b370277adec9b180e7f78c4c0a9393b2bccd54"
+    }
+  ],
+  "CPU_Torch_processes": 1,
+  "scripted_callable_forward_cap": 128,
+  "retries": 0,
+  "actual_model_tokenizer_CUDA_training_allowed": false
+}
