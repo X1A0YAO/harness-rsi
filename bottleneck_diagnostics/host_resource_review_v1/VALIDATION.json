@@ -1,0 +1,18 @@
+{
+    "status":  "PASS_READ_ONLY_SNAPSHOT_VALIDATION_WITH_INITIAL_DERIVED_FIELD_CORRECTION",
+    "initial_gap_reported":  3,
+    "initial_gap_from_raw_counters":  3.11429214477539,
+    "initial_limitation":  "Integer overload rounded the derived gap; raw counters, headroom and stop decision remain valid. Original retained.",
+    "corrected_gap":  2.8327407836914063,
+    "unchanged_gate_status":  true,
+    "source_and_snapshot_hashes":  {
+                                       "capture_initial.ps1":  "70ee429544df46ae1851c0c21f7843f75268c2da3df918152a3d3df340bd7fc1",
+                                       "capture.ps1":  "9d614c9322cfed674c3d9372df4ef6ab4d77879d6930c87698e5684ebe9df2f3",
+                                       "SNAPSHOT.json":  "428f0ef86c7d998863c93a79d575116c290208c2bb097599578cf74696cf643b",
+                                       "SNAPSHOT_CORRECTED.json":  "11be153f6483552601d99c5fa6f407c97c72164f939dbf197189ec95d5c7c1fa",
+                                       "REVIEW.md":  "a8c5695de2e34a953c02f1e822e80c981e483986dc07f77238144c129ce090a2",
+                                       "validate.ps1":  "a280cf94b545e0947ffab0006ea59343cb51d5ed294d7967b379102e309e06e6"
+                                   },
+    "validates_os_change":  false,
+    "performed_os_change":  false
+}

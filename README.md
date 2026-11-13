@@ -94,3 +94,9 @@ Latest [host-resource finding](bottleneck_diagnostics/warmup_bypass_v1/REPORT.md
 bypassing warmup still failed during4-bit weight transfer. Windows event2004shows
 about99.64%system commit usage near all four loading failures. Further loading
 requires adequate host commit headroom; no system settings or user applications changed.
+
+A [concrete host-resource recovery review](bottleneck_diagnostics/host_resource_review_v1/REVIEW.md)
+now records the current admission failure and two user-controlled options: release
+idle applications, or add a bounded 16 GiB D-drive pagefile while retaining C's
+system-managed pagefile. The OS-change option is unapproved and unexecuted; no
+automatic restart, new model load or training follows this read-only review.
