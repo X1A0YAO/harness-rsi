@@ -123,3 +123,10 @@ usage, so additional commit capacity and model-load recovery remain unverified.
 After the user's restart, a [read-only verification](bottleneck_diagnostics/pagefile_change_v1/POST_REBOOT.md)
 confirmed the D-drive 16 GiB pagefile is active and C remains system-managed.
 Observed commit headroom was 64.73 GiB; no model loading or training was resumed.
+
+The user's next explicitly authorized [single-load verification passed](bottleneck_diagnostics/resource_load_v1/attempt3/REPORT.md):
+fresh commit headroom 62.48 GiB, one original model load, eight no-grad forwards,
+zero training updates. All initial action probabilities matched the archived baseline
+exactly (J = 0.07467462021197377). Minimum sampled commit headroom was 54.29 GiB;
+the worker exited normally and its process group was absent. This verifies loading
+and initial inference only; training viability and sole-cause attribution remain untested.

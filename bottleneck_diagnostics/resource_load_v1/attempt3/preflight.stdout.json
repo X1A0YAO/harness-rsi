@@ -1,0 +1,13 @@
+{
+  "status": "PREFLIGHT_PASS_ONLY",
+  "snapshot": {
+    "observed_utc": "2026-11-13T11:40:46.2017076Z",
+    "committed_bytes": 18159378432,
+    "commit_limit_bytes": 85241937920,
+    "available_physical_mib": 20160,
+    "headroom_gib": 62.475502014160156
+  },
+  "model_loads": 0,
+  "training_updates": 0,
+  "plan_sha256": "64c49809266293e1d3160ffc6c4477308cef87a6457e2829eb8116dc83e12f80"
+}

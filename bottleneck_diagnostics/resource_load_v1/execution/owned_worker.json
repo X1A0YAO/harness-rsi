@@ -1,0 +1,9 @@
+{
+  "pid": 436,
+  "pgid": 436,
+  "command": [
+    "/mnt/d/Proj/harness-rsi/.venv-round1/bin/python",
+    "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/resource_load_v1/worker.py"
+  ],
+  "started_unix": 1794570047.912382
+}

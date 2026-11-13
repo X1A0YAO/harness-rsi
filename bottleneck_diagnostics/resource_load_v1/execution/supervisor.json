@@ -1,0 +1,12 @@
+{
+  "status": "WORKER_EXITED_OK",
+  "worker_started": true,
+  "pid": 436,
+  "pgid": 436,
+  "returncode": 0,
+  "cleanup": {
+    "signals": [],
+    "returncode": 0,
+    "owned_group_present_after_cleanup": false
+  }
+}

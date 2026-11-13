@@ -1,0 +1,8 @@
+{
+  "user_instruction": "现在重新检查内存准入，通过后按原方案做一次加载诊断，最多加载一次模型、做8个无梯度前向，不训练。失败就停止。",
+  "recorded_unix": 1794570043.3738494,
+  "plan_sha256": "64c49809266293e1d3160ffc6c4477308cef87a6457e2829eb8116dc83e12f80",
+  "driver_sha256": "227ba75ea3465d6321cf081dd45c18fb323b5b508c53d2af148027fe207e36bb",
+  "new_attempt": 3,
+  "prior_attempt": "attempt2/preflight.stdout.json: denied before any load; user rebooted after approved pagefile change"
+}

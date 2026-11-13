@@ -1,0 +1,9 @@
+{
+  "started_unix": 1794570046.332632,
+  "command": [
+    "bash",
+    "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/resource_load_v1/launch.sh"
+  ],
+  "launch_max": 1,
+  "no_retry": true
+}

@@ -1,0 +1,12 @@
+{
+  "snapshot": {
+    "observed_utc": "2026-11-13T11:40:47.7700439Z",
+    "committed_bytes": 18128805888,
+    "commit_limit_bytes": 85241937920,
+    "available_physical_mib": 20194,
+    "headroom_gib": 62.50397491455078
+  },
+  "plan_sha256": "64c49809266293e1d3160ffc6c4477308cef87a6457e2829eb8116dc83e12f80",
+  "authorization": "paper/AUTHORIZATION_UPDATE_20261113.md; bounded small-scale diagnostic, no OS changes or training",
+  "started_unix": 1794570047.8994746
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PASS_RESOURCE_GATED_LOAD_ONLY",
+  "supervisor": {
+    "status": "WORKER_EXITED_OK",
+    "worker_started": true,
+    "pid": 436,
+    "pgid": 436,
+    "returncode": 0,
+    "cleanup": {
+      "signals": [],
+      "returncode": 0,
+      "owned_group_present_after_cleanup": false
+    }
+  },
+  "training_updates": 0,
+  "elapsed_seconds": 158.379737783,
+  "model_load_count_note": "started marker precedes imports; inspect worker artifacts to distinguish attempts from completed loads"
+}
