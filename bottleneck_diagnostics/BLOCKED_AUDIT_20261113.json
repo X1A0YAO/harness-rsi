@@ -1,0 +1,51 @@
+{
+  "observed_utc": "2026-11-13T10:57:37.1332345Z",
+  "recommended_goal_status": "blocked",
+  "goal_completion_claimed": false,
+  "blocker": "Host commit headroom below the existing 12 GiB model-load admission gate; user resource-action choice is pending.",
+  "committed_bytes": 64895893504,
+  "commit_limit_bytes": 74296348672,
+  "headroom_gib": 8.75485610961914,
+  "minimum_headroom_gib": 12,
+  "same_blocker_consecutive_goal_turns": [
+    {
+      "turn": "host-resource review preparation",
+      "progress": "Prepared and published concrete recovery options and read-only snapshot tooling.",
+      "blocker_revalidated": true,
+      "headroom_gib_at_corrected_snapshot": 9.167259216308594
+    },
+    {
+      "turn": "resource-gated loader implementation",
+      "progress": "Implemented bounded original-loader supervision and passed nine CPU checks; real preflight denied.",
+      "blocker_revalidated": true,
+      "headroom_gib_at_preflight": 6.488258361816406
+    },
+    {
+      "turn": "current blocked audit",
+      "progress": "No new experiment; revalidated the same unmet gate and pending user action.",
+      "blocker_revalidated": true,
+      "headroom_gib_at_snapshot": 8.75485610961914
+    }
+  ],
+  "resource_load_execution_directory_exists": false,
+  "cpu_validation_status": "PASS_CPU_SUPERVISION_ONLY",
+  "new_gpu_calls_this_audit": 0,
+  "new_model_loads_this_audit": 0,
+  "new_training_updates_this_audit": 0,
+  "os_changes_this_audit": 0,
+  "safe_preparation_complete": [
+    "credit_allocation_diagnostic_v1/REPORT.md",
+    "bottleneck_diagnostics/host_resource_review_v1/REVIEW.md",
+    "bottleneck_diagnostics/resource_load_v1/STATUS.md"
+  ],
+  "next_required_external_change": "User frees idle application resources and notifies the agent, or explicitly approves the reviewed pagefile intervention; then recheck current admission before any load.",
+  "pending_question_reissued": false,
+  "why_not_continue_autonomously": "Remaining active scientific gate requires the same-model positive control. Further unapproved OS changes or model launches would cross the current boundary; repeating completed toy analyses or status polls would not resolve it. Real Harness, transfer and large experiments are not silently substituted.",
+  "completion_gaps": [
+    "Successful same-model positive-control training",
+    "Real Harness evaluation with fixed Executor and total-budget accounting",
+    "Frozen-Proposer search controls and transfer to unseen tasks/harnesses",
+    "Complete evidence-supported ACL manuscript"
+  ],
+  "verified_remote_head_before_audit": "04c64953b83fa50601bc95448cb96c3b6cf771a5"
+}
