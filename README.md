@@ -119,3 +119,7 @@ The user subsequently authorized a [pagefile configuration change](bottleneck_di
 C remains system-managed; D is configured at a fixed 16 GiB. Independent registry
 and WMI checks passed. No restart occurred; D was not yet present in runtime pagefile
 usage, so additional commit capacity and model-load recovery remain unverified.
+
+After the user's restart, a [read-only verification](bottleneck_diagnostics/pagefile_change_v1/POST_REBOOT.md)
+confirmed the D-drive 16 GiB pagefile is active and C remains system-managed.
+Observed commit headroom was 64.73 GiB; no model loading or training was resumed.

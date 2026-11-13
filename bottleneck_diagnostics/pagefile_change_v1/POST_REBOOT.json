@@ -1,0 +1,21 @@
+{
+  "observed_utc": "2026-11-13T11:38:58.0895025Z",
+  "boot_utc": "2026-11-13T11:32:11.5000000Z",
+  "previous_boot_utc": "2026-11-09T04:57:13.5Z",
+  "reboot_confirmed": true,
+  "automatic_managed_all_drives": false,
+  "pagefile_settings": [
+    {"Name": "C:\\pagefile.sys", "InitialSize": 0, "MaximumSize": 0},
+    {"Name": "D:\\pagefile.sys", "InitialSize": 16384, "MaximumSize": 16384}
+  ],
+  "pagefile_runtime": [
+    {"Name": "C:\\pagefile.sys", "AllocatedBaseSize": 32454, "CurrentUsage": 0, "PeakUsage": 0},
+    {"Name": "D:\\pagefile.sys", "AllocatedBaseSize": 16384, "CurrentUsage": 0, "PeakUsage": 0}
+  ],
+  "committed_bytes": 15736418304,
+  "commit_limit_bytes": 85241937920,
+  "headroom_gib": 64.73205947875977,
+  "available_physical_gib": 18.6064453125,
+  "model_loads": 0,
+  "training_updates": 0
+}
