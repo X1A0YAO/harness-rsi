@@ -163,3 +163,10 @@ displacements. CPU-only history-state counterfactuals share the same parameter p
 gradient and step counter; only the two normal trajectories update the model.
 [Required logging](bottleneck_diagnostics/optimizer_history_round1/LOG_SCHEMA.md) and an
 explicit call budget are frozen. This is design-only, not authorized or started.
+
+The user selected a multi-seed six-hour resource ceiling. The [current review version](bottleneck_diagnostics/optimizer_history_round1/multiseed_v2/REVIEW.md)
+therefore supersedes the single-seed budget: seeds42/43/44 run sequentially, each with
+512 Exact-J and 512 CE updates, at most two hours per seed and six hours globally
+(3072 total updates). Each seed must pass execution/integrity checks before the next;
+scientifically negative results are retained. The old proposal remains intact.
+This resource preference is not execution approval; no model or training work has started.
