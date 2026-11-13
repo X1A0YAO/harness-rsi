@@ -193,3 +193,8 @@ joint backward at that endpoint, so they are not treated as direct measurements 
 the actual training direction. A [fixed tiny CPU path fixture](bottleneck_diagnostics/backward_scaling_cpu_v1/REPORT.md)
 passes float64 identities and illustrates backward-scaling noncommutativity in BF16;
 it does not identify the Qwen root cause. The proposed GPU path diagnosis remains unexecuted.
+
+The [three-path diagnostic implementation is now reviewable](bottleneck_diagnostics/backward_scaling_probe_v1/IMPLEMENTATION_REVIEW.md),
+with a frozen manifest, hash checks and four CPU-tested denial cases before Torch/worker
+import. Its 24-forward/17-backward, zero-update GPU execution has not been authorized
+or started; this preparation does not resume the stopped six-hour experiment.

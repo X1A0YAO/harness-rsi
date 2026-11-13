@@ -1,0 +1,39 @@
+{
+  "status": "PASS_CPU_ADMISSION_ONLY",
+  "rejection_cases": [
+    {
+      "denied": true,
+      "reason": "Approval file required; this is not an execution approval",
+      "torch_imported": false,
+      "worker_imported": false
+    },
+    {
+      "denied": true,
+      "reason": "Explicit path-diagnostic approval is not recorded",
+      "torch_imported": false,
+      "worker_imported": false
+    },
+    {
+      "denied": true,
+      "reason": "Manifest approval mismatch",
+      "torch_imported": false,
+      "worker_imported": false
+    },
+    {
+      "denied": true,
+      "reason": "Approval scope mismatch",
+      "torch_imported": false,
+      "worker_imported": false
+    }
+  ],
+  "check_mode": {
+    "status": "READY_NOT_AUTHORIZED",
+    "torch_imported": false,
+    "execution_started": false
+  },
+  "exclusive_output_guard": true,
+  "new_model_loads": 0,
+  "new_GPU_operations": 0,
+  "manifest_sha256": "28423d2d0017a074afa0c1e36390044376ee9e6541eb0f88311d043501e89a05",
+  "execution_directory_exists": false
+}

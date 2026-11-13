@@ -1,0 +1,6 @@
+{
+  "approved": false,
+  "scope": "backward_scaling_probe_v1",
+  "manifest_sha256": "28423d2d0017a074afa0c1e36390044376ee9e6541eb0f88311d043501e89a05",
+  "human_message_reference": "Negative CPU test only; not authorization"
+}

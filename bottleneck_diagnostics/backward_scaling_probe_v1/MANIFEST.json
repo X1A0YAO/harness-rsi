@@ -1,0 +1,39 @@
+{
+  "status": "IMPLEMENTED_PENDING_REVIEW_NOT_EXECUTED",
+  "approved": false,
+  "max_model_loads": 1,
+  "max_checkpoint_installs": 1,
+  "seed": 42,
+  "max_model_forwards": 24,
+  "max_model_backwards": 17,
+  "max_logit_derivatives": 1,
+  "max_optimizer_updates": 0,
+  "max_input_tokens": 1764,
+  "timeout_seconds": 600,
+  "cleanup_only_seconds": 10,
+  "admission_headroom_gib": 12,
+  "stop_headroom_gib": 2,
+  "max_extra_cpu_bytes": 536870912,
+  "max_saved_gradient_bytes": 268435456,
+  "max_new_artifact_bytes": 536870912,
+  "source_sha256": {
+    "bottleneck_diagnostics/backward_scaling_probe_v1/common.py": "2a0e4b5f72b144bd89d004eda70b6c83947dce1e06b1e02bbf8f0a2613a24e50",
+    "bottleneck_diagnostics/backward_scaling_probe_v1/controller.py": "0b5e8430c5d11ce72104749af82fe6b12566ab89ddae7367839bbf32f6a465ff",
+    "bottleneck_diagnostics/backward_scaling_probe_v1/prepare.py": "d1e7e152457f2140fecfa938cda7c421262dc2ba5e59bd6c20b8d95f088774a6",
+    "bottleneck_diagnostics/backward_scaling_probe_v1/test_admission.py": "e2cd4d5394633e235ed3250c32e70f3aaed5a87656d06ef1503fe7f02fe6cb1f",
+    "bottleneck_diagnostics/backward_scaling_probe_v1/worker.py": "7d2494ee33365df71391f820f86a47618a563bb2bed03e710dbad458c20f6666",
+    "bottleneck_diagnostics/backward_scaling_probe_v1/launch.sh": "3b294e716c7b6154fa74a62b7b2c0463f2b0bc8ab0825a4c335c91a4cae2c21b",
+    "bottleneck_diagnostics/resource_load_v1/controller.py": "773eb32b14d9e5505dd02da93c91278bfc9bfd7db8ec2029088ecbac6c137eb3",
+    "bottleneck_diagnostics/resource_load_v1/host_snapshot.ps1": "1954d9e32d3e1537a0b4507e406a88417a33bf0e4efc59f9ff5cfd11368874ab",
+    "harness_rsi_4060_smoke.py": "0af043c0fb9c0bc0b4380b96702f502b68bd59bd41f819cb692da03d31f28f98",
+    "bottleneck_diagnostics/objectives.py": "1f665a661fdc874bb4e6ad40866d3c6250b1208b92c27cd8885cd9e2cbb5fc76"
+  },
+  "input_sha256": {
+    "bottleneck_diagnostics/gradient_mismatch_cpu_v1/PATH_REVIEW.md": "44ee1dd31d46e7aad53817642968c1ca1d4d327f0f030bc9c24f47e52c59aeb7",
+    "bottleneck_diagnostics/backward_scaling_cpu_v1/RESULTS.json": "a88d40bbf941ea20159f77aa75de4619ca992fd557e29ba746f19d3e40a5f906",
+    "bottleneck_diagnostics/backward_scaling_cpu_v1/check_paths.py": "15cc16cdb1b7dec555cf01b287ecbba273c01b9b0f7eccd4efdd78c6b232a4d6",
+    "bottleneck_diagnostics/resource_load_v1/PLAN.json": "64c49809266293e1d3160ffc6c4477308cef87a6457e2829eb8116dc83e12f80",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/EXACT_J/probe16/before.pt": "5e5da1d61d430c742c355eaff0cb4f271f943c4977c0079efb04feed8436dcd4",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/EXACT_J/curve.jsonl": "23498863b4a127711400bd00e00bc9640909d4a171c74cd29c8a83c8f934c881"
+  }
+}
