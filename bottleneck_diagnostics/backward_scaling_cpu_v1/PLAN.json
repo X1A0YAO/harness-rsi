@@ -1,0 +1,15 @@
+{
+  "scope": "Fixed tiny CPU computational-graph fixture; not Qwen and not a neural training run",
+  "seed": 42,
+  "precision_cases": ["float64", "float32", "bfloat16"],
+  "max_tiny_fixture_forwards": 72,
+  "max_tiny_fixture_backwards": 51,
+  "max_logit_derivatives": 3,
+  "max_experimental_optimizer_updates": 0,
+  "Qwen_model_loads": 0,
+  "GPU_operations": 0,
+  "timeout_seconds": 180,
+  "retry": false,
+  "float64_identity_tolerance": 1e-10,
+  "stop": "CPU identity, shape, finite, invariance or budget failure; no model loading or GPU escalation"
+}

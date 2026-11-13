@@ -1,0 +1,21 @@
+{
+  "status": "PASS_SAVED_EVIDENCE_MANUSCRIPT_UPDATE",
+  "new_Qwen_operations": 0,
+  "new_optimizer_updates": 0,
+  "tiny_CPU_fixture_is_not_Qwen_evidence": true,
+  "actual_joint_gradient_at_Exact_J48_unverified": true,
+  "ACL_objective_complete": false,
+  "input_sha256": {
+    "paper/MANUSCRIPT.md": "f47f30de4b8cd2f108bc67823a85c3a3b8bd9ac41abd2fbf13d4b9bdc35b00f6",
+    "paper/revisions/MANUSCRIPT_before_mechanism_update_20261113.md": "b8045e3a900cc3fefe12d0c9130a2b681b6ada2839a67b3d0eda783d43ce28c3",
+    "paper/NUMERICAL_CLAIM_QUALIFICATION_20261113.md": "35dd449632f46482fc8d375130e0bb7068c80f1b2141d0017582bcc1b9f94548",
+    "bottleneck_diagnostics/resume_seed42_v1/analysis/AUDIT.json": "e1b2994534f291813e114f6b174c91d42d00b22678418291b2cabde513d59920",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/STOP_AUDIT.json": "34ef163e14e9585c6d047cbd7d043b946dfb636930a231d29cd3f5e407384db1",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/summary.json": "b2a0aee1510e1426c086756adb42d389d89060c8953ca91b388f16fd858167e9",
+    "bottleneck_diagnostics/endpoint_geometry_v1/execution/result.json": "f6ac9e759f924f733b8d0096a433299dc5d89a938fa9a735e07916dc35417e57",
+    "bottleneck_diagnostics/gradient_mismatch_cpu_v1/RESULTS.json": "450fc4e769dd70b1f431a22d13b4a21ca2ae032e1e26f05d3846a037318819dc",
+    "bottleneck_diagnostics/backward_scaling_cpu_v1/RESULTS.json": "a88d40bbf941ea20159f77aa75de4619ca992fd557e29ba746f19d3e40a5f906",
+    "bottleneck_diagnostics/backward_scaling_cpu_v1/check_paths.py": "15cc16cdb1b7dec555cf01b287ecbba273c01b9b0f7eccd4efdd78c6b232a4d6"
+  },
+  "audit_source_sha256": "a5b82cae674fcf5030b04a8407a158caf40406781b8e78189097b76971266e77"
+}

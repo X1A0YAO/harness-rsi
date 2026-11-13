@@ -1,0 +1,69 @@
+{
+  "status": "PASS_CPU_FIXTURE",
+  "results": {
+    "torch.float64": {
+      "paths": {
+        "B": {
+          "absolute_l2": 4.6703699665468994e-17,
+          "relative_l2": 1.9417931397134274e-16,
+          "cosine": 1.0000000000000002
+        },
+        "C": {
+          "absolute_l2": 4.8204706438463883e-17,
+          "relative_l2": 2.0042002867990328e-16,
+          "cosine": 1.0000000000000002
+        }
+      },
+      "raw_A_norm": 0.24051840904310534,
+      "B_C_absolute_l2": 2.0561287490651836e-17,
+      "max_logit_derivative_error": 2.0816681711721685e-17,
+      "parameter_hash_unchanged": true
+    },
+    "torch.float32": {
+      "paths": {
+        "B": {
+          "absolute_l2": 1.853093555523966e-08,
+          "relative_l2": 7.70458124855902e-08,
+          "cosine": 0.9999999999999974
+        },
+        "C": {
+          "absolute_l2": 1.932571612401823e-08,
+          "relative_l2": 8.035026057925325e-08,
+          "cosine": 0.9999999999999972
+        }
+      },
+      "raw_A_norm": 0.2405184001233744,
+      "B_C_absolute_l2": 1.0487385779113526e-08,
+      "max_logit_derivative_error": 7.450580596923828e-09,
+      "parameter_hash_unchanged": true
+    },
+    "torch.bfloat16": {
+      "paths": {
+        "B": {
+          "absolute_l2": 0.0,
+          "relative_l2": 0.0,
+          "cosine": 1.0000000000000002
+        },
+        "C": {
+          "absolute_l2": 0.0004512894151597997,
+          "relative_l2": 0.0018764033595285404,
+          "cosine": 0.9999982399668662
+        }
+      },
+      "raw_A_norm": 0.24050767808963494,
+      "B_C_absolute_l2": 0.0004512894151597997,
+      "max_logit_derivative_error": 1.1175870895385742e-08,
+      "parameter_hash_unchanged": true
+    }
+  },
+  "counts": {
+    "tiny_forwards": 72,
+    "tiny_backwards": 51,
+    "logit_derivatives": 3,
+    "optimizer_updates": 0,
+    "Qwen_loads": 0
+  },
+  "cuda_initialized": false,
+  "source_sha256": "15cc16cdb1b7dec555cf01b287ecbba273c01b9b0f7eccd4efdd78c6b232a4d6",
+  "limitations": "One fixed tiny CPU graph, not Qwen/NF4/SDPA or an empirical gradient-variance experiment. Lower-precision discrepancies are measured, not required to show a chosen ordering."
+}

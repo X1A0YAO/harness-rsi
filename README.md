@@ -185,3 +185,11 @@ float32 versus float64 saved-array summation do not explain it. A [zero-update b
 is proposed, not executed. The [updated mechanism evidence status](paper/MECHANISM_STATUS_20261113.md)
 separates measured toy/geometry findings from missing optimizer-history, real-Harness
 and transfer evidence. No model operations or training resumed for this follow-up.
+
+The working manuscript now includes the positive controls, stopped longer run, and
+[an explicit qualification of reconstructed-gradient claims](paper/NUMERICAL_CLAIM_QUALIFICATION_20261113.md).
+The original Exact-J48 Gram predictions were not independently checked against a
+joint backward at that endpoint, so they are not treated as direct measurements of
+the actual training direction. A [fixed tiny CPU path fixture](bottleneck_diagnostics/backward_scaling_cpu_v1/REPORT.md)
+passes float64 identities and illustrates backward-scaling noncommutativity in BF16;
+it does not identify the Qwen root cause. The proposed GPU path diagnosis remains unexecuted.

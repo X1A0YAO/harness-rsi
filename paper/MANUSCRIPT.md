@@ -19,7 +19,10 @@ expected return is0.154365for outcome-RLOO,0.112279for sparse and0.091516for ful
 We report all incomplete runs and distinguish fixed-policy covariance, optimizer
 transformations and evaluation costs. These observations motivate testing cost-aware
 residual credit rather than assuming that finer attribution necessarily improves RL.
-They do not establish performance on actual harness edits.
+They do not establish performance on actual harness edits. Separate full-information
+controls improve return but reveal state-level regressions hidden by the mean. A
+subsequent gradient-instrumentation check stops on a prespecified numerical mismatch,
+limiting causal interpretations of reconstructed parameter-gradient directions.
 
 ## 1. Research question and contribution boundary
 
@@ -155,6 +158,62 @@ common intervals with piecewise-linear interpolation, without extrapolation.
 
 ![Equal evaluation budget, one seed](../round3_credit_assignment/equal_budget.png)
 
+### 5.1 Full-information controls and measurement validation
+
+A separately authorized seed42 diagnostic uses the same 1.7B QLoRA interface and
+optimizer settings, but supplies additional information. CE minimizes mean correct-label
+cross-entropy across all eight state/component pairs. Exact-J differentiates the
+closed-form uniform-state expected return. Each has a one-update implementation gate
+and a fresh, independently restored 48-update main arm. These are expressibility and
+optimization controls, not cost-matched RL algorithms.
+
+| Control | Main updates | Final exact J | Minimum correct probability | Correct probabilities improved |
+| --- | ---: | ---: | ---: | ---: |
+| Initial | 0 | 0.074675 | 0.306650 | — |
+| CE | 48 | 0.279333 | 0.530414 | 8/8 |
+| Exact-J | 48 | 0.320746 | 0.223235 | 5/8 |
+
+CE's final greedy choices are all correct, but neither control meets the prespecified
+criterion of all eight correctness probabilities at least 0.80 and J at least 0.58.
+Exact-J's gains in states 00 and 11 outweigh a loss in state 10. In component 0 it comes
+to prefer output 0 at all four states, so entropy reduction includes increased
+confidence in incorrect actions. These are probability-level results, not calibration
+or transfer measurements. See the [complete positive-control report](../bottleneck_diagnostics/resume_seed42_v1/REPORT.md).
+
+An endpoint diagnostic then records eight separate unweighted margin gradients and
+their Gram matrix at Exact-J48. Prescribed J weights yield negative reconstructed
+responses for 01/component 0 and 10/component 0. CE and a counterfactual weight without
+the extra q factor reverse these signs while sacrificing other responses. This
+demonstrates tradeoffs among the measured vectors; it does not directly measure the
+joint loss backward or an actual optimizer update at that endpoint.
+
+This distinction became material in a subsequent, prespecified three-seed longer
+experiment. It stopped during seed 42 after 16 Exact-J updates: before update 17,
+the separate-gradient reconstruction differed from the actual joint gradient by
+relative L2 0.060385, exceeding the frozen 0.05 gate despite cosine 0.998219 passing.
+No 17th update, CE arm or later seed was run. There are no complete long-run pairs
+and no valid nonzero-history AdamW comparison from this attempt. The 16-step trace
+and complete checkpoint are released as partial evidence, not a sixth complete arm.
+
+CPU decomposition of saved arrays finds almost unchanged absolute error norms
+(0.059866 at t=0 and 0.060322 at t=16) but a smaller true joint gradient. The sum of
+weighted individual norms divided by reconstructed-gradient norm grows from 11.18 to 14.09.
+Thus cancellation amplifies the relative mismatch. About 99.943% of the t=16 error
+energy is in LoRA B. A best global rescaling leaves relative residual 0.060379;
+float32 versus float64 summation of the same saved vectors differs by only 2.11e-7
+relative to the joint gradient. These checks do not isolate the backward-kernel,
+precision or nondeterminism source.
+
+In exact arithmetic, differentiation is linear in an upstream scalar. Its numerical
+realization should not be assumed to commute with post-backward reweighting without
+validation. We therefore qualify the endpoint interpretation as a **reconstructed
+direction**, pending same-endpoint comparison with the true joint backward. For a
+reconstruction error e, the response uncertainty obeys `|a_i^T e| <= ||a_i|| ||e||`.
+High aggregate cosine does not establish the sign of every small response. The
+[claim qualification](NUMERICAL_CLAIM_QUALIFICATION_20261113.md) and
+[failure report](../bottleneck_diagnostics/optimizer_history_execution_v2/REPORT.md)
+retain the full distinction between exact identities, measured vectors and training.
+
 ## 6. Interpretation and prospective method
 
 The observed pattern separates three propositions: component baselines can improve
@@ -191,4 +250,6 @@ The implementation, raw logs, exact-gradient arrays, source/dependency hashes an
 adapter inventories are released without model caches, adapter weights or secrets.
 The paper remains incomplete until a reviewed next protocol, differentiated method,
 repeated cost-matched learning results and actual harness-task evidence exist.
-Large experiments require explicit human authorization; none were run for this draft.
+Large experiments require explicit human authorization. The separately approved
+three-seed protocol stopped after 16 updates and supplies no completed enlarged
+comparison. Subsequent saved-array and tiny-graph checks did not load Qwen or train.
