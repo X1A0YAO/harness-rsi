@@ -1,0 +1,10 @@
+{
+  "status": "STOP_NO_RETRY_CPU_INTEGRATION",
+  "error": "RuntimeError('Frozen inputs/proofs changed')",
+  "traceback": "Traceback (most recent call last):\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/menu_footer_execution_v1/cpu_integration.py\", line 134, in <module>\n    try:main()\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/menu_footer_execution_v1/cpu_integration.py\", line 31, in main\n    codec=Codec();planned,proofs,full=prepared(codec,tok)\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/menu_footer_execution_v1/factor_common.py\", line 43, in prepared\n    if planned!=read(DESIGN/'PENDING_REQUESTS.json') or proofs!=read(DESIGN/'PENDING_PROMPT_DIFFS.json'):raise RuntimeError('Frozen inputs/proofs changed')\nRuntimeError: Frozen inputs/proofs changed\n",
+  "controls_passed": [
+    "CUDA_hidden",
+    "tokenizer_version",
+    "tokenizer_SHA"
+  ]
+}

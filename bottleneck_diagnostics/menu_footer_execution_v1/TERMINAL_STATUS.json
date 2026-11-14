@@ -1,0 +1,29 @@
+{
+  "status": "STOP_NO_RETRY_CPU_INTEGRATION",
+  "CPU_attempts": 1,
+  "CPU_retries": 0,
+  "completed_CPU_controls": 3,
+  "CPU_tokenizer_loads": 1,
+  "REAL_tokenizer_loads": 0,
+  "model_loads": 0,
+  "model_requests": 0,
+  "model_forwards": 0,
+  "fixture_backend_calls": 0,
+  "GPU_calls": 0,
+  "backwards": 0,
+  "updates": 0,
+  "paid_API_calls": 0,
+  "memory_admission": "NOT_REACHED",
+  "REAL_wall_budget": "NOT_STARTED",
+  "not_started_artifacts_absent": {
+    "CPU_RESULTS.json": true,
+    "EXECUTION_SCOPE.json": true,
+    "REAL_AUTHORIZATION.json": true,
+    "REAL_ATTEMPT.json": true,
+    "RUN_START.json": true,
+    "real_execution": true,
+    "real_supervision": true
+  },
+  "recorded_utc": "2026-11-14T07:38:47.061442+00:00",
+  "no_automatic_repair_or_retry": true
+}

@@ -8,6 +8,13 @@ improvement. Evidence includes synthetic pilots and a small frozen-model real-ta
 diagnostic, not a completed paper or a validated learned real-Harness method.
 The recommendation remains **MODIFY**.
 
+The approved [menu-display × footer factorial attempt](bottleneck_diagnostics/menu_footer_execution_v1/REPORT.md)
+stopped in its first CPU integration check at frozen-input/proof equality. A static
+post-stop audit identifies a tuple/list representation mismatch in the new check;
+the actual regenerated inputs were not saved, so other differences are not ruled
+out. No memory admission, model load, GPU request, update or retry occurred. The
+failure code and full logs are preserved; all four model conditions remain unmeasured.
+
 The current [research route v2](RESEARCH_ROUTE.md) asks **when component attribution
 is worth its cost, and whether the Proposer learns transferable harness improvement**.
 Later [same-model positive controls](bottleneck_diagnostics/resume_seed42_v1/REPORT.md)
