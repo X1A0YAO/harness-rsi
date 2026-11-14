@@ -16,3 +16,23 @@ Proposer操作ID边界已在有限样本通过，但旧Executor VALUE仍0/4且�
 footer未阻止解释文字。先冻结一个单变量系统角色提示对照，验证数值接口边界；
 不修改解析器，不因拒绝放宽指标。根据结果再决定少量真实support/query效用探针。
 实际训练数值路径仍有历史未解决限制，当前不启动参数更新。
+
+## 主诊断同步与probe1 CPU准备
+
+主诊断报告/41文件远端SHA通过，commit ff1d31003dd246481eadc02fd81cc49c17500db1。probe1语法与43项CPU控制通过；尚未加载模型。
+
+## probe2_numeric_fewshot_v1 CPU通过
+
+51项控制通过；新模型尚未启动。已完成probe1：8请求/288新token/120.8088秒/0更新，严格S0=0/4、S1=2/4，科学gate未通过。
+
+## probe3_review_operation_v1 CPU通过
+
+59项控制通过；新模型尚未启动。已完成probe1：8请求/288新token/120.8088秒/0更新，严格S0=0/4、S1=2/4，科学gate未通过。
+
+## Probe2结算与Probe3假设
+
+Probe2一次加载/8请求，73新token，101.0463秒，0更新/重试；S0=2/4合法/正确，
+S1=4/4合法但3/4正确，联合gate未过。两次额外probe累计16请求、361新token、
+221.8551模型秒。全部清理完成，无资源/CUDA故障，夜间预算未重置。
+Probe3预先固定已由主诊断选择的REVIEW_RECOMPUTE vs BASE，其他接口保持probe2
+fewshot；59项CPU控制和220项来源封存通过，尚未启动模型。仍保持4/4联合门槛。

@@ -1,0 +1,14 @@
+{
+  "run_id": "probe2_numeric_fewshot_v1",
+  "night_caps": {
+    "wall_seconds": 900,
+    "requests": 8,
+    "new_tokens": 512,
+    "updates": 0
+  },
+  "implementation_sha256": "7f8572a51bc9cba44e0a06ff6cbc6c779d0a53de856b93208346df935e7689ac",
+  "CPU_results_sha256": "1cb99e89ab7833b82a0231c11633d59fe266576bae12db6680c72b1acf1bb215",
+  "requests_sha256": "56cdf14933af73e4f4d471d09ffc1ee4cbc07faf64ac11a7188102da4c548f03",
+  "out": "/mnt/d/Proj/harness-rsi/overnight_exploration_20261114/probe2_numeric_fewshot_v1/real_execution",
+  "supervision_out": "/mnt/d/Proj/harness-rsi/overnight_exploration_20261114/probe2_numeric_fewshot_v1/real_supervision"
+}

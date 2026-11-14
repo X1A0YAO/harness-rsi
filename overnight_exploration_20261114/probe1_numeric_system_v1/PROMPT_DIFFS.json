@@ -1,0 +1,46 @@
+[
+  {
+    "block": 0,
+    "historical_receipt": 1,
+    "S0_prefix": "<|im_start|>system\nSolve the given math problem. Do not use external tools.<|im_end|>\n",
+    "S1_prefix": "<|im_start|>system\nSolve the given math problem. Do not use external tools. Return only the computed numerical value as an ASCII integer, decimal, or fraction. Do not output explanation, labels, units, hash signs, or placeholders.<|im_end|>\n",
+    "unchanged_suffix_sha256": "594eab6ac677fae9aad2c639f2d15580c4d6865ece06de89973639b76ca2d742",
+    "condition_order": [
+      0,
+      1
+    ]
+  },
+  {
+    "block": 1,
+    "historical_receipt": 3,
+    "S0_prefix": "<|im_start|>system\nSolve the given math problem. Do not use external tools.<|im_end|>\n",
+    "S1_prefix": "<|im_start|>system\nSolve the given math problem. Do not use external tools. Return only the computed numerical value as an ASCII integer, decimal, or fraction. Do not output explanation, labels, units, hash signs, or placeholders.<|im_end|>\n",
+    "unchanged_suffix_sha256": "6d0a38b9db30b49f0180b52bc07f012ca8d40734007124d57b12b78b5d48d996",
+    "condition_order": [
+      1,
+      0
+    ]
+  },
+  {
+    "block": 2,
+    "historical_receipt": 5,
+    "S0_prefix": "<|im_start|>system\nSolve the given math problem. Do not use external tools.<|im_end|>\n",
+    "S1_prefix": "<|im_start|>system\nSolve the given math problem. Do not use external tools. Return only the computed numerical value as an ASCII integer, decimal, or fraction. Do not output explanation, labels, units, hash signs, or placeholders.<|im_end|>\n",
+    "unchanged_suffix_sha256": "7a18f9c4333dfe134f8067404d4cd0700b9f7e56cdd39bf9b11f3e5febc27b60",
+    "condition_order": [
+      0,
+      1
+    ]
+  },
+  {
+    "block": 3,
+    "historical_receipt": 7,
+    "S0_prefix": "<|im_start|>system\nSolve the given math problem. Do not use external tools.<|im_end|>\n",
+    "S1_prefix": "<|im_start|>system\nSolve the given math problem. Do not use external tools. Return only the computed numerical value as an ASCII integer, decimal, or fraction. Do not output explanation, labels, units, hash signs, or placeholders.<|im_end|>\n",
+    "unchanged_suffix_sha256": "aae5993e11834cb41451508ba7c8036d39dba1258ac57ed69e3a2a035224b7c3",
+    "condition_order": [
+      1,
+      0
+    ]
+  }
+]

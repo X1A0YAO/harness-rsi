@@ -1,0 +1,13 @@
+{
+  "status": "PASS_COMPLETE_PROBE_ARCHIVE",
+  "probe": "probe1_numeric_system_v1",
+  "run_status": "COMPLETE",
+  "scientific_treatment_gate": false,
+  "source_pins_unchanged": 200,
+  "requests": 8,
+  "output_tokens": 288,
+  "updates": 0,
+  "retries": 0,
+  "postflight_no_python_workers": true,
+  "model_weights_uploaded": false
+}

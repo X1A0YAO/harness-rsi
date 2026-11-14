@@ -1,0 +1,50 @@
+[
+  {
+    "block": 0,
+    "historical_receipt": 1,
+    "old_review": "Check the draft and return the correct number.",
+    "new_review": "Recompute the requested quantity from the original problem and compare it with the draft.",
+    "unchanged_prefix_sha256": "914b6f4a90c6cca5bdaae40fa1244e8d18f27ddbd3c272c7e363d1d8bb306fe8",
+    "unchanged_suffix_sha256": "51e0b25374dab4d19504fe0cb31b42516e2ea10e1e2f5461069940d7e9512b79",
+    "condition_order": [
+      0,
+      1
+    ]
+  },
+  {
+    "block": 1,
+    "historical_receipt": 2,
+    "old_review": "Check the draft and return the correct number.",
+    "new_review": "Recompute the requested quantity from the original problem and compare it with the draft.",
+    "unchanged_prefix_sha256": "97a5804ba2758a47908f1cbd16f803939366d0409947ee03c4bcd538dd5ed5ad",
+    "unchanged_suffix_sha256": "51e0b25374dab4d19504fe0cb31b42516e2ea10e1e2f5461069940d7e9512b79",
+    "condition_order": [
+      1,
+      0
+    ]
+  },
+  {
+    "block": 2,
+    "historical_receipt": 5,
+    "old_review": "Check the draft and return the correct number.",
+    "new_review": "Recompute the requested quantity from the original problem and compare it with the draft.",
+    "unchanged_prefix_sha256": "1b7ee42a95bb7bda39b4fe4977e6345f75539da7df0c424e14ad9449650b7ca3",
+    "unchanged_suffix_sha256": "51e0b25374dab4d19504fe0cb31b42516e2ea10e1e2f5461069940d7e9512b79",
+    "condition_order": [
+      0,
+      1
+    ]
+  },
+  {
+    "block": 3,
+    "historical_receipt": 6,
+    "old_review": "Check the draft and return the correct number.",
+    "new_review": "Recompute the requested quantity from the original problem and compare it with the draft.",
+    "unchanged_prefix_sha256": "fe899a3efa8fa7de83812747402ff7998a283aeb3bfebec2a01085ae3b71f598",
+    "unchanged_suffix_sha256": "51e0b25374dab4d19504fe0cb31b42516e2ea10e1e2f5461069940d7e9512b79",
+    "condition_order": [
+      1,
+      0
+    ]
+  }
+]

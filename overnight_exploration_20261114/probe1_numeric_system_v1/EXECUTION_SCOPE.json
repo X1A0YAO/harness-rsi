@@ -1,0 +1,14 @@
+{
+  "run_id": "probe1_numeric_system_v1",
+  "night_caps": {
+    "wall_seconds": 900,
+    "requests": 8,
+    "new_tokens": 512,
+    "updates": 0
+  },
+  "implementation_sha256": "8adca037cbdeaa7ccf86cd06bb1a714673512f73964dbaf0c0e5c641165f4c60",
+  "CPU_results_sha256": "78964adb71213395c48cfa0b5fea0e18742593b8ebc641cbd48f811d310fa120",
+  "requests_sha256": "551b60a6d8d2aae6b65a4d114c37bcfc74478bb80b3f5a75afc44ca0d65f70da",
+  "out": "/mnt/d/Proj/harness-rsi/overnight_exploration_20261114/probe1_numeric_system_v1/real_execution",
+  "supervision_out": "/mnt/d/Proj/harness-rsi/overnight_exploration_20261114/probe1_numeric_system_v1/real_supervision"
+}

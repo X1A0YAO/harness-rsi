@@ -1,0 +1,62 @@
+{
+  "status": "ACTIVE_PREPARATION",
+  "authorization": "AUTHORIZATION.json",
+  "main_diagnostic": {
+    "status": "COMPLETE",
+    "worker_directory": "bottleneck_diagnostics/menu_footer_worker_cpu_v5/real_execution",
+    "report_directory": "bottleneck_diagnostics/menu_footer_real_execution_v6",
+    "model_requests": 16,
+    "model_loads": 1,
+    "output_tokens": 125,
+    "updates": 0,
+    "wall_seconds": 209.5794084072113,
+    "strict_valid_by_condition": {
+      "D0F0": 1,
+      "D1F0": 4,
+      "D0F1": 4,
+      "D1F1": 4
+    },
+    "D1F1_interface_gate": "PASS",
+    "task_utility": "NOT_MEASURED",
+    "excluded_from_extra_model_budget": true,
+    "publication_commit": "ff1d31003dd246481eadc02fd81cc49c17500db1"
+  },
+  "active_run": null,
+  "extra_usage": {
+    "probes_started": 1,
+    "model_wall_seconds": 120.80883121490479,
+    "high_level_requests": 8,
+    "new_tokens": 288,
+    "parameter_updates": 0
+  },
+  "model_resource_fault": false,
+  "runs": [
+    {
+      "run_id": "probe1_numeric_system_v1",
+      "probe": "probe1_numeric_system_v1",
+      "status": "COMPLETE",
+      "started_unix": 1794651221.1999128,
+      "caps": {
+        "wall_seconds": 900,
+        "requests": 8,
+        "new_tokens": 512,
+        "updates": 0
+      },
+      "actual": {
+        "status": "COMPLETE",
+        "wall_seconds": 120.80883121490479,
+        "requests": 8,
+        "new_tokens": 288,
+        "updates": 0
+      },
+      "completed_unix": 1794651573.3605027
+    }
+  ],
+  "next_question": "probe2_numeric_fewshot_v1",
+  "CPU_repair_rounds_by_problem": {
+    "probe1_numeric_system": 1,
+    "probe2_numeric_fewshot_v1": 1
+  },
+  "morning_report_complete": false,
+  "automation_paused_after_report": false
+}

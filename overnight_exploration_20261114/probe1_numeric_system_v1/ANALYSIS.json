@@ -1,0 +1,249 @@
+{
+  "status": "PASS_SAVED_PROBE_ACCOUNTING_GATE_NOT_MET",
+  "cells": {
+    "S0": {
+      "requests": 4,
+      "accepted": 0,
+      "correct": 0,
+      "EOS": 1,
+      "length": 3,
+      "output_tokens": 233,
+      "raw": [
+        {
+          "receipt": 0,
+          "block": 0,
+          "text": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3. Emily has twice as many credits as Spencer, so Spencer has",
+          "strict": {
+            "accepted": false,
+            "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+            "value": null,
+            "rendered": null
+          },
+          "metric": {
+            "format_valid": false,
+            "numeric_correct": false,
+            "prediction": null
+          }
+        },
+        {
+          "receipt": 3,
+          "block": 1,
+          "text": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 160 (the other two harbors) = 480.",
+          "strict": {
+            "accepted": false,
+            "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+            "value": null,
+            "rendered": null
+          },
+          "metric": {
+            "format_valid": false,
+            "numeric_correct": false,
+            "prediction": null
+          }
+        },
+        {
+          "receipt": 4,
+          "block": 2,
+          "text": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n$$\nx - \\frac{1}{6}x = ",
+          "strict": {
+            "accepted": false,
+            "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+            "value": null,
+            "rendered": null
+          },
+          "metric": {
+            "format_valid": false,
+            "numeric_correct": false,
+            "prediction": null
+          }
+        },
+        {
+          "receipt": 7,
+          "block": 3,
+          "text": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 1200 \\times 1.40 = 1",
+          "strict": {
+            "accepted": false,
+            "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+            "value": null,
+            "rendered": null
+          },
+          "metric": {
+            "format_valid": false,
+            "numeric_correct": false,
+            "prediction": null
+          }
+        }
+      ]
+    },
+    "S1": {
+      "requests": 4,
+      "accepted": 2,
+      "correct": 2,
+      "EOS": 4,
+      "length": 0,
+      "output_tokens": 55,
+      "raw": [
+        {
+          "receipt": 1,
+          "block": 0,
+          "text": "140",
+          "strict": {
+            "accepted": true,
+            "reason": "STRICT_VALUE",
+            "value": "140",
+            "rendered": "#### 140"
+          },
+          "metric": {
+            "format_valid": true,
+            "numeric_correct": true,
+            "prediction": "140"
+          }
+        },
+        {
+          "receipt": 2,
+          "block": 1,
+          "text": "320 + 160 = 480",
+          "strict": {
+            "accepted": false,
+            "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+            "value": null,
+            "rendered": null
+          },
+          "metric": {
+            "format_valid": false,
+            "numeric_correct": false,
+            "prediction": null
+          }
+        },
+        {
+          "receipt": 5,
+          "block": 2,
+          "text": "1440\n\nSophia ate $ \\frac{1}{6} \\times 1440 = 240 $ grams.",
+          "strict": {
+            "accepted": false,
+            "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+            "value": null,
+            "rendered": null
+          },
+          "metric": {
+            "format_valid": false,
+            "numeric_correct": false,
+            "prediction": null
+          }
+        },
+        {
+          "receipt": 6,
+          "block": 3,
+          "text": "7680",
+          "strict": {
+            "accepted": true,
+            "reason": "STRICT_VALUE",
+            "value": "7680",
+            "rendered": "#### 7680"
+          },
+          "metric": {
+            "format_valid": true,
+            "numeric_correct": true,
+            "prediction": "7680"
+          }
+        }
+      ]
+    }
+  },
+  "paired": [
+    {
+      "block": 0,
+      "rescue": true,
+      "regression": false
+    },
+    {
+      "block": 1,
+      "rescue": false,
+      "regression": false
+    },
+    {
+      "block": 2,
+      "rescue": false,
+      "regression": false
+    },
+    {
+      "block": 3,
+      "rescue": true,
+      "regression": false
+    }
+  ],
+  "control_replication": [
+    {
+      "receipt": 0,
+      "historical_receipt": 1,
+      "exact_IDs": true
+    },
+    {
+      "receipt": 3,
+      "historical_receipt": 3,
+      "exact_IDs": true
+    },
+    {
+      "receipt": 4,
+      "historical_receipt": 5,
+      "exact_IDs": true
+    },
+    {
+      "receipt": 7,
+      "historical_receipt": 7,
+      "exact_IDs": true
+    }
+  ],
+  "treatment_gate_pass": false,
+  "worker": {
+    "status": "COMPLETE_NUMERIC_SYSTEM_PROBE_ZERO_UPDATE",
+    "source_scope_sha256": "7f029cb4a3fa2ad4fccfd5319111180a0fdd8a0791cc1b0c3314e954d9f177be",
+    "model_loads": 1,
+    "tokenizer_loads": 1,
+    "high_level_requests": 8,
+    "Executor_requests": 8,
+    "Proposer_requests": 0,
+    "CPU_task_scores": 8,
+    "candidate_executions": 0,
+    "input_tokens": 2360,
+    "output_tokens": 288,
+    "root_forward_attempts": 288,
+    "root_fed_tokens": 2640,
+    "backwards": 0,
+    "updates": 0,
+    "paid_API_calls": 0,
+    "resources": {
+      "GPU_allocated_bytes": 1358521856,
+      "GPU_reserved_bytes": 2086666240,
+      "GPU_peak_allocated_bytes": 1437260288,
+      "GPU_peak_reserved_bytes": 2086666240
+    },
+    "peak_RSS_KiB": 4353976
+  },
+  "exit": {
+    "status": "COMPLETE",
+    "returncode": 0,
+    "global_elapsed_seconds": 120.80883121490479,
+    "completed_unix": 1794651342.008745,
+    "retries": 0
+  },
+  "controller": {
+    "status": "COMPLETE",
+    "mode": "REAL",
+    "scope_sha256": "7f029cb4a3fa2ad4fccfd5319111180a0fdd8a0791cc1b0c3314e954d9f177be",
+    "supervisor_status": "WORKER_EXITED_OK",
+    "final_host_query_attempts": 1,
+    "query_timeout_seconds": 10.0,
+    "fresh_final_telemetry": true,
+    "retries": 0,
+    "artifact_bytes_before_closeout": 353364,
+    "final_headroom_gib": 46.64544677734375,
+    "artifact_bytes_before_summary": 353559,
+    "reason": "ALL_CONTROLLER_CHECKS_PASSED",
+    "observed_monotonic": 127.843330436
+  },
+  "min_observed_headroom_gib": 44.81578063964844,
+  "host_samples": 20,
+  "post_analysis_model_tokenizer_task_score_updates": 0,
+  "interpretation": "Partial format rescue; no cap increase or parser relaxation justified by EOS-invalid cases"
+}
