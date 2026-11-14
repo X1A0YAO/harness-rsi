@@ -1,0 +1,17 @@
+{
+  "path": "bottleneck_diagnostics/format_proposer_probe_v1/DESIGN_RECORDS.zip",
+  "bytes": 10861,
+  "sha256": "3969f8135753faded40576c5be92d6ff7b81e6a501d7ed7a8cda61a8f3035a5f",
+  "members": {
+    "draft_001/AUTHORIZATION_PENDING.json": "9320b65c1972b03f5eb8bf95d432f9323beed6fe656a519270ebc2c27329b10a",
+    "draft_001/DESIGN_CHECKS.json": "98131e0765fae5e753ff47024a8c9bc4a756143664348251da097541fbadd5a3",
+    "draft_001/PROPOSED_SCOPE.json": "9bd74128ca00b89b28393c7c863377d4ae1e8f6a01a9001977c5aa52e0908002",
+    "draft_001/design_checks.log": "2758da155e39945125e1b75a686343a44bc4e6a52aa5da7acb9968c2308dfed2",
+    "draft_001/prepare.log": "6f4adcfc5551539956211aede310a8ab3cc40b1068992e636ac86aa128459338",
+    "DESIGN_CHECKS.json": "98131e0765fae5e753ff47024a8c9bc4a756143664348251da097541fbadd5a3",
+    "DESIGN_CHECKS_V2.json": "79594fa36f45d54984d3d47d43011c759d3c7e2daad65ed9a12438cdba85162a",
+    "prepare.log": "6f4adcfc5551539956211aede310a8ab3cc40b1068992e636ac86aa128459338",
+    "design_checks.log": "2758da155e39945125e1b75a686343a44bc4e6a52aa5da7acb9968c2308dfed2",
+    "DRAFT_NOTES.md": "310b881b5f00ef97fe5366af4eee4787b80b94fce2354e4c1d9e937b86349ffc"
+  }
+}

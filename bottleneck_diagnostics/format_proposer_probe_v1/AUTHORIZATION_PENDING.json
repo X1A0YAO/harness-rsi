@@ -1,0 +1,7 @@
+{
+  "approved": false,
+  "scope_sha256": "24c336beed4d31636ba432c45a30d4a0c9b650a6e1bb0a19078aacdd3a113b71",
+  "kind": "USER_EXPLICIT_NEW_GPU_SCOPE",
+  "approval_reference": null,
+  "note": "Current request authorises CPU repair/design only. No model loading or execution."
+}

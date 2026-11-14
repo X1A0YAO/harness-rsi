@@ -1,0 +1,28 @@
+test_00_old_failure_and_sources_preserved (__main__.Checks.test_00_old_failure_and_sources_preserved) ... ok
+test_01_local_check_has_no_host_query (__main__.Checks.test_01_local_check_has_no_host_query) ... ok
+test_02_complete_uses_ten_seconds (__main__.Checks.test_02_complete_uses_ten_seconds) ... ok
+test_03_old_ten_ms_timeout_regression (__main__.Checks.test_03_old_ten_ms_timeout_regression) ... ok
+test_04_timeout_is_terminal_and_persisted (__main__.Checks.test_04_timeout_is_terminal_and_persisted) ... ok
+test_05_insufficient_time_does_not_shrink_query (__main__.Checks.test_05_insufficient_time_does_not_shrink_query) ... ok
+test_06_expired_deadline_no_query (__main__.Checks.test_06_expired_deadline_no_query) ... ok
+test_07_query_crossing_deadline_is_failure (__main__.Checks.test_07_query_crossing_deadline_is_failure) ... ok
+test_08_low_final_headroom (__main__.Checks.test_08_low_final_headroom) ... ok
+test_09_exact_two_gib_passes (__main__.Checks.test_09_exact_two_gib_passes) ... ok
+test_10_nonfinite_unknown_telemetry_stops (__main__.Checks.test_10_nonfinite_unknown_telemetry_stops) ... ok
+test_11_failed_worker_never_queries (__main__.Checks.test_11_failed_worker_never_queries) ... ok
+test_12_unconfirmed_cleanup_never_queries (__main__.Checks.test_12_unconfirmed_cleanup_never_queries) ... ok
+test_13_summary_identity_never_queries (__main__.Checks.test_13_summary_identity_never_queries) ... ok
+test_14_artifact_failure_before_query (__main__.Checks.test_14_artifact_failure_before_query) ... ok
+test_15_artifact_growth_during_query (__main__.Checks.test_15_artifact_growth_during_query) ... ok
+test_16_snapshot_persistence_failure (__main__.Checks.test_16_snapshot_persistence_failure) ... ok
+test_17_summary_persistence_failure_not_success (__main__.Checks.test_17_summary_persistence_failure_not_success) ... ok
+test_18_cpu_fixture_never_queries_host (__main__.Checks.test_18_cpu_fixture_never_queries_host) ... ok
+test_19_default_denied_before_heavy_import (__main__.Checks.test_19_default_denied_before_heavy_import) ... ok
+test_20_full_controller_mock_worker_and_timeout (__main__.Checks.test_20_full_controller_mock_worker_and_timeout) ... ok
+test_z_one_real_windows_memory_query (__main__.Checks.test_z_one_real_windows_memory_query) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 6.244s
+
+OK
+{"status": "PASS_CPU_ONLY", "tests_run": 22, "failures": 0, "errors": 0, "real_host_queries": [{"requested_timeout": 10.0, "started_monotonic": 6.289091886, "elapsed_seconds": 4.444025047}], "heavy_imports": [], "model_loads": 0, "tokenizer_loads": 0, "GPU_calls": 0, "dummy_model_workers": 0, "controller_mock_cases": 2, "backwards": 0, "updates": 0, "paid_API_calls": 0, "elapsed_seconds": 6.322394825, "original_launch_sha256": "3097cdd715a8c3e45a24449f3a33f209c4e4c6529b8b9d8d4310bc0f7b22f89f"}

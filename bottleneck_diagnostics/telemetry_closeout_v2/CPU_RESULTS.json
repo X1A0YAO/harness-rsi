@@ -1,0 +1,24 @@
+{
+  "status": "PASS_CPU_ONLY",
+  "tests_run": 22,
+  "failures": 0,
+  "errors": 0,
+  "real_host_queries": [
+    {
+      "requested_timeout": 10.0,
+      "started_monotonic": 6.289091886,
+      "elapsed_seconds": 4.444025047
+    }
+  ],
+  "heavy_imports": [],
+  "model_loads": 0,
+  "tokenizer_loads": 0,
+  "GPU_calls": 0,
+  "dummy_model_workers": 0,
+  "controller_mock_cases": 2,
+  "backwards": 0,
+  "updates": 0,
+  "paid_API_calls": 0,
+  "elapsed_seconds": 6.322394825,
+  "original_launch_sha256": "3097cdd715a8c3e45a24449f3a33f209c4e4c6529b8b9d8d4310bc0f7b22f89f"
+}

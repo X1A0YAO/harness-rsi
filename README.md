@@ -25,6 +25,15 @@ accuracy was 2/4; manual was 0/4; all four proposed slots repeated one prompt
 sentence. These observations do not establish useful proposal diversity or RL
 effectiveness, so formal Harness comparisons remain pending.
 
+The new [telemetry closeout repair](bottleneck_diagnostics/telemetry_closeout_v2/REPORT.md)
+passes 22 stdlib CPU checks, including one real Windows query with a 10s timeout;
+the original failed controller and logs remain unchanged. The proposed
+[format/Proposer diagnostic](bottleneck_diagnostics/format_proposer_probe_v1/REVIEW.md)
+separates eight fixed-draft review requests from eight frozen-feedback proposal
+requests: at most 16 requests, 15 minutes and zero updates. It remains unapproved
+and needs a new worker plus renderer/accounting CPU integration before execution.
+No model or tokenizer was loaded for this repair/design task.
+
 The [final overnight report](overnight_exploration_20261113/MORNING_REPORT.md)
 and [completion audit](overnight_exploration_20261113/COMPLETION_AUDIT.md) close the
 offline review without claiming the ACL research goal is complete. The
