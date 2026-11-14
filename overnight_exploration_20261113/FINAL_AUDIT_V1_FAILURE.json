@@ -1,0 +1,10 @@
+{
+  "status": "FINAL_AUDIT_V1_FILE_LOOKUP_ERROR",
+  "observed_at": "2026-11-14T07:58:32.6171206+08:00",
+  "source_sha256": "48b9ac650e2c111d682f2edbc15cff9e0a2c280c792b53577b9e8729c040a8be",
+  "error": "FileNotFoundError: residual_credit_cpu_v1/harness_rsi_4060_smoke.py",
+  "reason": "Root-relative file without slash was incorrectly treated as scope-relative; not a data hash mismatch",
+  "experiment_or_model_reexecution": 0,
+  "data_mutations": 0,
+  "next": "Versioned readonly path resolution correction"
+}

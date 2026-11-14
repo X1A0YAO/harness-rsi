@@ -1,0 +1,217 @@
+{
+  "status": "PASS_FINAL_READONLY_FILES_AND_WSL_PROCESS_AUDIT",
+  "observed_at": "2026-11-14T07:58:39.223088+08:00",
+  "original_status": "STOP_NO_RETRY",
+  "original_completed_updates": 16,
+  "original_complete_paired_seeds": 0,
+  "original_terminal_sha256": "b2a0aee1510e1426c086756adb42d389d89060c8953ca91b388f16fd858167e9",
+  "old_nonweight_files_rehashed": [
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/cpu.log",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/cpu_exit.json",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/summary.json",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/admission.json",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/artifacts.jsonl",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/before_import_admission.json",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/environment.json",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/events.jsonl",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/failure.json",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/host_telemetry.jsonl",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/owned_worker.json",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/supervisor.json",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/worker.log",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/worker_invocation.json",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/EXACT_J/config.json",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/EXACT_J/curve.jsonl",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/EXACT_J/steps.jsonl",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/EXACT_J/probe0/geometry.json",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/EXACT_J/probe0/gradient_gate.json",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/EXACT_J/probe0/observed_after.json",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/EXACT_J/probe0/update_gate.json",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/EXACT_J/probe16/gradient_gate.json"
+  ],
+  "old_tensor_files_metadata_only": [
+    {
+      "path": "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/initial.pt",
+      "exists": true,
+      "bytes_now": 6479387,
+      "historical_sha256": "90225dcb999f1e59a435600fa886428dccbcc3d38d356b906bb2dade2e726434",
+      "current_bytes_rehashed": false
+    },
+    {
+      "path": "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/EXACT_J/checkpoint0.pt",
+      "exists": true,
+      "bytes_now": 6479963,
+      "historical_sha256": "143203b518d05966dd5f40c38a6aa912eb93c831180a4c67a883c2e12c050145",
+      "current_bytes_rehashed": false
+    },
+    {
+      "path": "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/EXACT_J/probe0/after.pt",
+      "exists": true,
+      "bytes_now": 19415803,
+      "historical_sha256": "aa970ed2fac858501ed8fbb30d626666e41603b000debad834cd1aa27c0c0115",
+      "current_bytes_rehashed": false
+    },
+    {
+      "path": "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/EXACT_J/probe0/before.pt",
+      "exists": true,
+      "bytes_now": 14277851,
+      "historical_sha256": "e422540c90132c658e0fc0c773a2c43aed67f3d424ad892b994b6f46106cb16a",
+      "current_bytes_rehashed": false
+    },
+    {
+      "path": "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/EXACT_J/probe0/clipped_and_maps.pt",
+      "exists": true,
+      "bytes_now": 86898925,
+      "historical_sha256": "88d18cbf6534e7fe562e8096ba2b663c80d0d9593e782922fa665f8b281ef5e2",
+      "current_bytes_rehashed": false
+    },
+    {
+      "path": "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/EXACT_J/probe0/gradients.pt",
+      "exists": true,
+      "bytes_now": 70180141,
+      "historical_sha256": "938f40446b471d88415e702383b282568b8400d26cbb5cba36f95e501093ae1f",
+      "current_bytes_rehashed": false
+    },
+    {
+      "path": "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/EXACT_J/probe16/before.pt",
+      "exists": true,
+      "bytes_now": 29043003,
+      "historical_sha256": "5e5da1d61d430c742c355eaff0cb4f271f943c4977c0079efb04feed8436dcd4",
+      "current_bytes_rehashed": false
+    },
+    {
+      "path": "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/EXACT_J/probe16/gradients.pt",
+      "exists": true,
+      "bytes_now": 86681773,
+      "historical_sha256": "08841d8bc3b649fe2aec4fc060fdad586272a9c380bbb0e889e8d17648f3bc48",
+      "current_bytes_rehashed": false
+    }
+  ],
+  "old_manifest_size_checks": [
+    {
+      "path": "seed42/initial.pt",
+      "bytes": 6479387,
+      "size_matches": true,
+      "content_rehashed": false
+    },
+    {
+      "path": "seed42/EXACT_J/checkpoint0.pt",
+      "bytes": 6479963,
+      "size_matches": true,
+      "content_rehashed": false
+    },
+    {
+      "path": "seed42/EXACT_J/probe0/before.pt",
+      "bytes": 14277851,
+      "size_matches": true,
+      "content_rehashed": false
+    },
+    {
+      "path": "seed42/EXACT_J/probe0/gradients.pt",
+      "bytes": 70180141,
+      "size_matches": true,
+      "content_rehashed": false
+    },
+    {
+      "path": "seed42/EXACT_J/probe0/clipped_and_maps.pt",
+      "bytes": 86898925,
+      "size_matches": true,
+      "content_rehashed": false
+    },
+    {
+      "path": "seed42/EXACT_J/probe0/after.pt",
+      "bytes": 19415803,
+      "size_matches": true,
+      "content_rehashed": false
+    },
+    {
+      "path": "seed42/EXACT_J/probe16/before.pt",
+      "bytes": 29043003,
+      "size_matches": true,
+      "content_rehashed": false
+    },
+    {
+      "path": "seed42/EXACT_J/probe16/gradients.pt",
+      "bytes": 86681773,
+      "size_matches": true,
+      "content_rehashed": false
+    }
+  ],
+  "positive_control_adapters_metadata_only": [
+    {
+      "path": "bottleneck_diagnostics/runs/bottleneck_resume_seed42_v1_20261113/CE_gate/adapter/adapter_model.safetensors",
+      "bytes": 6437272,
+      "content_rehashed": false
+    },
+    {
+      "path": "bottleneck_diagnostics/runs/bottleneck_resume_seed42_v1_20261113/CE_main/adapter/adapter_model.safetensors",
+      "bytes": 6437272,
+      "content_rehashed": false
+    },
+    {
+      "path": "bottleneck_diagnostics/runs/bottleneck_resume_seed42_v1_20261113/EXACT_J_gate/adapter/adapter_model.safetensors",
+      "bytes": 6437272,
+      "content_rehashed": false
+    },
+    {
+      "path": "bottleneck_diagnostics/runs/bottleneck_resume_seed42_v1_20261113/EXACT_J_main/adapter/adapter_model.safetensors",
+      "bytes": 6437272,
+      "content_rehashed": false
+    }
+  ],
+  "fresh_tensor_content_hashes": "Not recomputed. Historical hashes retained; presence/size only checked here.",
+  "frozen_source_checks": 65,
+  "zip_member_hash_checks": 39,
+  "freshly_audited_scopes": [
+    {
+      "scope": "frozen_pilot_ready_v1",
+      "result_status": "PASS_ONE_CPU_ASSEMBLY_NOT_QWEN_CAPABILITY_OR_TRAINING",
+      "saved_audit_status": "PASS_SAVED_TRACE_AND_LOSSLESS_ARCHIVE_AUDIT",
+      "result_sha256": "03e0ff8abf9b451b25e945c846f0e8214de8e40bac5a1b622a56e37dffd5695f",
+      "report_sha256": "3489abac40b1bfc148584bc479ccdb73dcefcb544c729055ff065b1dfbb38032",
+      "archive_sha256": "4dfff76f228935990316574c02a7b79b68725680d2f0168fc649f8fc521d1189"
+    },
+    {
+      "scope": "budget_stopping_cpu_v1",
+      "result_status": "PASS_EXACT_BUDGET_BOUNDARY_ENUMERATION_ONLY",
+      "saved_audit_status": "PASS_SAVED_ROWS_CLOSED_FORM_AUDIT_NOT_PATH_RERUN",
+      "result_sha256": "7756f3de86e1441bac482dacbdc90f631c155bb8b2204aae52f242202e4ac39e",
+      "report_sha256": "a9abfbb8619e4607d66ef9e7e9958fabc2aac5d7c64992311a35357912eb5d15",
+      "archive_sha256": null
+    },
+    {
+      "scope": "sequence_credit_cpu_v1",
+      "result_status": "PASS_EXACT_SEQUENCE_CREDIT_GATE_ONLY",
+      "saved_audit_status": "PASS_SAVED_CENTERED_MOMENTS_AND_CLOSED_FORMS",
+      "result_sha256": "51b18fae20667e30e0d1256b13b771a6a5b8d8ebf61a46b14c434e091dc70002",
+      "report_sha256": "83923970a3bcdd3f88a2876895386e3ace93fe4371c1c605142b71523f7afc7d",
+      "archive_sha256": "dc6580d241bd4c37c79458589517e012d974d95fb47842aeb4e1dccf7240c760"
+    },
+    {
+      "scope": "residual_credit_cpu_v1",
+      "result_status": "PASS_COMPLETE_FINITE_RESIDUAL_GATE_NOT_LEARNING",
+      "saved_audit_status": "PASS_SAVED_ARRAY_MOMENTS_AND_LOSSLESS_ARCHIVE",
+      "result_sha256": "734428c5bc18a768dcb3438bcb0c0f573555bdc6cf1f09688b713c3e860c7ae8",
+      "report_sha256": "53269f4f957af9090f0512068a428d9d36e4499b84c3426dba7b51b99cec49fa",
+      "archive_sha256": "82121df047eb58472416766dc8b97b40f589334cfcdb33338cb842e1ec951e3e"
+    },
+    {
+      "scope": "deletion_control_cpu_v1",
+      "result_status": "PASS_SAVED_DELETION_CONTROL_ORACLE_BOUND_NOT_LEARNING",
+      "saved_audit_status": "PASS_SAVED_MOMENT_AND_QUADRATIC_AUDIT",
+      "result_sha256": "b5ee463a1f6b83d6ece38bc74197a76cfae2e8772352c3d1e3888e7c9305b4fa",
+      "report_sha256": "d9fd75e29d412a7d2c47890390d6d9688d622b982f75e36dd9e46af92c8d9adc",
+      "archive_sha256": "e260c20fad2e10a7189033e63a253164398ff1fa4e811ee3866096d13118a829"
+    }
+  ],
+  "matching_live_WSL_project_workers": [],
+  "matching_zombie_entries": [],
+  "unreadable_processes": [],
+  "Windows_GPU_occupancy_and_memory": "Not queried; no fresh model admission claimed.",
+  "REAL_proposal_approved": false,
+  "REAL_scope_sha256": "1832a221ee2427d87bc3638e644fda4bc12965fb75d573850d9bc77894479544",
+  "night_extra_model_loads_GPU_updates_paid_APIs": 0,
+  "model_tensor_library_imports": 0,
+  "limits": "This audit covers named files/scopes and WSL worker signatures; it does not prove all historical tensor contents or unrelated GPU idleness.",
+  "prior_audit_failure": "FINAL_AUDIT_V1_FAILURE.json; file lookup corrected, no scientific experiment rerun"
+}

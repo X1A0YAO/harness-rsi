@@ -16,7 +16,9 @@ The subsequent [six-hour comparison](bottleneck_diagnostics/optimizer_history_ex
 stopped after 16 Exact-J updates at its frozen numerical gate, with no complete
 paired long-training seed; it has not been resumed.
 
-As of 2026-11-14 07:30, overnight work remains CPU-only. The
+The [final overnight report](overnight_exploration_20261113/MORNING_REPORT.md)
+and [completion audit](overnight_exploration_20261113/COMPLETION_AUDIT.md) close the
+offline review without claiming the ACL research goal is complete. The
 [feedback-v2 input contract](overnight_exploration_20261113/gsm8k_feedback_v2/REPORT.md)
 has a 933-token actor envelope and preserves the earlier overflow evidence. The
 [generation core](overnight_exploration_20261113/generation_backend_cpu_v1/REPORT.md)
