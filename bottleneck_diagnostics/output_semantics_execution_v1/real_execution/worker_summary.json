@@ -1,0 +1,24 @@
+{
+  "status": "COMPLETE_INTERFACE_ZERO_UPDATE_NOT_UTILITY_OR_RL",
+  "source_scope_sha256": "1fd85c802c58d572238fdb88105f3b039601360d7457ba38aa0b2f1222634961",
+  "model_loads": 1,
+  "tokenizer_loads": 1,
+  "high_level_requests": 16,
+  "root_forward_attempts": 481,
+  "root_fed_tokens": 7211,
+  "input_tokens": 6746,
+  "output_tokens": 481,
+  "reserved_output_tokens": 1024,
+  "CPU_task_scores": 8,
+  "candidate_executions": 0,
+  "backwards": 0,
+  "updates": 0,
+  "paid_API_calls": 0,
+  "peak_RSS_KiB": 4358356,
+  "resources": {
+    "GPU_allocated_bytes": 1358521856,
+    "GPU_reserved_bytes": 2086666240,
+    "GPU_peak_allocated_bytes": 1477868032,
+    "GPU_peak_reserved_bytes": 2086666240
+  }
+}

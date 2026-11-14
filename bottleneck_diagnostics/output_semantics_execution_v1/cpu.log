@@ -1,0 +1,1 @@
+{'status': 'PASS_CPU_INTEGRATION', 'controls': 32, 'elapsed_seconds': 2.5914209660000003, 'model_loads': 0, 'GPU_calls': 0}

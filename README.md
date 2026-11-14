@@ -46,6 +46,14 @@ now decoded for copy auditing. The [next 16-request proposal](bottleneck_diagnos
 remains unapproved: at most 15 minutes, 1024 output/forward attempts and zero updates.
 Only one CPU tokenizer was loaded for this preparation; no model or GPU was used.
 
+That proposal was subsequently approved and [executed once](bottleneck_diagnostics/output_semantics_execution_v1/REPORT.md):
+32 CPU integration controls passed, followed by 16 real requests, one frozen-model
+load, zero updates and 185.64s. Numeric VALUE payload acceptance was 0/4; exact,
+role-compatible operation-ID acceptance was 1/4. Both predefined gates failed.
+No parser relaxation, retries, BASE fallback or candidate execution occurred.
+Engineering completed, but the research recommendation remains MODIFY; model work
+has stopped pending review, with previous datasets, weights and failures preserved.
+
 The [final overnight report](overnight_exploration_20261113/MORNING_REPORT.md)
 and [completion audit](overnight_exploration_20261113/COMPLETION_AUDIT.md) close the
 offline review without claiming the ACL research goal is complete. The

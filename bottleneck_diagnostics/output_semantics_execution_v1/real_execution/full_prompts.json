@@ -1,0 +1,186 @@
+[
+  {
+    "receipt": 0,
+    "metadata": {
+      "axis": "A",
+      "arm": "F0",
+      "task_id": "gsm8k/train/01444",
+      "draft_receipt": 0
+    },
+    "prompt_ids_sha256": "f635beabb506a198cf2822c0aaa198eb14ae527a8fa2cf9abd1d0e61d552bdb3",
+    "full_prompt_text": "<|im_start|>system\nSolve the given math problem. Do not use external tools.<|im_end|>\n<|im_start|>user\nQUESTION:\nAria has twice as many high school credits as Emily, who has twice the number of high school credits as Spencer. If Emily has 20 credits, what's twice the total number of high school credits the three have?\n\nDRAFT:\nLet's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3. Emily has twice as many credits as Spencer, so Spencer has $ \\frac{20}{2} = 10 $ credits.\n\nTotal credits = Aria + Emily + Spencer = $ 40 + 20 + 10 = 70 $.\n\nTwice the total number of credits = $ 2 \\times 70 = 140 $.\n\n#### <number>.\n\nREVIEW GUIDANCE:\nCheck the draft and return the correct number.\n\nEnd with one final line: #### <number>. No text after it.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+    "receipt": 1,
+    "metadata": {
+      "axis": "A",
+      "arm": "VALUE",
+      "task_id": "gsm8k/train/01444",
+      "draft_receipt": 0
+    },
+    "prompt_ids_sha256": "f54b61d9455e5315fb457a9e631e45abdb305b5014f6032345e528caf1bd9786",
+    "full_prompt_text": "<|im_start|>system\nSolve the given math problem. Do not use external tools.<|im_end|>\n<|im_start|>user\nQUESTION:\nAria has twice as many high school credits as Emily, who has twice the number of high school credits as Spencer. If Emily has 20 credits, what's twice the total number of high school credits the three have?\n\nDRAFT:\nLet's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3. Emily has twice as many credits as Spencer, so Spencer has $ \\frac{20}{2} = 10 $ credits.\n\nTotal credits = Aria + Emily + Spencer = $ 40 + 20 + 10 = 70 $.\n\nTwice the total number of credits = $ 2 \\times 70 = 140 $.\n\n#### <number>.\n\nREVIEW GUIDANCE:\nCheck the draft and return the correct number.\n\nReturn only the computed numerical value as an ASCII integer, decimal, or fraction. Do not output explanation, labels, units, hash signs, or placeholders.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+    "receipt": 2,
+    "metadata": {
+      "axis": "A",
+      "arm": "F0",
+      "task_id": "gsm8k/train/03992",
+      "draft_receipt": 2
+    },
+    "prompt_ids_sha256": "3bec8cc913e296634a421b3b4cd94b3676c633d272bafd688d3a38485aac5353",
+    "full_prompt_text": "<|im_start|>system\nSolve the given math problem. Do not use external tools.<|im_end|>\n<|im_start|>user\nQUESTION:\nHooper Bay has twice as many pounds of lobster than the two other harbors combined. If the other two harbors have 80 pounds of lobster each, how many pounds of lobster are the three harbors holding?\n\nDRAFT:\nLet the amount of lobster in the three harbors be $ x $.\n\nGiven:\n- Hooper Bay has twice as many pounds of lobster than the two other harbors combined.\n- The other two harbors have 80 pounds each.\n\nSo, the total lobster in the other two harbors is $ 80 + 80 = 160 $ pounds.\n\nHooper Bay has $ 2 \\times 160 = 320 $ pounds of lobster.\n\nTotal lobster in all three harbors is $ 320 + 160 = 480 $.\n\n#### <number>.\n\nREVIEW GUIDANCE:\nCheck the draft and return the correct number.\n\nEnd with one final line: #### <number>. No text after it.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+    "receipt": 3,
+    "metadata": {
+      "axis": "A",
+      "arm": "VALUE",
+      "task_id": "gsm8k/train/03992",
+      "draft_receipt": 2
+    },
+    "prompt_ids_sha256": "ef04e2e9fd2f9420fb4a216ca668c500bd2b4b7221dee57400aaca065dd5df99",
+    "full_prompt_text": "<|im_start|>system\nSolve the given math problem. Do not use external tools.<|im_end|>\n<|im_start|>user\nQUESTION:\nHooper Bay has twice as many pounds of lobster than the two other harbors combined. If the other two harbors have 80 pounds of lobster each, how many pounds of lobster are the three harbors holding?\n\nDRAFT:\nLet the amount of lobster in the three harbors be $ x $.\n\nGiven:\n- Hooper Bay has twice as many pounds of lobster than the two other harbors combined.\n- The other two harbors have 80 pounds each.\n\nSo, the total lobster in the other two harbors is $ 80 + 80 = 160 $ pounds.\n\nHooper Bay has $ 2 \\times 160 = 320 $ pounds of lobster.\n\nTotal lobster in all three harbors is $ 320 + 160 = 480 $.\n\n#### <number>.\n\nREVIEW GUIDANCE:\nCheck the draft and return the correct number.\n\nReturn only the computed numerical value as an ASCII integer, decimal, or fraction. Do not output explanation, labels, units, hash signs, or placeholders.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+    "receipt": 4,
+    "metadata": {
+      "axis": "A",
+      "arm": "F0",
+      "task_id": "gsm8k/train/02089",
+      "draft_receipt": 4
+    },
+    "prompt_ids_sha256": "7db9b4c1a3b2dad9ab62e51cecf78a96dbe6c000ea3113f5a577f4804653ac39",
+    "full_prompt_text": "<|im_start|>system\nSolve the given math problem. Do not use external tools.<|im_end|>\n<|im_start|>user\nQUESTION:\nSophia ate 1/6 of her pie and she put the rest on the fridge. If the pie left in the fridge weighs 1200 grams, how many grams did Sophia eat?\n\nDRAFT:\nLet the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6} $ of the pie, so she ate $ \\frac{1}{6}x $ grams. The remaining pie, which she put on the fridge, weighs $ 1200 $ grams. This means:\n\n$$\nx - \\frac{1}{6}x = 1200\n$$\n\n$$\n\\frac{5}{6}x = 1200\n$$\n\n$$\nx = \\frac{1200 \\times 6}{5} = 1440\n$$\n\nSophia ate $ \\frac{1}{6} \\times 1440 = 240 $ grams.\n\n#### <number>.\n\nREVIEW GUIDANCE:\nCheck the draft and return the correct number.\n\nEnd with one final line: #### <number>. No text after it.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+    "receipt": 5,
+    "metadata": {
+      "axis": "A",
+      "arm": "VALUE",
+      "task_id": "gsm8k/train/02089",
+      "draft_receipt": 4
+    },
+    "prompt_ids_sha256": "63a5b4c2217fdf5d58330159334bda0fb86c274e810e30bc198d6d4005de4592",
+    "full_prompt_text": "<|im_start|>system\nSolve the given math problem. Do not use external tools.<|im_end|>\n<|im_start|>user\nQUESTION:\nSophia ate 1/6 of her pie and she put the rest on the fridge. If the pie left in the fridge weighs 1200 grams, how many grams did Sophia eat?\n\nDRAFT:\nLet the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6} $ of the pie, so she ate $ \\frac{1}{6}x $ grams. The remaining pie, which she put on the fridge, weighs $ 1200 $ grams. This means:\n\n$$\nx - \\frac{1}{6}x = 1200\n$$\n\n$$\n\\frac{5}{6}x = 1200\n$$\n\n$$\nx = \\frac{1200 \\times 6}{5} = 1440\n$$\n\nSophia ate $ \\frac{1}{6} \\times 1440 = 240 $ grams.\n\n#### <number>.\n\nREVIEW GUIDANCE:\nCheck the draft and return the correct number.\n\nReturn only the computed numerical value as an ASCII integer, decimal, or fraction. Do not output explanation, labels, units, hash signs, or placeholders.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+    "receipt": 6,
+    "metadata": {
+      "axis": "A",
+      "arm": "F0",
+      "task_id": "gsm8k/train/02635",
+      "draft_receipt": 6
+    },
+    "prompt_ids_sha256": "a2a7219d0aad72fff2c5fffa72a7874f0680ddc5554bf5b473c9e83befb8fb52",
+    "full_prompt_text": "<|im_start|>system\nSolve the given math problem. Do not use external tools.<|im_end|>\n<|im_start|>user\nQUESTION:\nJohn and his two brothers decide to split the cost of an apartment.  It is 40% more expensive than John's old apartment which costs $1200 per month.  How much does John save per year by splitting the apartment compared to living alone?\n\nDRAFT:\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 1200 \\times 1.40 = 1680 $ per month.\n\n3. **John and his two brothers split the cost of the new apartment:**  \n   $ 1680 \\div 3 = 560 $ per month.\n\n4. **John's savings per month by splitting the apartment:**  \n   $ 1200 - 560 = 640 $ per month.\n\n5. **John's savings per year by splitting the apartment:**  \n   $ 640 \\times 12 = 7680 $.\n\n#### <number>.\n\nREVIEW GUIDANCE:\nCheck the draft and return the correct number.\n\nEnd with one final line: #### <number>. No text after it.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+    "receipt": 7,
+    "metadata": {
+      "axis": "A",
+      "arm": "VALUE",
+      "task_id": "gsm8k/train/02635",
+      "draft_receipt": 6
+    },
+    "prompt_ids_sha256": "fe908a47ff44b5feb711d9e34912c17a9d818d7ef82b8b9ca2b326d7b5038d23",
+    "full_prompt_text": "<|im_start|>system\nSolve the given math problem. Do not use external tools.<|im_end|>\n<|im_start|>user\nQUESTION:\nJohn and his two brothers decide to split the cost of an apartment.  It is 40% more expensive than John's old apartment which costs $1200 per month.  How much does John save per year by splitting the apartment compared to living alone?\n\nDRAFT:\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 1200 \\times 1.40 = 1680 $ per month.\n\n3. **John and his two brothers split the cost of the new apartment:**  \n   $ 1680 \\div 3 = 560 $ per month.\n\n4. **John's savings per month by splitting the apartment:**  \n   $ 1200 - 560 = 640 $ per month.\n\n5. **John's savings per year by splitting the apartment:**  \n   $ 640 \\times 12 = 7680 $.\n\n#### <number>.\n\nREVIEW GUIDANCE:\nCheck the draft and return the correct number.\n\nReturn only the computed numerical value as an ASCII integer, decimal, or fraction. Do not output explanation, labels, units, hash signs, or placeholders.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+    "receipt": 8,
+    "metadata": {
+      "axis": "B",
+      "arm": "FREE_TEXT",
+      "candidate": 0,
+      "slot": "draft_instruction",
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+    },
+    "prompt_ids_sha256": "831d26d25e21c36df9794cdf11cd87f070cb4d4ec8a96832817e91ce1b7fee8f",
+    "full_prompt_text": "<|im_start|>system\nImprove reusable answering instructions. Do not solve an individual example.<|im_end|>\n<|im_start|>user\nWrite only a replacement instruction for TARGET SLOT, at most64tokens. Preserve the fixed final-answer format. These are parent/support observations recorded before either new slot is sampled. \nPARENT DRAFT:\nSolve the problem and give the final number.\nPARENT REVIEW:\nCheck the draft and return the correct number.\nSUPPORT OBSERVATIONS:\nTASK gsm8k/train/01444\nQUESTION PREFIX:\nAria has twice as many high school credits as Emily, who has twice the number of high school credits as Spencer. If Emily has 20 credits, what's twice the total number of high school credits the three have?\nPARENT FINAL PREFIX:\nThe draft provides a correct solution. The total number of credits is $ 40 + 20 + 10 = 70 $, and twice the total is $ 2 \\times 70 = 14\nNUMERIC CORRECT: false\nTASK gsm8k/train/03992\nQUESTION PREFIX:\nHooper Bay has twice as many pounds of lobster than the two other harbors combined. If the other two harbors have 80 pounds of lobster each, how many pounds of lobster are the three harbors holding?\nPARENT FINAL PREFIX:\nThe total lobster in the three harbors is $ 480 $.\n\n#### <number>.\nNUMERIC CORRECT: false\nTASK gsm8k/train/02089\nQUESTION PREFIX:\nSophia ate 1/6 of her pie and she put the rest on the fridge. If the pie left in the fridge weighs 1200 grams, how many grams did Sophia eat?\nPARENT FINAL PREFIX:\nThe total weight of the pie is $ x = 1440 $ grams. Sophia ate $ \\frac{1}{6} \\times 1440 = 240 $ grams.\n\n#### <number>.\nNUMERIC CORRECT: false\nTASK gsm8k/train/02635\nQUESTION PREFIX:\nJohn and his two brothers decide to split the cost of an apartment.  It is 40% more expensive than John's old apartment which costs $1200 per month.  How much does John save per year by splitting the apartment compared to living alone?\nPARENT FINAL PREFIX:\n#### 7680\nNUMERIC CORRECT: true\nTARGET SLOT: draft_instruction\nReturn only the replacement instruction.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+    "receipt": 9,
+    "metadata": {
+      "axis": "B",
+      "arm": "OP_ID",
+      "candidate": 0,
+      "slot": "draft_instruction",
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+    },
+    "prompt_ids_sha256": "965063db547ffc2e94a79334dd510b43e9e847adcc68c6ed78c228fa75d862a8",
+    "full_prompt_text": "<|im_start|>system\nImprove reusable answering instructions. Do not solve an individual example.<|im_end|>\n<|im_start|>user\nChoose exactly one allowed operation ID for TARGET SLOT. Return only that ID. Do not answer an example question. The executable instruction is fixed by the controller.\nALLOWED OPERATIONS:\nDRAFT_BASE: Solve the problem and give the final number.\nDRAFT_QUANTITIES: List the given quantities, identify the requested quantity, and write the necessary arithmetic before computing it.\nDRAFT_EQUATION: Define the unknown quantity, write an equation from the stated relationships, and solve it.\nPARENT DRAFT:\nSolve the problem and give the final number.\nPARENT REVIEW:\nCheck the draft and return the correct number.\nSUPPORT OBSERVATIONS:\nTASK gsm8k/train/01444\nQUESTION PREFIX:\nAria has twice as many high school credits as Emily, who has twice the number of high school credits as Spencer. If Emily has 20 credits, what's twice the total number of high school credits the three have?\nPARENT FINAL PREFIX:\nThe draft provides a correct solution. The total number of credits is $ 40 + 20 + 10 = 70 $, and twice the total is $ 2 \\times 70 = 14\nNUMERIC CORRECT: false\nTASK gsm8k/train/03992\nQUESTION PREFIX:\nHooper Bay has twice as many pounds of lobster than the two other harbors combined. If the other two harbors have 80 pounds of lobster each, how many pounds of lobster are the three harbors holding?\nPARENT FINAL PREFIX:\nThe total lobster in the three harbors is $ 480 $.\n\n#### <number>.\nNUMERIC CORRECT: false\nTASK gsm8k/train/02089\nQUESTION PREFIX:\nSophia ate 1/6 of her pie and she put the rest on the fridge. If the pie left in the fridge weighs 1200 grams, how many grams did Sophia eat?\nPARENT FINAL PREFIX:\nThe total weight of the pie is $ x = 1440 $ grams. Sophia ate $ \\frac{1}{6} \\times 1440 = 240 $ grams.\n\n#### <number>.\nNUMERIC CORRECT: false\nTASK gsm8k/train/02635\nQUESTION PREFIX:\nJohn and his two brothers decide to split the cost of an apartment.  It is 40% more expensive than John's old apartment which costs $1200 per month.  How much does John save per year by splitting the apartment compared to living alone?\nPARENT FINAL PREFIX:\n#### 7680\nNUMERIC CORRECT: true\nTARGET SLOT: draft_instruction\nReturn only the replacement instruction.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+    "receipt": 10,
+    "metadata": {
+      "axis": "B",
+      "arm": "FREE_TEXT",
+      "candidate": 0,
+      "slot": "review_instruction",
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+    },
+    "prompt_ids_sha256": "a74bba0cb80e1be967c2bf09f224e86aeed713e69df9bc90dc49ffb03b8ffb71",
+    "full_prompt_text": "<|im_start|>system\nImprove reusable answering instructions. Do not solve an individual example.<|im_end|>\n<|im_start|>user\nWrite only a replacement instruction for TARGET SLOT, at most64tokens. Preserve the fixed final-answer format. These are parent/support observations recorded before either new slot is sampled. \nPARENT DRAFT:\nSolve the problem and give the final number.\nPARENT REVIEW:\nCheck the draft and return the correct number.\nSUPPORT OBSERVATIONS:\nTASK gsm8k/train/01444\nQUESTION PREFIX:\nAria has twice as many high school credits as Emily, who has twice the number of high school credits as Spencer. If Emily has 20 credits, what's twice the total number of high school credits the three have?\nPARENT FINAL PREFIX:\nThe draft provides a correct solution. The total number of credits is $ 40 + 20 + 10 = 70 $, and twice the total is $ 2 \\times 70 = 14\nNUMERIC CORRECT: false\nTASK gsm8k/train/03992\nQUESTION PREFIX:\nHooper Bay has twice as many pounds of lobster than the two other harbors combined. If the other two harbors have 80 pounds of lobster each, how many pounds of lobster are the three harbors holding?\nPARENT FINAL PREFIX:\nThe total lobster in the three harbors is $ 480 $.\n\n#### <number>.\nNUMERIC CORRECT: false\nTASK gsm8k/train/02089\nQUESTION PREFIX:\nSophia ate 1/6 of her pie and she put the rest on the fridge. If the pie left in the fridge weighs 1200 grams, how many grams did Sophia eat?\nPARENT FINAL PREFIX:\nThe total weight of the pie is $ x = 1440 $ grams. Sophia ate $ \\frac{1}{6} \\times 1440 = 240 $ grams.\n\n#### <number>.\nNUMERIC CORRECT: false\nTASK gsm8k/train/02635\nQUESTION PREFIX:\nJohn and his two brothers decide to split the cost of an apartment.  It is 40% more expensive than John's old apartment which costs $1200 per month.  How much does John save per year by splitting the apartment compared to living alone?\nPARENT FINAL PREFIX:\n#### 7680\nNUMERIC CORRECT: true\nTARGET SLOT: review_instruction\nReturn only the replacement instruction.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+    "receipt": 11,
+    "metadata": {
+      "axis": "B",
+      "arm": "OP_ID",
+      "candidate": 0,
+      "slot": "review_instruction",
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+    },
+    "prompt_ids_sha256": "c74206017bbd1d81a33f5a7dd4b05bd76d4454228d0f87e42031ee33b947cee5",
+    "full_prompt_text": "<|im_start|>system\nImprove reusable answering instructions. Do not solve an individual example.<|im_end|>\n<|im_start|>user\nChoose exactly one allowed operation ID for TARGET SLOT. Return only that ID. Do not answer an example question. The executable instruction is fixed by the controller.\nALLOWED OPERATIONS:\nREVIEW_BASE: Check the draft and return the correct number.\nREVIEW_RECOMPUTE: Recompute the requested quantity from the original problem and compare it with the draft.\nREVIEW_UNITS: Check units, conversions, and the requested quantity; correct any arithmetic mismatch in the draft.\nPARENT DRAFT:\nSolve the problem and give the final number.\nPARENT REVIEW:\nCheck the draft and return the correct number.\nSUPPORT OBSERVATIONS:\nTASK gsm8k/train/01444\nQUESTION PREFIX:\nAria has twice as many high school credits as Emily, who has twice the number of high school credits as Spencer. If Emily has 20 credits, what's twice the total number of high school credits the three have?\nPARENT FINAL PREFIX:\nThe draft provides a correct solution. The total number of credits is $ 40 + 20 + 10 = 70 $, and twice the total is $ 2 \\times 70 = 14\nNUMERIC CORRECT: false\nTASK gsm8k/train/03992\nQUESTION PREFIX:\nHooper Bay has twice as many pounds of lobster than the two other harbors combined. If the other two harbors have 80 pounds of lobster each, how many pounds of lobster are the three harbors holding?\nPARENT FINAL PREFIX:\nThe total lobster in the three harbors is $ 480 $.\n\n#### <number>.\nNUMERIC CORRECT: false\nTASK gsm8k/train/02089\nQUESTION PREFIX:\nSophia ate 1/6 of her pie and she put the rest on the fridge. If the pie left in the fridge weighs 1200 grams, how many grams did Sophia eat?\nPARENT FINAL PREFIX:\nThe total weight of the pie is $ x = 1440 $ grams. Sophia ate $ \\frac{1}{6} \\times 1440 = 240 $ grams.\n\n#### <number>.\nNUMERIC CORRECT: false\nTASK gsm8k/train/02635\nQUESTION PREFIX:\nJohn and his two brothers decide to split the cost of an apartment.  It is 40% more expensive than John's old apartment which costs $1200 per month.  How much does John save per year by splitting the apartment compared to living alone?\nPARENT FINAL PREFIX:\n#### 7680\nNUMERIC CORRECT: true\nTARGET SLOT: review_instruction\nReturn only the replacement instruction.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+    "receipt": 12,
+    "metadata": {
+      "axis": "B",
+      "arm": "FREE_TEXT",
+      "candidate": 1,
+      "slot": "draft_instruction",
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+    },
+    "prompt_ids_sha256": "831d26d25e21c36df9794cdf11cd87f070cb4d4ec8a96832817e91ce1b7fee8f",
+    "full_prompt_text": "<|im_start|>system\nImprove reusable answering instructions. Do not solve an individual example.<|im_end|>\n<|im_start|>user\nWrite only a replacement instruction for TARGET SLOT, at most64tokens. Preserve the fixed final-answer format. These are parent/support observations recorded before either new slot is sampled. \nPARENT DRAFT:\nSolve the problem and give the final number.\nPARENT REVIEW:\nCheck the draft and return the correct number.\nSUPPORT OBSERVATIONS:\nTASK gsm8k/train/01444\nQUESTION PREFIX:\nAria has twice as many high school credits as Emily, who has twice the number of high school credits as Spencer. If Emily has 20 credits, what's twice the total number of high school credits the three have?\nPARENT FINAL PREFIX:\nThe draft provides a correct solution. The total number of credits is $ 40 + 20 + 10 = 70 $, and twice the total is $ 2 \\times 70 = 14\nNUMERIC CORRECT: false\nTASK gsm8k/train/03992\nQUESTION PREFIX:\nHooper Bay has twice as many pounds of lobster than the two other harbors combined. If the other two harbors have 80 pounds of lobster each, how many pounds of lobster are the three harbors holding?\nPARENT FINAL PREFIX:\nThe total lobster in the three harbors is $ 480 $.\n\n#### <number>.\nNUMERIC CORRECT: false\nTASK gsm8k/train/02089\nQUESTION PREFIX:\nSophia ate 1/6 of her pie and she put the rest on the fridge. If the pie left in the fridge weighs 1200 grams, how many grams did Sophia eat?\nPARENT FINAL PREFIX:\nThe total weight of the pie is $ x = 1440 $ grams. Sophia ate $ \\frac{1}{6} \\times 1440 = 240 $ grams.\n\n#### <number>.\nNUMERIC CORRECT: false\nTASK gsm8k/train/02635\nQUESTION PREFIX:\nJohn and his two brothers decide to split the cost of an apartment.  It is 40% more expensive than John's old apartment which costs $1200 per month.  How much does John save per year by splitting the apartment compared to living alone?\nPARENT FINAL PREFIX:\n#### 7680\nNUMERIC CORRECT: true\nTARGET SLOT: draft_instruction\nReturn only the replacement instruction.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+    "receipt": 13,
+    "metadata": {
+      "axis": "B",
+      "arm": "OP_ID",
+      "candidate": 1,
+      "slot": "draft_instruction",
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+    },
+    "prompt_ids_sha256": "965063db547ffc2e94a79334dd510b43e9e847adcc68c6ed78c228fa75d862a8",
+    "full_prompt_text": "<|im_start|>system\nImprove reusable answering instructions. Do not solve an individual example.<|im_end|>\n<|im_start|>user\nChoose exactly one allowed operation ID for TARGET SLOT. Return only that ID. Do not answer an example question. The executable instruction is fixed by the controller.\nALLOWED OPERATIONS:\nDRAFT_BASE: Solve the problem and give the final number.\nDRAFT_QUANTITIES: List the given quantities, identify the requested quantity, and write the necessary arithmetic before computing it.\nDRAFT_EQUATION: Define the unknown quantity, write an equation from the stated relationships, and solve it.\nPARENT DRAFT:\nSolve the problem and give the final number.\nPARENT REVIEW:\nCheck the draft and return the correct number.\nSUPPORT OBSERVATIONS:\nTASK gsm8k/train/01444\nQUESTION PREFIX:\nAria has twice as many high school credits as Emily, who has twice the number of high school credits as Spencer. If Emily has 20 credits, what's twice the total number of high school credits the three have?\nPARENT FINAL PREFIX:\nThe draft provides a correct solution. The total number of credits is $ 40 + 20 + 10 = 70 $, and twice the total is $ 2 \\times 70 = 14\nNUMERIC CORRECT: false\nTASK gsm8k/train/03992\nQUESTION PREFIX:\nHooper Bay has twice as many pounds of lobster than the two other harbors combined. If the other two harbors have 80 pounds of lobster each, how many pounds of lobster are the three harbors holding?\nPARENT FINAL PREFIX:\nThe total lobster in the three harbors is $ 480 $.\n\n#### <number>.\nNUMERIC CORRECT: false\nTASK gsm8k/train/02089\nQUESTION PREFIX:\nSophia ate 1/6 of her pie and she put the rest on the fridge. If the pie left in the fridge weighs 1200 grams, how many grams did Sophia eat?\nPARENT FINAL PREFIX:\nThe total weight of the pie is $ x = 1440 $ grams. Sophia ate $ \\frac{1}{6} \\times 1440 = 240 $ grams.\n\n#### <number>.\nNUMERIC CORRECT: false\nTASK gsm8k/train/02635\nQUESTION PREFIX:\nJohn and his two brothers decide to split the cost of an apartment.  It is 40% more expensive than John's old apartment which costs $1200 per month.  How much does John save per year by splitting the apartment compared to living alone?\nPARENT FINAL PREFIX:\n#### 7680\nNUMERIC CORRECT: true\nTARGET SLOT: draft_instruction\nReturn only the replacement instruction.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+    "receipt": 14,
+    "metadata": {
+      "axis": "B",
+      "arm": "FREE_TEXT",
+      "candidate": 1,
+      "slot": "review_instruction",
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+    },
+    "prompt_ids_sha256": "a74bba0cb80e1be967c2bf09f224e86aeed713e69df9bc90dc49ffb03b8ffb71",
+    "full_prompt_text": "<|im_start|>system\nImprove reusable answering instructions. Do not solve an individual example.<|im_end|>\n<|im_start|>user\nWrite only a replacement instruction for TARGET SLOT, at most64tokens. Preserve the fixed final-answer format. These are parent/support observations recorded before either new slot is sampled. \nPARENT DRAFT:\nSolve the problem and give the final number.\nPARENT REVIEW:\nCheck the draft and return the correct number.\nSUPPORT OBSERVATIONS:\nTASK gsm8k/train/01444\nQUESTION PREFIX:\nAria has twice as many high school credits as Emily, who has twice the number of high school credits as Spencer. If Emily has 20 credits, what's twice the total number of high school credits the three have?\nPARENT FINAL PREFIX:\nThe draft provides a correct solution. The total number of credits is $ 40 + 20 + 10 = 70 $, and twice the total is $ 2 \\times 70 = 14\nNUMERIC CORRECT: false\nTASK gsm8k/train/03992\nQUESTION PREFIX:\nHooper Bay has twice as many pounds of lobster than the two other harbors combined. If the other two harbors have 80 pounds of lobster each, how many pounds of lobster are the three harbors holding?\nPARENT FINAL PREFIX:\nThe total lobster in the three harbors is $ 480 $.\n\n#### <number>.\nNUMERIC CORRECT: false\nTASK gsm8k/train/02089\nQUESTION PREFIX:\nSophia ate 1/6 of her pie and she put the rest on the fridge. If the pie left in the fridge weighs 1200 grams, how many grams did Sophia eat?\nPARENT FINAL PREFIX:\nThe total weight of the pie is $ x = 1440 $ grams. Sophia ate $ \\frac{1}{6} \\times 1440 = 240 $ grams.\n\n#### <number>.\nNUMERIC CORRECT: false\nTASK gsm8k/train/02635\nQUESTION PREFIX:\nJohn and his two brothers decide to split the cost of an apartment.  It is 40% more expensive than John's old apartment which costs $1200 per month.  How much does John save per year by splitting the apartment compared to living alone?\nPARENT FINAL PREFIX:\n#### 7680\nNUMERIC CORRECT: true\nTARGET SLOT: review_instruction\nReturn only the replacement instruction.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+    "receipt": 15,
+    "metadata": {
+      "axis": "B",
+      "arm": "OP_ID",
+      "candidate": 1,
+      "slot": "review_instruction",
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+    },
+    "prompt_ids_sha256": "c74206017bbd1d81a33f5a7dd4b05bd76d4454228d0f87e42031ee33b947cee5",
+    "full_prompt_text": "<|im_start|>system\nImprove reusable answering instructions. Do not solve an individual example.<|im_end|>\n<|im_start|>user\nChoose exactly one allowed operation ID for TARGET SLOT. Return only that ID. Do not answer an example question. The executable instruction is fixed by the controller.\nALLOWED OPERATIONS:\nREVIEW_BASE: Check the draft and return the correct number.\nREVIEW_RECOMPUTE: Recompute the requested quantity from the original problem and compare it with the draft.\nREVIEW_UNITS: Check units, conversions, and the requested quantity; correct any arithmetic mismatch in the draft.\nPARENT DRAFT:\nSolve the problem and give the final number.\nPARENT REVIEW:\nCheck the draft and return the correct number.\nSUPPORT OBSERVATIONS:\nTASK gsm8k/train/01444\nQUESTION PREFIX:\nAria has twice as many high school credits as Emily, who has twice the number of high school credits as Spencer. If Emily has 20 credits, what's twice the total number of high school credits the three have?\nPARENT FINAL PREFIX:\nThe draft provides a correct solution. The total number of credits is $ 40 + 20 + 10 = 70 $, and twice the total is $ 2 \\times 70 = 14\nNUMERIC CORRECT: false\nTASK gsm8k/train/03992\nQUESTION PREFIX:\nHooper Bay has twice as many pounds of lobster than the two other harbors combined. If the other two harbors have 80 pounds of lobster each, how many pounds of lobster are the three harbors holding?\nPARENT FINAL PREFIX:\nThe total lobster in the three harbors is $ 480 $.\n\n#### <number>.\nNUMERIC CORRECT: false\nTASK gsm8k/train/02089\nQUESTION PREFIX:\nSophia ate 1/6 of her pie and she put the rest on the fridge. If the pie left in the fridge weighs 1200 grams, how many grams did Sophia eat?\nPARENT FINAL PREFIX:\nThe total weight of the pie is $ x = 1440 $ grams. Sophia ate $ \\frac{1}{6} \\times 1440 = 240 $ grams.\n\n#### <number>.\nNUMERIC CORRECT: false\nTASK gsm8k/train/02635\nQUESTION PREFIX:\nJohn and his two brothers decide to split the cost of an apartment.  It is 40% more expensive than John's old apartment which costs $1200 per month.  How much does John save per year by splitting the apartment compared to living alone?\nPARENT FINAL PREFIX:\n#### 7680\nNUMERIC CORRECT: true\nTARGET SLOT: review_instruction\nReturn only the replacement instruction.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  }
+]

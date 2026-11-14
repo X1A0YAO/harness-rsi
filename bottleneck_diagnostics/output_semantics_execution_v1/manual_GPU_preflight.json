@@ -1,0 +1,113 @@
+{
+  "observed_utc": "2026-11-14T06:26:50.7571957Z",
+  "GPU": [
+    "NVIDIA GeForce RTX 4060 Ti, 8188, 4034, 3916, 28"
+  ],
+  "apps": [
+    {
+      "pid": "8472",
+      "name": "CrossDeviceResume.exe"
+    },
+    {
+      "pid": "13420",
+      "name": "NVIDIA Overlay.exe"
+    },
+    {
+      "pid": "13348",
+      "name": "NVIDIA Overlay.exe"
+    },
+    {
+      "pid": "17132",
+      "name": "NahimicSvc64.exe"
+    },
+    {
+      "pid": "7116",
+      "name": "explorer.exe"
+    },
+    {
+      "pid": "20484",
+      "name": "StartMenuExperienceHost.exe"
+    },
+    {
+      "pid": "20252",
+      "name": "SearchHost.exe"
+    },
+    {
+      "pid": "21628",
+      "name": "ShellExperienceHost.exe"
+    },
+    {
+      "pid": "22716",
+      "name": "msedgewebview2.exe"
+    },
+    {
+      "pid": "25528",
+      "name": "TextInputHost.exe"
+    },
+    {
+      "pid": "3748",
+      "name": "ApplicationFrameHost.exe"
+    },
+    {
+      "pid": "27668",
+      "name": "Nahimic3.exe"
+    },
+    {
+      "pid": "22868",
+      "name": "XboxPcTray.exe"
+    },
+    {
+      "pid": "29612",
+      "name": "flwebsite.exe"
+    },
+    {
+      "pid": "33068",
+      "name": "SystemSettings.exe"
+    },
+    {
+      "pid": "21056",
+      "name": "msedgewebview2.exe"
+    },
+    {
+      "pid": "28368",
+      "name": "Weixin.exe"
+    },
+    {
+      "pid": "28492",
+      "name": "WeChatAppEx.exe"
+    },
+    {
+      "pid": "20444",
+      "name": "Weixin.exe"
+    },
+    {
+      "pid": "25088",
+      "name": "PhoneExperienceHost.exe"
+    },
+    {
+      "pid": "3880",
+      "name": "ChatGPT.exe"
+    },
+    {
+      "pid": "16824",
+      "name": "codex-computer-use-swift.exe"
+    },
+    {
+      "pid": "37128",
+      "name": "ChatGPT.exe"
+    },
+    {
+      "pid": "22224",
+      "name": "ChatGPT.exe"
+    },
+    {
+      "pid": "45580",
+      "name": "ShellHost.exe"
+    },
+    {
+      "pid": "20696",
+      "name": "WidgetBoard.exe"
+    }
+  ],
+  "per_process_memory": "N/A under WDDM; allocation by process not claimed"
+}

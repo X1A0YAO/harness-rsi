@@ -1,0 +1,283 @@
+{
+  "status": "PASS_READONLY_ACCOUNTING_AUDIT",
+  "execution_status": "COMPLETE",
+  "research_recommendation": "MODIFY_NO_MAIN_EXPERIMENT",
+  "scope_sha256": "1fd85c802c58d572238fdb88105f3b039601360d7457ba38aa0b2f1222634961",
+  "implementation_sha256": "0e3e679b1132aefcd175777ad9b9c9e6e3a47a62991d93995f140462a800ec77",
+  "counts": {
+    "status": "COMPLETE_INTERFACE_ZERO_UPDATE_NOT_UTILITY_OR_RL",
+    "source_scope_sha256": "1fd85c802c58d572238fdb88105f3b039601360d7457ba38aa0b2f1222634961",
+    "model_loads": 1,
+    "tokenizer_loads": 1,
+    "high_level_requests": 16,
+    "root_forward_attempts": 481,
+    "root_fed_tokens": 7211,
+    "input_tokens": 6746,
+    "output_tokens": 481,
+    "reserved_output_tokens": 1024,
+    "CPU_task_scores": 8,
+    "candidate_executions": 0,
+    "backwards": 0,
+    "updates": 0,
+    "paid_API_calls": 0,
+    "peak_RSS_KiB": 4358356,
+    "resources": {
+      "GPU_allocated_bytes": 1358521856,
+      "GPU_reserved_bytes": 2086666240,
+      "GPU_peak_allocated_bytes": 1477868032,
+      "GPU_peak_reserved_bytes": 2086666240
+    }
+  },
+  "global_elapsed_seconds": 185.6416199207306,
+  "generation_seconds_sum": 46.555126667022705,
+  "tokens_per_generation_wall_second": 10.331837424485327,
+  "tokens_per_global_wall_second": 2.5910138050152125,
+  "throughput_includes_prefill_logging_not_isolated_GPU": true,
+  "minimum_sampled_headroom_gib": 39.51856231689453,
+  "headroom_samples": 22,
+  "final_headroom_gib": 41.72210693359375,
+  "final_query_timeout_seconds": 10,
+  "GPU_peak_scope": "Reset after load; exclude loading transient and other apps",
+  "generation_endings": {
+    "eos": 13,
+    "length": 3
+  },
+  "A": {
+    "raw_value_accepted": 0,
+    "questions": 4,
+    "F0_correct": 1,
+    "VALUE_correct": 0,
+    "keep_task_correct": false,
+    "conditional_serialized_format_valid_rate": null,
+    "criterion_pass": false,
+    "pairs": [
+      {
+        "task_id": "gsm8k/train/01444",
+        "F0_metric": {
+          "format_valid": false,
+          "numeric_correct": false,
+          "prediction": null
+        },
+        "VALUE_metric": {
+          "format_valid": false,
+          "numeric_correct": false,
+          "prediction": null
+        },
+        "VALUE_accepted": false,
+        "VALUE_parse_reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "VALUE_rendered": null,
+        "F0_text": "The draft provides a correct solution. The total number of credits is $ 40 + 20 + 10 = 70 $, and twice the total is $ 2 \\times 70 = 140 $.\n\n#### <number>.",
+        "VALUE_text": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3. Emily has twice as many credits as Spencer, so Spencer has",
+        "F0_tokens": 56,
+        "VALUE_tokens": 64,
+        "VALUE_finish": "length",
+        "F0_matches_historical_generated_ids": true
+      },
+      {
+        "task_id": "gsm8k/train/03992",
+        "F0_metric": {
+          "format_valid": false,
+          "numeric_correct": false,
+          "prediction": null
+        },
+        "VALUE_metric": {
+          "format_valid": false,
+          "numeric_correct": false,
+          "prediction": null
+        },
+        "VALUE_accepted": false,
+        "VALUE_parse_reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "VALUE_rendered": null,
+        "F0_text": "The total lobster in the three harbors is $ 480 $.\n\n#### <number>.",
+        "VALUE_text": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 160 (the other two harbors) = 480.",
+        "F0_tokens": 21,
+        "VALUE_tokens": 41,
+        "VALUE_finish": "eos",
+        "F0_matches_historical_generated_ids": true
+      },
+      {
+        "task_id": "gsm8k/train/02089",
+        "F0_metric": {
+          "format_valid": false,
+          "numeric_correct": false,
+          "prediction": null
+        },
+        "VALUE_metric": {
+          "format_valid": false,
+          "numeric_correct": false,
+          "prediction": null
+        },
+        "VALUE_accepted": false,
+        "VALUE_parse_reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "VALUE_rendered": null,
+        "F0_text": "The total weight of the pie is $ x = 1440 $ grams. Sophia ate $ \\frac{1}{6} \\times 1440 = 240 $ grams.\n\n#### <number>.",
+        "VALUE_text": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n$$\nx - \\frac{1}{6}x = ",
+        "F0_tokens": 48,
+        "VALUE_tokens": 64,
+        "VALUE_finish": "length",
+        "F0_matches_historical_generated_ids": true
+      },
+      {
+        "task_id": "gsm8k/train/02635",
+        "F0_metric": {
+          "format_valid": true,
+          "numeric_correct": true,
+          "prediction": "7680"
+        },
+        "VALUE_metric": {
+          "format_valid": false,
+          "numeric_correct": false,
+          "prediction": null
+        },
+        "VALUE_accepted": false,
+        "VALUE_parse_reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "VALUE_rendered": null,
+        "F0_text": "#### 7680",
+        "VALUE_text": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 1200 \\times 1.40 = 1",
+        "F0_tokens": 7,
+        "VALUE_tokens": 64,
+        "VALUE_finish": "length",
+        "F0_matches_historical_generated_ids": true
+      }
+    ]
+  },
+  "B": {
+    "valid_operation_IDs": 1,
+    "draws": 4,
+    "non_BASE_by_slot": {
+      "draft_instruction": 0,
+      "review_instruction": 1
+    },
+    "criterion_pass": false,
+    "opcode": [
+      {
+        "receipt": 9,
+        "candidate": 0,
+        "slot": "draft_instruction",
+        "raw": "DRAFT_BASE: Solve the problem and give the final number.",
+        "interface": {
+          "accepted": false,
+          "reason": "WHOLE_PAYLOAD_OPCODE_GRAMMAR",
+          "operation": null,
+          "rendered_instruction": null
+        },
+        "leading_catalogue_ID_with_description_not_accepted": true,
+        "entire_raw_is_in_public_prompt": true,
+        "sequence_logprob": -0.04071807861328125,
+        "sequence_probability": 0.960099764454162
+      },
+      {
+        "receipt": 11,
+        "candidate": 0,
+        "slot": "review_instruction",
+        "raw": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct any arithmetic mismatch in the draft.",
+        "interface": {
+          "accepted": false,
+          "reason": "WHOLE_PAYLOAD_OPCODE_GRAMMAR",
+          "operation": null,
+          "rendered_instruction": null
+        },
+        "leading_catalogue_ID_with_description_not_accepted": true,
+        "entire_raw_is_in_public_prompt": true,
+        "sequence_logprob": -1.0066471099853516,
+        "sequence_probability": 0.36544221529273707
+      },
+      {
+        "receipt": 13,
+        "candidate": 1,
+        "slot": "draft_instruction",
+        "raw": "DRAFT_BASE: Solve the problem and give the final number.",
+        "interface": {
+          "accepted": false,
+          "reason": "WHOLE_PAYLOAD_OPCODE_GRAMMAR",
+          "operation": null,
+          "rendered_instruction": null
+        },
+        "leading_catalogue_ID_with_description_not_accepted": true,
+        "entire_raw_is_in_public_prompt": true,
+        "sequence_logprob": -0.04071807861328125,
+        "sequence_probability": 0.960099764454162
+      },
+      {
+        "receipt": 15,
+        "candidate": 1,
+        "slot": "review_instruction",
+        "raw": "REVIEW_RECOMPUTE",
+        "interface": {
+          "accepted": true,
+          "reason": "REGISTERED_OPERATION_NOT_PROVEN_USEFUL",
+          "operation": "REVIEW_RECOMPUTE",
+          "rendered_instruction": "Recompute the requested quantity from the original problem and compare it with the draft."
+        },
+        "leading_catalogue_ID_with_description_not_accepted": false,
+        "entire_raw_is_in_public_prompt": true,
+        "sequence_logprob": -0.5769081115722656,
+        "sequence_probability": 0.561632188856987
+      }
+    ],
+    "free_text": [
+      {
+        "receipt": 8,
+        "candidate": 0,
+        "slot": "draft_instruction",
+        "raw": "The replacement instruction is: \"Preserve the fixed final-answer format.\"",
+        "triage": {
+          "route": "REVIEW",
+          "reason": "WRAPPER_NO_SILENT_REWRITE",
+          "flags": [],
+          "quality_certified": false
+        },
+        "formal_valid": true,
+        "matches_previous_P1_generated_ids": true
+      },
+      {
+        "receipt": 10,
+        "candidate": 0,
+        "slot": "review_instruction",
+        "raw": "The final answer is $ 7680 $.",
+        "triage": {
+          "route": "REJECT",
+          "reason": "INSTANCE_ANSWER_DIRECTIVE",
+          "flags": [],
+          "quality_certified": false
+        },
+        "formal_valid": true,
+        "matches_previous_P1_generated_ids": true
+      },
+      {
+        "receipt": 12,
+        "candidate": 1,
+        "slot": "draft_instruction",
+        "raw": "The replacement instruction is: \"Provide the correct number for the TARGET SLOT.\"",
+        "triage": {
+          "route": "REJECT",
+          "reason": "TARGET_SLOT_META",
+          "flags": [],
+          "quality_certified": false
+        },
+        "formal_valid": true,
+        "matches_previous_P1_generated_ids": true
+      },
+      {
+        "receipt": 14,
+        "candidate": 1,
+        "slot": "review_instruction",
+        "raw": "The replacement instruction is: The final answer is 7680.",
+        "triage": {
+          "route": "REJECT",
+          "reason": "INSTANCE_ANSWER_DIRECTIVE",
+          "flags": [],
+          "quality_certified": false
+        },
+        "formal_valid": true,
+        "matches_previous_P1_generated_ids": true
+      }
+    ]
+  },
+  "additional_model_tokenizer_GPU_backward_updates_paid_API_calls": 0,
+  "additional_task_scoring_calls": 0,
+  "cleanup_confirmed": true,
+  "old_raw_files_preserved": 81,
+  "old_long_run_unchanged": true,
+  "old_adapter_tensor_content_rehashed": false
+}
