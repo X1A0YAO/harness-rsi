@@ -1,0 +1,1 @@
+{'status': 'PASS_SAVED_NIGHT_RECOUNT', 'extra': {'high_level_requests': 32, 'input_tokens': 10313, 'output_tokens': 473, 'root_forward_attempts': 473, 'root_fed_tokens': 10754, 'model_loads': 4, 'updates': 0, 'backwards': 0, 'paid_API_calls': 0, 'CPU_task_scores': 32}, 'model_seconds': 443.676287651062, 'combined_seconds': 653.2556960582733, 'journal_records': 13}

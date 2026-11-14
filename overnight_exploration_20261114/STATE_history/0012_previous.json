@@ -1,0 +1,127 @@
+{
+  "status": "ACTIVE_PROBE",
+  "authorization": "AUTHORIZATION.json",
+  "main_diagnostic": {
+    "status": "COMPLETE",
+    "worker_directory": "bottleneck_diagnostics/menu_footer_worker_cpu_v5/real_execution",
+    "report_directory": "bottleneck_diagnostics/menu_footer_real_execution_v6",
+    "model_requests": 16,
+    "model_loads": 1,
+    "output_tokens": 125,
+    "updates": 0,
+    "wall_seconds": 209.5794084072113,
+    "strict_valid_by_condition": {
+      "D0F0": 1,
+      "D1F0": 4,
+      "D0F1": 4,
+      "D1F1": 4
+    },
+    "D1F1_interface_gate": "PASS",
+    "task_utility": "NOT_MEASURED",
+    "excluded_from_extra_model_budget": true,
+    "publication_commit": "ff1d31003dd246481eadc02fd81cc49c17500db1"
+  },
+  "active_run": {
+    "run_id": "probe4_draft_anchor_v2",
+    "probe": "probe4_draft_anchor_v2",
+    "status": "RESERVED_ADMISSION_STARTED",
+    "started_unix": 1794654971.4972396,
+    "caps": {
+      "wall_seconds": 1800,
+      "requests": 32,
+      "new_tokens": 5632,
+      "updates": 0
+    }
+  },
+  "extra_usage": {
+    "probes_started": 4,
+    "model_wall_seconds": 328.56468296051025,
+    "high_level_requests": 24,
+    "new_tokens": 397,
+    "parameter_updates": 0
+  },
+  "model_resource_fault": false,
+  "runs": [
+    {
+      "run_id": "probe1_numeric_system_v1",
+      "probe": "probe1_numeric_system_v1",
+      "status": "COMPLETE",
+      "started_unix": 1794651221.1999128,
+      "caps": {
+        "wall_seconds": 900,
+        "requests": 8,
+        "new_tokens": 512,
+        "updates": 0
+      },
+      "actual": {
+        "status": "COMPLETE",
+        "wall_seconds": 120.80883121490479,
+        "requests": 8,
+        "new_tokens": 288,
+        "updates": 0
+      },
+      "completed_unix": 1794651573.3605027
+    },
+    {
+      "run_id": "probe2_numeric_fewshot_v1",
+      "probe": "probe2_numeric_fewshot_v1",
+      "status": "COMPLETE",
+      "started_unix": 1794652016.3888671,
+      "caps": {
+        "wall_seconds": 900,
+        "requests": 8,
+        "new_tokens": 512,
+        "updates": 0
+      },
+      "actual": {
+        "status": "COMPLETE",
+        "wall_seconds": 101.0462875366211,
+        "requests": 8,
+        "new_tokens": 73,
+        "updates": 0
+      },
+      "completed_unix": 1794652397.4213476
+    },
+    {
+      "run_id": "probe3_review_operation_v1",
+      "probe": "probe3_review_operation_v1",
+      "status": "COMPLETE",
+      "started_unix": 1794653004.586879,
+      "caps": {
+        "wall_seconds": 900,
+        "requests": 8,
+        "new_tokens": 512,
+        "updates": 0
+      },
+      "actual": {
+        "status": "COMPLETE",
+        "wall_seconds": 106.70956420898438,
+        "requests": 8,
+        "new_tokens": 36,
+        "updates": 0
+      },
+      "completed_unix": 1794653697.1718059
+    },
+    {
+      "run_id": "probe4_draft_anchor_v2",
+      "probe": "probe4_draft_anchor_v2",
+      "status": "RESERVED_ADMISSION_STARTED",
+      "started_unix": 1794654971.4972396,
+      "caps": {
+        "wall_seconds": 1800,
+        "requests": 32,
+        "new_tokens": 5632,
+        "updates": 0
+      }
+    }
+  ],
+  "next_question": "probe4_draft_anchor_v2",
+  "CPU_repair_rounds_by_problem": {
+    "probe1_numeric_system": 1,
+    "probe2_numeric_fewshot_v1": 1,
+    "probe3_review_operation_v1": 1,
+    "probe4_draft_anchor_v2": 1
+  },
+  "morning_report_complete": false,
+  "automation_paused_after_report": false
+}

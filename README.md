@@ -8,6 +8,15 @@ improvement. Evidence includes synthetic pilots and a small frozen-model real-ta
 diagnostic, not a completed paper or a validated learned real-Harness method.
 The recommendation remains **MODIFY**.
 
+The completed [overnight report](overnight_exploration_20261114/MORNING_REPORT.md)
+records32 additional frozen-model requests,473 generated tokens and zero updates.
+Numeric fewshot formatting reaches4/4 compliance but3/4 correctness; changing
+review guidance does not rescue the remaining error, and deleting draft contents
+reduces correctness to0/4. All four extra scientific gates fail; no new query or
+training run follows. The [paper evidence supplement](paper/NIGHT_EVIDENCE_SUPPLEMENT_20261114.md)
+keeps these observations separate from learning or transfer claims. Model work
+is stopped and the next-stage budgets are proposals for review.
+
 The latest [16-request REAL menu/footer factorial](bottleneck_diagnostics/menu_footer_real_execution_v6/REPORT.md)
 is COMPLETE: strict whole-ID compliance is1/4 in the original cell and4/4 in
 each changed cell; the combined non-BASE/slot gate passes. One model load,125

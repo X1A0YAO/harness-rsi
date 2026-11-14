@@ -1,0 +1,12 @@
+{
+  "run_id": "probe4_draft_anchor_v2",
+  "probe": "probe4_draft_anchor_v2",
+  "status": "RESERVED_ADMISSION_STARTED",
+  "started_unix": 1794654971.4972396,
+  "caps": {
+    "wall_seconds": 1800,
+    "requests": 32,
+    "new_tokens": 5632,
+    "updates": 0
+  }
+}

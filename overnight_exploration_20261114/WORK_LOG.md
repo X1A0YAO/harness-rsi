@@ -36,3 +36,15 @@ S1=4/4合法但3/4正确，联合gate未过。两次额外probe累计16请求、
 221.8551模型秒。全部清理完成，无资源/CUDA故障，夜间预算未重置。
 Probe3预先固定已由主诊断选择的REVIEW_RECOMPUTE vs BASE，其他接口保持probe2
 fewshot；59项CPU控制和220项来源封存通过，尚未启动模型。仍保持4/4联合门槛。
+
+## probe4_draft_anchor_v2 CPU通过
+
+97项控制通过；新模型尚未启动。已完成probe1：8请求/288新token/120.8088秒/0更新，严格S0=0/4、S1=2/4，科学gate未通过。
+
+## 最终结算及晨报
+
+四个额外探针全部执行COMPLETE但联合gate全FAIL；32请求、473新token、443.676287651062秒、0更新。probe4 A失败按规定不运行B。CPU v1失败与v2修复保留，四轮完整ZIP通过SHA审计。MORNING_REPORT.md已完成；模型工作停止，接下来仅暂停既有automation及同步。
+
+## 自动化暂停
+
+晨报完成后通过桌面automation_update将harness-rsi设为PAUSED，读回配置确认；未新建定时任务，未改其提示/周期/目标聊天。等待审核，不再启动模型。

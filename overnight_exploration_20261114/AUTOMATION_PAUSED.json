@@ -1,0 +1,12 @@
+{
+  "automation_id": "harness-rsi",
+  "status": "PAUSED",
+  "kind": "heartbeat",
+  "name": "Harness-RSI \u591c\u95f4\u63a2\u7d22\u4e0e\u6668\u62a5",
+  "target_thread_id": "01a1cfe8-866b-7773-b814-d9c41844aa1e",
+  "rrule": "FREQ=MINUTELY;INTERVAL=30;UNTIL=20261115T003000Z",
+  "prompt_sha256": "d0a313a88e8aa8b011969214c78dc539272c17c776bb25a3748baa8fd1eeea1e",
+  "updated_via": "mcp__codex_app__automation_update",
+  "report_existed_before_pause": true,
+  "no_raw_configuration_mutation": true
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS_COMPLETE_PROBE_ARCHIVE",
+  "probe": "probe4_draft_anchor_v2",
+  "run_status": "COMPLETE",
+  "scientific_treatment_gate": false,
+  "source_pins_unchanged": 238,
+  "requests": 8,
+  "output_tokens": 76,
+  "updates": 0,
+  "retries": 0,
+  "postflight_no_python_workers": true,
+  "model_weights_uploaded": false
+}

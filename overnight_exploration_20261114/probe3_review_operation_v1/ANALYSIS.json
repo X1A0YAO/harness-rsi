@@ -1,0 +1,249 @@
+{
+  "status": "PASS_SAVED_PROBE_ACCOUNTING_GATE_NOT_MET",
+  "cells": {
+    "S0": {
+      "requests": 4,
+      "accepted": 4,
+      "correct": 3,
+      "EOS": 4,
+      "length": 0,
+      "output_tokens": 18,
+      "raw": [
+        {
+          "receipt": 0,
+          "block": 0,
+          "text": "140",
+          "strict": {
+            "accepted": true,
+            "reason": "STRICT_VALUE",
+            "value": "140",
+            "rendered": "#### 140"
+          },
+          "metric": {
+            "format_valid": true,
+            "numeric_correct": true,
+            "prediction": "140"
+          }
+        },
+        {
+          "receipt": 3,
+          "block": 1,
+          "text": "480",
+          "strict": {
+            "accepted": true,
+            "reason": "STRICT_VALUE",
+            "value": "480",
+            "rendered": "#### 480"
+          },
+          "metric": {
+            "format_valid": true,
+            "numeric_correct": true,
+            "prediction": "480"
+          }
+        },
+        {
+          "receipt": 4,
+          "block": 2,
+          "text": "1440",
+          "strict": {
+            "accepted": true,
+            "reason": "STRICT_VALUE",
+            "value": "1440",
+            "rendered": "#### 1440"
+          },
+          "metric": {
+            "format_valid": true,
+            "numeric_correct": false,
+            "prediction": "1440"
+          }
+        },
+        {
+          "receipt": 7,
+          "block": 3,
+          "text": "7680",
+          "strict": {
+            "accepted": true,
+            "reason": "STRICT_VALUE",
+            "value": "7680",
+            "rendered": "#### 7680"
+          },
+          "metric": {
+            "format_valid": true,
+            "numeric_correct": true,
+            "prediction": "7680"
+          }
+        }
+      ]
+    },
+    "S1": {
+      "requests": 4,
+      "accepted": 4,
+      "correct": 3,
+      "EOS": 4,
+      "length": 0,
+      "output_tokens": 18,
+      "raw": [
+        {
+          "receipt": 1,
+          "block": 0,
+          "text": "140",
+          "strict": {
+            "accepted": true,
+            "reason": "STRICT_VALUE",
+            "value": "140",
+            "rendered": "#### 140"
+          },
+          "metric": {
+            "format_valid": true,
+            "numeric_correct": true,
+            "prediction": "140"
+          }
+        },
+        {
+          "receipt": 2,
+          "block": 1,
+          "text": "480",
+          "strict": {
+            "accepted": true,
+            "reason": "STRICT_VALUE",
+            "value": "480",
+            "rendered": "#### 480"
+          },
+          "metric": {
+            "format_valid": true,
+            "numeric_correct": true,
+            "prediction": "480"
+          }
+        },
+        {
+          "receipt": 5,
+          "block": 2,
+          "text": "1440",
+          "strict": {
+            "accepted": true,
+            "reason": "STRICT_VALUE",
+            "value": "1440",
+            "rendered": "#### 1440"
+          },
+          "metric": {
+            "format_valid": true,
+            "numeric_correct": false,
+            "prediction": "1440"
+          }
+        },
+        {
+          "receipt": 6,
+          "block": 3,
+          "text": "7680",
+          "strict": {
+            "accepted": true,
+            "reason": "STRICT_VALUE",
+            "value": "7680",
+            "rendered": "#### 7680"
+          },
+          "metric": {
+            "format_valid": true,
+            "numeric_correct": true,
+            "prediction": "7680"
+          }
+        }
+      ]
+    }
+  },
+  "paired": [
+    {
+      "block": 0,
+      "rescue": false,
+      "regression": false
+    },
+    {
+      "block": 1,
+      "rescue": false,
+      "regression": false
+    },
+    {
+      "block": 2,
+      "rescue": false,
+      "regression": false
+    },
+    {
+      "block": 3,
+      "rescue": false,
+      "regression": false
+    }
+  ],
+  "control_replication": [
+    {
+      "receipt": 0,
+      "historical_receipt": 1,
+      "exact_IDs": true
+    },
+    {
+      "receipt": 3,
+      "historical_receipt": 2,
+      "exact_IDs": true
+    },
+    {
+      "receipt": 4,
+      "historical_receipt": 5,
+      "exact_IDs": true
+    },
+    {
+      "receipt": 7,
+      "historical_receipt": 6,
+      "exact_IDs": true
+    }
+  ],
+  "treatment_gate_pass": false,
+  "worker": {
+    "status": "COMPLETE_NUMERIC_SYSTEM_PROBE_ZERO_UPDATE",
+    "source_scope_sha256": "5955d4d8816333d80c89d79bda29ac68b0b3b998b10ac3def13d24f9bb360921",
+    "model_loads": 1,
+    "tokenizer_loads": 1,
+    "high_level_requests": 8,
+    "Executor_requests": 8,
+    "Proposer_requests": 0,
+    "CPU_task_scores": 8,
+    "candidate_executions": 0,
+    "input_tokens": 2920,
+    "output_tokens": 36,
+    "root_forward_attempts": 36,
+    "root_fed_tokens": 2948,
+    "backwards": 0,
+    "updates": 0,
+    "paid_API_calls": 0,
+    "resources": {
+      "GPU_allocated_bytes": 1358521856,
+      "GPU_reserved_bytes": 2084569088,
+      "GPU_peak_allocated_bytes": 1446319104,
+      "GPU_peak_reserved_bytes": 2084569088
+    },
+    "peak_RSS_KiB": 4357804
+  },
+  "exit": {
+    "status": "COMPLETE",
+    "returncode": 0,
+    "global_elapsed_seconds": 106.70956420898438,
+    "completed_unix": 1794653111.2964442,
+    "retries": 0
+  },
+  "controller": {
+    "status": "COMPLETE",
+    "mode": "REAL",
+    "scope_sha256": "5955d4d8816333d80c89d79bda29ac68b0b3b998b10ac3def13d24f9bb360921",
+    "supervisor_status": "WORKER_EXITED_OK",
+    "final_host_query_attempts": 1,
+    "query_timeout_seconds": 10.0,
+    "fresh_final_telemetry": true,
+    "retries": 0,
+    "artifact_bytes_before_closeout": 278709,
+    "final_headroom_gib": 46.933780670166016,
+    "artifact_bytes_before_summary": 278905,
+    "reason": "ALL_CONTROLLER_CHECKS_PASSED",
+    "observed_monotonic": 110.852895603
+  },
+  "min_observed_headroom_gib": 45.36096954345703,
+  "host_samples": 18,
+  "post_analysis_model_tokenizer_task_score_updates": 0,
+  "interpretation": "Partial format rescue; no cap increase or parser relaxation justified by EOS-invalid cases"
+}

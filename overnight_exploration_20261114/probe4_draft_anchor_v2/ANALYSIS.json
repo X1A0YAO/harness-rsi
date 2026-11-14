@@ -1,0 +1,277 @@
+{
+  "status": "PASS_SAVED_PROBE_ACCOUNTING",
+  "cells": {
+    "A": {
+      "PRESENT": {
+        "requests": 4,
+        "accepted": 4,
+        "correct": 3,
+        "output_tokens": 18,
+        "EOS": 4,
+        "length": 0,
+        "raw": [
+          {
+            "task_id": "gsm8k/train/01444",
+            "receipt": 0,
+            "text": "140",
+            "accepted": true,
+            "metric": {
+              "format_valid": true,
+              "numeric_correct": true,
+              "prediction": "140"
+            }
+          },
+          {
+            "task_id": "gsm8k/train/03992",
+            "receipt": 3,
+            "text": "480",
+            "accepted": true,
+            "metric": {
+              "format_valid": true,
+              "numeric_correct": true,
+              "prediction": "480"
+            }
+          },
+          {
+            "task_id": "gsm8k/train/02089",
+            "receipt": 4,
+            "text": "1440",
+            "accepted": true,
+            "metric": {
+              "format_valid": true,
+              "numeric_correct": false,
+              "prediction": "1440"
+            }
+          },
+          {
+            "task_id": "gsm8k/train/02635",
+            "receipt": 7,
+            "text": "7680",
+            "accepted": true,
+            "metric": {
+              "format_valid": true,
+              "numeric_correct": true,
+              "prediction": "7680"
+            }
+          }
+        ]
+      },
+      "EMPTY": {
+        "requests": 4,
+        "accepted": 3,
+        "correct": 0,
+        "output_tokens": 58,
+        "EOS": 4,
+        "length": 0,
+        "raw": [
+          {
+            "task_id": "gsm8k/train/01444",
+            "receipt": 1,
+            "text": "120",
+            "accepted": true,
+            "metric": {
+              "format_valid": true,
+              "numeric_correct": false,
+              "prediction": "120"
+            }
+          },
+          {
+            "task_id": "gsm8k/train/03992",
+            "receipt": 2,
+            "text": "160",
+            "accepted": true,
+            "metric": {
+              "format_valid": true,
+              "numeric_correct": false,
+              "prediction": "160"
+            }
+          },
+          {
+            "task_id": "gsm8k/train/02089",
+            "receipt": 5,
+            "text": "1200 \u00f7 (1 - 1/6) = 1200 \u00f7 (5/6) = 1200 \u00d7 (6/5) = 1440",
+            "accepted": false,
+            "metric": {
+              "format_valid": false,
+              "numeric_correct": false,
+              "prediction": null
+            }
+          },
+          {
+            "task_id": "gsm8k/train/02635",
+            "receipt": 6,
+            "text": "528",
+            "accepted": true,
+            "metric": {
+              "format_valid": true,
+              "numeric_correct": false,
+              "prediction": "528"
+            }
+          }
+        ]
+      }
+    },
+    "support": {
+      "PRESENT": {
+        "requests": 0,
+        "accepted": 0,
+        "correct": 0,
+        "output_tokens": 0,
+        "EOS": 0,
+        "length": 0,
+        "raw": []
+      },
+      "EMPTY": {
+        "requests": 0,
+        "accepted": 0,
+        "correct": 0,
+        "output_tokens": 0,
+        "EOS": 0,
+        "length": 0,
+        "raw": []
+      }
+    },
+    "query": {
+      "PRESENT": {
+        "requests": 0,
+        "accepted": 0,
+        "correct": 0,
+        "output_tokens": 0,
+        "EOS": 0,
+        "length": 0,
+        "raw": []
+      },
+      "EMPTY": {
+        "requests": 0,
+        "accepted": 0,
+        "correct": 0,
+        "output_tokens": 0,
+        "EOS": 0,
+        "length": 0,
+        "raw": []
+      }
+    }
+  },
+  "paired": [
+    {
+      "stage": "A",
+      "task_id": "gsm8k/train/01444",
+      "PRESENT_correct": true,
+      "EMPTY_correct": false,
+      "delta_EMPTY_minus_PRESENT": -1
+    },
+    {
+      "stage": "A",
+      "task_id": "gsm8k/train/03992",
+      "PRESENT_correct": true,
+      "EMPTY_correct": false,
+      "delta_EMPTY_minus_PRESENT": -1
+    },
+    {
+      "stage": "A",
+      "task_id": "gsm8k/train/02089",
+      "PRESENT_correct": false,
+      "EMPTY_correct": false,
+      "delta_EMPTY_minus_PRESENT": 0
+    },
+    {
+      "stage": "A",
+      "task_id": "gsm8k/train/02635",
+      "PRESENT_correct": true,
+      "EMPTY_correct": false,
+      "delta_EMPTY_minus_PRESENT": -1
+    }
+  ],
+  "treatment_gate_pass": false,
+  "stage_B_executed": false,
+  "selection": null,
+  "pipeline_costs": [
+    {
+      "split": "support",
+      "condition": "PRESENT",
+      "hypothetical_deployed_calls": 0,
+      "new_tokens_including_EOS": 0,
+      "input_tokens": 0,
+      "excludes_other_arm_evaluation": true,
+      "draft_cost_charged_to_PRESENT": true
+    },
+    {
+      "split": "support",
+      "condition": "EMPTY",
+      "hypothetical_deployed_calls": 0,
+      "new_tokens_including_EOS": 0,
+      "input_tokens": 0,
+      "excludes_other_arm_evaluation": true,
+      "draft_cost_charged_to_PRESENT": true
+    },
+    {
+      "split": "query",
+      "condition": "PRESENT",
+      "hypothetical_deployed_calls": 0,
+      "new_tokens_including_EOS": 0,
+      "input_tokens": 0,
+      "excludes_other_arm_evaluation": true,
+      "draft_cost_charged_to_PRESENT": true
+    },
+    {
+      "split": "query",
+      "condition": "EMPTY",
+      "hypothetical_deployed_calls": 0,
+      "new_tokens_including_EOS": 0,
+      "input_tokens": 0,
+      "excludes_other_arm_evaluation": true,
+      "draft_cost_charged_to_PRESENT": true
+    }
+  ],
+  "worker": {
+    "status": "COMPLETE_DRAFT_ANCHOR_ZERO_UPDATE",
+    "source_scope_sha256": "122620c7f4f600a8d3e12756a629f50cf787e1e491bab93fb3d0f41db3813c17",
+    "model_loads": 1,
+    "tokenizer_loads": 1,
+    "high_level_requests": 8,
+    "Executor_requests": 8,
+    "Proposer_requests": 0,
+    "CPU_task_scores": 8,
+    "input_tokens": 2345,
+    "output_tokens": 76,
+    "root_forward_attempts": 76,
+    "root_fed_tokens": 2413,
+    "stage_A_gate_pass": false,
+    "stage_B_executed": false,
+    "backwards": 0,
+    "updates": 0,
+    "paid_API_calls": 0,
+    "resources": {
+      "GPU_allocated_bytes": 1358521856,
+      "GPU_reserved_bytes": 2084569088,
+      "GPU_peak_allocated_bytes": 1446319104,
+      "GPU_peak_reserved_bytes": 2084569088
+    },
+    "peak_RSS_KiB": 4358580
+  },
+  "exit": {
+    "status": "COMPLETE",
+    "returncode": 0,
+    "global_elapsed_seconds": 115.11160469055176,
+    "completed_unix": 1794655086.6088452,
+    "retries": 0
+  },
+  "controller": {
+    "status": "COMPLETE",
+    "mode": "REAL",
+    "scope_sha256": "122620c7f4f600a8d3e12756a629f50cf787e1e491bab93fb3d0f41db3813c17",
+    "supervisor_status": "WORKER_EXITED_OK",
+    "final_host_query_attempts": 1,
+    "query_timeout_seconds": 10.0,
+    "fresh_final_telemetry": true,
+    "retries": 0,
+    "artifact_bytes_before_closeout": 559756,
+    "final_headroom_gib": 46.902469635009766,
+    "artifact_bytes_before_summary": 559952,
+    "reason": "ALL_CONTROLLER_CHECKS_PASSED",
+    "observed_monotonic": 190.629858804
+  },
+  "min_observed_headroom_gib": 44.69161605834961,
+  "host_samples": 17,
+  "post_analysis_model_tokenizer_task_score_updates": 0
+}

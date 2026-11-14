@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/overnight_exploration_20261114/probe4_draft_anchor_v1/prepare_and_authorize.py", line 35, in <module>
+    p=argparse.ArgumentParser();p.add_argument('stage',choices=('CPU','REAL'));main(p.parse_args().stage)
+                                                                               ~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/Proj/harness-rsi/overnight_exploration_20261114/probe4_draft_anchor_v1/prepare_and_authorize.py", line 16, in main
+    if p.endswith('.py'):ast.parse((ROOT/p).read_text())
+                         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/ast.py", line 46, in parse
+    return compile(source, filename, mode, flags,
+                   _feature_version=feature_version, optimize=optimize)
+  File "<unknown>", line 172
+    dump(destination/'FIXTURE_NOTICE.json',{'kind':'CPU_STUB_NOT_MODEL_EXECUTION','nominal_model_load_and_forward_fields_in_worker_summary_are_stub_callbacks_only',
+                                                                                                                                                                  ^
+SyntaxError: ':' expected after dictionary key

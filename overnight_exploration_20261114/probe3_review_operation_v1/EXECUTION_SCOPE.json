@@ -1,0 +1,14 @@
+{
+  "run_id": "probe3_review_operation_v1",
+  "night_caps": {
+    "wall_seconds": 900,
+    "requests": 8,
+    "new_tokens": 512,
+    "updates": 0
+  },
+  "implementation_sha256": "172f7cc958083bb76340ac9e680577be3205793422f399dc52e2194d0a453fd0",
+  "CPU_results_sha256": "fb5fb0dff564e94ac4376d326842ed15669410afc6d88091a9e2a1ff3e2d702f",
+  "requests_sha256": "87048d0744b6aaf612c9fe25c97e2dd5e62266f9da64b4bdecfa17e2f05bbbe4",
+  "out": "/mnt/d/Proj/harness-rsi/overnight_exploration_20261114/probe3_review_operation_v1/real_execution",
+  "supervision_out": "/mnt/d/Proj/harness-rsi/overnight_exploration_20261114/probe3_review_operation_v1/real_supervision"
+}

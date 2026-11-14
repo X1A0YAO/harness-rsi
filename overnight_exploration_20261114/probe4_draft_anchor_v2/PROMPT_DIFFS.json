@@ -1,0 +1,38 @@
+[
+  {
+    "block": 0,
+    "task_id": "gsm8k/train/01444",
+    "historical_receipt": 1,
+    "removed_draft_sha256": "4f6ffe282a265bb180f90f115e76526ed837c7f3360b219378081d2b7d4b0056",
+    "unchanged_prefix_sha256": "3473662b8dcf93958b1b72c3e7d4099e4a0bdc82810d74a4638e8ef5e94afede",
+    "unchanged_suffix_sha256": "d9d3dff2f6db8244b1cfad53356e210e43a3472b71ef93f2375f6f01381980a2",
+    "removed_tokens": 135
+  },
+  {
+    "block": 1,
+    "task_id": "gsm8k/train/03992",
+    "historical_receipt": 2,
+    "removed_draft_sha256": "5cf29b89eaa3e63cbd4d9ecaee6371b22082ed46152589584a8f5388eb444345",
+    "unchanged_prefix_sha256": "bc397887e5055d237b5be367958b3391df220c8e5da2cc0cf7aa735ebd979fb1",
+    "unchanged_suffix_sha256": "d9d3dff2f6db8244b1cfad53356e210e43a3472b71ef93f2375f6f01381980a2",
+    "removed_tokens": 129
+  },
+  {
+    "block": 2,
+    "task_id": "gsm8k/train/02089",
+    "historical_receipt": 5,
+    "removed_draft_sha256": "02ddaa1b587580c0e13f49b6fe7b230f0f9532033fbd17a7d979173dc7832cd9",
+    "unchanged_prefix_sha256": "27df970be58460d2ddad96b823889e9c293515719e0327a614dab58900094ebe",
+    "unchanged_suffix_sha256": "d9d3dff2f6db8244b1cfad53356e210e43a3472b71ef93f2375f6f01381980a2",
+    "removed_tokens": 164
+  },
+  {
+    "block": 3,
+    "task_id": "gsm8k/train/02635",
+    "historical_receipt": 6,
+    "removed_draft_sha256": "ec71208af12ed2354843ecf9e250eecba8ecb5bf84233890749c5301ce43e213",
+    "unchanged_prefix_sha256": "7f1053afedae429117d2e1dfe84cc7b6042dcc64535b591df67215e17fc22b05",
+    "unchanged_suffix_sha256": "d9d3dff2f6db8244b1cfad53356e210e43a3472b71ef93f2375f6f01381980a2",
+    "removed_tokens": 175
+  }
+]

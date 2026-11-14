@@ -1,0 +1,9 @@
+{
+  "approved": true,
+  "kind": "NIGHT_PROBE_WITH_RESERVATION",
+  "scope_sha256": "5955d4d8816333d80c89d79bda29ac68b0b3b998b10ac3def13d24f9bb360921",
+  "night_authority_sha256": "89308fac7ce6ed6fb1d2a8a5eda35b676ff8435aa4a7be8e1992e7bf110929aa",
+  "recorded_utc": "2026-11-14T10:43:24.639629+00:00",
+  "source": "User overnight authorization delivered by side chat01a1d340-7fed-7a21-84ca-544dd438c3f7",
+  "no_training": true
+}

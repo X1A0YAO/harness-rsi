@@ -1,0 +1,9 @@
+{
+  "approved": true,
+  "kind": "NIGHT_PROBE_WITH_RESERVATION",
+  "scope_sha256": "122620c7f4f600a8d3e12756a629f50cf787e1e491bab93fb3d0f41db3813c17",
+  "night_authority_sha256": "89308fac7ce6ed6fb1d2a8a5eda35b676ff8435aa4a7be8e1992e7bf110929aa",
+  "recorded_utc": "2026-11-14T11:16:11.571219+00:00",
+  "source": "User bounded overnight authorization; fourth and final model probe",
+  "no_training": true
+}

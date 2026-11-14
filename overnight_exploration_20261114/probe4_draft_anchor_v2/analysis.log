@@ -1,0 +1,1 @@
+{'status': 'PASS_SAVED_PROBE_ACCOUNTING', 'requests': 8, 'stage_A_gate': False, 'stage_B': False, 'cells': {'A': {'PRESENT': (4, 3, 4), 'EMPTY': (3, 0, 4)}, 'support': {'PRESENT': (0, 0, 0), 'EMPTY': (0, 0, 0)}, 'query': {'PRESENT': (0, 0, 0), 'EMPTY': (0, 0, 0)}}}
