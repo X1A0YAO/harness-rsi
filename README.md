@@ -19,6 +19,8 @@ paired long-training seed; it has not been resumed.
 The [final overnight report](overnight_exploration_20261113/MORNING_REPORT.md)
 and [completion audit](overnight_exploration_20261113/COMPLETION_AUDIT.md) close the
 offline review without claiming the ACL research goal is complete. The
+night heartbeat was paused after delivery; the next concrete model scope awaits
+review, and the original failed run remains terminal. The
 [feedback-v2 input contract](overnight_exploration_20261113/gsm8k_feedback_v2/REPORT.md)
 has a 933-token actor envelope and preserves the earlier overflow evidence. The
 [generation core](overnight_exploration_20261113/generation_backend_cpu_v1/REPORT.md)

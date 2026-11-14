@@ -1,0 +1,21 @@
+{
+  "automation_id": "harness-rsi",
+  "status": "PAUSED",
+  "name": "Harness-RSI 夜间探索与晨报",
+  "target_thread_id": "01a1cfe8-866b-7773-b814-d9c41844aa1e",
+  "delivery_commit": "35c0f1d94388d56928aee1a1a27c0aa0c38da6f9",
+  "delivery_report": "overnight_exploration_20261113/MORNING_REPORT.md",
+  "preserved_fields": [
+    "kind",
+    "name",
+    "prompt",
+    "rrule",
+    "target_thread_id"
+  ],
+  "before_toml_sha256": "7d45ff4bb589dea25ea4a93bf1c2e0a0c1913b400c4dcb5df49c878fadca5f44",
+  "after_toml_sha256": "8d4cab793e2a69f67574f1dc1f854c50577ebb25b00a298d469713b899fa64d8",
+  "method": "Existing automation_update, modeupdate/statusPAUSED; local saved state reread after tool success",
+  "new_automation_created": false,
+  "new_model_or_experiment_started": false,
+  "research_goal_complete": false
+}
