@@ -8,6 +8,11 @@ path check completed without meeting its halving criterion. No long training has
 resumed. Residual credit has a complete finite CPU gate; a learned cost-effective
 predictor and any new learning experiment remain untested.
 
+2026-11-14 evidence refresh: three later frozen-model task probes are now recorded
+from saved artifacts. They contain real generations and task/interface observations,
+but zero learned real-harness evaluation. The repaired 16-request factorial worker
+has passed CPU checks only and still awaits user review for model execution.
+
 This is the current claim register, not a declaration that an ACL paper is ready.
 The latest empirical evidence is the saved local artifact, not earlier research intent.
 No new training or reward queries were run to prepare this ledger.
@@ -28,8 +33,11 @@ No new training or reward queries were run to prepare this ledger.
 | Tuning a fixed deletion-control coefficient makes queries worthwhile | Saved-array oracle bound: H64 factual/state families still lose to their own cheap controls; RLOO's small optimistic gain loses to fixed Outcome_factual | Restricted scalar-family bound only; calibration cost excluded, not a trained method or general impossibility result |
 | Full/Sparse identity validates any sequence-score implementation | 27 finite sequence policies: HT identity holds for both raw-sum and biased token-average Full | False in general; same estimator mean does not identify the correct policy-gradient target |
 | Whole-component credit survives variable length and independent fallback | Exact raw-sum/EOS/effective-mapping gate, 675 artificial pairs; shared five-dimensional parameter scores | Supported for stated finite policy; no actual Qwen/KL/PPO validation or training evidence |
-| Method improves real Harness / coding tasks / OOD generalization | No real Harness evaluation | Missing |
-| Novel ACL-level method or publishable empirical result | Prior baselines overlap; synthetic-only evidence, one complete round3 seed | Not established |
+| Fixed model can execute a draft/review language-task probe | Three saved probes, 76 generations plus 4 sequence replays; first controller failed closeout, later two complete | Limited engineering and task observations; no learned policy comparison or independent three-seed evidence |
+| Prompt/interface fixes already establish usable proposals | Copied-sentence deletion raises raw diversity, strict operation IDs accept 1/4, numeric-only accepts 0/4 | No useful proposal improvement established; accepted IDs not task-evaluated, strong output confounds remain |
+| Repaired factorial implementation establishes model capability | 55 Python syntax checks and 92 CPU controls, actual worker body with labelled stubs | False; real factorial requests remain 0 pending review |
+| Method improves real Harness / coding tasks / OOD generalization | Frozen-model task diagnostics only; no cost-matched learned-harness or transfer comparison | Missing |
+| Novel ACL-level method or publishable empirical result | Prior baselines overlap; synthetic learning evidence, frozen-model interface probes, one complete round3 seed | Not established |
 
 ## Frozen empirical sources
 

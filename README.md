@@ -8,6 +8,14 @@ improvement. Evidence includes synthetic pilots and a small frozen-model real-ta
 diagnostic, not a completed paper or a validated learned real-Harness method.
 The recommendation remains **MODIFY**.
 
+The [saved real-task evidence refresh](paper/real_task_evidence_20261114/REPORT.md)
+recounts 52 source artifacts and updates the manuscript's outdated no-inference
+wording. Three historical frozen-model probes contain 76 generations plus four
+score replays, with zero training updates; their task/interface observations are
+distinct from learned-harness efficiency or transfer evidence. No new model,
+tokenizer, GPU or task-scoring call was made for this revision, and the pending
+16-request diagnostic still awaits user review.
+
 The approved [menu-display × footer factorial attempt](bottleneck_diagnostics/menu_footer_execution_v1/REPORT.md)
 stopped in its first CPU integration check at frozen-input/proof equality. A static
 post-stop audit identifies a tuple/list representation mismatch in the new check;

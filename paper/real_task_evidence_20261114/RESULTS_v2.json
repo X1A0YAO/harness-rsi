@@ -1,0 +1,317 @@
+{
+  "status": "PASS_SAVED_EVIDENCE_RECOUNT_NOT_NEW_EXPERIMENT",
+  "initial_probe": {
+    "worker_status": "COMPLETE_FROZEN_CAPABILITY_AND_NUMERIC_DIAGNOSTIC_NOT_RL",
+    "controller_status": "STOP_NO_RETRY",
+    "episodes": {
+      "support": {
+        "parent": {
+          "episodes": 4,
+          "format_valid": 1,
+          "numeric_correct": 1,
+          "cache_hits": 0,
+          "task_ids": [
+            "gsm8k/train/01444",
+            "gsm8k/train/03992",
+            "gsm8k/train/02089",
+            "gsm8k/train/02635"
+          ]
+        },
+        "manual": {
+          "episodes": 4,
+          "format_valid": 0,
+          "numeric_correct": 0,
+          "cache_hits": 0,
+          "task_ids": [
+            "gsm8k/train/01444",
+            "gsm8k/train/03992",
+            "gsm8k/train/02089",
+            "gsm8k/train/02635"
+          ]
+        },
+        "candidate0": {
+          "episodes": 4,
+          "format_valid": 0,
+          "numeric_correct": 0,
+          "cache_hits": 0,
+          "task_ids": [
+            "gsm8k/train/01444",
+            "gsm8k/train/03992",
+            "gsm8k/train/02089",
+            "gsm8k/train/02635"
+          ]
+        },
+        "candidate1": {
+          "episodes": 4,
+          "format_valid": 0,
+          "numeric_correct": 0,
+          "cache_hits": 4,
+          "task_ids": [
+            "gsm8k/train/01444",
+            "gsm8k/train/03992",
+            "gsm8k/train/02089",
+            "gsm8k/train/02635"
+          ]
+        }
+      },
+      "query": {
+        "parent": {
+          "episodes": 4,
+          "format_valid": 3,
+          "numeric_correct": 2,
+          "cache_hits": 0,
+          "task_ids": [
+            "gsm8k/train/06053",
+            "gsm8k/train/01729",
+            "gsm8k/train/02869",
+            "gsm8k/train/02403"
+          ]
+        },
+        "manual": {
+          "episodes": 4,
+          "format_valid": 0,
+          "numeric_correct": 0,
+          "cache_hits": 0,
+          "task_ids": [
+            "gsm8k/train/06053",
+            "gsm8k/train/01729",
+            "gsm8k/train/02869",
+            "gsm8k/train/02403"
+          ]
+        },
+        "selected": {
+          "episodes": 4,
+          "format_valid": 3,
+          "numeric_correct": 2,
+          "cache_hits": 4,
+          "task_ids": [
+            "gsm8k/train/06053",
+            "gsm8k/train/01729",
+            "gsm8k/train/02869",
+            "gsm8k/train/02403"
+          ]
+        }
+      }
+    },
+    "proposal_requests": 4,
+    "unique_proposal_texts": 1,
+    "selected_harness": "parent",
+    "score_replays": 4,
+    "new_candidates_query_evaluated": false
+  },
+  "diagnostics": {
+    "format": {
+      "arms": {
+        "F0": {
+          "requests": 4,
+          "output_tokens_including_EOS": 132,
+          "length_terminations": 0,
+          "EOS_terminations": 4,
+          "unique_raw_texts": 4,
+          "metric_records": 4,
+          "stored_format_valid": 1,
+          "stored_numeric_correct": 1,
+          "operation_ID_accepted": null,
+          "numeric_payload_accepted": null,
+          "candidates_executed": 0
+        },
+        "F1": {
+          "requests": 4,
+          "output_tokens_including_EOS": 544,
+          "length_terminations": 1,
+          "EOS_terminations": 3,
+          "unique_raw_texts": 4,
+          "metric_records": 4,
+          "stored_format_valid": 0,
+          "stored_numeric_correct": 0,
+          "operation_ID_accepted": null,
+          "numeric_payload_accepted": null,
+          "candidates_executed": 0
+        },
+        "P0": {
+          "requests": 4,
+          "output_tokens_including_EOS": 64,
+          "length_terminations": 0,
+          "EOS_terminations": 4,
+          "unique_raw_texts": 1,
+          "metric_records": 0,
+          "stored_format_valid": null,
+          "stored_numeric_correct": null,
+          "operation_ID_accepted": null,
+          "numeric_payload_accepted": null,
+          "candidates_executed": 0
+        },
+        "P1": {
+          "requests": 4,
+          "output_tokens_including_EOS": 59,
+          "length_terminations": 0,
+          "EOS_terminations": 4,
+          "unique_raw_texts": 4,
+          "metric_records": 0,
+          "stored_format_valid": null,
+          "stored_numeric_correct": null,
+          "operation_ID_accepted": null,
+          "numeric_payload_accepted": null,
+          "candidates_executed": 0
+        }
+      },
+      "worker_status": "COMPLETE_FORMAT_PROPOSER_ZERO_UPDATE_NOT_RL",
+      "controller_status": "COMPLETE",
+      "global_elapsed_seconds": 266.8487858772278,
+      "high_level_requests": 16,
+      "model_loads": 1,
+      "factual_candidate_task_evaluations": 0,
+      "backwards": 0,
+      "updates": 0
+    },
+    "semantics": {
+      "arms": {
+        "F0": {
+          "requests": 4,
+          "output_tokens_including_EOS": 132,
+          "length_terminations": 0,
+          "EOS_terminations": 4,
+          "unique_raw_texts": 4,
+          "metric_records": 4,
+          "stored_format_valid": 1,
+          "stored_numeric_correct": 1,
+          "operation_ID_accepted": null,
+          "numeric_payload_accepted": null,
+          "candidates_executed": 0
+        },
+        "FREE_TEXT": {
+          "requests": 4,
+          "output_tokens_including_EOS": 59,
+          "length_terminations": 0,
+          "EOS_terminations": 4,
+          "unique_raw_texts": 4,
+          "metric_records": 0,
+          "stored_format_valid": null,
+          "stored_numeric_correct": null,
+          "operation_ID_accepted": null,
+          "numeric_payload_accepted": null,
+          "candidates_executed": 0
+        },
+        "OP_ID": {
+          "requests": 4,
+          "output_tokens_including_EOS": 57,
+          "length_terminations": 0,
+          "EOS_terminations": 4,
+          "unique_raw_texts": 3,
+          "metric_records": 0,
+          "stored_format_valid": null,
+          "stored_numeric_correct": null,
+          "operation_ID_accepted": 1,
+          "numeric_payload_accepted": null,
+          "candidates_executed": 0
+        },
+        "VALUE": {
+          "requests": 4,
+          "output_tokens_including_EOS": 233,
+          "length_terminations": 3,
+          "EOS_terminations": 1,
+          "unique_raw_texts": 4,
+          "metric_records": 4,
+          "stored_format_valid": 0,
+          "stored_numeric_correct": 0,
+          "operation_ID_accepted": null,
+          "numeric_payload_accepted": 0,
+          "candidates_executed": 0
+        }
+      },
+      "worker_status": "COMPLETE_INTERFACE_ZERO_UPDATE_NOT_UTILITY_OR_RL",
+      "controller_status": "COMPLETE",
+      "global_elapsed_seconds": 185.6416199207306,
+      "high_level_requests": 16,
+      "model_loads": 1,
+      "factual_candidate_task_evaluations": 0,
+      "backwards": 0,
+      "updates": 0
+    }
+  },
+  "historical_probe_totals": {
+    "generations": 76,
+    "score_replays": 4,
+    "model_loads": 3,
+    "high_level_requests": 80,
+    "backwards": 0,
+    "updates": 0
+  },
+  "factorial_preparation": {
+    "syntax_files": 55,
+    "new_files": 9,
+    "CPU_controls": 92,
+    "real_requests": 0,
+    "state": "AWAITING_USER_REVIEW"
+  },
+  "source_checks": {
+    "overnight_exploration_20261113/frozen_pilot_ready_v1/gpu_execution/worker_summary.json": true,
+    "overnight_exploration_20261113/frozen_pilot_ready_v1/gpu_execution/flow/summary.json": true,
+    "overnight_exploration_20261113/frozen_pilot_ready_v1/gpu_execution/flow/requests.jsonl": true,
+    "overnight_exploration_20261113/frozen_pilot_ready_v1/gpu_supervision/supervisor.json": true,
+    "overnight_exploration_20261113/frozen_pilot_ready_v1/real_authorization_20261114/EXIT.json": true,
+    "overnight_exploration_20261113/frozen_pilot_ready_v1/gpu_execution/component_metadata.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/worker_summary.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/summary.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_supervision_20261114/controller_summary.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/REAL_EXIT.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/model_metadata.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/worker_summary.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/summary.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_supervision/controller_summary.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/REAL_EXIT.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/model_metadata.json": true,
+    "bottleneck_diagnostics/menu_footer_worker_cpu_v5/CPU_RESULTS.json": true,
+    "bottleneck_diagnostics/menu_footer_worker_cpu_v5/SYNTAX_RESULTS.json": true,
+    "bottleneck_diagnostics/menu_footer_worker_cpu_v5/PRESERVATION_AUDIT.json": true,
+    "bottleneck_diagnostics/display_boundary_audit_v1/PENDING_SCOPE.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/response_00.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/response_01.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/response_02.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/response_03.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/response_04.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/response_05.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/response_06.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/response_07.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/response_08.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/response_09.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/response_10.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/response_11.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/response_12.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/response_13.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/response_14.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/response_15.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/response_00.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/response_01.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/response_02.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/response_03.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/response_04.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/response_05.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/response_06.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/response_07.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/response_08.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/response_09.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/response_10.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/response_11.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/response_12.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/response_13.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/response_14.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/response_15.json": true
+  },
+  "audit_elapsed_seconds": 0.44959532599999363,
+  "new_calls": {
+    "model_loads": 0,
+    "tokenizer_loads": 0,
+    "GPU_calls": 0,
+    "training_updates": 0,
+    "task_scores": 0,
+    "paid_API_calls": 0
+  },
+  "limits": [
+    "Stored metric recount, not independent regrading",
+    "Repeated tasks/RNG streams are not independent replications",
+    "Same frozen-model pilot does not measure training, credit efficiency, or task-family transfer",
+    "Initial worker results retained despite terminal closeout failure",
+    "Do not pool interface arms into a common correctness estimate"
+  ]
+}

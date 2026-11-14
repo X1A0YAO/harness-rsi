@@ -1,0 +1,90 @@
+{
+  "status": "PASS_EVIDENCE_BOUND_REVISION",
+  "source_files_unchanged": 52,
+  "CPU_implementation_pins_unchanged": 185,
+  "toy_sections_3_through_5_byte_content_unchanged": true,
+  "snapshots": {
+    "paper/real_task_evidence_20261114/before/MANUSCRIPT.md": "46acc2439d829ae2a82b93e3ef699d997366ec1ea7fe9384d228c9721b77644a",
+    "paper/real_task_evidence_20261114/before/EVIDENCE_LEDGER.md": "125295e7fafc07d9ea4157fc7f59629869a9d828a204faa8e16cfd41fdb52402",
+    "paper/real_task_evidence_20261114/before/NEXT_STAGE_REVIEW.md": "8bef2ee5cbe67b7a99de2c582224606c567eee787c6ee9dd8568993fc1d8b859",
+    "paper/real_task_evidence_20261114/before/MECHANISM_STATUS_20261113.md": "6a0b452cdb2d201d9c4579a22b65877f152e8f49d100eb26f1ab9f87650cae25",
+    "paper/real_task_evidence_20261114/before/RESEARCH_ROUTE.md": "e45c1b4e1e6d58406556daec275325cd2dd05f88d2280977ac8bd82b4e4bf9ae"
+  },
+  "revised_document_sha256": {
+    "paper/MANUSCRIPT.md": "6c86209189d4e355f85d16b4ea500308baa8d286de6799aa55cbf2167861d628",
+    "paper/EVIDENCE_LEDGER.md": "1a80dc32cfc032b56fc28345fce27fcf08f0224618336fec21127f38e4710aa9",
+    "paper/NEXT_STAGE_REVIEW.md": "71479326841b0a82146c3850065697305aeed4f05cfc7184b765e283ce457554",
+    "paper/MECHANISM_STATUS_20261113.md": "deee3678f93eebf2f964fddb3547c03fc4a6e9824cf3cd5ab521acbb397a0075",
+    "RESEARCH_ROUTE.md": "752ff6d8c10471c0d9f0debc9940f44ae943c1cc2ec316129e1eaa7b38400684",
+    "paper/real_task_evidence_20261114/REPORT.md": "407672222bcc8bb0fe309152867a3b7303a32cbda9d821404e2209e7972b609a",
+    "README.md": "25af79b1f8d8729c02d6fafa8bd269f7f6274d821405567427e25b23bde359f9"
+  },
+  "local_new_evidence_links_checked": [
+    {
+      "source": "paper/MANUSCRIPT.md",
+      "target": "paper/real_task_evidence_20261114/REPORT.md"
+    },
+    {
+      "source": "paper/MANUSCRIPT.md",
+      "target": "bottleneck_diagnostics/menu_footer_worker_cpu_v5/REPORT.md"
+    },
+    {
+      "source": "paper/NEXT_STAGE_REVIEW.md",
+      "target": "bottleneck_diagnostics/menu_footer_worker_cpu_v5/REPORT.md"
+    },
+    {
+      "source": "paper/NEXT_STAGE_REVIEW.md",
+      "target": "paper/real_task_evidence_20261114/REPORT.md"
+    },
+    {
+      "source": "paper/MECHANISM_STATUS_20261113.md",
+      "target": "paper/real_task_evidence_20261114/REPORT.md"
+    },
+    {
+      "source": "RESEARCH_ROUTE.md",
+      "target": "paper/real_task_evidence_20261114/REPORT.md"
+    },
+    {
+      "source": "RESEARCH_ROUTE.md",
+      "target": "bottleneck_diagnostics/menu_footer_worker_cpu_v5/REPORT.md"
+    },
+    {
+      "source": "paper/real_task_evidence_20261114/REPORT.md",
+      "target": "paper/real_task_evidence_20261114/audit_saved_v2.py"
+    },
+    {
+      "source": "paper/real_task_evidence_20261114/REPORT.md",
+      "target": "paper/real_task_evidence_20261114/SOURCE_MANIFEST_v2.json"
+    },
+    {
+      "source": "paper/real_task_evidence_20261114/REPORT.md",
+      "target": "paper/real_task_evidence_20261114/RESULTS_v2.json"
+    },
+    {
+      "source": "paper/real_task_evidence_20261114/REPORT.md",
+      "target": "bottleneck_diagnostics/menu_footer_worker_cpu_v5/REPORT.md"
+    },
+    {
+      "source": "README.md",
+      "target": "paper/real_task_evidence_20261114/REPORT.md"
+    },
+    {
+      "source": "README.md",
+      "target": "bottleneck_diagnostics/menu_footer_worker_cpu_v5/REPORT.md"
+    }
+  ],
+  "new_calls": {
+    "model_loads": 0,
+    "tokenizer_loads": 0,
+    "GPU_calls": 0,
+    "training_updates": 0,
+    "task_scores": 0,
+    "paid_API_calls": 0
+  },
+  "audit_attempts": {
+    "attempt1": "KeyError in saved schema; preserved",
+    "attempt2": "PASS_RECOUNT; no new experiment"
+  },
+  "real_diagnostic_state": "AWAITING_USER_REVIEW",
+  "goal_completion_claimed": false
+}

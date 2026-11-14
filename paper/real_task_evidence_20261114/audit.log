@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/paper/real_task_evidence_20261114/audit_saved.py", line 104, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/mnt/d/Proj/harness-rsi/paper/real_task_evidence_20261114/audit_saved.py", line 59, in main
+    proposals=f0['sampling'];texts=[r['result']['text'] for r in proposals]
+                                    ~^^^^^^^^^^
+KeyError: 'result'

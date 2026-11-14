@@ -1,6 +1,6 @@
 # From Credit Quality to Learning Efficiency in Budgeted Harness Policy Optimization
 
-**Working manuscript / synthetic pilot, incomplete.** No real harness benchmark,
+**Working manuscript / synthetic learning pilot with frozen-model task diagnostics, incomplete.** No cost-matched learned real-harness benchmark,
 confirmed method advantage, comprehensive novelty claim or ACL-ready submission is
 asserted. Authors, venue/year and final title remain unset.
 
@@ -23,6 +23,8 @@ They do not establish performance on actual harness edits. Separate full-informa
 controls improve return but reveal state-level regressions hidden by the mean. A
 subsequent gradient-instrumentation check stops on a prespecified numerical mismatch,
 limiting causal interpretations of reconstructed parameter-gradient directions.
+Subsequent zero-update language-task probes expose output/interface failures; they
+provide no learned-harness, credit-efficiency or transfer result.
 
 ## 1. Research question and contribution boundary
 
@@ -31,7 +33,9 @@ logic around an executor. Our long-term goal is a reinforcement-learning propose
 that learns useful harness edits under a finite evaluation budget. The current
 implementation is much narrower: two independently sampled binary configuration
 choices whose rewards are computed by a deterministic toy function. No generated
-code patch or execution of a real agent harness is studied.
+code patch is studied. The learning evidence concerns this binary toy; separate
+frozen-model draft/review task diagnostics below do not evaluate learned harness
+optimization or agent-task transfer.
 
 The present contribution is an auditable mechanism diagnostic: compare correct
 credit estimators, quantify the extra noise from evaluating one random component,
@@ -385,11 +389,50 @@ checks 8,792 gold records and freezes 176 question groups without model scoring.
 Official first-marker string EM and a unique-final-line exact-numeric candidate
 metric differ on 10 of 20 targeted handwritten fixtures; they are different
 estimands, not interchangeable scores or a model exploit-rate measurement.
-No GSM8K harness inference or training has run. Official train/test separation
+This candidate audit itself runs no GSM8K inference or training. Separately
+authorized frozen-model probes are distinguished below. Official train/test separation
 does not establish task-family OOD transfer; the broader learned-improvement claim
 still requires reviewed, cost-matched real-task learning and transfer experiments.
 The [candidate audit and strong-search protocol](../overnight_exploration_20261113/gsm8k_candidate_v1/REPORT.md)
 are preparation artifacts rather than performance or novelty evidence.
+
+#### Frozen-model task diagnostics and interface readiness
+
+Three separately authorized, zero-update Qwen3-1.7B probes supply limited real-task
+observations, not a learned-harness benchmark. A read-only recount of 52 saved
+artifacts distinguishes 76 generations and four sequence-score replays (80
+high-level requests across three model loads), with zero training updates. These
+are historical compute counts, not 80 independent tasks or three seed replications.
+The first worker completed its task flow, but the controller failed final host
+telemetry and the attempt remains STOP_NO_RETRY. The later two controllers completed.
+The [recount and sources](real_task_evidence_20261114/REPORT.md) preserve this distinction.
+
+In the first probe, the parent achieves 2/4 correct on a frozen four-question
+query subset and a fixed manual harness 0/4. Support selection retains the parent;
+its selected-query result is a cached copy, not an independent repeat. Neither
+sampled candidate is evaluated on query. All four proposed slots repeat one exact
+prompt sentence. A subsequent paired four-example review intervention removes
+literal placeholders but changes strict format-valid/correct counts from 1/4 to
+0/4; deleting the copied prompt sentence raises raw proposal diversity from one
+to four texts without executing or establishing the utility of those proposals.
+
+A third, separate interface probe observes 1/4 correct under the original review
+format and 0/4 accepted numeric-only payloads (three length terminations). A
+registered whole-operation-ID interface accepts 1/4 proposals; the other three
+include an ID plus description, which the unchanged strict parser rejects. The
+accepted ID is not executed on tasks. These are observed interface outcomes under
+fixed prompts and repeated diagnostic examples, not evidence that the model lacks
+capacity, that arbitrary formatting fixes fail, or that credit assignment explains
+the toy learning ranking. Do not pool the different interfaces as one accuracy
+estimate or treat repeated baseline streams as independent trials.
+
+The next menu-display by footer-consistency factorial has no model observations.
+Its repaired worker passes 92 CPU controls after syntax checks of all nine new
+Python files and dependencies (55 files); success and failure paths use labelled
+CPU stubs. Intermediate syntax and import-isolation failures are retained. The
+CPU pass is engineering evidence only; the 16-request real diagnostic awaits user
+review, and neither actual task utility nor transferable proposer learning follows
+from it. See the [CPU repair report](../bottleneck_diagnostics/menu_footer_worker_cpu_v5/REPORT.md).
 
 ### 6.2 Execution-graph reuse and the cost estimand
 
@@ -507,8 +550,10 @@ quadratic plots are in the
 ## 7. Limitations, reproducibility and completion gaps
 
 The action space, task distribution and reward are synthetic and tiny. Training has
-only one complete round3seed, no significance claim, no OOD tasks, no real harness
-execution and no direct parameter-gradient covariance measurement. The three rounds
+only one complete round3seed, no significance claim, no OOD tasks, no cost-matched
+learned real-harness benchmark and no direct parameter-gradient covariance measurement.
+Frozen-model language-task diagnostics exist but contain no learning or transfer
+evaluation. The three rounds
 change multiple factors and cannot support single-factor cross-round attribution.
 SDPA backward nondeterminism limits bitwise replication. Monitoring enumeration,
 training conditions and wall time are separate accounting quantities. All historical

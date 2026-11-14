@@ -1,5 +1,13 @@
 # Next-stage review package — not executed
 
+**Current pointer (2026-11-14):** the historical residual proposal below is not
+the immediate next model stage. The real menu-display × footer-consistency
+diagnostic remains unexecuted and awaits user review after the
+[92-control worker CPU repair](../bottleneck_diagnostics/menu_footer_worker_cpu_v5/REPORT.md).
+The [saved-evidence refresh](real_task_evidence_20261114/REPORT.md) separates actual
+task/format observations from untested learning and transfer claims. No document
+update or CPU pass authorizes a model load, training, or a larger experiment.
+
 **Route update v2 (2026-11-13):** the human-directed RESEARCH_ROUTE.md places
 same-model/interface supervised and exact-reward positive controls first; see
 BOTTLENECK_DIAGNOSTICS_PREREG.md. The residual-credit CPU gate below remains a
