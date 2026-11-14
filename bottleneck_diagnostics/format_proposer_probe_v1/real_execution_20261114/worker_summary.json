@@ -1,0 +1,23 @@
+{
+  "status": "COMPLETE_FORMAT_PROPOSER_ZERO_UPDATE_NOT_RL",
+  "source_scope_sha256": "778dd1db3f744235bb23da323df6be337f60d415078d34a3654251fc14e569bd",
+  "model_loads": 1,
+  "tokenizer_loads": 1,
+  "high_level_requests": 16,
+  "root_forward_attempts": 799,
+  "root_fed_tokens": 7379,
+  "input_tokens": 6596,
+  "output_tokens": 799,
+  "reserved_output_tokens": 4608,
+  "CPU_metric_evaluations": 8,
+  "backwards": 0,
+  "updates": 0,
+  "paid_API_calls": 0,
+  "peak_RSS_KiB": 4353616,
+  "resources": {
+    "GPU_allocated_bytes": 1358521856,
+    "GPU_reserved_bytes": 2107637760,
+    "GPU_peak_allocated_bytes": 1470526464,
+    "GPU_peak_reserved_bytes": 2107637760
+  }
+}

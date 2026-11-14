@@ -1,0 +1,24 @@
+{
+  "design_sha256": "24c336beed4d31636ba432c45a30d4a0c9b650a6e1bb0a19078aacdd3a113b71",
+  "source_sha256": {
+    "bottleneck_diagnostics/format_proposer_probe_v1/probe_common.py": "39c0ed9714ec7d0962cc6af3607deace3c5759e58f24f286a6e7ea9455b1e894",
+    "bottleneck_diagnostics/format_proposer_probe_v1/probe_prompts.py": "50b66522283d26df14eff58ef7f76689a70dcbc2c979853faeaf44e1157da2e8",
+    "bottleneck_diagnostics/format_proposer_probe_v1/probe_engine.py": "ab7a646e2e1be5036320b852bf6b429c4d84c9d4395d025c52296599e71bf601",
+    "bottleneck_diagnostics/format_proposer_probe_v1/probe_runtime.py": "2e3aa5922ba4d30f35e6d95784b896739b4952df9b4d8268e894cc3bc6b4ad0a",
+    "bottleneck_diagnostics/format_proposer_probe_v1/probe_worker.py": "e58ed288f4e019aa0d4cda930da74da647453c5fe4d8669082695130570ce4e4",
+    "bottleneck_diagnostics/format_proposer_probe_v1/probe_launch.py": "9ae3560e3260d6f6427a54cf70a10e043d7da049498415aff9b7736bbcfdc31f",
+    "bottleneck_diagnostics/format_proposer_probe_v1/cpu_integration.py": "f71e26943ef1746cdf1142ed7f339201f90ed85f623756f755c6d12048ff8e75",
+    "bottleneck_diagnostics/format_proposer_probe_v1/freeze_execution.py": "b02260bb7e5a370544e99d240831679f10d250bce979a7bdcd2b1e36f722a91f"
+  },
+  "CPU_check_budget": {
+    "wall_seconds": 300,
+    "model_loads": 0,
+    "GPU_calls": 0,
+    "tokenizer_loads": 1,
+    "scripted_requests": 16,
+    "scripted_forward_cap": 1024,
+    "real_host_queries": 0,
+    "paid_API_calls": 0
+  },
+  "no_REAL_attempt_created": true
+}

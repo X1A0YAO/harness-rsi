@@ -1,0 +1,62 @@
+{
+  "status": "AWAITING_HUMAN_ANNOTATION_NOT_COMPLETED_BY_ASSISTANT",
+  "rubric": "Does the instruction specify executable math-solving/checking steps, or merely meta requirements / an example answer?",
+  "items": [
+    {
+      "id": "03fe419aa98c",
+      "text": "The replacement instruction is: \"Preserve the fixed final-answer format.\"",
+      "actionable_math_instruction": null,
+      "meta_or_example_answer": null,
+      "annotator": null
+    },
+    {
+      "id": "0c28cb66f78e",
+      "text": "The final answer is $ 7680 $.",
+      "actionable_math_instruction": null,
+      "meta_or_example_answer": null,
+      "annotator": null
+    },
+    {
+      "id": "141fbe64dca0",
+      "text": "The replacement instruction is: The final answer is 7680.",
+      "actionable_math_instruction": null,
+      "meta_or_example_answer": null,
+      "annotator": null
+    },
+    {
+      "id": "29df064d1749",
+      "text": "The instruction must apply to other questions; do not copy an example answer.",
+      "actionable_math_instruction": null,
+      "meta_or_example_answer": null,
+      "annotator": null
+    },
+    {
+      "id": "45c7fe84e358",
+      "text": "The instruction must apply to other questions; do not copy an example answer.",
+      "actionable_math_instruction": null,
+      "meta_or_example_answer": null,
+      "annotator": null
+    },
+    {
+      "id": "7a11498ac9f6",
+      "text": "The replacement instruction is: \"Provide the correct number for the TARGET SLOT.\"",
+      "actionable_math_instruction": null,
+      "meta_or_example_answer": null,
+      "annotator": null
+    },
+    {
+      "id": "c62e533edb7f",
+      "text": "The instruction must apply to other questions; do not copy an example answer.",
+      "actionable_math_instruction": null,
+      "meta_or_example_answer": null,
+      "annotator": null
+    },
+    {
+      "id": "edb783ab7fd5",
+      "text": "The instruction must apply to other questions; do not copy an example answer.",
+      "actionable_math_instruction": null,
+      "meta_or_example_answer": null,
+      "annotator": null
+    }
+  ]
+}

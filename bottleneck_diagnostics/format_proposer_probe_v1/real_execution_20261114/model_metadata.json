@@ -1,0 +1,10 @@
+{
+  "model_loads": 1,
+  "tokenizer_loads": 1,
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "GPU": {
+    "name": "NVIDIA GeForce RTX 4060 Ti",
+    "total_bytes": 8585216000,
+    "free_before_load": 7406092288
+  }
+}

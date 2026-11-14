@@ -27,12 +27,15 @@ effectiveness, so formal Harness comparisons remain pending.
 
 The new [telemetry closeout repair](bottleneck_diagnostics/telemetry_closeout_v2/REPORT.md)
 passes 22 stdlib CPU checks, including one real Windows query with a 10s timeout;
-the original failed controller and logs remain unchanged. The proposed
+the original failed controller and logs remain unchanged. The separately approved
 [format/Proposer diagnostic](bottleneck_diagnostics/format_proposer_probe_v1/REVIEW.md)
 separates eight fixed-draft review requests from eight frozen-feedback proposal
-requests: at most 16 requests, 15 minutes and zero updates. It remains unapproved
-and needs a new worker plus renderer/accounting CPU integration before execution.
-No model or tokenizer was loaded for this repair/design task.
+requests. Its [execution report](bottleneck_diagnostics/format_proposer_probe_v1/EXECUTION_REPORT.md)
+records 34 new CPU controls followed by 16 real requests, one frozen-model load,
+zero updates and 266.85s, including successful repaired closeout. Explicit format
+wording reduced valid/correct answers from 1/4 to 0/4; removing the copied sentence
+raised proposal text diversity from one to four but produced meta instructions and
+example answers. Recommendation remains MODIFY; no further model job is running.
 
 The [final overnight report](overnight_exploration_20261113/MORNING_REPORT.md)
 and [completion audit](overnight_exploration_20261113/COMPLETION_AUDIT.md) close the

@@ -1,0 +1,11 @@
+{
+  "approved": true,
+  "kind": "USER_EXPLICIT_NEW_GPU_SCOPE",
+  "scope_sha256": "778dd1db3f744235bb23da323df6be337f60d415078d34a3654251fc14e569bd",
+  "approved_design_sha256": "24c336beed4d31636ba432c45a30d4a0c9b650a6e1bb0a19078aacdd3a113b71",
+  "implementation_sha256": "fff4873458002f168ec4e026075c6eff97fc0e27315f8c266855ae679b880b95",
+  "user_verbatim": "\u6279\u51c6\u6309\u8fd9\u4efd\u65b9\u6848\u6267\u884c\u6700\u5c0f\u96f6\u66f4\u65b0\u8bca\u65ad\uff1a\u540c\u4e001.7B\u3001seed42\uff0c\u6700\u591a16\u4e2a\u6a21\u578b\u8bf7\u6c42\u300115\u5206\u949f\uff0c0\u6b21\u66f4\u65b0\u3002\u5148\u5b8c\u6210\u65b0worker\u5b9e\u73b0\u548cCPU\u96c6\u6210\u68c0\u67e5\uff0c\u518d\u68c0\u67e5\u5185\u5b58\u51c6\u5165\uff1b\u5931\u8d25\u5373\u505c\u3001\u4e0d\u91cd\u8bd5\uff0c\u4fdd\u7559\u65e7\u6570\u636e\uff0c\u4fdd\u5b58\u5b8c\u6574\u65e5\u5fd7\u548c\u62a5\u544a\u5e76\u540c\u6b65GitHub\uff0c\u4e0d\u6269\u5927\u89c4\u6a21\u3002",
+  "source": "Direct user message in main thread 01a1cfe8-866b-7773-b814-d9c41844aa1e",
+  "recorded_utc": "2026-11-14T05:29:58.065562+00:00",
+  "no_original_run_retry_or_additional_experiment_authorised": true
+}

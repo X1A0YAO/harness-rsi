@@ -1,0 +1,5 @@
+{
+  "observed_utc": "2026-11-14T05:40:26.890951+00:00",
+  "matching_live_workers": [],
+  "scope": "WSL project worker/launcher only; not a new memory admission"
+}
