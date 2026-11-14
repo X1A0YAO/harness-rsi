@@ -1,0 +1,76 @@
+{
+  "status": "PASS_STATE_QUERY_BOUND_PUBLICATION",
+  "source_checks_unchanged": true,
+  "old_CPU_implementation_pins_unchanged": 185,
+  "pending_REAL_not_started": true,
+  "vertices_retained": 90720,
+  "grid_products_checked_not_all_values_saved": 3543750,
+  "panels": 70,
+  "no_query_optimum_panels": 70,
+  "raw_gzip": {
+    "RESULTS.json": {
+      "raw_sha256": "703b92f26cc4e87045bb6d3df3ec6e940f9ab1db2f914748506f386d4c353d90",
+      "gzip_sha256": "76c03dc277401da84fe826a45725ac2b8f0d3fc71e87e46fffd63e7b11d90a15",
+      "roundtrip_equal": true
+    },
+    "AUDIT.json": {
+      "raw_sha256": "6b4d2ff68f46c6cdad8fe1b12c715bca4f676f6076834ead0265a172247117ef",
+      "gzip_sha256": "dc80f4c533a5477f3807780f4357b1d8fc67d2b8d7415965390d78d841d2eeff",
+      "roundtrip_equal": true
+    }
+  },
+  "links_checked": [
+    {
+      "source": "paper/state_query_bound_20261114/REPORT.md",
+      "target": "paper/state_query_bound_20261114/PLAN.md"
+    },
+    {
+      "source": "paper/state_query_bound_20261114/REPORT.md",
+      "target": "paper/state_query_bound_20261114/PROOF.md"
+    },
+    {
+      "source": "paper/state_query_bound_20261114/REPORT.md",
+      "target": "paper/state_query_bound_20261114/cpu.log"
+    },
+    {
+      "source": "paper/state_query_bound_20261114/REPORT.md",
+      "target": "paper/state_query_bound_20261114/audit.log"
+    },
+    {
+      "source": "paper/state_query_bound_20261114/REPORT.md",
+      "target": "paper/state_query_bound_20261114/RESULTS.json.gz"
+    },
+    {
+      "source": "paper/state_query_bound_20261114/REPORT.md",
+      "target": "paper/state_query_bound_20261114/AUDIT.json.gz"
+    },
+    {
+      "source": "paper/state_query_bound_20261114/REPORT.md",
+      "target": "paper/state_query_bound_20261114/H64.json"
+    },
+    {
+      "source": "paper/state_query_bound_20261114/REPORT.md",
+      "target": "paper/state_query_bound_20261114/SOURCE_MANIFEST.json"
+    },
+    {
+      "source": "paper/MANUSCRIPT.md",
+      "target": "paper/state_query_bound_20261114/REPORT.md"
+    },
+    {
+      "source": "paper/CREDIT_VARIANCE_AND_RESIDUAL.md",
+      "target": "paper/state_query_bound_20261114/REPORT.md"
+    },
+    {
+      "source": "README.md",
+      "target": "paper/state_query_bound_20261114/REPORT.md"
+    }
+  ],
+  "toy_sections_3_through_5_unchanged": true,
+  "snapshots": {
+    "paper/state_query_bound_20261114/before/CREDIT_VARIANCE_AND_RESIDUAL.md": "a780325dbeb737c184576747c32e9109da4a6fb2d05d59de1fbd3125849ef10a",
+    "paper/state_query_bound_20261114/before/EVIDENCE_LEDGER.md": "8b8cce5199f07198aaf46678391395d9785578d3c9838a965cf57d6a8de5c43c",
+    "paper/state_query_bound_20261114/before/MANUSCRIPT.md": "d62c4e8d3b7e5dc99eeb76efcf5ecf1b0f6cb46b9607d0c2afd4f8cd03aea409"
+  },
+  "model_reward_tokenizer_GPU_backward_update_paid_API_calls": 0,
+  "run_authorization": false
+}

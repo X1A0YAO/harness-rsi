@@ -8,6 +8,14 @@ improvement. Evidence includes synthetic pilots and a small frozen-model real-ta
 diagnostic, not a completed paper or a validated learned real-Harness method.
 The recommendation remains **MODIFY**.
 
+The [state-conditioned query bound](paper/state_query_bound_20261114/REPORT.md)
+tests whether context-specific purchasing rescues the saved control families.
+All 70 specified panels choose no queries against an equally flexible cheap
+oracle, retaining 90,720 vertices and checking 3,543,750 grid products. A separate
+analytic subset-gain example prevents a universal no-query claim. This uses
+saved moments only, with no model, reward or training calls; the real diagnostic
+continues to await user review.
+
 The [task exposure/access audit](paper/split_exposure_20261114/REPORT.md) maps the
 76 recorded generations to eight pilot task IDs; the four pilot queries are from
 official train. No candidate official-test ID occurs in those recorded request

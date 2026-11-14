@@ -559,6 +559,27 @@ cost and do not establish model learning or novelty. Complete limits and saved
 quadratic plots are in the
 [query-value report](../overnight_exploration_20261113/deletion_control_cpu_v1/REPORT.md).
 
+### 6.7 Context-conditioned query subsets and stronger cheap controls
+
+A further saved-moment bound allows both coefficients and query decisions to
+depend on the four states before current actions. For a fixed cheap-estimator
+family in each state, optimizing the coefficient gives conditional trace
+V_s-q_s K_s²/L_s. With linear expected cost, the product is concave in each query
+coordinate separately; an optimum exists among all 16 query subsets. It need
+not be the all-query or no-query subset: an analytic zero-mean-control example
+has products 4, 31/8 and 31/5 for none, one state and all states respectively.
+
+The three existing control families yield 81 state-family maps. Across all seven
+saved policies, five setup amortization horizons and two state-noise panels,
+90,720 vertices are retained and 3,543,750 grid products are checked. Every one of the 70
+panels has a no-query optimum when the cheap control receives the same oracle
+state-family choice. This rules out a strict gain within the stated optimistic
+family, not the value of counterfactuals in general. Calibration remains free,
+any state-table use pays the entire inherited 16-label setup, and neither shared
+neural geometry, hard-budget stopping nor changing-policy learning is modeled.
+The result does not motivate training this query scheduler; it strengthens the
+need for competitive cheap controls. See the [proof and saved-vertex audit](state_query_bound_20261114/REPORT.md).
+
 ## 7. Limitations, reproducibility and completion gaps
 
 The action space, task distribution and reward are synthetic and tiny. Training has

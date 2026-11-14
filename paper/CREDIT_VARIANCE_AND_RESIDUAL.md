@@ -180,3 +180,22 @@ oracle result still loses to the fixed factual no-query control. No coefficient
 was trained, and its population calibration/inference cost is excluded. Classic
 control-variate adaptation is prior art; this is a diagnostic bound for the
 current family, not a novel or deployable Harness-learning result.
+
+## 8. Predictable context queries do not remove the cheap-control requirement
+
+If the context s is known before current actions and E[Z_s|s]=0, fixed lambda_s
+and an independent query coin preserve the conditional target. The optimized
+trace is V_s-q_s D_s, D_s=K_s²/L_s. Under linear ex ante cost,
+P(q)=(C0+sum w_s c_s q_s)*(T+sum w_s(V_s-q_s D_s)) has coordinate second
+derivative -2w_s²c_sD_s<=0, so an optimum exists at a context query subset.
+This extends the fixed-q scalar bound under these precise assumptions; it does
+not cover action-dependent context/calibration or constrained coefficients in
+general. The saved coefficients happen to keep the [0,1] constraint inactive.
+
+The [state-query extension](state_query_bound_20261114/REPORT.md) retains all
+16 query subsets and 81 maps of the existing cheap families. All70 specified
+policy/horizon/state-noise panels choose no new queries against the equally
+flexible cheap oracle. A rational example nevertheless has a strict-subset gain,
+so the data result is not a universal impossibility theorem. State-table usage
+always pays the inherited full16 setup/H, coefficient/family calibration stays
+free, and no learned scheduler or real parameter-gradient covariance is measured.

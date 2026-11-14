@@ -1,0 +1,65 @@
+--- before/paper/MANUSCRIPT.md
++++ paper/MANUSCRIPT.md
+@@ -559,6 +559,27 @@
+ quadratic plots are in the
+ [query-value report](../overnight_exploration_20261113/deletion_control_cpu_v1/REPORT.md).
+ 
++### 6.7 Context-conditioned query subsets and stronger cheap controls
++
++A further saved-moment bound allows both coefficients and query decisions to
++depend on the four states before current actions. For a fixed cheap-estimator
++family in each state, optimizing the coefficient gives conditional trace
++V_s-q_s K_s²/L_s. With linear expected cost, the product is concave in each query
++coordinate separately; an optimum exists among all 16 query subsets. It need
++not be the all-query or no-query subset: an analytic zero-mean-control example
++has products 4, 31/8 and 31/5 for none, one state and all states respectively.
++
++The three existing control families yield 81 state-family maps. Across all seven
++saved policies, five setup amortization horizons and two state-noise panels,
++90,720 vertices are retained and 3,543,750 grid products are checked. Every one of the 70
++panels has a no-query optimum when the cheap control receives the same oracle
++state-family choice. This rules out a strict gain within the stated optimistic
++family, not the value of counterfactuals in general. Calibration remains free,
++any state-table use pays the entire inherited 16-label setup, and neither shared
++neural geometry, hard-budget stopping nor changing-policy learning is modeled.
++The result does not motivate training this query scheduler; it strengthens the
++need for competitive cheap controls. See the [proof and saved-vertex audit](state_query_bound_20261114/REPORT.md).
++
+ ## 7. Limitations, reproducibility and completion gaps
+ 
+ The action space, task distribution and reward are synthetic and tiny. Training has
+--- before/paper/EVIDENCE_LEDGER.md
++++ paper/EVIDENCE_LEDGER.md
+@@ -31,6 +31,7 @@
+ | Correct gradients imply better AdamW/clipped learning | No such theorem; actual budget pilot contradicts the naive implication | Not supported |
+ | Proposed residual-credit estimator improves learning/cost | Complete finite CPU identity/cost gate; simple factual/RLOO/state predictions face stronger cheap no-CF controls; no learned surrogate experiment | No learning advantage established; do not treat outperforming Sparse alone as sufficient |
+ | Tuning a fixed deletion-control coefficient makes queries worthwhile | Saved-array oracle bound: H64 factual/state families still lose to their own cheap controls; RLOO's small optimistic gain loses to fixed Outcome_factual | Restricted scalar-family bound only; calibration cost excluded, not a trained method or general impossibility result |
++| State-conditioned query scheduling rescues the tested control families | 90,720 vertices over 81 state-family maps, 16 query subsets, seven policies, five H and two panels; all70 optima use no queries against equally flexible cheap oracle | Negative within this saved-moment/linear-cost family; not a neural training result or universal no-query theorem |
+ | Full/Sparse identity validates any sequence-score implementation | 27 finite sequence policies: HT identity holds for both raw-sum and biased token-average Full | False in general; same estimator mean does not identify the correct policy-gradient target |
+ | Whole-component credit survives variable length and independent fallback | Exact raw-sum/EOS/effective-mapping gate, 675 artificial pairs; shared five-dimensional parameter scores | Supported for stated finite policy; no actual Qwen/KL/PPO validation or training evidence |
+ | Fixed model can execute a draft/review language-task probe | Three saved probes, 76 generations plus 4 sequence replays; first controller failed closeout, later two complete | Limited engineering and task observations; no learned policy comparison or independent three-seed evidence |
+--- before/paper/CREDIT_VARIANCE_AND_RESIDUAL.md
++++ paper/CREDIT_VARIANCE_AND_RESIDUAL.md
+@@ -180,3 +180,22 @@
+ was trained, and its population calibration/inference cost is excluded. Classic
+ control-variate adaptation is prior art; this is a diagnostic bound for the
+ current family, not a novel or deployable Harness-learning result.
++
++## 8. Predictable context queries do not remove the cheap-control requirement
++
++If the context s is known before current actions and E[Z_s|s]=0, fixed lambda_s
++and an independent query coin preserve the conditional target. The optimized
++trace is V_s-q_s D_s, D_s=K_s²/L_s. Under linear ex ante cost,
++P(q)=(C0+sum w_s c_s q_s)*(T+sum w_s(V_s-q_s D_s)) has coordinate second
++derivative -2w_s²c_sD_s<=0, so an optimum exists at a context query subset.
++This extends the fixed-q scalar bound under these precise assumptions; it does
++not cover action-dependent context/calibration or constrained coefficients in
++general. The saved coefficients happen to keep the [0,1] constraint inactive.
++
++The [state-query extension](state_query_bound_20261114/REPORT.md) retains all
++16 query subsets and 81 maps of the existing cheap families. All70 specified
++policy/horizon/state-noise panels choose no new queries against the equally
++flexible cheap oracle. A rational example nevertheless has a strict-subset gain,
++so the data result is not a universal impossibility theorem. State-table usage
++always pays the inherited full16 setup/H, coefficient/family calibration stays
++free, and no learned scheduler or real parameter-gradient covariance is measured.

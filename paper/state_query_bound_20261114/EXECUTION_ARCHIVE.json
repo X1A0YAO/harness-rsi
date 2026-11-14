@@ -1,0 +1,31 @@
+{
+  "archive": "COMPLETE_BOUND_LOGS.zip",
+  "bytes": 2237908,
+  "sha256": "e38ec50d6c68b6cce22c96ff516b027a02daf151c9adaff85773ab48b947dbe2",
+  "members": {
+    "ATTEMPT.json": "7650a19452a944e717b6561e3d70a3d8ff8aa61b552ffbc61db49dae8102c48e",
+    "AUDIT.json": "6b4d2ff68f46c6cdad8fe1b12c715bca4f676f6076834ead0265a172247117ef",
+    "AUDIT.json.gz": "dc80f4c533a5477f3807780f4357b1d8fc67d2b8d7415965390d78d841d2eeff",
+    "H64.json": "f5ff4514ca10ea0b5bce6c49a0d08f009aef0b79ca0a3bc710bea425b584ece1",
+    "PLAN.md": "6d14f75578cffd34d685ebe36d733eb8ef511a321a11b32547d429b0167ab597",
+    "PROOF.md": "12f6c5233b60cf63006e06c44843699c3840b428bcf3f2fcfe6bd918301d7ec6",
+    "PUBLICATION_AUDIT.json": "9aaad0587018b3b06e3485557bfcc0a6d5486c489ba1a4e7603e3329ab5b8a63",
+    "REPORT.md": "fb6c91a98e935c02bac43ddffc7d7b96fe4216a1d32113b5018bba2b892a4140",
+    "RESULTS.json": "703b92f26cc4e87045bb6d3df3ec6e940f9ab1db2f914748506f386d4c353d90",
+    "RESULTS.json.gz": "76c03dc277401da84fe826a45725ac2b8f0d3fc71e87e46fffd63e7b11d90a15",
+    "REVISION.diff": "fff9e1e57f0e2a16e0a8756343cc80e9550d142445203a6add8eefbbdc3d74a0",
+    "SOURCE_MANIFEST.json": "ac4f011257f27f42ee1f28811060872df78b4fa366f7c1a4c8010a8dad1e980d",
+    "VERTICES.jsonl.gz": "ddb8a3f99bdc13101fd8f6b9eea81119bd37a11622a790718490be8942bafb9d",
+    "audit.log": "961caa469e2651d7e7fe7bc0e8ce630c530b96164c0d0485ddb9372d222b5b42",
+    "audit_saved.py": "dc5694e37ff0f08ba3bca36ec55241b0f1c06bd7a17b496d4d5d79e549d6a2ad",
+    "before/CREDIT_VARIANCE_AND_RESIDUAL.md": "a780325dbeb737c184576747c32e9109da4a6fb2d05d59de1fbd3125849ef10a",
+    "before/EVIDENCE_LEDGER.md": "8b8cce5199f07198aaf46678391395d9785578d3c9838a965cf57d6a8de5c43c",
+    "before/MANUSCRIPT.md": "d62c4e8d3b7e5dc99eeb76efcf5ecf1b0f6cb46b9607d0c2afd4f8cd03aea409",
+    "cpu.log": "25058c58fabac65db5c45ea011dbcf2d97be57070875446c73b042028f1d85d3",
+    "package.py": "2d7bc410c9a0fcebbeeb0a3171f5a53e6a7795f0a17cd2075646a90fb370d603",
+    "run_bound.py": "0d921f1d65e124144082efcd1f9b1abd78040747145fb185ff8319b625641f46"
+  },
+  "lossless_members_verified": true,
+  "directory_bytes_before_receipt": 4882125,
+  "receipt_reserve_bytes": 1048576
+}

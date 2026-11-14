@@ -1,0 +1,1 @@
+{'status': 'PASS_STATE_QUERY_FAMILY_ORACLE_BOUND_NOT_LEARNING', 'controls': 96954, 'vertices': 90720, 'grid_products_checked': 3543750, 'max_moment_error': 0.0, 'max_uniform_reference_error': 1.7763568394002505e-15, 'max_state_noise_error': 6.245004513516506e-17, 'elapsed_seconds': 1.8894894759999996, 'peak_RSS_KiB': 28524}
