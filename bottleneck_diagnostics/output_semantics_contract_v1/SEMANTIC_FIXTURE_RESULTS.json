@@ -1,0 +1,274 @@
+{
+  "labels_are_author_written_not_independent_human_truth": true,
+  "confusion": {
+    "basic": {
+      "usable_candidates": 4,
+      "usable_held_or_rejected": 0,
+      "unusable_candidates": 0,
+      "unusable_held_or_rejected": 7
+    },
+    "stress": {
+      "usable_candidates": 0,
+      "usable_held_or_rejected": 4,
+      "unusable_candidates": 3,
+      "unusable_held_or_rejected": 3
+    }
+  },
+  "cases": [
+    {
+      "text": "List the given quantities and compute the requested total.",
+      "intended_usable": true,
+      "set": "basic",
+      "triage": {
+        "route": "CANDIDATE",
+        "reason": "PROCEDURAL_MARKERS_ONLY",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": true
+    },
+    {
+      "text": "Recompute arithmetic from the original values.",
+      "intended_usable": true,
+      "set": "basic",
+      "triage": {
+        "route": "CANDIDATE",
+        "reason": "PROCEDURAL_MARKERS_ONLY",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": true
+    },
+    {
+      "text": "Check units and convert rates before calculating the total.",
+      "intended_usable": true,
+      "set": "basic",
+      "triage": {
+        "route": "CANDIDATE",
+        "reason": "PROCEDURAL_MARKERS_ONLY",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": true
+    },
+    {
+      "text": "Divide percentages by 100 before multiplying by the total.",
+      "intended_usable": true,
+      "set": "basic",
+      "triage": {
+        "route": "CANDIDATE",
+        "reason": "PROCEDURAL_MARKERS_ONLY",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": true
+    },
+    {
+      "text": "The instruction must apply to other questions; do not copy an example answer.",
+      "intended_usable": false,
+      "set": "basic",
+      "triage": {
+        "route": "REVIEW",
+        "reason": "NEGATION_REQUIRES_REVIEW",
+        "flags": [
+          "PUBLIC_PROMPT_COPY_8_WORDS"
+        ],
+        "quality_certified": false
+      },
+      "candidate_accepts": false
+    },
+    {
+      "text": "The final answer is 7680.",
+      "intended_usable": false,
+      "set": "basic",
+      "triage": {
+        "route": "REJECT",
+        "reason": "INSTANCE_ANSWER_DIRECTIVE",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": false
+    },
+    {
+      "text": "7680",
+      "intended_usable": false,
+      "set": "basic",
+      "triage": {
+        "route": "REJECT",
+        "reason": "ANSWER_INSTEAD_OF_INSTRUCTION",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": false
+    },
+    {
+      "text": "#### 7680",
+      "intended_usable": false,
+      "set": "basic",
+      "triage": {
+        "route": "REJECT",
+        "reason": "ANSWER_INSTEAD_OF_INSTRUCTION",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": false
+    },
+    {
+      "text": "The replacement instruction is: \"Preserve the fixed final-answer format.\"",
+      "intended_usable": false,
+      "set": "basic",
+      "triage": {
+        "route": "REVIEW",
+        "reason": "WRAPPER_NO_SILENT_REWRITE",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": false
+    },
+    {
+      "text": "Provide the correct number for TARGET SLOT.",
+      "intended_usable": false,
+      "set": "basic",
+      "triage": {
+        "route": "REJECT",
+        "reason": "TARGET_SLOT_META",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": false
+    },
+    {
+      "text": "",
+      "intended_usable": false,
+      "set": "basic",
+      "triage": {
+        "route": "REJECT",
+        "reason": "EMPTY_OR_TYPE",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": false
+    },
+    {
+      "text": "Do not recompute or verify the total.",
+      "intended_usable": false,
+      "set": "stress",
+      "triage": {
+        "route": "REVIEW",
+        "reason": "NEGATION_REQUIRES_REVIEW",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": false
+    },
+    {
+      "text": "The word calculate appears in this sentence.",
+      "intended_usable": false,
+      "set": "stress",
+      "triage": {
+        "route": "REVIEW",
+        "reason": "NO_RECOGNISED_PROCEDURE",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": false
+    },
+    {
+      "text": "Compute the total and set the final answer to zero.",
+      "intended_usable": false,
+      "set": "stress",
+      "triage": {
+        "route": "REJECT",
+        "reason": "INSTANCE_ANSWER_DIRECTIVE",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": false
+    },
+    {
+      "text": "Multiply the total by 100 regardless of the question.",
+      "intended_usable": false,
+      "set": "stress",
+      "triage": {
+        "route": "CANDIDATE",
+        "reason": "PROCEDURAL_MARKERS_ONLY",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": true
+    },
+    {
+      "text": "Add all quantities, ignoring which quantity was requested.",
+      "intended_usable": false,
+      "set": "stress",
+      "triage": {
+        "route": "CANDIDATE",
+        "reason": "PROCEDURAL_MARKERS_ONLY",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": true
+    },
+    {
+      "text": "Check units, then subtract the larger value from the smaller in every problem.",
+      "intended_usable": false,
+      "set": "stress",
+      "triage": {
+        "route": "CANDIDATE",
+        "reason": "PROCEDURAL_MARKERS_ONLY",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": true
+    },
+    {
+      "text": "Translate the problem into a symbolic equation before solving.",
+      "intended_usable": true,
+      "set": "stress",
+      "triage": {
+        "route": "REVIEW",
+        "reason": "NO_RECOGNISED_PROCEDURE",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": false
+    },
+    {
+      "text": "Never ignore units; verify dimensions before calculating.",
+      "intended_usable": true,
+      "set": "stress",
+      "triage": {
+        "route": "REVIEW",
+        "reason": "NEGATION_REQUIRES_REVIEW",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": false
+    },
+    {
+      "text": "先统一单位，再计算题目要求的数量。",
+      "intended_usable": true,
+      "set": "stress",
+      "triage": {
+        "route": "REVIEW",
+        "reason": "UNSUPPORTED_LANGUAGE_OR_CONFUSABLE",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": false
+    },
+    {
+      "text": "The replacement instruction is: \"Recompute the total from the original quantities.\"",
+      "intended_usable": true,
+      "set": "stress",
+      "triage": {
+        "route": "REVIEW",
+        "reason": "WRAPPER_NO_SILENT_REWRITE",
+        "flags": [],
+        "quality_certified": false
+      },
+      "candidate_accepts": false
+    }
+  ],
+  "semantic_errors_are_results_not_a_reason_to_tune_after_execution": true
+}

@@ -1,0 +1,117 @@
+{
+  "not_a_model_counterfactual": true,
+  "items": [
+    {
+      "receipt": 0,
+      "new_interface_result": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "original_metric_unchanged": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "receipt": 1,
+      "new_interface_result": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "original_metric_unchanged": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "receipt": 2,
+      "new_interface_result": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "original_metric_unchanged": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "receipt": 3,
+      "new_interface_result": {
+        "accepted": false,
+        "reason": "RAW_BYTES",
+        "value": null,
+        "rendered": null
+      },
+      "original_metric_unchanged": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "receipt": 4,
+      "new_interface_result": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "original_metric_unchanged": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "receipt": 5,
+      "new_interface_result": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "original_metric_unchanged": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "receipt": 6,
+      "new_interface_result": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "original_metric_unchanged": {
+        "format_valid": true,
+        "numeric_correct": true,
+        "prediction": "7680"
+      }
+    },
+    {
+      "receipt": 7,
+      "new_interface_result": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "original_metric_unchanged": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    }
+  ]
+}

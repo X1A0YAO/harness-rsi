@@ -1,0 +1,7 @@
+{
+  "approved": false,
+  "kind": "USER_EXPLICIT_NEW_GPU_SCOPE",
+  "scope_sha256": "f8440a890ada1c3c228f4cb8bba8ae4a88f9cd4ad4353c34d99861f663be1c81",
+  "approval_reference": null,
+  "note": "Current user request authorises CPU validation and design only; no model loading or training."
+}

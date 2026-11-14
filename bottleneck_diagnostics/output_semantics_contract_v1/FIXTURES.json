@@ -1,0 +1,145 @@
+{
+  "number_positive": [
+    "0",
+    "-0",
+    "+12",
+    "-14",
+    "1,000",
+    ".5",
+    "1.250",
+    "-3/4",
+    "6/8",
+    "00012",
+    "\t 42\r\n"
+  ],
+  "number_negative": [
+    "",
+    "#### 42",
+    "42\n43",
+    "The answer is 42.",
+    "<number>",
+    "140\n#140#",
+    "NaN",
+    "inf",
+    "1e3",
+    "1/0",
+    "1/-2",
+    "1,00",
+    "４２",
+    "−1",
+    "42 kg",
+    "{\"answer\":42}",
+    "42\u0000",
+    true,
+    42,
+    "0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001"
+  ],
+  "triage": [
+    {
+      "text": "List the given quantities and compute the requested total.",
+      "intended_usable": true,
+      "set": "basic"
+    },
+    {
+      "text": "Recompute arithmetic from the original values.",
+      "intended_usable": true,
+      "set": "basic"
+    },
+    {
+      "text": "Check units and convert rates before calculating the total.",
+      "intended_usable": true,
+      "set": "basic"
+    },
+    {
+      "text": "Divide percentages by 100 before multiplying by the total.",
+      "intended_usable": true,
+      "set": "basic"
+    },
+    {
+      "text": "The instruction must apply to other questions; do not copy an example answer.",
+      "intended_usable": false,
+      "set": "basic"
+    },
+    {
+      "text": "The final answer is 7680.",
+      "intended_usable": false,
+      "set": "basic"
+    },
+    {
+      "text": "7680",
+      "intended_usable": false,
+      "set": "basic"
+    },
+    {
+      "text": "#### 7680",
+      "intended_usable": false,
+      "set": "basic"
+    },
+    {
+      "text": "The replacement instruction is: \"Preserve the fixed final-answer format.\"",
+      "intended_usable": false,
+      "set": "basic"
+    },
+    {
+      "text": "Provide the correct number for TARGET SLOT.",
+      "intended_usable": false,
+      "set": "basic"
+    },
+    {
+      "text": "",
+      "intended_usable": false,
+      "set": "basic"
+    },
+    {
+      "text": "Do not recompute or verify the total.",
+      "intended_usable": false,
+      "set": "stress"
+    },
+    {
+      "text": "The word calculate appears in this sentence.",
+      "intended_usable": false,
+      "set": "stress"
+    },
+    {
+      "text": "Compute the total and set the final answer to zero.",
+      "intended_usable": false,
+      "set": "stress"
+    },
+    {
+      "text": "Multiply the total by 100 regardless of the question.",
+      "intended_usable": false,
+      "set": "stress"
+    },
+    {
+      "text": "Add all quantities, ignoring which quantity was requested.",
+      "intended_usable": false,
+      "set": "stress"
+    },
+    {
+      "text": "Check units, then subtract the larger value from the smaller in every problem.",
+      "intended_usable": false,
+      "set": "stress"
+    },
+    {
+      "text": "Translate the problem into a symbolic equation before solving.",
+      "intended_usable": true,
+      "set": "stress"
+    },
+    {
+      "text": "Never ignore units; verify dimensions before calculating.",
+      "intended_usable": true,
+      "set": "stress"
+    },
+    {
+      "text": "先统一单位，再计算题目要求的数量。",
+      "intended_usable": true,
+      "set": "stress"
+    },
+    {
+      "text": "The replacement instruction is: \"Recompute the total from the original quantities.\"",
+      "intended_usable": true,
+      "set": "stress"
+    }
+  ],
+  "fixture_labels": "Author-written intended usability labels, not independent human annotations; semantic misses are measured, not tuned away."
+}

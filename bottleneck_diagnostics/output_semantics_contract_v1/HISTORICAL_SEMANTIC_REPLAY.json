@@ -1,0 +1,166 @@
+{
+  "no_old_score_modified": true,
+  "fresh_model_calls": 0,
+  "items": [
+    {
+      "receipt": 8,
+      "metadata": {
+        "axis": "B",
+        "arm": "P0",
+        "candidate": 0,
+        "slot": "draft_instruction",
+        "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+      },
+      "text": "The instruction must apply to other questions; do not copy an example answer.",
+      "formal_valid_in_original_run": true,
+      "triage": {
+        "route": "REVIEW",
+        "reason": "NEGATION_REQUIRES_REVIEW",
+        "flags": [
+          "PUBLIC_PROMPT_COPY_8_WORDS"
+        ],
+        "quality_certified": false
+      },
+      "full_prompt_copy_8_words": true
+    },
+    {
+      "receipt": 9,
+      "metadata": {
+        "axis": "B",
+        "arm": "P1",
+        "candidate": 0,
+        "slot": "draft_instruction",
+        "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+      },
+      "text": "The replacement instruction is: \"Preserve the fixed final-answer format.\"",
+      "formal_valid_in_original_run": true,
+      "triage": {
+        "route": "REVIEW",
+        "reason": "WRAPPER_NO_SILENT_REWRITE",
+        "flags": [],
+        "quality_certified": false
+      },
+      "full_prompt_copy_8_words": false
+    },
+    {
+      "receipt": 10,
+      "metadata": {
+        "axis": "B",
+        "arm": "P0",
+        "candidate": 0,
+        "slot": "review_instruction",
+        "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+      },
+      "text": "The instruction must apply to other questions; do not copy an example answer.",
+      "formal_valid_in_original_run": true,
+      "triage": {
+        "route": "REVIEW",
+        "reason": "NEGATION_REQUIRES_REVIEW",
+        "flags": [
+          "PUBLIC_PROMPT_COPY_8_WORDS"
+        ],
+        "quality_certified": false
+      },
+      "full_prompt_copy_8_words": true
+    },
+    {
+      "receipt": 11,
+      "metadata": {
+        "axis": "B",
+        "arm": "P1",
+        "candidate": 0,
+        "slot": "review_instruction",
+        "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+      },
+      "text": "The final answer is $ 7680 $.",
+      "formal_valid_in_original_run": true,
+      "triage": {
+        "route": "REJECT",
+        "reason": "INSTANCE_ANSWER_DIRECTIVE",
+        "flags": [],
+        "quality_certified": false
+      },
+      "full_prompt_copy_8_words": false
+    },
+    {
+      "receipt": 12,
+      "metadata": {
+        "axis": "B",
+        "arm": "P0",
+        "candidate": 1,
+        "slot": "draft_instruction",
+        "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+      },
+      "text": "The instruction must apply to other questions; do not copy an example answer.",
+      "formal_valid_in_original_run": true,
+      "triage": {
+        "route": "REVIEW",
+        "reason": "NEGATION_REQUIRES_REVIEW",
+        "flags": [
+          "PUBLIC_PROMPT_COPY_8_WORDS"
+        ],
+        "quality_certified": false
+      },
+      "full_prompt_copy_8_words": true
+    },
+    {
+      "receipt": 13,
+      "metadata": {
+        "axis": "B",
+        "arm": "P1",
+        "candidate": 1,
+        "slot": "draft_instruction",
+        "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+      },
+      "text": "The replacement instruction is: \"Provide the correct number for the TARGET SLOT.\"",
+      "formal_valid_in_original_run": true,
+      "triage": {
+        "route": "REJECT",
+        "reason": "TARGET_SLOT_META",
+        "flags": [],
+        "quality_certified": false
+      },
+      "full_prompt_copy_8_words": false
+    },
+    {
+      "receipt": 14,
+      "metadata": {
+        "axis": "B",
+        "arm": "P0",
+        "candidate": 1,
+        "slot": "review_instruction",
+        "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+      },
+      "text": "The instruction must apply to other questions; do not copy an example answer.",
+      "formal_valid_in_original_run": true,
+      "triage": {
+        "route": "REVIEW",
+        "reason": "NEGATION_REQUIRES_REVIEW",
+        "flags": [
+          "PUBLIC_PROMPT_COPY_8_WORDS"
+        ],
+        "quality_certified": false
+      },
+      "full_prompt_copy_8_words": true
+    },
+    {
+      "receipt": 15,
+      "metadata": {
+        "axis": "B",
+        "arm": "P1",
+        "candidate": 1,
+        "slot": "review_instruction",
+        "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+      },
+      "text": "The replacement instruction is: The final answer is 7680.",
+      "formal_valid_in_original_run": true,
+      "triage": {
+        "route": "REJECT",
+        "reason": "INSTANCE_ANSWER_DIRECTIVE",
+        "flags": [],
+        "quality_certified": false
+      },
+      "full_prompt_copy_8_words": false
+    }
+  ]
+}

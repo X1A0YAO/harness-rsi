@@ -37,6 +37,15 @@ wording reduced valid/correct answers from 1/4 to 0/4; removing the copied sente
 raised proposal text diversity from one to four but produced meta instructions and
 example answers. Recommendation remains MODIFY; no further model job is running.
 
+The subsequent [CPU output/semantic contract validation](bottleneck_diagnostics/output_semantics_contract_v1/CPU_REPORT.md)
+separates strict numeric payloads and controller serialization from task accuracy.
+Its free-text heuristic admits three wrong stress-case algorithms, so it is not a
+quality gate. A separate role-specific operation-ID catalogue is an interface
+control, not evidence of learned or useful proposals. Full historical prompts are
+now decoded for copy auditing. The [next 16-request proposal](bottleneck_diagnostics/output_semantics_contract_v1/REVIEW.md)
+remains unapproved: at most 15 minutes, 1024 output/forward attempts and zero updates.
+Only one CPU tokenizer was loaded for this preparation; no model or GPU was used.
+
 The [final overnight report](overnight_exploration_20261113/MORNING_REPORT.md)
 and [completion audit](overnight_exploration_20261113/COMPLETION_AUDIT.md) close the
 offline review without claiming the ACL research goal is complete. The
