@@ -1,0 +1,9 @@
+{
+  "scope_sha256": "1832a221ee2427d87bc3638e644fda4bc12965fb75d573850d9bc77894479544",
+  "global_start_unix": 1794630449.0,
+  "deadline_unix": 1794632249.0,
+  "remaining_seconds": 1671.5304546356201,
+  "wrapper_source_sha256": "2bdfec5d6c9029ad36ef1113ecd889e73c4c839e9fa5772cb79323723b934cc3",
+  "frozen_source_checks": 36,
+  "no_source_modifications": true
+}

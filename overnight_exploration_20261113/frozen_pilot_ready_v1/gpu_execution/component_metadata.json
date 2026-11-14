@@ -1,0 +1,13 @@
+{
+  "mode": "REAL",
+  "metadata": {
+    "kind": "REAL_QWEN3_NF4_FROZEN",
+    "GPU_name": "NVIDIA GeForce RTX 4060 Ti",
+    "GPU_total_bytes": 8585216000,
+    "GPU_free_before_load": 7406092288
+  },
+  "codec_identity": "967805d3b21212e08d8cc7f4a4534e61e04d38cb61bf0a9ae91dfd2ea27210d1",
+  "tokenizer_loads": 1,
+  "actual_language_model_loads": 1,
+  "model_weight_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e"
+}

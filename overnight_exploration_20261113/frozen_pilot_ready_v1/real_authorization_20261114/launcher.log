@@ -1,0 +1,1 @@
+{"status": "STOP_NO_RETRY", "error": "TimeoutExpired(['powershell.exe', '-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-File', 'D:\\\\Proj\\\\harness-rsi\\\\bottleneck_diagnostics\\\\resource_load_v1\\\\host_snapshot.ps1'], 0.01)"}

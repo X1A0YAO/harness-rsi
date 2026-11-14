@@ -1,0 +1,20 @@
+{
+  "approved": true,
+  "kind": "USER_EXPLICIT_NEW_GPU_SCOPE",
+  "scope_sha256": "1832a221ee2427d87bc3638e644fda4bc12965fb75d573850d9bc77894479544",
+  "approval_reference": {
+    "source_thread_id": "01a1d340-7fed-7a21-84ca-544dd438c3f7",
+    "transport": "codex_delegation user quote supplied to main thread",
+    "user_verbatim": "\u8ba9\u4e3b\u804a\u5929\u7ee7\u7eed\u505a\u8fd9\u4e2a30\u5206\u949f\u7684\u771f\u5b9e\u4efb\u52a1\u80fd\u529b\u63a2\u9488\uff0c\u540c\u4e001.7B\u3001\u6700\u591a64\u4e2a\u6a21\u578b\u8bf7\u6c42\u3001\u4e0d\u8bad\u7ec3\uff0c\u5931\u8d25\u5c31\u505c\u6b62\u3002\u5b8c\u6210\u540e\u544a\u8bc9\u6211\u80fd\u5426\u8fdb\u5165\u771f\u5b9eHarness\u5bf9\u7167\u5b9e\u9a8c\u3002",
+    "received_date_Asia_Shanghai": "2026-11-14",
+    "review_sha256": "10e6d93df94da31ab30cd3b5061bcf2f137eadd118dbaacedb2d3a7a2efe6a63"
+  },
+  "global_start_utc": "2026-11-14T04:27:29Z",
+  "global_deadline_utc": "2026-11-14T04:57:29Z",
+  "cleanup_seconds": 10,
+  "updates": 0,
+  "backwards": 0,
+  "paid_API_calls": 0,
+  "no_retry": true,
+  "does_not_authorize_original_long_training_or_large_harness_comparison": true
+}

@@ -1,0 +1,12 @@
+{
+  "observed_utc": "2026-11-14T04:28:25Z",
+  "name": "NVIDIA GeForce RTX 4060 Ti",
+  "total_MiB": 8188,
+  "used_MiB": 1314,
+  "free_MiB": 6636,
+  "utilization_percent": 18,
+  "inventory": "Desktop apps; no project/Python model process",
+  "per_process_memory": "N/A under WDDM; not claimed as measured per-process allocation",
+  "windows_python_workers": 0,
+  "wsl_other_python_workers": 0
+}

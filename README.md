@@ -4,8 +4,9 @@ This project is located at `D:\Proj\harness-rsi`
 (`/mnt/d/Proj/harness-rsi` in WSL2). Its sibling `weight-space-rsi` is a separate project.
 
 The goal is a reproducible ACL research paper on reinforcement learning for harness
-improvement. Current evidence is a **synthetic pilot**, not a completed paper or a
-validated real-Harness method. The recommendation remains **MODIFY**.
+improvement. Evidence includes synthetic pilots and a small frozen-model real-task
+diagnostic, not a completed paper or a validated learned real-Harness method.
+The recommendation remains **MODIFY**.
 
 The current [research route v2](RESEARCH_ROUTE.md) asks **when component attribution
 is worth its cost, and whether the Proposer learns transferable harness improvement**.
@@ -16,11 +17,19 @@ The subsequent [six-hour comparison](bottleneck_diagnostics/optimizer_history_ex
 stopped after 16 Exact-J updates at its frozen numerical gate, with no complete
 paired long-training seed; it has not been resumed.
 
+The separately authorised [2026-11-14 real-task probe](overnight_exploration_20261113/frozen_pilot_ready_v1/REAL_REPORT_20261114.md)
+used one frozen Qwen3-1.7B load, 44 generations and four sequence-score replays,
+with zero updates. Its worker completed 28 episodes, but the controller failed a
+final 10ms host-telemetry query: overall **STOP_NO_RETRY**, no rerun. Parent query
+accuracy was 2/4; manual was 0/4; all four proposed slots repeated one prompt
+sentence. These observations do not establish useful proposal diversity or RL
+effectiveness, so formal Harness comparisons remain pending.
+
 The [final overnight report](overnight_exploration_20261113/MORNING_REPORT.md)
 and [completion audit](overnight_exploration_20261113/COMPLETION_AUDIT.md) close the
 offline review without claiming the ACL research goal is complete. The
-night heartbeat was paused after delivery; the next concrete model scope awaits
-review, and the original failed run remains terminal. The
+night heartbeat was paused after delivery; the later separately approved probe
+above did not resume the original failed run. The
 [feedback-v2 input contract](overnight_exploration_20261113/gsm8k_feedback_v2/REPORT.md)
 has a 933-token actor envelope and preserves the earlier overflow evidence. The
 [generation core](overnight_exploration_20261113/generation_backend_cpu_v1/REPORT.md)
@@ -31,7 +40,8 @@ cleanup. Its read-only memory observation grants no GPU execution permission.
 The [assembled worker](overnight_exploration_20261113/frozen_pilot_ready_v1/REPORT.md)
 passes one real-tokenizer/scripted-logit CPU workflow: 52 mock generations plus
 4 score replays, with denied REAL defaults and no model/GPU load. The proposed
-future budget explicitly includes those replays; its approval remains false.
+budget explicitly includes those replays. Its historical default-deny template
+remains false; the separate real-run authorisation is preserved with that run.
 An [exact budget-boundary diagnostic](overnight_exploration_20261113/budget_stopping_cpu_v1/REPORT.md)
 separates action-dependent censoring from random-denominator bias in 216 finite
 artificial cases. It supplies protocol checks, without model-learning evidence.
