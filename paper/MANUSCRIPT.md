@@ -398,6 +398,18 @@ are preparation artifacts rather than performance or novelty evidence.
 
 #### Frozen-model task diagnostics and interface readiness
 
+A separate metadata exposure audit maps all 76 historical generation requests to
+the frozen candidate task IDs: 56 Executor and 20 Proposer requests involve eight
+distinct pilot IDs, with Proposer metadata restricted to four support IDs. The
+four pilot query IDs come from the official training split. None of the 64
+candidate official-test IDs occurs in these recorded request ID lists. This is
+not a pretraining-decontamination, arbitrary-prompt-isolation or human-blindness
+claim. A prospective role-by-purpose contract rejects evaluation IDs presented as
+training/support feedback; its 2,464 offline decisions do not establish security
+isolation or authorize a model run. The pilot remains development evidence, and
+official test membership does not imply task-family OOD. See the
+[exposure audit and access limits](split_exposure_20261114/REPORT.md).
+
 Three separately authorized, zero-update Qwen3-1.7B probes supply limited real-task
 observations, not a learned-harness benchmark. A read-only recount of 52 saved
 artifacts distinguishes 76 generations and four sequence-score replays (80

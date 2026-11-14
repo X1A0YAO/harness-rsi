@@ -1,0 +1,46 @@
+--- before/paper/MANUSCRIPT.md
++++ paper/MANUSCRIPT.md
+@@ -398,6 +398,18 @@
+ 
+ #### Frozen-model task diagnostics and interface readiness
+ 
++A separate metadata exposure audit maps all 76 historical generation requests to
++the frozen candidate task IDs: 56 Executor and 20 Proposer requests involve eight
++distinct pilot IDs, with Proposer metadata restricted to four support IDs. The
++four pilot query IDs come from the official training split. None of the 64
++candidate official-test IDs occurs in these recorded request ID lists. This is
++not a pretraining-decontamination, arbitrary-prompt-isolation or human-blindness
++claim. A prospective role-by-purpose contract rejects evaluation IDs presented as
++training/support feedback; its 2,464 offline decisions do not establish security
++isolation or authorize a model run. The pilot remains development evidence, and
++official test membership does not imply task-family OOD. See the
++[exposure audit and access limits](split_exposure_20261114/REPORT.md).
++
+ Three separately authorized, zero-update Qwen3-1.7B probes supply limited real-task
+ observations, not a learned-harness benchmark. A read-only recount of 52 saved
+ artifacts distinguishes 76 generations and four sequence-score replays (80
+--- before/paper/EVIDENCE_LEDGER.md
++++ paper/EVIDENCE_LEDGER.md
+@@ -34,6 +34,7 @@
+ | Full/Sparse identity validates any sequence-score implementation | 27 finite sequence policies: HT identity holds for both raw-sum and biased token-average Full | False in general; same estimator mean does not identify the correct policy-gradient target |
+ | Whole-component credit survives variable length and independent fallback | Exact raw-sum/EOS/effective-mapping gate, 675 artificial pairs; shared five-dimensional parameter scores | Supported for stated finite policy; no actual Qwen/KL/PPO validation or training evidence |
+ | Fixed model can execute a draft/review language-task probe | Three saved probes, 76 generations plus 4 sequence replays; first controller failed closeout, later two complete | Limited engineering and task observations; no learned policy comparison or independent three-seed evidence |
++| Existing pilot query demonstrates held-out task-family transfer | Request ID inventory: eight pilot IDs from official train, four used as query; 64 candidate official-test IDs not in recorded generation ID lists | False; development evidence only. No pretraining decontamination, arbitrary-prompt isolation or OOD claim |
+ | Prompt/interface fixes already establish usable proposals | Copied-sentence deletion raises raw diversity, strict operation IDs accept 1/4, numeric-only accepts 0/4 | No useful proposal improvement established; accepted IDs not task-evaluated, strong output confounds remain |
+ | Repaired factorial implementation establishes model capability | 55 Python syntax checks and 92 CPU controls, actual worker body with labelled stubs | False; real factorial requests remain 0 pending review |
+ | Method improves real Harness / coding tasks / OOD generalization | Frozen-model task diagnostics only; no cost-matched learned-harness or transfer comparison | Missing |
+--- before/paper/NEXT_STAGE_REVIEW.md
++++ paper/NEXT_STAGE_REVIEW.md
+@@ -7,6 +7,12 @@
+ The [saved-evidence refresh](real_task_evidence_20261114/REPORT.md) separates actual
+ task/format observations from untested learning and transfer claims. No document
+ update or CPU pass authorizes a model load, training, or a larger experiment.
++
++The [task-ID exposure and access review](split_exposure_20261114/REPORT.md) further
++distinguishes the existing four official-train pilot queries from the 64 candidate
++official-test IDs absent from recorded generation metadata. Its reference access
++contract is preparation only; integrate and audit information flow before any
++later learned-harness benchmark, without changing the pending 16-request scope.
+ 
+ **Route update v2 (2026-11-13):** the human-directed RESEARCH_ROUTE.md places
+ same-model/interface supervised and exact-reward positive controls first; see

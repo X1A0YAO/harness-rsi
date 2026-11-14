@@ -1,0 +1,24 @@
+{
+  "source_sha256": {
+    "overnight_exploration_20261113/gsm8k_candidate_v1/CANDIDATE_SPLITS.json": "06c038d25416cfeb596f2f69013a601d9731a6862ee6cbbda4b70ac535079a19",
+    "paper/split_exposure_20261114/access_contract.py": "e0cfeed907d3e672b9b859fff4de47ba38fb8d711bda09a1a205fddea72f91bb",
+    "paper/split_exposure_20261114/audit.py": "57c50bdf6fa6587c4bf40bd4fa8e4107f5a801b9ca89bed9da6f620605782db1",
+    "overnight_exploration_20261113/frozen_pilot_ready_v1/gpu_execution/flow/requests.jsonl": "8247784bb507c9b711b3d996602595210fa760ed3053694634c12578bf2ea00e",
+    "overnight_exploration_20261113/frozen_pilot_ready_v1/gpu_execution/worker_summary.json": "3ea4f92b7172f6d58e9a46750c6b7e89416b9a46d11279c5c5a60621b677ff0b",
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/prepared_requests.json": "7ae214abe2022278b1428ce7a7e443871c502d010234639247d0d0def6c63469",
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/worker_summary.json": "8e142f654e6dd797bc2d10d9b316e00057d59c470e4a9f2f2ac4c42cb7700d93",
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/prepared_requests.json": "4b0d568013261960e0d209cef55d34bcf15187144cbad03df217c9e34ed08c3c",
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/worker_summary.json": "d645224f0f4290ce25b112a4c377dbd1045e5eea3ac1e5412f2e1265cdeaca54",
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/summary.json": "465430c23723b75dd6f12ea3b624da0c9e202a38f77ea7cc7288ba2eea2e87c6",
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/summary.json": "3be6f29130304d8675d03e3a925f7069c3c7d627565fab6e66f312a8922084bf"
+  },
+  "budget": {
+    "wall_seconds": 60,
+    "model_loads": 0,
+    "GPU_calls": 0,
+    "tokenizer_loads": 0,
+    "new_task_scores": 0,
+    "paid_API_calls": 0
+  },
+  "scope": "ID/group metadata and saved request membership; no question/gold inspection or model execution"
+}

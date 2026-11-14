@@ -8,6 +8,13 @@ improvement. Evidence includes synthetic pilots and a small frozen-model real-ta
 diagnostic, not a completed paper or a validated learned real-Harness method.
 The recommendation remains **MODIFY**.
 
+The [task exposure/access audit](paper/split_exposure_20261114/REPORT.md) maps the
+76 recorded generations to eight pilot task IDs; the four pilot queries are from
+official train. No candidate official-test ID occurs in those recorded request
+lists, which does not prove decontamination or arbitrary-prompt isolation. A
+2,464-decision offline role/purpose contract rejects query IDs disguised as
+training feedback. No model/scoring work occurred; the real diagnostic awaits review.
+
 The [saved real-task evidence refresh](paper/real_task_evidence_20261114/REPORT.md)
 recounts 52 source artifacts and updates the manuscript's outdated no-inference
 wording. Three historical frozen-model probes contain 76 generations plus four

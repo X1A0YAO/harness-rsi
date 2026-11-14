@@ -8,6 +8,12 @@ The [saved-evidence refresh](real_task_evidence_20261114/REPORT.md) separates ac
 task/format observations from untested learning and transfer claims. No document
 update or CPU pass authorizes a model load, training, or a larger experiment.
 
+The [task-ID exposure and access review](split_exposure_20261114/REPORT.md) further
+distinguishes the existing four official-train pilot queries from the 64 candidate
+official-test IDs absent from recorded generation metadata. Its reference access
+contract is preparation only; integrate and audit information flow before any
+later learned-harness benchmark, without changing the pending 16-request scope.
+
 **Route update v2 (2026-11-13):** the human-directed RESEARCH_ROUTE.md places
 same-model/interface supervised and exact-reward positive controls first; see
 BOTTLENECK_DIAGNOSTICS_PREREG.md. The residual-credit CPU gate below remains a

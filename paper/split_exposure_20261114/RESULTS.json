@@ -1,0 +1,90 @@
+{
+  "status": "PASS_METADATA_EXPOSURE_AND_OFFLINE_CONTRACT",
+  "source_checks": {
+    "overnight_exploration_20261113/gsm8k_candidate_v1/CANDIDATE_SPLITS.json": true,
+    "paper/split_exposure_20261114/access_contract.py": true,
+    "paper/split_exposure_20261114/audit.py": true,
+    "overnight_exploration_20261113/frozen_pilot_ready_v1/gpu_execution/flow/requests.jsonl": true,
+    "overnight_exploration_20261113/frozen_pilot_ready_v1/gpu_execution/worker_summary.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/prepared_requests.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/worker_summary.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/prepared_requests.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/worker_summary.json": true,
+    "bottleneck_diagnostics/format_proposer_probe_v1/real_execution_20261114/flow/summary.json": true,
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/summary.json": true
+  },
+  "split_counts": {
+    "pilot": {
+      "candidate_groups": 16,
+      "candidate_IDs": 16,
+      "IDs_in_recorded_generations": [
+        "gsm8k/train/01444",
+        "gsm8k/train/01729",
+        "gsm8k/train/02089",
+        "gsm8k/train/02403",
+        "gsm8k/train/02635",
+        "gsm8k/train/02869",
+        "gsm8k/train/03992",
+        "gsm8k/train/06053"
+      ],
+      "IDs_not_in_recorded_generations": 8
+    },
+    "train": {
+      "candidate_groups": 64,
+      "candidate_IDs": 64,
+      "IDs_in_recorded_generations": [],
+      "IDs_not_in_recorded_generations": 64
+    },
+    "dev": {
+      "candidate_groups": 16,
+      "candidate_IDs": 16,
+      "IDs_in_recorded_generations": [],
+      "IDs_not_in_recorded_generations": 16
+    },
+    "transfer_support": {
+      "candidate_groups": 16,
+      "candidate_IDs": 16,
+      "IDs_in_recorded_generations": [],
+      "IDs_not_in_recorded_generations": 16
+    },
+    "iid_query": {
+      "candidate_groups": 32,
+      "candidate_IDs": 32,
+      "IDs_in_recorded_generations": [],
+      "IDs_not_in_recorded_generations": 32
+    },
+    "transfer_query": {
+      "candidate_groups": 32,
+      "candidate_IDs": 32,
+      "IDs_in_recorded_generations": [],
+      "IDs_not_in_recorded_generations": 32
+    }
+  },
+  "generation_request_role_counts": {
+    "executor": 56,
+    "proposer": 20
+  },
+  "distinct_recorded_task_IDs": 8,
+  "proposer_distinct_task_IDs": 4,
+  "official_test_IDs_in_recorded_generations": 0,
+  "score_replays": 4,
+  "access_decisions": 2464,
+  "allowed": 252,
+  "denied": 2212,
+  "adversarial_rejections": 6,
+  "new_model_loads": 0,
+  "new_GPU_calls": 0,
+  "new_tokenizer_loads": 0,
+  "new_task_scores": 0,
+  "new_training_updates": 0,
+  "paid_API_calls": 0,
+  "elapsed_seconds": 0.13531984500000016,
+  "run_authorization": false,
+  "limits": [
+    "Declared task IDs do not prove arbitrary prompt-content isolation",
+    "No pretraining decontamination or human blindness claim",
+    "Official test membership is not task-family OOD",
+    "Reference API not integrated into REAL worker; no new runner or scale authorization",
+    "Pilot queries are development evidence from the official training split, not final tests"
+  ]
+}
