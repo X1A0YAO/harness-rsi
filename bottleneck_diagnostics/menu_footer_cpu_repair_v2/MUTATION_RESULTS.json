@@ -1,0 +1,42 @@
+{
+  "all_four_rejected": true,
+  "cases": [
+    {
+      "name": "one_token_changed",
+      "first_difference": {
+        "path": "$[0]['input_ids'][0]",
+        "kind": "VALUE",
+        "actual": 151645,
+        "expected": 151644
+      }
+    },
+    {
+      "name": "condition_order_changed",
+      "first_difference": {
+        "path": "$[0]['condition_order'][0][0]",
+        "kind": "VALUE",
+        "actual": 1,
+        "expected": 0
+      }
+    },
+    {
+      "name": "meaning_whitespace_changed",
+      "first_difference": {
+        "path": "$[0]['catalogue_items_unchanged'][0][1]",
+        "kind": "VALUE",
+        "actual": "Solve the problem and give the final number. ",
+        "expected": "Solve the problem and give the final number."
+      }
+    },
+    {
+      "name": "bool_is_not_integer",
+      "first_difference": {
+        "path": "$[0]['receipt']",
+        "kind": "TYPE",
+        "actual_type": "bool",
+        "expected_type": "int"
+      }
+    }
+  ],
+  "not_model_results": true
+}

@@ -15,6 +15,13 @@ the actual regenerated inputs were not saved, so other differences are not ruled
 out. No memory admission, model load, GPU request, update or retry occurred. The
 failure code and full logs are preserved; all four model conditions remain unmeasured.
 
+The [separate CPU repair](bottleneck_diagnostics/menu_footer_cpu_repair_v2/REPORT.md)
+passes 80 controls. All 16 rebuilt requests and token IDs match the frozen inputs;
+28 proof differences are tuple/list representations, with zero content differences
+after normalization. Four content/type mutations are rejected with durable diff
+logs. The failed version remains intact. This repair has no REAL loading entry
+point: no model/GPU/training work occurred, and recovery awaits user review.
+
 The current [research route v2](RESEARCH_ROUTE.md) asks **when component attribution
 is worth its cost, and whether the Proposer learns transferable harness improvement**.
 Later [same-model positive controls](bottleneck_diagnostics/resume_seed42_v1/REPORT.md)

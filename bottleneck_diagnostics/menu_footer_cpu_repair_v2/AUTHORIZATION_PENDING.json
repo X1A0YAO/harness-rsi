@@ -1,0 +1,5 @@
+{
+  "approved": false,
+  "kind": "CPU_ONLY_REPAIR_REAL_DENIED",
+  "note": "No REAL execution authorization in this version."
+}
