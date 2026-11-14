@@ -1,0 +1,88 @@
+--- before/paper/MANUSCRIPT.md
++++ paper/MANUSCRIPT.md
+@@ -410,7 +410,7 @@
+ official test membership does not imply task-family OOD. See the
+ [exposure audit and access limits](split_exposure_20261114/REPORT.md).
+ 
+-Three separately authorized, zero-update Qwen3-1.7B probes supply limited real-task
++The first three separately authorized, zero-update Qwen3-1.7B probes supply limited real-task
+ observations, not a learned-harness benchmark. A read-only recount of 52 saved
+ artifacts distinguishes 76 generations and four sequence-score replays (80
+ high-level requests across three model loads), with zero training updates. These
+@@ -438,13 +438,24 @@
+ the toy learning ranking. Do not pool the different interfaces as one accuracy
+ estimate or treat repeated baseline streams as independent trials.
+ 
+-The next menu-display by footer-consistency factorial has no model observations.
+-Its repaired worker passes 92 CPU controls after syntax checks of all nine new
+-Python files and dependencies (55 files); success and failure paths use labelled
+-CPU stubs. Intermediate syntax and import-isolation failures are retained. The
+-CPU pass is engineering evidence only; the 16-request real diagnostic awaits user
+-review, and neither actual task utility nor transferable proposer learning follows
+-from it. See the [CPU repair report](../bottleneck_diagnostics/menu_footer_worker_cpu_v5/REPORT.md).
++A subsequently authorized menu-display by footer-consistency factorial completes
++16 real requests after the 92-control CPU repair (55 syntax-checked files). The
++original inline-menu/conflicting-footer cell has 1/4 strict whole-ID compliance;
++separating IDs from descriptions, making the footer ID-consistent, or combining
++both each yields 4/4 on the four matched streams. Each factor rescues three of
++eight pairs without regression, entirely when the other factor remains at its
++original level; the rate interaction is -0.75. This is a descriptive overlapping
++rescue, not a significance claim or an additive benefit of combining interventions.
++The combined cell has non-BASE choices in both slots; the separated-menu-only
++cell instead retains BASE for both draft requests. All four original-cell ID
++sequences reproduce the earlier probe, and local RNG states match within streams.
++
++All16 terminate with EOS, using125 output tokens and209.58s including admission
++and successful controller closeout. No task is executed under a chosen operation,
++no VALUE/Executor output gate is retested, and no parameters are updated. The
++predeclared combined interface gate passes, but utility, credit-learning efficiency
++and transfer remain unmeasured. Earlier syntax/import-isolation failures stay
++preserved. See the [complete factorial report](../bottleneck_diagnostics/menu_footer_real_execution_v6/REPORT.md).
+ 
+ ### 6.2 Execution-graph reuse and the cost estimand
+ 
+--- before/paper/EVIDENCE_LEDGER.md
++++ paper/EVIDENCE_LEDGER.md
+@@ -10,8 +10,9 @@
+ 
+ 2026-11-14 evidence refresh: three later frozen-model task probes are now recorded
+ from saved artifacts. They contain real generations and task/interface observations,
+-but zero learned real-harness evaluation. The repaired 16-request factorial worker
+-has passed CPU checks only and still awaits user review for model execution.
++but zero learned real-harness evaluation. The subsequently approved 16-request
++factorial now completes: combined strict-ID gate4/4, zero task executions or updates.
++Its interface result does not supply the missing learning/utility/transfer evidence.
+ 
+ This is the current claim register, not a declaration that an ACL paper is ready.
+ The latest empirical evidence is the saved local artifact, not earlier research intent.
+@@ -37,7 +38,7 @@
+ | Fixed model can execute a draft/review language-task probe | Three saved probes, 76 generations plus 4 sequence replays; first controller failed closeout, later two complete | Limited engineering and task observations; no learned policy comparison or independent three-seed evidence |
+ | Existing pilot query demonstrates held-out task-family transfer | Request ID inventory: eight pilot IDs from official train, four used as query; 64 candidate official-test IDs not in recorded generation ID lists | False; development evidence only. No pretraining decontamination, arbitrary-prompt isolation or OOD claim |
+ | Prompt/interface fixes already establish usable proposals | Copied-sentence deletion raises raw diversity, strict operation IDs accept 1/4, numeric-only accepts 0/4 | No useful proposal improvement established; accepted IDs not task-evaluated, strong output confounds remain |
+-| Repaired factorial implementation establishes model capability | 55 Python syntax checks and 92 CPU controls, actual worker body with labelled stubs | False; real factorial requests remain 0 pending review |
++| Menu/footer changes improve strict-ID compliance on frozen streams | Subsequent16-request REAL factorial: original1/4, each changed cell4/4; paired RNG; combined non-BASE choices in both slots | Supported descriptive interface result on four streams/seed42 only; no operation task utility or learned improvement |
+ | Method improves real Harness / coding tasks / OOD generalization | Frozen-model task diagnostics only; no cost-matched learned-harness or transfer comparison | Missing |
+ | Novel ACL-level method or publishable empirical result | Prior baselines overlap; synthetic learning evidence, frozen-model interface probes, one complete round3 seed | Not established |
+ 
+--- before/paper/NEXT_STAGE_REVIEW.md
++++ paper/NEXT_STAGE_REVIEW.md
+@@ -1,12 +1,15 @@
+ # Next-stage review package — not executed
+ 
+ **Current pointer (2026-11-14):** the historical residual proposal below is not
+-the immediate next model stage. The real menu-display × footer-consistency
+-diagnostic remains unexecuted and awaits user review after the
+-[92-control worker CPU repair](../bottleneck_diagnostics/menu_footer_worker_cpu_v5/REPORT.md).
++the immediate next model stage. The subsequently authorized
++[16-request menu/footer diagnostic](../bottleneck_diagnostics/menu_footer_real_execution_v6/REPORT.md)
++completes after the92-control repair: original1/4 and each changed cell4/4, with
++the combined interface gate passing. Executor output/actual task utility remain
++separate gates. A later, separately bounded overnight authorization permits small
++probes under its persistent ledger; it does not approve a formal large experiment.
+ The [saved-evidence refresh](real_task_evidence_20261114/REPORT.md) separates actual
+ task/format observations from untested learning and transfer claims. No document
+-update or CPU pass authorizes a model load, training, or a larger experiment.
++update or CPU pass by itself authorizes a model load, training, or a larger experiment.
+ 
+ The [task-ID exposure and access review](split_exposure_20261114/REPORT.md) further
+ distinguishes the existing four official-train pilot queries from the 64 candidate

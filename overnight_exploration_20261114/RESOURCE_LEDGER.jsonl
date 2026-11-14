@@ -1,0 +1,1 @@
+{"sequence":0,"event":"NIGHT_AUTHORIZED","date":"2026-11-14","extra_budget":{"probes":4,"per_probe_wall_seconds":1800,"total_wall_seconds":7200,"requests":256,"new_tokens":131072,"updates":96},"main16_excluded":true,"extra_usage":{"probes_started":0,"wall_seconds":0,"requests":0,"new_tokens":0,"updates":0},"active_run":null}

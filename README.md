@@ -8,6 +8,16 @@ improvement. Evidence includes synthetic pilots and a small frozen-model real-ta
 diagnostic, not a completed paper or a validated learned real-Harness method.
 The recommendation remains **MODIFY**.
 
+The latest [16-request REAL menu/footer factorial](bottleneck_diagnostics/menu_footer_real_execution_v6/REPORT.md)
+is COMPLETE: strict whole-ID compliance is1/4 in the original cell and4/4 in
+each changed cell; the combined non-BASE/slot gate passes. One model load,125
+output tokens,209.58s and zero updates/retries. This establishes a limited
+interface improvement, with no operation task-utility or learning result.
+The separately authorized [2026-11-14 overnight ledger](overnight_exploration_20261114/WORK_LOG.md)
+tracks any additional small probes. Historical waiting/zero-run statements below
+record earlier snapshots; they do not override this completed run or authorize
+large experiments.
+
 The [state-conditioned query bound](paper/state_query_bound_20261114/REPORT.md)
 tests whether context-specific purchasing rescues the saved control families.
 All 70 specified panels choose no queries against an equally flexible cheap

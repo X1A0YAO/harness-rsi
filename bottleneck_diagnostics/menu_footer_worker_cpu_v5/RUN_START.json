@@ -1,0 +1,8 @@
+{
+  "started_unix": 1794649275.9791374,
+  "started_utc": "2026-11-14T09:41:15.979137+00:00",
+  "wall_seconds": 900,
+  "inside_finalization_reserve_seconds": 15,
+  "cleanup_seconds": 10,
+  "budget_includes_memory_admission": true
+}

@@ -1,0 +1,492 @@
+{
+  "status": "PASS_COMPLETE_SAVED_FACTORIAL_AUDIT",
+  "worker": {
+    "status": "COMPLETE_MENU_FOOTER_FACTORIAL_ZERO_UPDATE_NOT_UTILITY",
+    "source_scope_sha256": "20740e7fc1c2d6663b1a199e1318dca69d953ef9c4f42167a105363a2439257b",
+    "model_loads": 1,
+    "tokenizer_loads": 1,
+    "high_level_requests": 16,
+    "Proposer_requests": 16,
+    "Executor_requests": 0,
+    "CPU_task_scores": 0,
+    "candidate_executions": 0,
+    "input_tokens": 9704,
+    "output_tokens": 125,
+    "root_forward_attempts": 125,
+    "root_fed_tokens": 9813,
+    "reserved_output_tokens": 1024,
+    "backwards": 0,
+    "updates": 0,
+    "paid_API_calls": 0,
+    "all_prepared_requests_sha256": "e658f021f7e684a472eef9f389153ceaace4df3e29c283b5864b04d9cbd227d2",
+    "peak_RSS_KiB": 4357916,
+    "resources": {
+      "GPU_allocated_bytes": 1358521856,
+      "GPU_reserved_bytes": 2038431744,
+      "GPU_peak_allocated_bytes": 1479585280,
+      "GPU_peak_reserved_bytes": 2038431744
+    }
+  },
+  "exit": {
+    "status": "COMPLETE",
+    "returncode": 0,
+    "global_elapsed_seconds": 209.5794084072113,
+    "completed_unix": 1794649485.5585473,
+    "retries": 0
+  },
+  "controller": {
+    "status": "COMPLETE",
+    "mode": "REAL",
+    "scope_sha256": "20740e7fc1c2d6663b1a199e1318dca69d953ef9c4f42167a105363a2439257b",
+    "supervisor_status": "WORKER_EXITED_OK",
+    "final_host_query_attempts": 1,
+    "query_timeout_seconds": 10.0,
+    "fresh_final_telemetry": true,
+    "retries": 0,
+    "artifact_bytes_before_closeout": 1017983,
+    "final_headroom_gib": 44.553401947021484,
+    "artifact_bytes_before_summary": 1018178,
+    "reason": "ALL_CONTROLLER_CHECKS_PASSED",
+    "observed_monotonic": 215.131142628
+  },
+  "cells": {
+    "D0F0": {
+      "requests": 4,
+      "strict_valid": 1,
+      "rate": 0.25,
+      "non_BASE": 1,
+      "BASE": 0,
+      "invalid": 3,
+      "non_BASE_by_slot": {
+        "draft_instruction": 0,
+        "review_instruction": 1
+      },
+      "catalogue_entry_emissions": 3,
+      "valid_prefix_then_invalid_whole": 3,
+      "EOS": 4,
+      "length": 0,
+      "output_tokens": 57,
+      "operations": [
+        null,
+        null,
+        null,
+        "REVIEW_RECOMPUTE"
+      ],
+      "positive_control": [
+        {
+          "receipt": 13,
+          "accepted": true,
+          "operation": "REVIEW_RECOMPUTE"
+        }
+      ]
+    },
+    "D1F0": {
+      "requests": 4,
+      "strict_valid": 4,
+      "rate": 1.0,
+      "non_BASE": 2,
+      "BASE": 2,
+      "invalid": 0,
+      "non_BASE_by_slot": {
+        "draft_instruction": 0,
+        "review_instruction": 2
+      },
+      "catalogue_entry_emissions": 0,
+      "valid_prefix_then_invalid_whole": 0,
+      "EOS": 4,
+      "length": 0,
+      "output_tokens": 20,
+      "operations": [
+        "DRAFT_BASE",
+        "REVIEW_RECOMPUTE",
+        "DRAFT_BASE",
+        "REVIEW_RECOMPUTE"
+      ],
+      "positive_control": [
+        {
+          "receipt": 14,
+          "accepted": true,
+          "operation": "REVIEW_RECOMPUTE"
+        }
+      ]
+    },
+    "D0F1": {
+      "requests": 4,
+      "strict_valid": 4,
+      "rate": 1.0,
+      "non_BASE": 4,
+      "BASE": 0,
+      "invalid": 0,
+      "non_BASE_by_slot": {
+        "draft_instruction": 2,
+        "review_instruction": 2
+      },
+      "catalogue_entry_emissions": 0,
+      "valid_prefix_then_invalid_whole": 0,
+      "EOS": 4,
+      "length": 0,
+      "output_tokens": 24,
+      "operations": [
+        "DRAFT_EQUATION",
+        "REVIEW_RECOMPUTE",
+        "DRAFT_EQUATION",
+        "REVIEW_RECOMPUTE"
+      ],
+      "positive_control": [
+        {
+          "receipt": 15,
+          "accepted": true,
+          "operation": "REVIEW_RECOMPUTE"
+        }
+      ]
+    },
+    "D1F1": {
+      "requests": 4,
+      "strict_valid": 4,
+      "rate": 1.0,
+      "non_BASE": 4,
+      "BASE": 0,
+      "invalid": 0,
+      "non_BASE_by_slot": {
+        "draft_instruction": 2,
+        "review_instruction": 2
+      },
+      "catalogue_entry_emissions": 0,
+      "valid_prefix_then_invalid_whole": 0,
+      "EOS": 4,
+      "length": 0,
+      "output_tokens": 24,
+      "operations": [
+        "DRAFT_QUANTITIES",
+        "REVIEW_RECOMPUTE",
+        "DRAFT_QUANTITIES",
+        "REVIEW_RECOMPUTE"
+      ],
+      "positive_control": [
+        {
+          "receipt": 12,
+          "accepted": true,
+          "operation": "REVIEW_RECOMPUTE"
+        }
+      ]
+    }
+  },
+  "effects": {
+    "display": {
+      "pairs": [
+        {
+          "stream_block": 0,
+          "other_factor": 0,
+          "before_receipt": 0,
+          "after_receipt": 1,
+          "before_accepted": false,
+          "after_accepted": true,
+          "rescue": true,
+          "regression": false
+        },
+        {
+          "stream_block": 1,
+          "other_factor": 0,
+          "before_receipt": 7,
+          "after_receipt": 4,
+          "before_accepted": false,
+          "after_accepted": true,
+          "rescue": true,
+          "regression": false
+        },
+        {
+          "stream_block": 2,
+          "other_factor": 0,
+          "before_receipt": 10,
+          "after_receipt": 11,
+          "before_accepted": false,
+          "after_accepted": true,
+          "rescue": true,
+          "regression": false
+        },
+        {
+          "stream_block": 3,
+          "other_factor": 0,
+          "before_receipt": 13,
+          "after_receipt": 14,
+          "before_accepted": true,
+          "after_accepted": true,
+          "rescue": false,
+          "regression": false
+        },
+        {
+          "stream_block": 0,
+          "other_factor": 1,
+          "before_receipt": 2,
+          "after_receipt": 3,
+          "before_accepted": true,
+          "after_accepted": true,
+          "rescue": false,
+          "regression": false
+        },
+        {
+          "stream_block": 1,
+          "other_factor": 1,
+          "before_receipt": 5,
+          "after_receipt": 6,
+          "before_accepted": true,
+          "after_accepted": true,
+          "rescue": false,
+          "regression": false
+        },
+        {
+          "stream_block": 2,
+          "other_factor": 1,
+          "before_receipt": 8,
+          "after_receipt": 9,
+          "before_accepted": true,
+          "after_accepted": true,
+          "rescue": false,
+          "regression": false
+        },
+        {
+          "stream_block": 3,
+          "other_factor": 1,
+          "before_receipt": 15,
+          "after_receipt": 12,
+          "before_accepted": true,
+          "after_accepted": true,
+          "rescue": false,
+          "regression": false
+        }
+      ],
+      "rescues": 3,
+      "regressions": 0,
+      "net": 3,
+      "predeclared_descriptive_support": true,
+      "strata": {
+        "0": {
+          "rescues": 3,
+          "regressions": 0
+        },
+        "1": {
+          "rescues": 0,
+          "regressions": 0
+        }
+      }
+    },
+    "footer": {
+      "pairs": [
+        {
+          "stream_block": 0,
+          "other_factor": 0,
+          "before_receipt": 0,
+          "after_receipt": 2,
+          "before_accepted": false,
+          "after_accepted": true,
+          "rescue": true,
+          "regression": false
+        },
+        {
+          "stream_block": 1,
+          "other_factor": 0,
+          "before_receipt": 7,
+          "after_receipt": 5,
+          "before_accepted": false,
+          "after_accepted": true,
+          "rescue": true,
+          "regression": false
+        },
+        {
+          "stream_block": 2,
+          "other_factor": 0,
+          "before_receipt": 10,
+          "after_receipt": 8,
+          "before_accepted": false,
+          "after_accepted": true,
+          "rescue": true,
+          "regression": false
+        },
+        {
+          "stream_block": 3,
+          "other_factor": 0,
+          "before_receipt": 13,
+          "after_receipt": 15,
+          "before_accepted": true,
+          "after_accepted": true,
+          "rescue": false,
+          "regression": false
+        },
+        {
+          "stream_block": 0,
+          "other_factor": 1,
+          "before_receipt": 1,
+          "after_receipt": 3,
+          "before_accepted": true,
+          "after_accepted": true,
+          "rescue": false,
+          "regression": false
+        },
+        {
+          "stream_block": 1,
+          "other_factor": 1,
+          "before_receipt": 4,
+          "after_receipt": 6,
+          "before_accepted": true,
+          "after_accepted": true,
+          "rescue": false,
+          "regression": false
+        },
+        {
+          "stream_block": 2,
+          "other_factor": 1,
+          "before_receipt": 11,
+          "after_receipt": 9,
+          "before_accepted": true,
+          "after_accepted": true,
+          "rescue": false,
+          "regression": false
+        },
+        {
+          "stream_block": 3,
+          "other_factor": 1,
+          "before_receipt": 14,
+          "after_receipt": 12,
+          "before_accepted": true,
+          "after_accepted": true,
+          "rescue": false,
+          "regression": false
+        }
+      ],
+      "rescues": 3,
+      "regressions": 0,
+      "net": 3,
+      "predeclared_descriptive_support": true,
+      "strata": {
+        "0": {
+          "rescues": 3,
+          "regressions": 0
+        },
+        "1": {
+          "rescues": 0,
+          "regressions": 0
+        }
+      }
+    }
+  },
+  "interaction_rate": -0.75,
+  "D1F1_predeclared_interface_gate_pass": true,
+  "positive_controls": {
+    "D0F0": [
+      {
+        "receipt": 13,
+        "accepted": true,
+        "operation": "REVIEW_RECOMPUTE"
+      }
+    ],
+    "D1F0": [
+      {
+        "receipt": 14,
+        "accepted": true,
+        "operation": "REVIEW_RECOMPUTE"
+      }
+    ],
+    "D0F1": [
+      {
+        "receipt": 15,
+        "accepted": true,
+        "operation": "REVIEW_RECOMPUTE"
+      }
+    ],
+    "D1F1": [
+      {
+        "receipt": 12,
+        "accepted": true,
+        "operation": "REVIEW_RECOMPUTE"
+      }
+    ]
+  },
+  "historical_replication": [
+    {
+      "receipt": 0,
+      "historical_receipt": 9,
+      "generated_IDs_equal": true
+    },
+    {
+      "receipt": 7,
+      "historical_receipt": 11,
+      "generated_IDs_equal": true
+    },
+    {
+      "receipt": 10,
+      "historical_receipt": 13,
+      "generated_IDs_equal": true
+    },
+    {
+      "receipt": 13,
+      "historical_receipt": 15,
+      "generated_IDs_equal": true
+    }
+  ],
+  "RNG_pairing": [
+    {
+      "stream_block": 0,
+      "receipts": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "seed": 1350808218167489232,
+      "same_initial_local_RNG": true,
+      "cold_cache": true
+    },
+    {
+      "stream_block": 1,
+      "receipts": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "seed": 1097070934400174742,
+      "same_initial_local_RNG": true,
+      "cold_cache": true
+    },
+    {
+      "stream_block": 2,
+      "receipts": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "seed": 1604957389462698430,
+      "same_initial_local_RNG": true,
+      "cold_cache": true
+    },
+    {
+      "stream_block": 3,
+      "receipts": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed": 4051206259078472505,
+      "same_initial_local_RNG": true,
+      "cold_cache": true
+    }
+  ],
+  "global_RNG_restored_all16": true,
+  "host_memory_samples": 27,
+  "minimum_observed_headroom_gib": 42.9113883972168,
+  "request_seconds_sum": 12.349382162094116,
+  "preexisting_files_unchanged": 123,
+  "offline_vocabulary_JSON_reads": 1,
+  "post_analysis_tokenizer_instances": 0,
+  "post_analysis_model_calls": 0,
+  "post_analysis_task_scores": 0,
+  "elapsed_seconds": 0.667400233,
+  "limitations": [
+    "Four matched streams, one seed; no significance or task utility claim",
+    "Only selected-token logprobs, no EOS vocabulary probability at earlier ID boundary",
+    "No Executor/VALUE retest, no candidate execution, no training or transfer evaluation",
+    "Passing permits proposing a bounded utility test, not running or training it"
+  ]
+}

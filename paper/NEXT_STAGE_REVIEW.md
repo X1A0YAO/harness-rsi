@@ -1,12 +1,15 @@
 # Next-stage review package — not executed
 
 **Current pointer (2026-11-14):** the historical residual proposal below is not
-the immediate next model stage. The real menu-display × footer-consistency
-diagnostic remains unexecuted and awaits user review after the
-[92-control worker CPU repair](../bottleneck_diagnostics/menu_footer_worker_cpu_v5/REPORT.md).
+the immediate next model stage. The subsequently authorized
+[16-request menu/footer diagnostic](../bottleneck_diagnostics/menu_footer_real_execution_v6/REPORT.md)
+completes after the92-control repair: original1/4 and each changed cell4/4, with
+the combined interface gate passing. Executor output/actual task utility remain
+separate gates. A later, separately bounded overnight authorization permits small
+probes under its persistent ledger; it does not approve a formal large experiment.
 The [saved-evidence refresh](real_task_evidence_20261114/REPORT.md) separates actual
 task/format observations from untested learning and transfer claims. No document
-update or CPU pass authorizes a model load, training, or a larger experiment.
+update or CPU pass by itself authorizes a model load, training, or a larger experiment.
 
 The [task-ID exposure and access review](split_exposure_20261114/REPORT.md) further
 distinguishes the existing four official-train pilot queries from the 64 candidate

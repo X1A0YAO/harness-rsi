@@ -1,0 +1,26 @@
+{
+  "status": "ACTIVE_MAIN_REPORT_FINALIZATION",
+  "authorization": "AUTHORIZATION.json",
+  "main_diagnostic": {
+    "status": "COMPLETE",
+    "worker_directory": "bottleneck_diagnostics/menu_footer_worker_cpu_v5/real_execution",
+    "report_directory": "bottleneck_diagnostics/menu_footer_real_execution_v6",
+    "model_requests": 16,
+    "model_loads": 1,
+    "output_tokens": 125,
+    "updates": 0,
+    "wall_seconds": 209.5794084072113,
+    "strict_valid_by_condition": {"D0F0": 1, "D1F0": 4, "D0F1": 4, "D1F1": 4},
+    "D1F1_interface_gate": "PASS",
+    "task_utility": "NOT_MEASURED",
+    "excluded_from_extra_model_budget": true
+  },
+  "active_run": null,
+  "extra_usage": {"probes_started": 0, "model_wall_seconds": 0, "high_level_requests": 0, "new_tokens": 0, "parameter_updates": 0},
+  "model_resource_fault": false,
+  "runs": [],
+  "next_question": "Can promoting the unchanged strict numeric output rule to the system role fix Executor whole-payload compliance?",
+  "CPU_repair_rounds_by_problem": {},
+  "morning_report_complete": false,
+  "automation_paused_after_report": false
+}

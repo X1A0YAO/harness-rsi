@@ -10,8 +10,9 @@ predictor and any new learning experiment remain untested.
 
 2026-11-14 evidence refresh: three later frozen-model task probes are now recorded
 from saved artifacts. They contain real generations and task/interface observations,
-but zero learned real-harness evaluation. The repaired 16-request factorial worker
-has passed CPU checks only and still awaits user review for model execution.
+but zero learned real-harness evaluation. The subsequently approved 16-request
+factorial now completes: combined strict-ID gate4/4, zero task executions or updates.
+Its interface result does not supply the missing learning/utility/transfer evidence.
 
 This is the current claim register, not a declaration that an ACL paper is ready.
 The latest empirical evidence is the saved local artifact, not earlier research intent.
@@ -37,7 +38,7 @@ No new training or reward queries were run to prepare this ledger.
 | Fixed model can execute a draft/review language-task probe | Three saved probes, 76 generations plus 4 sequence replays; first controller failed closeout, later two complete | Limited engineering and task observations; no learned policy comparison or independent three-seed evidence |
 | Existing pilot query demonstrates held-out task-family transfer | Request ID inventory: eight pilot IDs from official train, four used as query; 64 candidate official-test IDs not in recorded generation ID lists | False; development evidence only. No pretraining decontamination, arbitrary-prompt isolation or OOD claim |
 | Prompt/interface fixes already establish usable proposals | Copied-sentence deletion raises raw diversity, strict operation IDs accept 1/4, numeric-only accepts 0/4 | No useful proposal improvement established; accepted IDs not task-evaluated, strong output confounds remain |
-| Repaired factorial implementation establishes model capability | 55 Python syntax checks and 92 CPU controls, actual worker body with labelled stubs | False; real factorial requests remain 0 pending review |
+| Menu/footer changes improve strict-ID compliance on frozen streams | Subsequent16-request REAL factorial: original1/4, each changed cell4/4; paired RNG; combined non-BASE choices in both slots | Supported descriptive interface result on four streams/seed42 only; no operation task utility or learned improvement |
 | Method improves real Harness / coding tasks / OOD generalization | Frozen-model task diagnostics only; no cost-matched learned-harness or transfer comparison | Missing |
 | Novel ACL-level method or publishable empirical result | Prior baselines overlap; synthetic learning evidence, frozen-model interface probes, one complete round3 seed | Not established |
 

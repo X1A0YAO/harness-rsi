@@ -1,0 +1,21 @@
+{
+  "status": "PASS_MAIN16_COMPLETE_PUBLICATION",
+  "actual_requests": 16,
+  "actual_model_loads": 1,
+  "actual_updates": 0,
+  "actual_retries": 0,
+  "strict_valid_by_cell": {
+    "D0F0": 1,
+    "D1F0": 4,
+    "D0F1": 4,
+    "D1F1": 4
+  },
+  "D1F1_gate": "PASS",
+  "old_worker_files_unchanged": 123,
+  "source_pins_unchanged": 185,
+  "previous_archive_members_unchanged": 83,
+  "previous_archive_zip_unchanged": true,
+  "toy_sections_3_through_5_unchanged": true,
+  "model_weights_uploaded": false,
+  "new_next_stage_authorization": "Separate bounded overnight ledger; not an extension of main16"
+}

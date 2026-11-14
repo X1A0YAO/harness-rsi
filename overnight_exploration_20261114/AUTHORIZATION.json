@@ -1,0 +1,37 @@
+{
+  "approved": true,
+  "kind": "USER_OVERNIGHT_BOUNDED_LOCAL_EXPLORATION",
+  "source_thread_id": "01a1d340-7fed-7a21-84ca-544dd438c3f7",
+  "target_thread_id": "01a1cfe8-866b-7773-b814-d9c41844aa1e",
+  "user_verbatim": "我将暂离到明天早上，在此前请自行探索结果，进行实验以及分析。",
+  "delivery": "Codex delegated message from the user's side chat, 2026-11-14 Asia/Shanghai",
+  "window_end": "2026-11-15T08:30:00+08:00",
+  "no_new_model_probe_after": "2026-11-15T07:45:00+08:00",
+  "no_new_other_experiment_after": "2026-11-15T08:00:00+08:00",
+  "extra_model_budget_excludes_completed_main16": {
+    "probes": 4,
+    "per_probe_wall_seconds": 1800,
+    "total_model_wall_seconds": 7200,
+    "high_level_model_requests": 256,
+    "new_generated_tokens_including_EOS": 131072,
+    "parameter_updates": 96
+  },
+  "extra_artifact_bytes": 2147483648,
+  "fixed_model": "Existing local Qwen3-1.7B, seed42, existing 8GB hardware",
+  "paid_API_calls": 0,
+  "rules": [
+    "Finish and account for the already-started 16-request menu/footer diagnostic first; do not repeat it or load a second model concurrently.",
+    "Small necessary probes may proceed autonomously after frozen hypotheses/configuration, syntax/CPU integration, fresh resource admission and unique run IDs.",
+    "Prefer zero updates. Training requires valid actual numerical/implementation gates and an independent evidence-supported question; old failed gradient checks are not repaired by assumption.",
+    "Do not overwrite history, relax preregistered acceptance rules, retry a failed GPU run unchanged or resume the failed six-hour trajectory.",
+    "At most three CPU repair rounds for one problem. Preserve each failure; switch to independent analysis if still failing.",
+    "Fresh Windows commit headroom>=12GiB; runtime<2GiB, unknown telemetry, OOM/NaN, persistence/numeric/budget failure stops that probe without retry.",
+    "Resource or CUDA failure stops all additional model experiments for this night; CPU analysis only afterward.",
+    "No application closures, system/pagefile changes, reboot, paid API, rented compute, larger model or multi-seed matrix.",
+    "All budgets persist across triggers and never reset. No duplicate work or GPU process.",
+    "Save complete logs/weights locally, reports and cumulative resource ledger. Publish non-sensitive code/logs/reports to X1A0YAO/harness-rsi; no model cache/adapter upload.",
+    "Prepare MORNING_REPORT.md by08:30 with actual main16 results, utility/cost evidence, failures, GO/MODIFY/STOP and large-experiment proposals for review.",
+    "After morning report completion pause the existing harness-rsi automation. If resumed after08:30, summarize only and never make up missed experiments.",
+    "Formal supervisor-discussion documents are not directly overwritten; add evidence supplements. Large experiments still require user approval."
+  ]
+}

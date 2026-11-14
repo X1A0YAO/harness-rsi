@@ -1,0 +1,9 @@
+{
+  "observed_utc": "2026-11-14T09:41:18.9733745Z",
+  "committed_bytes": 28836536320.0,
+  "commit_limit_bytes": 85241937920.0,
+  "available_physical_mib": 16780.0,
+  "headroom_gib": 52.53162384033203,
+  "admission_threshold_gib": 12,
+  "status": "PASS_MEMORY_ADMISSION"
+}

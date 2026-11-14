@@ -1,0 +1,8 @@
+{
+  "source_thread_id": "01a1d340-7fed-7a21-84ca-544dd438c3f7",
+  "same_scope_recovery_confirmation_received": true,
+  "user_verbatim": "告诉主聊天，检查通过后直接恢复16请求诊断，同一1.7B、seed42、每次最多64个新token、15分钟、零更新，不放宽解析规则、不回退BASE，失败就停止。完成后汇报结果，不用再问我一次。",
+  "existing_direct_reply_authorization_already_bound": "APPROVAL_BINDING.json",
+  "no_duplicate_run_started": true,
+  "subsequent_overnight_authorization_is_separate": "overnight_exploration_20261114/AUTHORIZATION.json"
+}

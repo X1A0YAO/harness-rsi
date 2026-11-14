@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "mode": "REAL",
+  "scope_sha256": "20740e7fc1c2d6663b1a199e1318dca69d953ef9c4f42167a105363a2439257b",
+  "supervisor_status": "WORKER_EXITED_OK",
+  "final_host_query_attempts": 1,
+  "query_timeout_seconds": 10.0,
+  "fresh_final_telemetry": true,
+  "retries": 0,
+  "artifact_bytes_before_closeout": 1017983,
+  "final_headroom_gib": 44.553401947021484,
+  "artifact_bytes_before_summary": 1018178,
+  "reason": "ALL_CONTROLLER_CHECKS_PASSED",
+  "observed_monotonic": 215.131142628
+}

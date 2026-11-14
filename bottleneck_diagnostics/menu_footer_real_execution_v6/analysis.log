@@ -1,0 +1,1 @@
+{'status': 'PASS_COMPLETE_SAVED_FACTORIAL_AUDIT', 'cells': {'D0F0': 1, 'D1F0': 4, 'D0F1': 4, 'D1F1': 4}, 'gate': True, 'interaction': -0.75, 'effects': {'display': {'rescues': 3, 'regressions': 0, 'net': 3, 'predeclared_descriptive_support': True}, 'footer': {'rescues': 3, 'regressions': 0, 'net': 3, 'predeclared_descriptive_support': True}}}

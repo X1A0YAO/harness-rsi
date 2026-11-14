@@ -410,7 +410,7 @@ isolation or authorize a model run. The pilot remains development evidence, and
 official test membership does not imply task-family OOD. See the
 [exposure audit and access limits](split_exposure_20261114/REPORT.md).
 
-Three separately authorized, zero-update Qwen3-1.7B probes supply limited real-task
+The first three separately authorized, zero-update Qwen3-1.7B probes supply limited real-task
 observations, not a learned-harness benchmark. A read-only recount of 52 saved
 artifacts distinguishes 76 generations and four sequence-score replays (80
 high-level requests across three model loads), with zero training updates. These
@@ -438,13 +438,24 @@ capacity, that arbitrary formatting fixes fail, or that credit assignment explai
 the toy learning ranking. Do not pool the different interfaces as one accuracy
 estimate or treat repeated baseline streams as independent trials.
 
-The next menu-display by footer-consistency factorial has no model observations.
-Its repaired worker passes 92 CPU controls after syntax checks of all nine new
-Python files and dependencies (55 files); success and failure paths use labelled
-CPU stubs. Intermediate syntax and import-isolation failures are retained. The
-CPU pass is engineering evidence only; the 16-request real diagnostic awaits user
-review, and neither actual task utility nor transferable proposer learning follows
-from it. See the [CPU repair report](../bottleneck_diagnostics/menu_footer_worker_cpu_v5/REPORT.md).
+A subsequently authorized menu-display by footer-consistency factorial completes
+16 real requests after the 92-control CPU repair (55 syntax-checked files). The
+original inline-menu/conflicting-footer cell has 1/4 strict whole-ID compliance;
+separating IDs from descriptions, making the footer ID-consistent, or combining
+both each yields 4/4 on the four matched streams. Each factor rescues three of
+eight pairs without regression, entirely when the other factor remains at its
+original level; the rate interaction is -0.75. This is a descriptive overlapping
+rescue, not a significance claim or an additive benefit of combining interventions.
+The combined cell has non-BASE choices in both slots; the separated-menu-only
+cell instead retains BASE for both draft requests. All four original-cell ID
+sequences reproduce the earlier probe, and local RNG states match within streams.
+
+All16 terminate with EOS, using125 output tokens and209.58s including admission
+and successful controller closeout. No task is executed under a chosen operation,
+no VALUE/Executor output gate is retested, and no parameters are updated. The
+predeclared combined interface gate passes, but utility, credit-learning efficiency
+and transfer remain unmeasured. Earlier syntax/import-isolation failures stay
+preserved. See the [complete factorial report](../bottleneck_diagnostics/menu_footer_real_execution_v6/REPORT.md).
 
 ### 6.2 Execution-graph reuse and the cost estimand
 

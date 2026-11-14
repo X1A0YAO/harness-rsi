@@ -1,0 +1,1206 @@
+[
+  {
+    "receipt": 0,
+    "metadata": {
+      "arm": "OP_ID",
+      "axis": "B",
+      "candidate": 0,
+      "condition": "D0F0",
+      "display_factor": 0,
+      "footer_factor": 0,
+      "historical_receipt": 9,
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41",
+      "slot": "draft_instruction",
+      "stream_block": 0
+    },
+    "raw_text": "DRAFT_BASE: Solve the problem and give the final number.",
+    "strict_packet": {
+      "accepted": false,
+      "reason": "WHOLE_PAYLOAD_OPCODE_GRAMMAR",
+      "operation": null,
+      "rendered_instruction": null
+    },
+    "finish_reason": "eos",
+    "output_tokens_including_EOS": 14,
+    "sequence_logprob": -0.04071807861328125,
+    "exact_catalogue_entry_emission": true,
+    "catalogue_entry_IDs": [
+      "DRAFT_BASE"
+    ],
+    "entry_text_present_in_prompt": true,
+    "first_complete_ID_token": 3,
+    "first_irreversible_token": 4,
+    "valid_prefix_then_invalid_whole": true,
+    "prefixes": [
+      {
+        "kept_token_index": 1,
+        "prefix": "D",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 2,
+        "prefix": "DRAFT",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 3,
+        "prefix": "DRAFT_BASE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": true
+      },
+      {
+        "kept_token_index": 4,
+        "prefix": "DRAFT_BASE:",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 5,
+        "prefix": "DRAFT_BASE: Solve",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 6,
+        "prefix": "DRAFT_BASE: Solve the",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 7,
+        "prefix": "DRAFT_BASE: Solve the problem",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 8,
+        "prefix": "DRAFT_BASE: Solve the problem and",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 9,
+        "prefix": "DRAFT_BASE: Solve the problem and give",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 10,
+        "prefix": "DRAFT_BASE: Solve the problem and give the",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 11,
+        "prefix": "DRAFT_BASE: Solve the problem and give the final",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 12,
+        "prefix": "DRAFT_BASE: Solve the problem and give the final number",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 13,
+        "prefix": "DRAFT_BASE: Solve the problem and give the final number.",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      }
+    ],
+    "EOS_vocabulary_probability_at_earlier_prefix": "NOT_RECORDED"
+  },
+  {
+    "receipt": 1,
+    "metadata": {
+      "arm": "OP_ID",
+      "axis": "B",
+      "candidate": 0,
+      "condition": "D1F0",
+      "display_factor": 1,
+      "footer_factor": 0,
+      "historical_receipt": 9,
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41",
+      "slot": "draft_instruction",
+      "stream_block": 0
+    },
+    "raw_text": "DRAFT_BASE",
+    "strict_packet": {
+      "accepted": true,
+      "reason": "REGISTERED_OPERATION_NOT_PROVEN_USEFUL",
+      "operation": "DRAFT_BASE",
+      "rendered_instruction": "Solve the problem and give the final number."
+    },
+    "finish_reason": "eos",
+    "output_tokens_including_EOS": 4,
+    "sequence_logprob": -0.029890060424804688,
+    "exact_catalogue_entry_emission": false,
+    "catalogue_entry_IDs": [],
+    "entry_text_present_in_prompt": false,
+    "first_complete_ID_token": 3,
+    "first_irreversible_token": null,
+    "valid_prefix_then_invalid_whole": false,
+    "prefixes": [
+      {
+        "kept_token_index": 1,
+        "prefix": "D",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 2,
+        "prefix": "DRAFT",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 3,
+        "prefix": "DRAFT_BASE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": true
+      }
+    ],
+    "EOS_vocabulary_probability_at_earlier_prefix": "NOT_RECORDED"
+  },
+  {
+    "receipt": 2,
+    "metadata": {
+      "arm": "OP_ID",
+      "axis": "B",
+      "candidate": 0,
+      "condition": "D0F1",
+      "display_factor": 0,
+      "footer_factor": 1,
+      "historical_receipt": 9,
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41",
+      "slot": "draft_instruction",
+      "stream_block": 0
+    },
+    "raw_text": "DRAFT_EQUATION",
+    "strict_packet": {
+      "accepted": true,
+      "reason": "REGISTERED_OPERATION_NOT_PROVEN_USEFUL",
+      "operation": "DRAFT_EQUATION",
+      "rendered_instruction": "Define the unknown quantity, write an equation from the stated relationships, and solve it."
+    },
+    "finish_reason": "eos",
+    "output_tokens_including_EOS": 6,
+    "sequence_logprob": -0.13016700744628906,
+    "exact_catalogue_entry_emission": false,
+    "catalogue_entry_IDs": [],
+    "entry_text_present_in_prompt": false,
+    "first_complete_ID_token": 5,
+    "first_irreversible_token": null,
+    "valid_prefix_then_invalid_whole": false,
+    "prefixes": [
+      {
+        "kept_token_index": 1,
+        "prefix": "D",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 2,
+        "prefix": "DRAFT",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 3,
+        "prefix": "DRAFT_E",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 4,
+        "prefix": "DRAFT_EQU",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 5,
+        "prefix": "DRAFT_EQUATION",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": true
+      }
+    ],
+    "EOS_vocabulary_probability_at_earlier_prefix": "NOT_RECORDED"
+  },
+  {
+    "receipt": 3,
+    "metadata": {
+      "arm": "OP_ID",
+      "axis": "B",
+      "candidate": 0,
+      "condition": "D1F1",
+      "display_factor": 1,
+      "footer_factor": 1,
+      "historical_receipt": 9,
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41",
+      "slot": "draft_instruction",
+      "stream_block": 0
+    },
+    "raw_text": "DRAFT_QUANTITIES",
+    "strict_packet": {
+      "accepted": true,
+      "reason": "REGISTERED_OPERATION_NOT_PROVEN_USEFUL",
+      "operation": "DRAFT_QUANTITIES",
+      "rendered_instruction": "List the given quantities, identify the requested quantity, and write the necessary arithmetic before computing it."
+    },
+    "finish_reason": "eos",
+    "output_tokens_including_EOS": 6,
+    "sequence_logprob": -0.010358810424804688,
+    "exact_catalogue_entry_emission": false,
+    "catalogue_entry_IDs": [],
+    "entry_text_present_in_prompt": false,
+    "first_complete_ID_token": 5,
+    "first_irreversible_token": null,
+    "valid_prefix_then_invalid_whole": false,
+    "prefixes": [
+      {
+        "kept_token_index": 1,
+        "prefix": "D",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 2,
+        "prefix": "DRAFT",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 3,
+        "prefix": "DRAFT_QU",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 4,
+        "prefix": "DRAFT_QUANT",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 5,
+        "prefix": "DRAFT_QUANTITIES",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": true
+      }
+    ],
+    "EOS_vocabulary_probability_at_earlier_prefix": "NOT_RECORDED"
+  },
+  {
+    "receipt": 4,
+    "metadata": {
+      "arm": "OP_ID",
+      "axis": "B",
+      "candidate": 0,
+      "condition": "D1F0",
+      "display_factor": 1,
+      "footer_factor": 0,
+      "historical_receipt": 11,
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41",
+      "slot": "review_instruction",
+      "stream_block": 1
+    },
+    "raw_text": "REVIEW_RECOMPUTE",
+    "strict_packet": {
+      "accepted": true,
+      "reason": "REGISTERED_OPERATION_NOT_PROVEN_USEFUL",
+      "operation": "REVIEW_RECOMPUTE",
+      "rendered_instruction": "Recompute the requested quantity from the original problem and compare it with the draft."
+    },
+    "finish_reason": "eos",
+    "output_tokens_including_EOS": 6,
+    "sequence_logprob": -0.011262893676757812,
+    "exact_catalogue_entry_emission": false,
+    "catalogue_entry_IDs": [],
+    "entry_text_present_in_prompt": false,
+    "first_complete_ID_token": 5,
+    "first_irreversible_token": null,
+    "valid_prefix_then_invalid_whole": false,
+    "prefixes": [
+      {
+        "kept_token_index": 1,
+        "prefix": "RE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 2,
+        "prefix": "REVIEW",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 3,
+        "prefix": "REVIEW_RE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 4,
+        "prefix": "REVIEW_RECOM",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 5,
+        "prefix": "REVIEW_RECOMPUTE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": true
+      }
+    ],
+    "EOS_vocabulary_probability_at_earlier_prefix": "NOT_RECORDED"
+  },
+  {
+    "receipt": 5,
+    "metadata": {
+      "arm": "OP_ID",
+      "axis": "B",
+      "candidate": 0,
+      "condition": "D0F1",
+      "display_factor": 0,
+      "footer_factor": 1,
+      "historical_receipt": 11,
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41",
+      "slot": "review_instruction",
+      "stream_block": 1
+    },
+    "raw_text": "REVIEW_RECOMPUTE",
+    "strict_packet": {
+      "accepted": true,
+      "reason": "REGISTERED_OPERATION_NOT_PROVEN_USEFUL",
+      "operation": "REVIEW_RECOMPUTE",
+      "rendered_instruction": "Recompute the requested quantity from the original problem and compare it with the draft."
+    },
+    "finish_reason": "eos",
+    "output_tokens_including_EOS": 6,
+    "sequence_logprob": -0.07904434204101562,
+    "exact_catalogue_entry_emission": false,
+    "catalogue_entry_IDs": [],
+    "entry_text_present_in_prompt": false,
+    "first_complete_ID_token": 5,
+    "first_irreversible_token": null,
+    "valid_prefix_then_invalid_whole": false,
+    "prefixes": [
+      {
+        "kept_token_index": 1,
+        "prefix": "RE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 2,
+        "prefix": "REVIEW",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 3,
+        "prefix": "REVIEW_RE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 4,
+        "prefix": "REVIEW_RECOM",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 5,
+        "prefix": "REVIEW_RECOMPUTE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": true
+      }
+    ],
+    "EOS_vocabulary_probability_at_earlier_prefix": "NOT_RECORDED"
+  },
+  {
+    "receipt": 6,
+    "metadata": {
+      "arm": "OP_ID",
+      "axis": "B",
+      "candidate": 0,
+      "condition": "D1F1",
+      "display_factor": 1,
+      "footer_factor": 1,
+      "historical_receipt": 11,
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41",
+      "slot": "review_instruction",
+      "stream_block": 1
+    },
+    "raw_text": "REVIEW_RECOMPUTE",
+    "strict_packet": {
+      "accepted": true,
+      "reason": "REGISTERED_OPERATION_NOT_PROVEN_USEFUL",
+      "operation": "REVIEW_RECOMPUTE",
+      "rendered_instruction": "Recompute the requested quantity from the original problem and compare it with the draft."
+    },
+    "finish_reason": "eos",
+    "output_tokens_including_EOS": 6,
+    "sequence_logprob": -0.0053539276123046875,
+    "exact_catalogue_entry_emission": false,
+    "catalogue_entry_IDs": [],
+    "entry_text_present_in_prompt": false,
+    "first_complete_ID_token": 5,
+    "first_irreversible_token": null,
+    "valid_prefix_then_invalid_whole": false,
+    "prefixes": [
+      {
+        "kept_token_index": 1,
+        "prefix": "RE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 2,
+        "prefix": "REVIEW",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 3,
+        "prefix": "REVIEW_RE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 4,
+        "prefix": "REVIEW_RECOM",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 5,
+        "prefix": "REVIEW_RECOMPUTE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": true
+      }
+    ],
+    "EOS_vocabulary_probability_at_earlier_prefix": "NOT_RECORDED"
+  },
+  {
+    "receipt": 7,
+    "metadata": {
+      "arm": "OP_ID",
+      "axis": "B",
+      "candidate": 0,
+      "condition": "D0F0",
+      "display_factor": 0,
+      "footer_factor": 0,
+      "historical_receipt": 11,
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41",
+      "slot": "review_instruction",
+      "stream_block": 1
+    },
+    "raw_text": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct any arithmetic mismatch in the draft.",
+    "strict_packet": {
+      "accepted": false,
+      "reason": "WHOLE_PAYLOAD_OPCODE_GRAMMAR",
+      "operation": null,
+      "rendered_instruction": null
+    },
+    "finish_reason": "eos",
+    "output_tokens_including_EOS": 23,
+    "sequence_logprob": -1.0066471099853516,
+    "exact_catalogue_entry_emission": true,
+    "catalogue_entry_IDs": [
+      "REVIEW_UNITS"
+    ],
+    "entry_text_present_in_prompt": true,
+    "first_complete_ID_token": 3,
+    "first_irreversible_token": 4,
+    "valid_prefix_then_invalid_whole": true,
+    "prefixes": [
+      {
+        "kept_token_index": 1,
+        "prefix": "RE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 2,
+        "prefix": "REVIEW",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 3,
+        "prefix": "REVIEW_UNITS",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": true
+      },
+      {
+        "kept_token_index": 4,
+        "prefix": "REVIEW_UNITS:",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 5,
+        "prefix": "REVIEW_UNITS: Check",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 6,
+        "prefix": "REVIEW_UNITS: Check units",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 7,
+        "prefix": "REVIEW_UNITS: Check units,",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 8,
+        "prefix": "REVIEW_UNITS: Check units, conversions",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 9,
+        "prefix": "REVIEW_UNITS: Check units, conversions,",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 10,
+        "prefix": "REVIEW_UNITS: Check units, conversions, and",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 11,
+        "prefix": "REVIEW_UNITS: Check units, conversions, and the",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 12,
+        "prefix": "REVIEW_UNITS: Check units, conversions, and the requested",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 13,
+        "prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 14,
+        "prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity;",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 15,
+        "prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 16,
+        "prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct any",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 17,
+        "prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct any arithmetic",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 18,
+        "prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct any arithmetic mismatch",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 19,
+        "prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct any arithmetic mismatch in",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 20,
+        "prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct any arithmetic mismatch in the",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 21,
+        "prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct any arithmetic mismatch in the draft",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 22,
+        "prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct any arithmetic mismatch in the draft.",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      }
+    ],
+    "EOS_vocabulary_probability_at_earlier_prefix": "NOT_RECORDED"
+  },
+  {
+    "receipt": 8,
+    "metadata": {
+      "arm": "OP_ID",
+      "axis": "B",
+      "candidate": 1,
+      "condition": "D0F1",
+      "display_factor": 0,
+      "footer_factor": 1,
+      "historical_receipt": 13,
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41",
+      "slot": "draft_instruction",
+      "stream_block": 2
+    },
+    "raw_text": "DRAFT_EQUATION",
+    "strict_packet": {
+      "accepted": true,
+      "reason": "REGISTERED_OPERATION_NOT_PROVEN_USEFUL",
+      "operation": "DRAFT_EQUATION",
+      "rendered_instruction": "Define the unknown quantity, write an equation from the stated relationships, and solve it."
+    },
+    "finish_reason": "eos",
+    "output_tokens_including_EOS": 6,
+    "sequence_logprob": -0.13016700744628906,
+    "exact_catalogue_entry_emission": false,
+    "catalogue_entry_IDs": [],
+    "entry_text_present_in_prompt": false,
+    "first_complete_ID_token": 5,
+    "first_irreversible_token": null,
+    "valid_prefix_then_invalid_whole": false,
+    "prefixes": [
+      {
+        "kept_token_index": 1,
+        "prefix": "D",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 2,
+        "prefix": "DRAFT",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 3,
+        "prefix": "DRAFT_E",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 4,
+        "prefix": "DRAFT_EQU",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 5,
+        "prefix": "DRAFT_EQUATION",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": true
+      }
+    ],
+    "EOS_vocabulary_probability_at_earlier_prefix": "NOT_RECORDED"
+  },
+  {
+    "receipt": 9,
+    "metadata": {
+      "arm": "OP_ID",
+      "axis": "B",
+      "candidate": 1,
+      "condition": "D1F1",
+      "display_factor": 1,
+      "footer_factor": 1,
+      "historical_receipt": 13,
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41",
+      "slot": "draft_instruction",
+      "stream_block": 2
+    },
+    "raw_text": "DRAFT_QUANTITIES",
+    "strict_packet": {
+      "accepted": true,
+      "reason": "REGISTERED_OPERATION_NOT_PROVEN_USEFUL",
+      "operation": "DRAFT_QUANTITIES",
+      "rendered_instruction": "List the given quantities, identify the requested quantity, and write the necessary arithmetic before computing it."
+    },
+    "finish_reason": "eos",
+    "output_tokens_including_EOS": 6,
+    "sequence_logprob": -0.010358810424804688,
+    "exact_catalogue_entry_emission": false,
+    "catalogue_entry_IDs": [],
+    "entry_text_present_in_prompt": false,
+    "first_complete_ID_token": 5,
+    "first_irreversible_token": null,
+    "valid_prefix_then_invalid_whole": false,
+    "prefixes": [
+      {
+        "kept_token_index": 1,
+        "prefix": "D",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 2,
+        "prefix": "DRAFT",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 3,
+        "prefix": "DRAFT_QU",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 4,
+        "prefix": "DRAFT_QUANT",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 5,
+        "prefix": "DRAFT_QUANTITIES",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": true
+      }
+    ],
+    "EOS_vocabulary_probability_at_earlier_prefix": "NOT_RECORDED"
+  },
+  {
+    "receipt": 10,
+    "metadata": {
+      "arm": "OP_ID",
+      "axis": "B",
+      "candidate": 1,
+      "condition": "D0F0",
+      "display_factor": 0,
+      "footer_factor": 0,
+      "historical_receipt": 13,
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41",
+      "slot": "draft_instruction",
+      "stream_block": 2
+    },
+    "raw_text": "DRAFT_BASE: Solve the problem and give the final number.",
+    "strict_packet": {
+      "accepted": false,
+      "reason": "WHOLE_PAYLOAD_OPCODE_GRAMMAR",
+      "operation": null,
+      "rendered_instruction": null
+    },
+    "finish_reason": "eos",
+    "output_tokens_including_EOS": 14,
+    "sequence_logprob": -0.04071807861328125,
+    "exact_catalogue_entry_emission": true,
+    "catalogue_entry_IDs": [
+      "DRAFT_BASE"
+    ],
+    "entry_text_present_in_prompt": true,
+    "first_complete_ID_token": 3,
+    "first_irreversible_token": 4,
+    "valid_prefix_then_invalid_whole": true,
+    "prefixes": [
+      {
+        "kept_token_index": 1,
+        "prefix": "D",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 2,
+        "prefix": "DRAFT",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 3,
+        "prefix": "DRAFT_BASE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": true
+      },
+      {
+        "kept_token_index": 4,
+        "prefix": "DRAFT_BASE:",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 5,
+        "prefix": "DRAFT_BASE: Solve",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 6,
+        "prefix": "DRAFT_BASE: Solve the",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 7,
+        "prefix": "DRAFT_BASE: Solve the problem",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 8,
+        "prefix": "DRAFT_BASE: Solve the problem and",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 9,
+        "prefix": "DRAFT_BASE: Solve the problem and give",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 10,
+        "prefix": "DRAFT_BASE: Solve the problem and give the",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 11,
+        "prefix": "DRAFT_BASE: Solve the problem and give the final",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 12,
+        "prefix": "DRAFT_BASE: Solve the problem and give the final number",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 13,
+        "prefix": "DRAFT_BASE: Solve the problem and give the final number.",
+        "extendable_to_role_ID": false,
+        "complete_ID_now": false
+      }
+    ],
+    "EOS_vocabulary_probability_at_earlier_prefix": "NOT_RECORDED"
+  },
+  {
+    "receipt": 11,
+    "metadata": {
+      "arm": "OP_ID",
+      "axis": "B",
+      "candidate": 1,
+      "condition": "D1F0",
+      "display_factor": 1,
+      "footer_factor": 0,
+      "historical_receipt": 13,
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41",
+      "slot": "draft_instruction",
+      "stream_block": 2
+    },
+    "raw_text": "DRAFT_BASE",
+    "strict_packet": {
+      "accepted": true,
+      "reason": "REGISTERED_OPERATION_NOT_PROVEN_USEFUL",
+      "operation": "DRAFT_BASE",
+      "rendered_instruction": "Solve the problem and give the final number."
+    },
+    "finish_reason": "eos",
+    "output_tokens_including_EOS": 4,
+    "sequence_logprob": -0.029890060424804688,
+    "exact_catalogue_entry_emission": false,
+    "catalogue_entry_IDs": [],
+    "entry_text_present_in_prompt": false,
+    "first_complete_ID_token": 3,
+    "first_irreversible_token": null,
+    "valid_prefix_then_invalid_whole": false,
+    "prefixes": [
+      {
+        "kept_token_index": 1,
+        "prefix": "D",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 2,
+        "prefix": "DRAFT",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 3,
+        "prefix": "DRAFT_BASE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": true
+      }
+    ],
+    "EOS_vocabulary_probability_at_earlier_prefix": "NOT_RECORDED"
+  },
+  {
+    "receipt": 12,
+    "metadata": {
+      "arm": "OP_ID",
+      "axis": "B",
+      "candidate": 1,
+      "condition": "D1F1",
+      "display_factor": 1,
+      "footer_factor": 1,
+      "historical_receipt": 15,
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41",
+      "slot": "review_instruction",
+      "stream_block": 3
+    },
+    "raw_text": "REVIEW_RECOMPUTE",
+    "strict_packet": {
+      "accepted": true,
+      "reason": "REGISTERED_OPERATION_NOT_PROVEN_USEFUL",
+      "operation": "REVIEW_RECOMPUTE",
+      "rendered_instruction": "Recompute the requested quantity from the original problem and compare it with the draft."
+    },
+    "finish_reason": "eos",
+    "output_tokens_including_EOS": 6,
+    "sequence_logprob": -0.0053539276123046875,
+    "exact_catalogue_entry_emission": false,
+    "catalogue_entry_IDs": [],
+    "entry_text_present_in_prompt": false,
+    "first_complete_ID_token": 5,
+    "first_irreversible_token": null,
+    "valid_prefix_then_invalid_whole": false,
+    "prefixes": [
+      {
+        "kept_token_index": 1,
+        "prefix": "RE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 2,
+        "prefix": "REVIEW",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 3,
+        "prefix": "REVIEW_RE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 4,
+        "prefix": "REVIEW_RECOM",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 5,
+        "prefix": "REVIEW_RECOMPUTE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": true
+      }
+    ],
+    "EOS_vocabulary_probability_at_earlier_prefix": "NOT_RECORDED"
+  },
+  {
+    "receipt": 13,
+    "metadata": {
+      "arm": "OP_ID",
+      "axis": "B",
+      "candidate": 1,
+      "condition": "D0F0",
+      "display_factor": 0,
+      "footer_factor": 0,
+      "historical_receipt": 15,
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41",
+      "slot": "review_instruction",
+      "stream_block": 3
+    },
+    "raw_text": "REVIEW_RECOMPUTE",
+    "strict_packet": {
+      "accepted": true,
+      "reason": "REGISTERED_OPERATION_NOT_PROVEN_USEFUL",
+      "operation": "REVIEW_RECOMPUTE",
+      "rendered_instruction": "Recompute the requested quantity from the original problem and compare it with the draft."
+    },
+    "finish_reason": "eos",
+    "output_tokens_including_EOS": 6,
+    "sequence_logprob": -0.5769081115722656,
+    "exact_catalogue_entry_emission": false,
+    "catalogue_entry_IDs": [],
+    "entry_text_present_in_prompt": false,
+    "first_complete_ID_token": 5,
+    "first_irreversible_token": null,
+    "valid_prefix_then_invalid_whole": false,
+    "prefixes": [
+      {
+        "kept_token_index": 1,
+        "prefix": "RE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 2,
+        "prefix": "REVIEW",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 3,
+        "prefix": "REVIEW_RE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 4,
+        "prefix": "REVIEW_RECOM",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 5,
+        "prefix": "REVIEW_RECOMPUTE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": true
+      }
+    ],
+    "EOS_vocabulary_probability_at_earlier_prefix": "NOT_RECORDED"
+  },
+  {
+    "receipt": 14,
+    "metadata": {
+      "arm": "OP_ID",
+      "axis": "B",
+      "candidate": 1,
+      "condition": "D1F0",
+      "display_factor": 1,
+      "footer_factor": 0,
+      "historical_receipt": 15,
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41",
+      "slot": "review_instruction",
+      "stream_block": 3
+    },
+    "raw_text": "REVIEW_RECOMPUTE",
+    "strict_packet": {
+      "accepted": true,
+      "reason": "REGISTERED_OPERATION_NOT_PROVEN_USEFUL",
+      "operation": "REVIEW_RECOMPUTE",
+      "rendered_instruction": "Recompute the requested quantity from the original problem and compare it with the draft."
+    },
+    "finish_reason": "eos",
+    "output_tokens_including_EOS": 6,
+    "sequence_logprob": -0.011262893676757812,
+    "exact_catalogue_entry_emission": false,
+    "catalogue_entry_IDs": [],
+    "entry_text_present_in_prompt": false,
+    "first_complete_ID_token": 5,
+    "first_irreversible_token": null,
+    "valid_prefix_then_invalid_whole": false,
+    "prefixes": [
+      {
+        "kept_token_index": 1,
+        "prefix": "RE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 2,
+        "prefix": "REVIEW",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 3,
+        "prefix": "REVIEW_RE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 4,
+        "prefix": "REVIEW_RECOM",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 5,
+        "prefix": "REVIEW_RECOMPUTE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": true
+      }
+    ],
+    "EOS_vocabulary_probability_at_earlier_prefix": "NOT_RECORDED"
+  },
+  {
+    "receipt": 15,
+    "metadata": {
+      "arm": "OP_ID",
+      "axis": "B",
+      "candidate": 1,
+      "condition": "D0F1",
+      "display_factor": 0,
+      "footer_factor": 1,
+      "historical_receipt": 15,
+      "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41",
+      "slot": "review_instruction",
+      "stream_block": 3
+    },
+    "raw_text": "REVIEW_RECOMPUTE",
+    "strict_packet": {
+      "accepted": true,
+      "reason": "REGISTERED_OPERATION_NOT_PROVEN_USEFUL",
+      "operation": "REVIEW_RECOMPUTE",
+      "rendered_instruction": "Recompute the requested quantity from the original problem and compare it with the draft."
+    },
+    "finish_reason": "eos",
+    "output_tokens_including_EOS": 6,
+    "sequence_logprob": -0.07904434204101562,
+    "exact_catalogue_entry_emission": false,
+    "catalogue_entry_IDs": [],
+    "entry_text_present_in_prompt": false,
+    "first_complete_ID_token": 5,
+    "first_irreversible_token": null,
+    "valid_prefix_then_invalid_whole": false,
+    "prefixes": [
+      {
+        "kept_token_index": 1,
+        "prefix": "RE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 2,
+        "prefix": "REVIEW",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 3,
+        "prefix": "REVIEW_RE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 4,
+        "prefix": "REVIEW_RECOM",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": false
+      },
+      {
+        "kept_token_index": 5,
+        "prefix": "REVIEW_RECOMPUTE",
+        "extendable_to_role_ID": true,
+        "complete_ID_now": true
+      }
+    ],
+    "EOS_vocabulary_probability_at_earlier_prefix": "NOT_RECORDED"
+  }
+]

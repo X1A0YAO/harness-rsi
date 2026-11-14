@@ -1,0 +1,27 @@
+{
+  "status": "COMPLETE_MENU_FOOTER_FACTORIAL_ZERO_UPDATE_NOT_UTILITY",
+  "source_scope_sha256": "20740e7fc1c2d6663b1a199e1318dca69d953ef9c4f42167a105363a2439257b",
+  "model_loads": 1,
+  "tokenizer_loads": 1,
+  "high_level_requests": 16,
+  "Proposer_requests": 16,
+  "Executor_requests": 0,
+  "CPU_task_scores": 0,
+  "candidate_executions": 0,
+  "input_tokens": 9704,
+  "output_tokens": 125,
+  "root_forward_attempts": 125,
+  "root_fed_tokens": 9813,
+  "reserved_output_tokens": 1024,
+  "backwards": 0,
+  "updates": 0,
+  "paid_API_calls": 0,
+  "all_prepared_requests_sha256": "e658f021f7e684a472eef9f389153ceaace4df3e29c283b5864b04d9cbd227d2",
+  "peak_RSS_KiB": 4357916,
+  "resources": {
+    "GPU_allocated_bytes": 1358521856,
+    "GPU_reserved_bytes": 2038431744,
+    "GPU_peak_allocated_bytes": 1479585280,
+    "GPU_peak_reserved_bytes": 2038431744
+  }
+}
