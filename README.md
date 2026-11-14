@@ -28,6 +28,15 @@ No CPU controls, tokenizer/model loads, admission check or GPU requests executed
 The failed version and full logs are preserved without retry; the preceding
 80-control CPU repair remains intact, and all four model conditions remain unmeasured.
 
+The [new REAL-worker CPU repair](bottleneck_diagnostics/menu_footer_worker_cpu_v5/REPORT.md)
+now passes syntax checks for all 9 new Python files and active dependencies (55
+files), followed by 92 integration controls. It fixes the dictionary syntax and
+separates the unchanged durable Trace class from torch imports. The intermediate
+[CPU isolation failure](bottleneck_diagnostics/menu_footer_worker_cpu_v4/REPORT.md)
+is preserved with full logs. Actual worker success/failure paths use labelled CPU
+stubs; no model, GPU, admission or training work occurred. Recovery of the real
+16-request diagnostic still awaits user review.
+
 The current [research route v2](RESEARCH_ROUTE.md) asks **when component attribution
 is worth its cost, and whether the Proposer learns transferable harness improvement**.
 Later [same-model positive controls](bottleneck_diagnostics/resume_seed42_v1/REPORT.md)

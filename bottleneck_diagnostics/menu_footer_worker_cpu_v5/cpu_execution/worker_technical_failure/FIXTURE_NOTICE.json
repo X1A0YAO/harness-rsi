@@ -1,0 +1,9 @@
+{
+  "kind": "CPU_STUB_NOT_MODEL_EXECUTION",
+  "nominal_model_load_and_forward_fields_in_worker_summary_are_stub_callbacks_only": true,
+  "model_loads": 0,
+  "GPU_calls": 0,
+  "backend_calls": 3,
+  "fake_loader_callbacks": 1,
+  "fake_codec_callbacks": 1
+}

@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {
+      "name": "worker_success",
+      "backend_calls": 16,
+      "fake_loader_callbacks": 1,
+      "fake_codec_callbacks": 1
+    },
+    {
+      "name": "worker_technical_failure",
+      "backend_calls": 3,
+      "fake_loader_callbacks": 1,
+      "fake_codec_callbacks": 1
+    }
+  ],
+  "all_stubbed_not_real_model": true,
+  "model_loads": 0,
+  "GPU_calls": 0
+}

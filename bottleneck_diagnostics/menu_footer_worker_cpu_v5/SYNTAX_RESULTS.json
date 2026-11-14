@@ -1,0 +1,288 @@
+{
+  "status": "PASS_ALL_NEW_AND_ACTIVE_DEPENDENCY_PYTHON",
+  "new_directory_files": 9,
+  "files_checked": 55,
+  "checks": [
+    {
+      "path": "bottleneck_diagnostics/display_boundary_audit_v1/build_factorial.py",
+      "sha256": "be254ddfffc6d2adfa57391c6677060959f08e389f3c2f33ae244444d732bd79",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/display_boundary_audit_v1/cpu_diagnose.py",
+      "sha256": "07d0262d84461f1008b47ab5322a678b85db87701fe97773771bbc888748336a",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/display_boundary_audit_v1/freeze_proposal.py",
+      "sha256": "3eb2b7742415968fcb2183f5184e191f749d4ecd2ad38788598f77a3f8a05e36",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/display_boundary_audit_v1/prefix_contracts.py",
+      "sha256": "b8356caa658b2d76e8568000687966c6df1f6f5586cdbba680a189d0433fd9a2",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/display_boundary_audit_v1/prepare_inputs.py",
+      "sha256": "1873d1f1c5d065feec8c4764d3a79468df71ac28bc30e46936b06d4558e9e0b5",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/format_proposer_probe_v1/cpu_integration.py",
+      "sha256": "f71e26943ef1746cdf1142ed7f339201f90ed85f623756f755c6d12048ff8e75",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/format_proposer_probe_v1/freeze_execution.py",
+      "sha256": "b02260bb7e5a370544e99d240831679f10d250bce979a7bdcd2b1e36f722a91f",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/format_proposer_probe_v1/probe_common.py",
+      "sha256": "39c0ed9714ec7d0962cc6af3607deace3c5759e58f24f286a6e7ea9455b1e894",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/format_proposer_probe_v1/probe_engine.py",
+      "sha256": "ab7a646e2e1be5036320b852bf6b429c4d84c9d4395d025c52296599e71bf601",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/format_proposer_probe_v1/probe_launch.py",
+      "sha256": "9ae3560e3260d6f6427a54cf70a10e043d7da049498415aff9b7736bbcfdc31f",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/format_proposer_probe_v1/probe_prompts.py",
+      "sha256": "50b66522283d26df14eff58ef7f76689a70dcbc2c979853faeaf44e1157da2e8",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/format_proposer_probe_v1/probe_runtime.py",
+      "sha256": "2e3aa5922ba4d30f35e6d95784b896739b4952df9b4d8268e894cc3bc6b4ad0a",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/format_proposer_probe_v1/probe_worker.py",
+      "sha256": "e58ed288f4e019aa0d4cda930da74da647453c5fe4d8669082695130570ce4e4",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/menu_footer_worker_cpu_v5/consistency.py",
+      "sha256": "f076d8168cb21909a237b61ca787cfe0421ae930d4bcf83f1bcff87b3ad8c1e1",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/menu_footer_worker_cpu_v5/cpu_integration.py",
+      "sha256": "5da386161d9f6ae85e8301368882f49e2f7ff79534d18e56435549b014cabfa2",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/menu_footer_worker_cpu_v5/factor_common.py",
+      "sha256": "56fddfcf66b1f412b4910f2b97410cd22e15a5c956fcdac5ea3833470fdfe16c",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/menu_footer_worker_cpu_v5/factor_launch.py",
+      "sha256": "c674b045322f3ed720240010eb5edfa241ee768328082b2997650fcc53434e24",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/menu_footer_worker_cpu_v5/factor_worker.py",
+      "sha256": "71524b3d70b9112ed5e23575b959da85217ff91ed45f325ccaae9008fcc882bf",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/menu_footer_worker_cpu_v5/package_initial_failure.py",
+      "sha256": "c43803b9f6ee966609c5337b8d154d86fba6ce3a8d9b3715c98c1d212f28455a",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/menu_footer_worker_cpu_v5/package_results.py",
+      "sha256": "a90e2fe1d0b262282356c48826b130c6f645afa582d5a53a6c6298ab77fa90ea",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/menu_footer_worker_cpu_v5/prepare_cpu.py",
+      "sha256": "f38d33fd93cf8b12991e5526cea77030be617bf684b940acc09fe2f10c0f5ce2",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/menu_footer_worker_cpu_v5/trace_writer.py",
+      "sha256": "7500fc398a4254e9647dad1708d87fe93f8090de7fff3b7ba10dc2223f4f0c06",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/output_semantics_contract_v1/contracts.py",
+      "sha256": "e0ef3f95df9116aac3f8b93f2ded2678f6f76028ba32e60576fdb0912083b4c1",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/output_semantics_contract_v1/cpu_validate.py",
+      "sha256": "8ef6a532ae8e7db82075d3614aef4ce2d355da92d1d1448141c2e7e034ff279e",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/output_semantics_contract_v1/freeze_proposal.py",
+      "sha256": "c44722712ea0cfce38cb3929edbeefb20ccfd64dcdf123bc450ee485001b146c",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/output_semantics_contract_v1/pilot_inputs.py",
+      "sha256": "3540b98b11021a45a8f3929f5ba2295f5603b389f3d22d93856e48b41e3f30c4",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/output_semantics_contract_v1/prepare_inputs.py",
+      "sha256": "c6a38528c61c93d5a02f2be0e2ec7769ca1da6bd8e69f44c906bd50e7b785131",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/output_semantics_execution_v1/cpu_integration.py",
+      "sha256": "7e3d1c258daa39b848a4d48af57ed9184b22ba043e186b4087d9643392111324",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/output_semantics_execution_v1/freeze_execution.py",
+      "sha256": "745763a428b700973d08cd203315fa2b21abaa14c8195cbe2c1af15ea8e7d137",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/output_semantics_execution_v1/interface_common.py",
+      "sha256": "e023a2c19c36dd7d9a1fb990ebfdfe6cdfea80d3bbc07887fcce16357f3c1aca",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/output_semantics_execution_v1/interface_engine.py",
+      "sha256": "515b306e4b55a3c2bf5df2c8631c7e0672f0afce1e5fea02e12deb7663ddf4d9",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/output_semantics_execution_v1/interface_launch.py",
+      "sha256": "171a815c42dbd4f09ef9b3c2dbaf7c0ad0987e23091c410bcb21b1c37c1558d5",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/output_semantics_execution_v1/interface_runtime.py",
+      "sha256": "2ff060a5804d469ff55298d717ff4cffa9053884b058573ba2622990c3719e8e",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/output_semantics_execution_v1/interface_worker.py",
+      "sha256": "b3c3111b8a20258d8c6196c7c59a3d62ea160d27c276c4b756915db98c825217",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/resource_load_v1/controller.py",
+      "sha256": "773eb32b14d9e5505dd02da93c91278bfc9bfd7db8ec2029088ecbac6c137eb3",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/telemetry_closeout_v2/closeout.py",
+      "sha256": "db37c187269eb82e42463570056126a7e18072c7c1e7fa4ae2c79f3830fb368a",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/telemetry_closeout_v2/cpu_checks.py",
+      "sha256": "540ce3c376bca10781456bbbfe2a8d8c422594163dd9ea3fd8a9a7f53844cf46",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "bottleneck_diagnostics/telemetry_closeout_v2/launch_v2.py",
+      "sha256": "d9ecfa79eb4ee6a09be0c6f7b703fd2ee07c8a818800332f93e6a0e36fe1de1a",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "overnight_exploration_20261113/contract_v1/core.py",
+      "sha256": "c7699fc75485230333b4c88ac51226448f2d5cbe17b2eafd394d88da9e2b52ba",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "overnight_exploration_20261113/contract_v2/journal.py",
+      "sha256": "43249f622cec1e06a31618618c13c3fa72fdef2e8dcb105a3b454fdbbaa3d51f",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "overnight_exploration_20261113/frozen_pilot_ready_v1/common.py",
+      "sha256": "3d2dfff2dba873356b3a11157949341fe09304647d001ce487f4fdbd8e4f32ad",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "overnight_exploration_20261113/frozen_pilot_ready_v1/launch.py",
+      "sha256": "3097cdd715a8c3e45a24449f3a33f209c4e4c6529b8b9d8d4310bc0f7b22f89f",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "overnight_exploration_20261113/frozen_pilot_ready_v1/prepare.py",
+      "sha256": "9b47bd4b15f090ea2a1c2436630b7be6aa51277d6a628d34acfa884cc16d44e9",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "overnight_exploration_20261113/frozen_pilot_ready_v1/replay.py",
+      "sha256": "a9077709a8ba14dd5ebbe5e7e5ff014fe3979740ed4ad06ecc88431f513490bd",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "overnight_exploration_20261113/frozen_pilot_ready_v1/runtime.py",
+      "sha256": "ccc71fa0fc9408c7c41fdccd475160ef29d2eb4b578137c551750a056e4aca4b",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "overnight_exploration_20261113/frozen_pilot_ready_v1/verify.py",
+      "sha256": "4f6e024574e094ac9d55bbab5e614dd4a21a91af0ce15f7560adc5b77aaa8868",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "overnight_exploration_20261113/frozen_pilot_ready_v1/worker.py",
+      "sha256": "d9402ad149edcf9a6fdb760613fe67b98c9dc9cc1826eda34aa04457c62c5e82",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "overnight_exploration_20261113/generation_backend_cpu_v1/decoder.py",
+      "sha256": "45df9f8c2406b09153f35f33c372378e8db2fd1199cfe3f04e223bf7fc331e89",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "overnight_exploration_20261113/generation_backend_cpu_v1/logging_feedback.py",
+      "sha256": "04cb445972b2313048201e21cdfcc598a7b250e42fc3a8c53eab8063ef7961f3",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "overnight_exploration_20261113/gsm8k_candidate_v1/score.py",
+      "sha256": "2f39db7fe822fc8b2aa43ae18ef8b095f56fbcd6723bbca60f00bfe0f49b2ea9",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "overnight_exploration_20261113/gsm8k_feedback_v2/feedback.py",
+      "sha256": "3dc3afe9be6f5877332f92983facafde5e380a69f518856b8d06d5f7eadf0359",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "overnight_exploration_20261113/gsm8k_pilot_cpu_v1/protocol.py",
+      "sha256": "5b8eb42252b07199f307e1d7aa817a05811e7ca60dcc2c8b013adc94efcdabb5",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "overnight_exploration_20261113/gsm8k_pilot_cpu_v1/runner.py",
+      "sha256": "f4eb33d27f85a2a8a410350e8dae543f4584784e42539cc0c392ca985a6bf9d6",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "overnight_exploration_20261113/gsm8k_tokenizer_v1/codec.py",
+      "sha256": "46959bb011b734d913b0b55a4894f1dbbc1af86ace7d4c72c47f72fa5dac6609",
+      "status": "PASS_SYNTAX"
+    },
+    {
+      "path": "overnight_exploration_20261113/pilot_supervision_cpu_v1/supervision.py",
+      "sha256": "1cde8d71305d4bc8261ef15552d25eb7303b8fd1abd30baaec9fd3d146cb4092",
+      "status": "PASS_SYNTAX"
+    }
+  ],
+  "errors": [],
+  "historical_failure_sources_preserved_not_in_active_syntax_scope": true,
+  "elapsed_seconds": 0.5826307019999994,
+  "tokenizer_loads": 0,
+  "model_loads": 0,
+  "GPU_calls": 0
+}

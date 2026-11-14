@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/menu_footer_worker_cpu_v4/cpu_integration.py", line 206, in <module>
+    try:main()
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/menu_footer_worker_cpu_v4/cpu_integration.py", line 165, in main
+    check('REAL_worker_body_CPU_stub_success',worker.run('stub_scope','stub_authority',START+120)==0)
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/menu_footer_worker_cpu_v4/factor_worker.py", line 33, in run
+    from decoder import Trace
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/menu_footer_worker_cpu_v4/cpu_integration.py", line 7, in guarded
+    return ORIGINAL_IMPORT(name,*args,**kw)
+  File "/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/generation_backend_cpu_v1/decoder.py", line 4, in <module>
+    import torch
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/menu_footer_worker_cpu_v4/cpu_integration.py", line 6, in guarded
+    if name.split('.')[0] in ('torch','transformers','peft','bitsandbytes','safetensors','accelerate'):raise RuntimeError('No model imports in CPU suite')
+RuntimeError: No model imports in CPU suite

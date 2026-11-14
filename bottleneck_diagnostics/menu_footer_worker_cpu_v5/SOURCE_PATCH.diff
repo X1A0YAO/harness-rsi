@@ -1,0 +1,53 @@
+--- menu_footer_real_v3/factor_worker.py
++++ menu_footer_worker_cpu_v5/factor_worker.py
+@@ -30,7 +30,7 @@
+         if time.monotonic()>=deadline:raise RuntimeError('Deadline before model')
+         model=load_real_model(torch,design['model'],out,deadline)
+         from probe_prompts import SupportOnly
+-        from decoder import Trace
++        from trace_writer import Trace
+         writer=Trace(out/'backend_trace.jsonl')
+         def trace(v):writer({'observed_unix':time.time(),**v})
+         backend,counted=backend_for(model,codec,SupportOnly(),trace,deadline)
+--- menu_footer_real_v3/cpu_integration.py
++++ menu_footer_worker_cpu_v5/cpu_integration.py
+@@ -14,7 +14,9 @@
+     if not ok:raise AssertionError(name)
+     CONTROLS.append(name)
+ def main():
+-    design,impl=verify();setup();check('CUDA_hidden',os.environ.get('CUDA_VISIBLE_DEVICES')=='')
++    design,impl=verify();setup()
++    check('syntax_gate_before_CPU',read(B/'SYNTAX_RESULTS.json')['status']=='PASS_ALL_NEW_AND_ACTIVE_DEPENDENCY_PYTHON' and sha(B/'SYNTAX_RESULTS.json')==impl['syntax_results_sha256'])
++    check('CUDA_hidden',os.environ.get('CUDA_VISIBLE_DEVICES')=='')
+     import importlib.metadata
+     check('tokenizer_version',importlib.metadata.version('tokenizers')=='0.22.2')
+     asset=design['model']['native_path']+'/tokenizer.json'
+@@ -130,6 +132,19 @@
+         except RuntimeError:pass
+         else:raise AssertionError('Root cap ignored')
+         check('strict_root_'+name,model.calls==n)
++    import ast
++    trace_source=ROOT/'overnight_exploration_20261113/generation_backend_cpu_v1/decoder.py'
++    old_trace=next(n for n in ast.parse(trace_source.read_text()).body if isinstance(n,ast.ClassDef) and n.name=='Trace')
++    new_trace=next(n for n in ast.parse((B/'trace_writer.py').read_text()).body if isinstance(n,ast.ClassDef) and n.name=='Trace')
++    check('stdlib_Trace_class_AST_unchanged',ast.dump(old_trace)==ast.dump(new_trace))
++    from trace_writer import Trace
++    test_trace=out/'trace_fixture.jsonl';writer=Trace(test_trace);payload={'observed_unix':123.5,'event':'CPU_fixture','value':1}
++    writer(payload)
++    from factor_common import freeze
++    check('Trace_durable_canonical_JSONL',test_trace.read_bytes()==freeze(payload)+b'\n')
++    try:Trace(test_trace)
++    except FileExistsError:CONTROLS.append('Trace_exclusive_create_preserves_existing')
++    else:raise AssertionError('Trace overwrite')
+     # Exercise the actual REAL worker body with runtime dependencies replaced by
+     # labelled CPU stubs. No torch import, native weight read, host/GPU query.
+     import factor_worker as worker
+@@ -169,7 +184,7 @@
+                 else:raise AssertionError('REAL worker swallowed injected failure')
+                 check('REAL_worker_failure_receipt_and_no_retry_CPU_stub',worker_backend.calls==3 and read(destination/'worker_failure.json')['status']=='STOP_NO_RETRY' and not (destination/'worker_summary.json').exists())
+             check('one_stub_loader_callback_'+name,stats['fake_loader_callbacks']==stats['fake_codec_callbacks']==1)
+-            dump(destination/'FIXTURE_NOTICE.json',{'kind':'CPU_STUB_NOT_MODEL_EXECUTION','nominal_model_load_and_forward_fields_in_worker_summary_are_stub_callbacks_only',
++            dump(destination/'FIXTURE_NOTICE.json',{'kind':'CPU_STUB_NOT_MODEL_EXECUTION','nominal_model_load_and_forward_fields_in_worker_summary_are_stub_callbacks_only':True,
+               'model_loads':0,'GPU_calls':0,'backend_calls':worker_backend.calls,**stats})
+             worker_cases.append({'name':name,'backend_calls':worker_backend.calls,**stats})
+     finally:

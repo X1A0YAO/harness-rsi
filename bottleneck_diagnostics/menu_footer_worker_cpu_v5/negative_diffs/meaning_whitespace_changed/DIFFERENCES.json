@@ -1,0 +1,162 @@
+{
+  "status": "MISMATCH_STOP",
+  "raw_requests_differences": [],
+  "raw_proofs_differences": [
+    {
+      "path": "$[0]['catalogue_items_unchanged'][0][1]",
+      "kind": "VALUE",
+      "actual": "Solve the problem and give the final number. ",
+      "expected": "Solve the problem and give the final number."
+    }
+  ],
+  "normalized_requests_differences": [],
+  "normalized_proofs_differences": [
+    {
+      "path": "$[0]['catalogue_items_unchanged'][0][1]",
+      "kind": "VALUE",
+      "actual": "Solve the problem and give the final number. ",
+      "expected": "Solve the problem and give the final number."
+    }
+  ],
+  "first_normalized_difference": {
+    "path": "$[0]['catalogue_items_unchanged'][0][1]",
+    "kind": "VALUE",
+    "actual": "Solve the problem and give the final number. ",
+    "expected": "Solve the problem and give the final number."
+  },
+  "per_request": [
+    {
+      "receipt": 0,
+      "input_token_count": 603,
+      "token_ids_exact": true,
+      "token_ids_sha256": "965063db547ffc2e94a79334dd510b43e9e847adcc68c6ed78c228fa75d862a8",
+      "expected_token_ids_sha256": "965063db547ffc2e94a79334dd510b43e9e847adcc68c6ed78c228fa75d862a8",
+      "all_request_fields_exact": true
+    },
+    {
+      "receipt": 1,
+      "input_token_count": 614,
+      "token_ids_exact": true,
+      "token_ids_sha256": "9384bb7f0932ca3d8c3b5682fb1038743aea8ec0be850f8039a11802b996ca85",
+      "expected_token_ids_sha256": "9384bb7f0932ca3d8c3b5682fb1038743aea8ec0be850f8039a11802b996ca85",
+      "all_request_fields_exact": true
+    },
+    {
+      "receipt": 2,
+      "input_token_count": 603,
+      "token_ids_exact": true,
+      "token_ids_sha256": "1d4f6f6a4e2c3bed84f1755099f5dc5d7bae4fe4c7e50d7064a70e8f2ceecc83",
+      "expected_token_ids_sha256": "1d4f6f6a4e2c3bed84f1755099f5dc5d7bae4fe4c7e50d7064a70e8f2ceecc83",
+      "all_request_fields_exact": true
+    },
+    {
+      "receipt": 3,
+      "input_token_count": 614,
+      "token_ids_exact": true,
+      "token_ids_sha256": "deabd634d675eed6bc4775f7a92b2c6fc48d2f376eb60d11e518c5d6f175d4c9",
+      "expected_token_ids_sha256": "deabd634d675eed6bc4775f7a92b2c6fc48d2f376eb60d11e518c5d6f175d4c9",
+      "all_request_fields_exact": true
+    },
+    {
+      "receipt": 4,
+      "input_token_count": 609,
+      "token_ids_exact": true,
+      "token_ids_sha256": "344db2e12ed27a869ba019595e5b0540d5aa591bbb27509040332a2985e6112a",
+      "expected_token_ids_sha256": "344db2e12ed27a869ba019595e5b0540d5aa591bbb27509040332a2985e6112a",
+      "all_request_fields_exact": true
+    },
+    {
+      "receipt": 5,
+      "input_token_count": 600,
+      "token_ids_exact": true,
+      "token_ids_sha256": "98a325bede63bb7d737caada3b1a7ead71a82b058b68e6c2986342d89aafa5b0",
+      "expected_token_ids_sha256": "98a325bede63bb7d737caada3b1a7ead71a82b058b68e6c2986342d89aafa5b0",
+      "all_request_fields_exact": true
+    },
+    {
+      "receipt": 6,
+      "input_token_count": 609,
+      "token_ids_exact": true,
+      "token_ids_sha256": "9bc00e75d4240661d726aab2db3f4864fdda5418727f374336c623077e583cad",
+      "expected_token_ids_sha256": "9bc00e75d4240661d726aab2db3f4864fdda5418727f374336c623077e583cad",
+      "all_request_fields_exact": true
+    },
+    {
+      "receipt": 7,
+      "input_token_count": 600,
+      "token_ids_exact": true,
+      "token_ids_sha256": "c74206017bbd1d81a33f5a7dd4b05bd76d4454228d0f87e42031ee33b947cee5",
+      "expected_token_ids_sha256": "c74206017bbd1d81a33f5a7dd4b05bd76d4454228d0f87e42031ee33b947cee5",
+      "all_request_fields_exact": true
+    },
+    {
+      "receipt": 8,
+      "input_token_count": 603,
+      "token_ids_exact": true,
+      "token_ids_sha256": "1d4f6f6a4e2c3bed84f1755099f5dc5d7bae4fe4c7e50d7064a70e8f2ceecc83",
+      "expected_token_ids_sha256": "1d4f6f6a4e2c3bed84f1755099f5dc5d7bae4fe4c7e50d7064a70e8f2ceecc83",
+      "all_request_fields_exact": true
+    },
+    {
+      "receipt": 9,
+      "input_token_count": 614,
+      "token_ids_exact": true,
+      "token_ids_sha256": "deabd634d675eed6bc4775f7a92b2c6fc48d2f376eb60d11e518c5d6f175d4c9",
+      "expected_token_ids_sha256": "deabd634d675eed6bc4775f7a92b2c6fc48d2f376eb60d11e518c5d6f175d4c9",
+      "all_request_fields_exact": true
+    },
+    {
+      "receipt": 10,
+      "input_token_count": 603,
+      "token_ids_exact": true,
+      "token_ids_sha256": "965063db547ffc2e94a79334dd510b43e9e847adcc68c6ed78c228fa75d862a8",
+      "expected_token_ids_sha256": "965063db547ffc2e94a79334dd510b43e9e847adcc68c6ed78c228fa75d862a8",
+      "all_request_fields_exact": true
+    },
+    {
+      "receipt": 11,
+      "input_token_count": 614,
+      "token_ids_exact": true,
+      "token_ids_sha256": "9384bb7f0932ca3d8c3b5682fb1038743aea8ec0be850f8039a11802b996ca85",
+      "expected_token_ids_sha256": "9384bb7f0932ca3d8c3b5682fb1038743aea8ec0be850f8039a11802b996ca85",
+      "all_request_fields_exact": true
+    },
+    {
+      "receipt": 12,
+      "input_token_count": 609,
+      "token_ids_exact": true,
+      "token_ids_sha256": "9bc00e75d4240661d726aab2db3f4864fdda5418727f374336c623077e583cad",
+      "expected_token_ids_sha256": "9bc00e75d4240661d726aab2db3f4864fdda5418727f374336c623077e583cad",
+      "all_request_fields_exact": true
+    },
+    {
+      "receipt": 13,
+      "input_token_count": 600,
+      "token_ids_exact": true,
+      "token_ids_sha256": "c74206017bbd1d81a33f5a7dd4b05bd76d4454228d0f87e42031ee33b947cee5",
+      "expected_token_ids_sha256": "c74206017bbd1d81a33f5a7dd4b05bd76d4454228d0f87e42031ee33b947cee5",
+      "all_request_fields_exact": true
+    },
+    {
+      "receipt": 14,
+      "input_token_count": 609,
+      "token_ids_exact": true,
+      "token_ids_sha256": "344db2e12ed27a869ba019595e5b0540d5aa591bbb27509040332a2985e6112a",
+      "expected_token_ids_sha256": "344db2e12ed27a869ba019595e5b0540d5aa591bbb27509040332a2985e6112a",
+      "all_request_fields_exact": true
+    },
+    {
+      "receipt": 15,
+      "input_token_count": 600,
+      "token_ids_exact": true,
+      "token_ids_sha256": "98a325bede63bb7d737caada3b1a7ead71a82b058b68e6c2986342d89aafa5b0",
+      "expected_token_ids_sha256": "98a325bede63bb7d737caada3b1a7ead71a82b058b68e6c2986342d89aafa5b0",
+      "all_request_fields_exact": true
+    }
+  ],
+  "requests_sha256": "e658f021f7e684a472eef9f389153ceaace4df3e29c283b5864b04d9cbd227d2",
+  "expected_requests_sha256": "e658f021f7e684a472eef9f389153ceaace4df3e29c283b5864b04d9cbd227d2",
+  "proofs_sha256": "351deba47a8eaa2aeed3c75340813a05908796e6104a38d54cabe6a48f41a807",
+  "expected_proofs_sha256": "66dc1aa9396cd595b51da86880c7b4c3bea86205fd7d6dbbae0dfff367a8ff36",
+  "normalization": "Only tuple/list -> list; preserve scalar types, order, text and IDs"
+}
