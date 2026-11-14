@@ -1,0 +1,4 @@
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/menu_footer_real_v3/cpu_integration.py", line 172
+    dump(destination/'FIXTURE_NOTICE.json',{'kind':'CPU_STUB_NOT_MODEL_EXECUTION','nominal_model_load_and_forward_fields_in_worker_summary_are_stub_callbacks_only',
+                                                                                                                                                                  ^
+SyntaxError: ':' expected after dictionary key

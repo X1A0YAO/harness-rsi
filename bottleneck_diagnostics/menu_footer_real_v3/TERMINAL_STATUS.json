@@ -1,0 +1,35 @@
+{
+  "status": "STOP_NO_RETRY_CPU_PARSE",
+  "CPU_launch_attempts": 1,
+  "CPU_retries": 0,
+  "CPU_controls_executed": 0,
+  "fixture_backend_calls": 0,
+  "tokenizer_loads": 0,
+  "model_loads": 0,
+  "model_requests": 0,
+  "GPU_calls": 0,
+  "backwards": 0,
+  "updates": 0,
+  "paid_API_calls": 0,
+  "memory_admission": "NOT_REACHED",
+  "REAL_wall_budget": "NOT_STARTED",
+  "error": {
+    "type": "SyntaxError",
+    "message": "':' expected after dictionary key",
+    "line": 172,
+    "offset": 171
+  },
+  "unstarted_artifacts_absent": {
+    "CPU_RESULTS.json": true,
+    "CPU_FAILURE.json": true,
+    "input_identity": true,
+    "cpu_execution": true,
+    "EXECUTION_SCOPE.json": true,
+    "REAL_AUTHORIZATION.json": true,
+    "RUN_START.json": true,
+    "REAL_ATTEMPT.json": true,
+    "real_execution": true,
+    "real_supervision": true
+  },
+  "provenance": "Post-stop wrapper receipt from stderr; script did not execute its own failure handler"
+}

@@ -22,6 +22,12 @@ after normalization. Four content/type mutations are rejected with durable diff
 logs. The failed version remains intact. This repair has no REAL loading entry
 point: no model/GPU/training work occurred, and recovery awaits user review.
 
+The subsequently approved [REAL-worker integration attempt](bottleneck_diagnostics/menu_footer_real_v3/REPORT.md)
+stopped at Python parsing of a newly added CPU test (a missing dictionary value).
+No CPU controls, tokenizer/model loads, admission check or GPU requests executed.
+The failed version and full logs are preserved without retry; the preceding
+80-control CPU repair remains intact, and all four model conditions remain unmeasured.
+
 The current [research route v2](RESEARCH_ROUTE.md) asks **when component attribution
 is worth its cost, and whether the Proposer learns transferable harness improvement**.
 Later [same-model positive controls](bottleneck_diagnostics/resume_seed42_v1/REPORT.md)
