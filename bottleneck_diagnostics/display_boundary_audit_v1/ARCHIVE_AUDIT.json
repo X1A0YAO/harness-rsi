@@ -1,0 +1,33 @@
+{
+  "status": "PASS_PRESERVATION_AND_LOSSLESS_ARCHIVE",
+  "archive": "CPU_COMPLETE_LOGS.zip",
+  "archive_bytes": 42253,
+  "archive_sha256": "be00a4b8779b5d8187ab393b77b219714aca0fc8e27d87345625872fb7900e8a",
+  "members": {
+    ".gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "AUTHORIZATION_PENDING.json": "7e373ca46f93de528483623ac5849d8d3cdddf51f9c3cff6e5f1f188c4843dc3",
+    "CPU_RESULTS.json": "c2fb6516dd6abcfbf7a216ffcc50640036df50aec005485c69aa22990f0505b2",
+    "HISTORICAL_DIAGNOSIS.json": "1ce798539a547e9b1c3e8dfccef320d68ddccfeccce00c011cca84316613c27a",
+    "MASK_AND_PRESERVATION.json": "f5bf696477008090d546d0786a3442c13a0f0083cbc60b117b2fc0ef1fc0192e",
+    "PENDING_PROMPT_DIFFS.json": "efce46a93c2d332deae91624cf47984a051a589986ef579f701a37dabc63acfb",
+    "PENDING_REQUESTS.json": "98908053cdf04fa3cd09b4edbc5c01309f51f16fc7d21e35b49ae931afb96c09",
+    "PENDING_SCOPE.json": "2424e53f3f429ffdab3767d816ab5e14d82a2864a9c070f48b6e70e48bc6b1dd",
+    "PREFIX_TRACES.json": "8804c77ccc5a86dc2e7d082e5e636a6cf2382d00ce9bbdb562958affb9680749",
+    "REPORT.md": "14b3bbb4ce584eb3008dcaa97508f26e952097f83f41730ab62901d9aee2d379",
+    "REVIEW.md": "c0b1a66d1413e7dbbbfd18388eec73c1dbd31c631b413533f24c553ff10cf68b",
+    "SOURCE_MANIFEST.json": "a07aa583f8eda77807c486157b96700afa78dd65a44c605507a54ad5cfaffbbf",
+    "build_factorial.py": "be254ddfffc6d2adfa57391c6677060959f08e389f3c2f33ae244444d732bd79",
+    "cpu.log": "650678a8d9bca3db535a8590156be02c9a7a9931c4c33306717ea0c80b63c9a6",
+    "cpu_diagnose.py": "07d0262d84461f1008b47ab5322a678b85db87701fe97773771bbc888748336a",
+    "freeze.log": "9cc7174236ba4bca95b4fae5cd8025e0e92b1fa44dc30963a704aba412f7cdfc",
+    "freeze_proposal.py": "3eb2b7742415968fcb2183f5184e191f749d4ecd2ad38788598f77a3f8a05e36",
+    "package.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "package_results.py": "6c0a480ec82bf75cc0375bc049971933e4a572179321ff2bbd16bdb74e160048",
+    "prefix_contracts.py": "b8356caa658b2d76e8568000687966c6df1f6f5586cdbba680a189d0433fd9a2",
+    "prepare_inputs.py": "1873d1f1c5d065feec8c4764d3a79468df71ac28bc30e46936b06d4558e9e0b5"
+  },
+  "lossless_members_verified": true,
+  "directory_bytes_before_receipt": 488778,
+  "report_receipt_reserve": 1048576,
+  "new_model_execution_approved": false
+}

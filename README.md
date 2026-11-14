@@ -54,6 +54,15 @@ No parser relaxation, retries, BASE fallback or candidate execution occurred.
 Engineering completed, but the research recommendation remains MODIFY; model work
 has stopped pending review, with previous datasets, weights and failures preserved.
 
+A [saved-log/CPU diagnosis](bottleneck_diagnostics/display_boundary_audit_v1/REPORT.md)
+found competing OP_ID output targets: an ID-only header still had the old
+replacement-instruction footer. All four VALUE prefixes became irreversibly
+invalid before token64; three OP_ID failures completed valid IDs then added prose
+and ended with EOS. This separates observed boundary overruns from cutoff effects,
+without rescoring prefixes. The [pending 2x2 menu/footer probe](bottleneck_diagnostics/display_boundary_audit_v1/REVIEW.md)
+keeps all four historical streams, strict parsing,64tokens and zero updates;
+it has not been authorised or executed. Only CPU/tokenizer work occurred here.
+
 The [final overnight report](overnight_exploration_20261113/MORNING_REPORT.md)
 and [completion audit](overnight_exploration_20261113/COMPLETION_AUDIT.md) close the
 offline review without claiming the ACL research goal is complete. The

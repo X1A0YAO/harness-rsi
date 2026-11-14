@@ -1,0 +1,3007 @@
+[
+  {
+    "receipt": 1,
+    "states": [
+      {
+        "kept_token_index_1based": 1,
+        "decoded_prefix": "Let",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 2,
+        "decoded_prefix": "Let's",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 3,
+        "decoded_prefix": "Let's break",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 4,
+        "decoded_prefix": "Let's break down",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 5,
+        "decoded_prefix": "Let's break down the",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 6,
+        "decoded_prefix": "Let's break down the problem",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 7,
+        "decoded_prefix": "Let's break down the problem step",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 8,
+        "decoded_prefix": "Let's break down the problem step by",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 9,
+        "decoded_prefix": "Let's break down the problem step by step",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 10,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 11,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 12,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1.",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 13,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 14,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 15,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has ",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 16,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 2",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 17,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 18,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 19,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 20,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 21,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2.",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 22,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. A",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 23,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 24,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 25,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 26,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 27,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 28,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 29,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 30,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 31,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily,",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 32,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 33,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so A",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 34,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 35,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 36,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 37,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ ",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 38,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 39,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 40,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 41,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times ",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 42,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 2",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 43,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 44,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 =",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 45,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = ",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 46,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 4",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 47,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 48,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 49,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 50,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 51,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 52,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3.",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 53,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3. Emily",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 54,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3. Emily has",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 55,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3. Emily has twice",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 56,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3. Emily has twice as",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 57,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3. Emily has twice as many",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 58,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3. Emily has twice as many credits",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 59,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3. Emily has twice as many credits as",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 60,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3. Emily has twice as many credits as Spencer",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 61,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3. Emily has twice as many credits as Spencer,",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 62,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3. Emily has twice as many credits as Spencer, so",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 63,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3. Emily has twice as many credits as Spencer, so Spencer",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 64,
+        "decoded_prefix": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3. Emily has twice as many credits as Spencer, so Spencer has",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      }
+    ]
+  },
+  {
+    "receipt": 3,
+    "states": [
+      {
+        "kept_token_index_1based": 1,
+        "decoded_prefix": "1",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "1",
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 2,
+        "decoded_prefix": "16",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "16",
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 3,
+        "decoded_prefix": "160",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "160",
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 4,
+        "decoded_prefix": "160\n\n",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "160",
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 5,
+        "decoded_prefix": "160\n\nThe",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 6,
+        "decoded_prefix": "160\n\nThe total",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 7,
+        "decoded_prefix": "160\n\nThe total lobster",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 8,
+        "decoded_prefix": "160\n\nThe total lobster in",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 9,
+        "decoded_prefix": "160\n\nThe total lobster in the",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 10,
+        "decoded_prefix": "160\n\nThe total lobster in the three",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 11,
+        "decoded_prefix": "160\n\nThe total lobster in the three harb",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 12,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 13,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 14,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is ",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 15,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 3",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 16,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 32",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 17,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 18,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 19,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Ho",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 20,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 21,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 22,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay)",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 23,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) +",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 24,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + ",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 25,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 1",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 26,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 16",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 27,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 160",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 28,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 160 (",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 29,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 160 (the",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 30,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 160 (the other",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 31,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 160 (the other two",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 32,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 160 (the other two harb",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 33,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 160 (the other two harbors",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 34,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 160 (the other two harbors)",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 35,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 160 (the other two harbors) =",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 36,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 160 (the other two harbors) = ",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 37,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 160 (the other two harbors) = 4",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 38,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 160 (the other two harbors) = 48",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 39,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 160 (the other two harbors) = 480",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      {
+        "kept_token_index_1based": 40,
+        "decoded_prefix": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 160 (the other two harbors) = 480.",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      }
+    ]
+  },
+  {
+    "receipt": 5,
+    "states": [
+      {
+        "kept_token_index_1based": 1,
+        "decoded_prefix": "Let",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 2,
+        "decoded_prefix": "Let the",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 3,
+        "decoded_prefix": "Let the total",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 4,
+        "decoded_prefix": "Let the total weight",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 5,
+        "decoded_prefix": "Let the total weight of",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 6,
+        "decoded_prefix": "Let the total weight of the",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 7,
+        "decoded_prefix": "Let the total weight of the pie",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 8,
+        "decoded_prefix": "Let the total weight of the pie be",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 9,
+        "decoded_prefix": "Let the total weight of the pie be $",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 10,
+        "decoded_prefix": "Let the total weight of the pie be $ x",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 11,
+        "decoded_prefix": "Let the total weight of the pie be $ x $",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 12,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 13,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams.",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 14,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 15,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 16,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 17,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 18,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 19,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 20,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 21,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 22,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 23,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 24,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 25,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 26,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 27,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams,",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 28,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 29,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 30,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 31,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 32,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie,",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 33,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 34,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 35,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 36,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 37,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 38,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 39,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge,",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 40,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 41,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs ",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 42,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 43,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 12",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 44,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 120",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 45,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 46,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 47,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams.",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 48,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 49,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 50,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 51,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n$$",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 52,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n$$\n",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 53,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n$$\nx",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 54,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n$$\nx -",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 55,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n$$\nx - \\",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 56,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n$$\nx - \\frac",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 57,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n$$\nx - \\frac{",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 58,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n$$\nx - \\frac{1",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 59,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n$$\nx - \\frac{1}{",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 60,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n$$\nx - \\frac{1}{6",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 61,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n$$\nx - \\frac{1}{6}",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 62,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n$$\nx - \\frac{1}{6}x",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 63,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n$$\nx - \\frac{1}{6}x =",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      {
+        "kept_token_index_1based": 64,
+        "decoded_prefix": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n$$\nx - \\frac{1}{6}x = ",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      }
+    ]
+  },
+  {
+    "receipt": 7,
+    "states": [
+      {
+        "kept_token_index_1based": 1,
+        "decoded_prefix": "1",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "1",
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 2,
+        "decoded_prefix": "15",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "15",
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 3,
+        "decoded_prefix": "150",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "150",
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 4,
+        "decoded_prefix": "1500",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "1500",
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 5,
+        "decoded_prefix": "1500\n\n",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "1500",
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 6,
+        "decoded_prefix": "1500\n\nLet",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 7,
+        "decoded_prefix": "1500\n\nLet's",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 8,
+        "decoded_prefix": "1500\n\nLet's break",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 9,
+        "decoded_prefix": "1500\n\nLet's break down",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 10,
+        "decoded_prefix": "1500\n\nLet's break down the",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 11,
+        "decoded_prefix": "1500\n\nLet's break down the problem",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 12,
+        "decoded_prefix": "1500\n\nLet's break down the problem step",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 13,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 14,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 15,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 16,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 17,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1.",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 18,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 19,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 20,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 21,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 22,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 23,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 24,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:**",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 25,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 26,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 27,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $12",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 28,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $120",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 29,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 30,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 31,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 32,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 33,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 34,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2.",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 35,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 36,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 37,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 38,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 39,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 40,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is ",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 41,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 4",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 42,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 43,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40%",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 44,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 45,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 46,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 47,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 48,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n  ",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 49,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 50,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ ",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 51,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 1",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 52,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 12",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 53,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 120",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 54,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 1200",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 55,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 1200 \\",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 56,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 1200 \\times",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 57,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 1200 \\times ",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 58,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 1200 \\times 1",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 59,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 1200 \\times 1.",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 60,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 1200 \\times 1.4",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 61,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 1200 \\times 1.40",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 62,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 1200 \\times 1.40 =",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 63,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 1200 \\times 1.40 = ",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      {
+        "kept_token_index_1based": 64,
+        "decoded_prefix": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 1200 \\times 1.40 = 1",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      }
+    ]
+  },
+  {
+    "receipt": 9,
+    "states": [
+      {
+        "kept_token_index_1based": 1,
+        "decoded_prefix": "D",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 2,
+        "decoded_prefix": "DRAFT",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 3,
+        "decoded_prefix": "DRAFT_BASE",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "DRAFT_BASE",
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 4,
+        "decoded_prefix": "DRAFT_BASE:",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 5,
+        "decoded_prefix": "DRAFT_BASE: Solve",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 6,
+        "decoded_prefix": "DRAFT_BASE: Solve the",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 7,
+        "decoded_prefix": "DRAFT_BASE: Solve the problem",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 8,
+        "decoded_prefix": "DRAFT_BASE: Solve the problem and",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 9,
+        "decoded_prefix": "DRAFT_BASE: Solve the problem and give",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 10,
+        "decoded_prefix": "DRAFT_BASE: Solve the problem and give the",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 11,
+        "decoded_prefix": "DRAFT_BASE: Solve the problem and give the final",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 12,
+        "decoded_prefix": "DRAFT_BASE: Solve the problem and give the final number",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 13,
+        "decoded_prefix": "DRAFT_BASE: Solve the problem and give the final number.",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      }
+    ]
+  },
+  {
+    "receipt": 11,
+    "states": [
+      {
+        "kept_token_index_1based": 1,
+        "decoded_prefix": "RE",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 2,
+        "decoded_prefix": "REVIEW",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 3,
+        "decoded_prefix": "REVIEW_UNITS",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "REVIEW_UNITS",
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 4,
+        "decoded_prefix": "REVIEW_UNITS:",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 5,
+        "decoded_prefix": "REVIEW_UNITS: Check",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 6,
+        "decoded_prefix": "REVIEW_UNITS: Check units",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 7,
+        "decoded_prefix": "REVIEW_UNITS: Check units,",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 8,
+        "decoded_prefix": "REVIEW_UNITS: Check units, conversions",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 9,
+        "decoded_prefix": "REVIEW_UNITS: Check units, conversions,",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 10,
+        "decoded_prefix": "REVIEW_UNITS: Check units, conversions, and",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 11,
+        "decoded_prefix": "REVIEW_UNITS: Check units, conversions, and the",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 12,
+        "decoded_prefix": "REVIEW_UNITS: Check units, conversions, and the requested",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 13,
+        "decoded_prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 14,
+        "decoded_prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity;",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 15,
+        "decoded_prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 16,
+        "decoded_prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct any",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 17,
+        "decoded_prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct any arithmetic",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 18,
+        "decoded_prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct any arithmetic mismatch",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 19,
+        "decoded_prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct any arithmetic mismatch in",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 20,
+        "decoded_prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct any arithmetic mismatch in the",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 21,
+        "decoded_prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct any arithmetic mismatch in the draft",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 22,
+        "decoded_prefix": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct any arithmetic mismatch in the draft.",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      }
+    ]
+  },
+  {
+    "receipt": 13,
+    "states": [
+      {
+        "kept_token_index_1based": 1,
+        "decoded_prefix": "D",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 2,
+        "decoded_prefix": "DRAFT",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 3,
+        "decoded_prefix": "DRAFT_BASE",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "DRAFT_BASE",
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 4,
+        "decoded_prefix": "DRAFT_BASE:",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 5,
+        "decoded_prefix": "DRAFT_BASE: Solve",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 6,
+        "decoded_prefix": "DRAFT_BASE: Solve the",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 7,
+        "decoded_prefix": "DRAFT_BASE: Solve the problem",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 8,
+        "decoded_prefix": "DRAFT_BASE: Solve the problem and",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 9,
+        "decoded_prefix": "DRAFT_BASE: Solve the problem and give",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 10,
+        "decoded_prefix": "DRAFT_BASE: Solve the problem and give the",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 11,
+        "decoded_prefix": "DRAFT_BASE: Solve the problem and give the final",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 12,
+        "decoded_prefix": "DRAFT_BASE: Solve the problem and give the final number",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      {
+        "kept_token_index_1based": 13,
+        "decoded_prefix": "DRAFT_BASE: Solve the problem and give the final number.",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      }
+    ]
+  },
+  {
+    "receipt": 15,
+    "states": [
+      {
+        "kept_token_index_1based": 1,
+        "decoded_prefix": "RE",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 2,
+        "decoded_prefix": "REVIEW",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 3,
+        "decoded_prefix": "REVIEW_RE",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 4,
+        "decoded_prefix": "REVIEW_RECOM",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": null
+      },
+      {
+        "kept_token_index_1based": 5,
+        "decoded_prefix": "REVIEW_RECOMPUTE",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "REVIEW_RECOMPUTE",
+        "no_suffix_can_repair_witness": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "old_requests_EOS_unsuppressed": 16,
+  "pending_requests_EOS_unsuppressed": 16,
+  "old_raw_file_hashes_checked": 83,
+  "old_implementation_source_hashes_checked": 84,
+  "old_scores_and_long_run_summary_unchanged": true,
+  "historical_tensor_content_rehashed": false,
+  "new_tokenizer_model_GPU_task_scoring_calls": 0,
+  "pending_scope_sha256": "45877e0244e0d161422bf0137b23e48114c68bc7fc200a4ce4c041914d141147",
+  "pending_approved": false
+}

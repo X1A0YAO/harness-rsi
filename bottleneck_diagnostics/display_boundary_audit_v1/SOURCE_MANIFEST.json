@@ -1,0 +1,33 @@
+{
+  "source_sha256": {
+    "bottleneck_diagnostics/output_semantics_execution_v1/EXECUTION_ARCHIVE.json": "303cbea709d3b8b2ec8d4dce775bc7bb74ea4f3e896cca854ba508a94a9a3e92",
+    "bottleneck_diagnostics/output_semantics_execution_v1/COMPLETE_EXECUTION_LOGS.zip": "c8e42d91c8edc665126b40b9b7dc8381c0dfedc559e2330db211f7313c0c9892",
+    "bottleneck_diagnostics/output_semantics_execution_v1/EXECUTION_AUDIT.json": "23e593df9afe3ab7ef6c332bf72c61692cbaf4321be526ed36099ebbf0cd7841",
+    "bottleneck_diagnostics/output_semantics_execution_v1/IMPLEMENTATION.json": "bda94f2631faf9a26289b588a01331dc59a3a41ea7fd7301fc673ac456781faa",
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/prepared_requests.json": "4b0d568013261960e0d209cef55d34bcf15187144cbad03df217c9e34ed08c3c",
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/full_prompts.json": "6f329b53fa620e674c21b13e39fa7d2cc41fdf7dee21041e4072db68dffe09c6",
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/prompt_contracts.json": "0179beafa185e66e857f4eb555730c1c62917fa39c7cc2f8d181b030972db11c",
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/flow/summary.json": "3be6f29130304d8675d03e3a925f7069c3c7d627565fab6e66f312a8922084bf",
+    "bottleneck_diagnostics/output_semantics_execution_v1/real_execution/backend_trace.jsonl": "7c52f81b827b0e48752a438fd406410f67b226c975ddae46f5b336cb6da543f0",
+    "bottleneck_diagnostics/output_semantics_contract_v1/contracts.py": "e0ef3f95df9116aac3f8b93f2ded2678f6f76028ba32e60576fdb0912083b4c1",
+    "overnight_exploration_20261113/generation_backend_cpu_v1/decoder.py": "45df9f8c2406b09153f35f33c372378e8db2fd1199cfe3f04e223bf7fc331e89",
+    "bottleneck_diagnostics/display_boundary_audit_v1/prefix_contracts.py": "b8356caa658b2d76e8568000687966c6df1f6f5586cdbba680a189d0433fd9a2",
+    "bottleneck_diagnostics/display_boundary_audit_v1/build_factorial.py": "be254ddfffc6d2adfa57391c6677060959f08e389f3c2f33ae244444d732bd79",
+    "bottleneck_diagnostics/display_boundary_audit_v1/prepare_inputs.py": "1873d1f1c5d065feec8c4764d3a79468df71ac28bc30e46936b06d4558e9e0b5",
+    "bottleneck_diagnostics/display_boundary_audit_v1/cpu_diagnose.py": "07d0262d84461f1008b47ab5322a678b85db87701fe97773771bbc888748336a"
+  },
+  "tokenizer_path": "/home/lxy/harness-rsi-load-probe-v1/model/tokenizer.json",
+  "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "tokenizers_version": "0.22.2",
+  "CPU_budget": {
+    "wall_seconds": 120,
+    "cleanup_seconds": 5,
+    "tokenizer_loads": 1,
+    "model_loads": 0,
+    "GPU_calls": 0,
+    "model_requests": 0,
+    "updates": 0,
+    "paid_API_calls": 0,
+    "new_artifact_bytes": 16777216
+  }
+}

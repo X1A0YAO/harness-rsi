@@ -1,0 +1,7 @@
+{
+  "approved": false,
+  "kind": "USER_EXPLICIT_NEW_GPU_SCOPE",
+  "scope_sha256": "45877e0244e0d161422bf0137b23e48114c68bc7fc200a4ce4c041914d141147",
+  "approval_reference": null,
+  "note": "Current user request is CPU/log diagnosis and design only. No model load or training."
+}

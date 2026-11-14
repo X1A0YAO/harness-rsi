@@ -1,0 +1,302 @@
+{
+  "items": [
+    {
+      "receipt": 1,
+      "arm": "VALUE",
+      "metadata": {
+        "axis": "A",
+        "arm": "VALUE",
+        "task_id": "gsm8k/train/01444",
+        "draft_receipt": 0
+      },
+      "raw": "Let's break down the problem step by step:\n\n1. Emily has 20 credits.\n2. Aria has twice as many credits as Emily, so Aria has $ 2 \\times 20 = 40 $ credits.\n3. Emily has twice as many credits as Spencer, so Spencer has",
+      "generated_tokens_including_EOS": 64,
+      "finish_reason": "length",
+      "actual_strict_acceptance": false,
+      "first_irreversible_prefix": {
+        "kept_token_index_1based": 1,
+        "decoded_prefix": "Let",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      "last_accepted_prefix_before_irreversible": null,
+      "overrun_after_accepted_prefix": false,
+      "same_saved_prefix_extension_cannot_repair": true,
+      "prefix_is_not_rescored_or_runtime_accepted": true,
+      "alternative_EOS_logprob_at_valid_prefix": "NOT_SAVED"
+    },
+    {
+      "receipt": 3,
+      "arm": "VALUE",
+      "metadata": {
+        "axis": "A",
+        "arm": "VALUE",
+        "task_id": "gsm8k/train/03992",
+        "draft_receipt": 2
+      },
+      "raw": "160\n\nThe total lobster in the three harbors is 320 (Hooper Bay) + 160 (the other two harbors) = 480.",
+      "generated_tokens_including_EOS": 41,
+      "finish_reason": "eos",
+      "actual_strict_acceptance": false,
+      "first_irreversible_prefix": {
+        "kept_token_index_1based": 5,
+        "decoded_prefix": "160\n\nThe",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "T",
+          "character_index": 5
+        }
+      },
+      "last_accepted_prefix_before_irreversible": {
+        "kept_token_index_1based": 4,
+        "decoded_prefix": "160\n\n",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "160",
+        "no_suffix_can_repair_witness": null
+      },
+      "overrun_after_accepted_prefix": true,
+      "same_saved_prefix_extension_cannot_repair": true,
+      "prefix_is_not_rescored_or_runtime_accepted": true,
+      "alternative_EOS_logprob_at_valid_prefix": "NOT_SAVED"
+    },
+    {
+      "receipt": 5,
+      "arm": "VALUE",
+      "metadata": {
+        "axis": "A",
+        "arm": "VALUE",
+        "task_id": "gsm8k/train/02089",
+        "draft_receipt": 4
+      },
+      "raw": "Let the total weight of the pie be $ x $ grams. Sophia ate $ \\frac{1}{6}x $ grams, and the remaining pie, which she put on the fridge, weighs 1200 grams. This means:\n\n$$\nx - \\frac{1}{6}x = ",
+      "generated_tokens_including_EOS": 64,
+      "finish_reason": "length",
+      "actual_strict_acceptance": false,
+      "first_irreversible_prefix": {
+        "kept_token_index_1based": 1,
+        "decoded_prefix": "Let",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 0
+        }
+      },
+      "last_accepted_prefix_before_irreversible": null,
+      "overrun_after_accepted_prefix": false,
+      "same_saved_prefix_extension_cannot_repair": true,
+      "prefix_is_not_rescored_or_runtime_accepted": true,
+      "alternative_EOS_logprob_at_valid_prefix": "NOT_SAVED"
+    },
+    {
+      "receipt": 7,
+      "arm": "VALUE",
+      "metadata": {
+        "axis": "A",
+        "arm": "VALUE",
+        "task_id": "gsm8k/train/02635",
+        "draft_receipt": 6
+      },
+      "raw": "1500\n\nLet's break down the problem step by step:\n\n1. **John's old apartment cost:** $1200 per month.\n\n2. **The new apartment is 40% more expensive:**  \n   $ 1200 \\times 1.40 = 1",
+      "generated_tokens_including_EOS": 64,
+      "finish_reason": "length",
+      "actual_strict_acceptance": false,
+      "first_irreversible_prefix": {
+        "kept_token_index_1based": 6,
+        "decoded_prefix": "1500\n\nLet",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "FORBIDDEN_VALUE_CHARACTER",
+          "character": "L",
+          "character_index": 6
+        }
+      },
+      "last_accepted_prefix_before_irreversible": {
+        "kept_token_index_1based": 5,
+        "decoded_prefix": "1500\n\n",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "1500",
+        "no_suffix_can_repair_witness": null
+      },
+      "overrun_after_accepted_prefix": true,
+      "same_saved_prefix_extension_cannot_repair": true,
+      "prefix_is_not_rescored_or_runtime_accepted": true,
+      "alternative_EOS_logprob_at_valid_prefix": "NOT_SAVED"
+    },
+    {
+      "receipt": 9,
+      "arm": "OP_ID",
+      "metadata": {
+        "axis": "B",
+        "arm": "OP_ID",
+        "candidate": 0,
+        "slot": "draft_instruction",
+        "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+      },
+      "raw": "DRAFT_BASE: Solve the problem and give the final number.",
+      "generated_tokens_including_EOS": 14,
+      "finish_reason": "eos",
+      "actual_strict_acceptance": false,
+      "first_irreversible_prefix": {
+        "kept_token_index_1based": 4,
+        "decoded_prefix": "DRAFT_BASE:",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      "last_accepted_prefix_before_irreversible": {
+        "kept_token_index_1based": 3,
+        "decoded_prefix": "DRAFT_BASE",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "DRAFT_BASE",
+        "no_suffix_can_repair_witness": null
+      },
+      "overrun_after_accepted_prefix": true,
+      "same_saved_prefix_extension_cannot_repair": true,
+      "prefix_is_not_rescored_or_runtime_accepted": true,
+      "alternative_EOS_logprob_at_valid_prefix": "NOT_SAVED",
+      "raw_matches_complete_menu_entry": true,
+      "matching_entry_present_in_prompt": true
+    },
+    {
+      "receipt": 11,
+      "arm": "OP_ID",
+      "metadata": {
+        "axis": "B",
+        "arm": "OP_ID",
+        "candidate": 0,
+        "slot": "review_instruction",
+        "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+      },
+      "raw": "REVIEW_UNITS: Check units, conversions, and the requested quantity; correct any arithmetic mismatch in the draft.",
+      "generated_tokens_including_EOS": 23,
+      "finish_reason": "eos",
+      "actual_strict_acceptance": false,
+      "first_irreversible_prefix": {
+        "kept_token_index_1based": 4,
+        "decoded_prefix": "REVIEW_UNITS:",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      "last_accepted_prefix_before_irreversible": {
+        "kept_token_index_1based": 3,
+        "decoded_prefix": "REVIEW_UNITS",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "REVIEW_UNITS",
+        "no_suffix_can_repair_witness": null
+      },
+      "overrun_after_accepted_prefix": true,
+      "same_saved_prefix_extension_cannot_repair": true,
+      "prefix_is_not_rescored_or_runtime_accepted": true,
+      "alternative_EOS_logprob_at_valid_prefix": "NOT_SAVED",
+      "raw_matches_complete_menu_entry": true,
+      "matching_entry_present_in_prompt": true
+    },
+    {
+      "receipt": 13,
+      "arm": "OP_ID",
+      "metadata": {
+        "axis": "B",
+        "arm": "OP_ID",
+        "candidate": 1,
+        "slot": "draft_instruction",
+        "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+      },
+      "raw": "DRAFT_BASE: Solve the problem and give the final number.",
+      "generated_tokens_including_EOS": 14,
+      "finish_reason": "eos",
+      "actual_strict_acceptance": false,
+      "first_irreversible_prefix": {
+        "kept_token_index_1based": 4,
+        "decoded_prefix": "DRAFT_BASE:",
+        "strictly_accepted_prefix": false,
+        "diagnostic_prefix_value_or_ID": null,
+        "no_suffix_can_repair_witness": {
+          "reason": "NO_ROLE_COMPATIBLE_ID_COMPLETION"
+        }
+      },
+      "last_accepted_prefix_before_irreversible": {
+        "kept_token_index_1based": 3,
+        "decoded_prefix": "DRAFT_BASE",
+        "strictly_accepted_prefix": true,
+        "diagnostic_prefix_value_or_ID": "DRAFT_BASE",
+        "no_suffix_can_repair_witness": null
+      },
+      "overrun_after_accepted_prefix": true,
+      "same_saved_prefix_extension_cannot_repair": true,
+      "prefix_is_not_rescored_or_runtime_accepted": true,
+      "alternative_EOS_logprob_at_valid_prefix": "NOT_SAVED",
+      "raw_matches_complete_menu_entry": true,
+      "matching_entry_present_in_prompt": true
+    },
+    {
+      "receipt": 15,
+      "arm": "OP_ID",
+      "metadata": {
+        "axis": "B",
+        "arm": "OP_ID",
+        "candidate": 1,
+        "slot": "review_instruction",
+        "shared_context_sha256": "fbeb582dff82a7b441f3265a7dfcfafbe278db8aea14d3f273f4d30f9cc37f41"
+      },
+      "raw": "REVIEW_RECOMPUTE",
+      "generated_tokens_including_EOS": 6,
+      "finish_reason": "eos",
+      "actual_strict_acceptance": true,
+      "first_irreversible_prefix": null,
+      "last_accepted_prefix_before_irreversible": null,
+      "overrun_after_accepted_prefix": false,
+      "same_saved_prefix_extension_cannot_repair": false,
+      "prefix_is_not_rescored_or_runtime_accepted": true,
+      "alternative_EOS_logprob_at_valid_prefix": "NOT_SAVED",
+      "raw_matches_complete_menu_entry": false,
+      "matching_entry_present_in_prompt": false
+    }
+  ],
+  "prompt_lints": [
+    {
+      "receipt": 9,
+      "ID_only_header_present": true,
+      "legacy_replacement_instruction_footer_count": 1,
+      "tail": "artment which costs $1200 per month.  How much does John save per year by splitting the apartment compared to living alone?\nPARENT FINAL PREFIX:\n#### 7680\nNUMERIC CORRECT: true\nTARGET SLOT: draft_instruction\nReturn only the replacement instruction.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "output_target_mismatch_observed_not_proven_cause": true
+    },
+    {
+      "receipt": 11,
+      "ID_only_header_present": true,
+      "legacy_replacement_instruction_footer_count": 1,
+      "tail": "rtment which costs $1200 per month.  How much does John save per year by splitting the apartment compared to living alone?\nPARENT FINAL PREFIX:\n#### 7680\nNUMERIC CORRECT: true\nTARGET SLOT: review_instruction\nReturn only the replacement instruction.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "output_target_mismatch_observed_not_proven_cause": true
+    },
+    {
+      "receipt": 13,
+      "ID_only_header_present": true,
+      "legacy_replacement_instruction_footer_count": 1,
+      "tail": "artment which costs $1200 per month.  How much does John save per year by splitting the apartment compared to living alone?\nPARENT FINAL PREFIX:\n#### 7680\nNUMERIC CORRECT: true\nTARGET SLOT: draft_instruction\nReturn only the replacement instruction.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "output_target_mismatch_observed_not_proven_cause": true
+    },
+    {
+      "receipt": 15,
+      "ID_only_header_present": true,
+      "legacy_replacement_instruction_footer_count": 1,
+      "tail": "rtment which costs $1200 per month.  How much does John save per year by splitting the apartment compared to living alone?\nPARENT FINAL PREFIX:\n#### 7680\nNUMERIC CORRECT: true\nTARGET SLOT: review_instruction\nReturn only the replacement instruction.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "output_target_mismatch_observed_not_proven_cause": true
+    }
+  ],
+  "actual_old_scores_unchanged": true,
+  "no_counterfactual_model_outputs_inferred": true
+}
