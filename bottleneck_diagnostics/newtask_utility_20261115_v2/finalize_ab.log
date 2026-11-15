@@ -1,0 +1,1 @@
+{'status': 'COMPLETE_WAIT_REVIEW_NO_TRAINING', 'actual': {'model_loads': 1, 'requests': 200, 'Executor_requests': 192, 'Proposer_requests': 8, 'input_tokens': 51677, 'output_tokens': 11639, 'model_wall_seconds': 1285.454575061798, 'parameter_updates': 0, 'backwards': 0, 'paid_API_calls': 0, 'model_retries': 0}, 'A_screen': True, 'A_signal': False, 'B_GPU': False}

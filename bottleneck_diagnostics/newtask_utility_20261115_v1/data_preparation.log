@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/newtask_utility_20261115_v1/prepare_data.py", line 53, in <module>
+    main()
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/newtask_utility_20261115_v1/prepare_data.py", line 38, in main
+    if len(selected)!=24:raise RuntimeError('Insufficient eligible data')
+RuntimeError: Insufficient eligible data

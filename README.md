@@ -8,6 +8,22 @@ improvement. Evidence includes synthetic pilots and a small frozen-model real-ta
 diagnostic, not a completed paper or a validated learned real-Harness method.
 The recommendation remains **MODIFY**.
 
+The [research route v3](RESEARCH_ROUTE.md) now treats search distillation,
+preference learning and reward RL as conditional alternatives. Direct learned
+rewriter/reflection and component-credit precedents are [documented with primary
+sources](paper/route_update_20261115/RELATED_WORK_AND_BRANCHES.md); S-CLOO is not
+a predetermined winner. The current result prioritizes action-space/candidate
+coverage analysis; its proposed next diagnostic and all training remain unexecuted.
+
+The [2026-11-15 independent-task A/B report](bottleneck_diagnostics/newtask_utility_20261115_v2/REPORT_AB.md)
+completes96 fresh draft/review pipelines:200 requests,11,639 generated tokens,
+one model load and zero updates. On16 new project query tasks,H0/H1/H2 score
+11/9/10 correct, with15/14/15 strict numeric outputs. Interface screening passes;
+the selected frozen proposal has0 rescues and1 regression. The [interpretation](bottleneck_diagnostics/newtask_utility_20261115_v2/INTERPRETATION.md)
+does not claim learning or equal-budget superiority. The separate [CPU numerical audit](bottleneck_diagnostics/training_numerics_cpu_20261115_v1/REPORT.md)
+passes its fp64 checks while reproducing the unresolved3.97%/6.04% NF4 discrepancy.
+No formal training or additional GPU numerical check was started.
+
 The completed [overnight report](overnight_exploration_20261114/MORNING_REPORT.md)
 records32 additional frozen-model requests,473 generated tokens and zero updates.
 Numeric fewshot formatting reaches4/4 compliance but3/4 correctness; changing

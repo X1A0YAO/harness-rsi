@@ -1,0 +1,123 @@
+--- paper/route_update_20261115/RESEARCH_ROUTE_BEFORE.md
++++ RESEARCH_ROUTE.md
+@@ -1,4 +1,84 @@
+-# Research route v2 — 2026-11-13
++# Research route v3 — 2026-11-15
++
++本节是当前计划，按用户侧聊新增指令更新；下方v2及其日志作为历史原文保留，不再
++代表最新执行/批准状态。修改前完整副本在
++[RESEARCH_ROUTE_BEFORE.md](paper/route_update_20261115/RESEARCH_ROUTE_BEFORE.md)。
++
++## 当前授权与已完成工作
++
++用户最新要求：当前零更新实验按原预算完成，之后依据结果选择搜索蒸馏、偏好学习
++或RL；不预设S-CLOO更好，暂不启动任何新训练。A线已完成200请求/96完整pipeline、
++1基座加载、11639新token、1285.455秒、0更新/反向/API/模型重试；B线CPU另行完成，
++没有为新调研追加模型调用、改变reward/解析/采样/数据，也没有重复本轮。
++详见[A/B总报告](bottleneck_diagnostics/newtask_utility_20261115_v2/REPORT_AB.md)。
++
++旧四题失败与旧训练停止保留。A线接口筛查通过，但query H0/H1/H2正确11/9/10，
++strict15/14/15（各16题）；H1救回1回归3，H2救回0回归1。4候选合法但只有2个
++独特联合配置，全部support5/8，H2按编号选C0，query前已seal。没有新题平均收益信号。
++H1支持集6/8未复现平均优势，不能据此直接宣布已有可靠蒸馏或偏好样本。
++这些query之后是开发证据，不能再当最终测试；本pilot费用不等，不能宣布算法胜负。
++
++B线fp64合成与保存数组核对通过≤1e−8，但约3.97%/6.04%真实NF4反向失配仍在，
++完整双logit上游残差缺失；不写成修复。独立GPU数值检查只是明确预算的待审方案。
++当前模型工作停止，正式训练/六小时矩阵均未启动，旧自动化保持暂停。
++
++## 长期目标与候选贡献
++
++学习Proposer根据父Harness和执行反馈提出有效修改的能力，并在新任务/新父Harness
++上验证迁移；Executor固定，完整计算数据/搜索/训练/评价费用。S-CLOO是候选信用
++机制，不是预定赢家，也不把研究目标等同于证明必须使用RL。
++
++“冻结Executor训练改写器”“组件信用”“反思修改提示”已有直接相关先例：
++[PRewrite](https://arxiv.org/abs/2401.08189)、
++[Retroformer](https://arxiv.org/abs/2308.02151)、
++[CANTANTE（2026预印本）](https://arxiv.org/abs/2605.13295)、
++[TRUCE（ICML2026）](https://proceedings.mlr.press/v306/wu26bp.html)。
++不能据这些关键词单独主张首创；[CEPO（2026预印本）](https://arxiv.org/abs/2610.34722)
++也要求核对结构优化与训练对象的边界。旧notes“完全空白”等断言撤回作为当前依据。
++候选贡献是：可验证的组件修改经验如何训练可迁移改进策略，以及反事实信用何时
++比搜索蒸馏、偏好学习和整体奖励RL更有效。尚未由本项目实验验证，不承诺ACL录用。
++
++## 根据结果选择路线，不预设固定学习顺序
++
++|观察到的可靠证据|优先候选路线|限制|
++|---|---|---|
++|格式/合法性仍不足|接口与示范诊断|保持strict，不把合规当能力|
++|人工/搜索修改有稳定正效用，提议重复或不足|验证经验蒸馏/成功样本SFT|样本是父＋反馈→修改→执行效果，不是题目→答案|
++|候选上限好但support选择不可靠|评价/排序，可靠同状态偏好学习|小样本微差不是确定偏好|
++|稳定执行且有可靠奖励差异|整体奖励RL/RLOO与组件信用受控比较|实际数值有效、共同初始化/暖启动、全费用|
++|组合修改存在干扰|反事实信用的偏差/方差与回本条件|不预设S-CLOO优于廉价基线|
++|配置收益接近/未见平均改善|任务/动作空间与候选上限检查|不能判模型能力上限，配置穷举需独立新方案|
++|训练域有效、独立域无效|任务/父配置多样性与迁移|固定产物泛化与Proposer适应效率分开|
++
++当前最贴近“候选覆盖有限、平均改进信号不足”分支。先审核现有逐题反例和动作空间，
++提出小型配置覆盖诊断，不立即选择SFT、DPO或RL。推荐方案仅待审：4道已见开发题×
++9配置，36完整pipeline/72Executor，1加载、45分钟、20736输出token、0更新；
++见[具体预算/判断/停止条件](paper/route_update_20261115/NEXT_DIAGNOSTIC_REVIEW.md)。
++它不是新最终测试，不在已结束A线预算内，不自动执行。B GPU方案也单独待审，
++不借A线预算。任何新训练都另立具体任务与资源方案，旧宽泛小规模授权不覆盖这次
++明确的“不启动新训练/不自动开展后续诊断”限制。
++
++## 后续对照与可审计指标（候选，未执行）
++
++冻结原始Proposer、强冻结反思搜索（GEPA/MIPRO等直接相关）；同一验证经验的成功
++样本SFT、偏好学习；共同初始化/共同暖启动的整体奖励RL与Full/Sparse/S-CLOO。
++不把零更新反思（Reflexion）与训练反思器（Retroformer/RetroAct）混为同一方法。
++ScoreFlow提供偏好学习相关先例；ReST-EM是验证过滤经验的可借鉴机制，SCoRe提醒
++离线SFT可能有分布偏移/行为退化，均不保证某条路线必胜。
++
++分开报告候选oracle@N、实际support选择的收益、选择损失、有效修改率、救回/回归、
++canonical候选多样性、收益−预算曲线及端到端成本。oracle用query只作事后上限诊断，
++不得反向参与选择。搜集/教师/反思/反事实/训练/筛选/独立评价全部计费，不能用相同
++步数或免费数据冒充成本匹配。在独立任务及新父Harness上验证改进效率，不能只报告
++一个固定产物分数。具体文献摘要、状态、直接对比边界见
++[调研与条件路线](paper/route_update_20261115/RELATED_WORK_AND_BRANCHES.md)。
++
++本轮未做完整文献复现或方法审计；2026预印本状态明确保留。代码/完整日志/报告及
++研究计划同步GitHub，模型/旧adapter/大梯度数组留本地。下面历史结果不覆盖、不删改。
++
++---
++
++# Research route v2 — 2026-11-13（历史原文）
+ 
+ 最新授权更新：研究者已明确“小规模实验不用先询问，大规模的实验再申请批准”。
+ 已核实原始用户消息，见[授权记录](paper/AUTHORIZATION_UPDATE_20261113.md)。后续必要的
+--- paper/route_update_20261115/notes__adjacent__ADJACENT_SUMMARY.md.before
++++ notes/adjacent/ADJACENT_SUMMARY.md
+@@ -1,4 +1,9 @@
+ # ADJACENT_SUMMARY：相邻领域调研总表（按与 H1/H2 距离排序）
++
++> 2026-11-15更正：下文为历史调研，关于“梯度多组件Proposer不存在”“完全空白”
++> 的断言不再作为当前新颖性依据。PRewrite、Retroformer、CANTANTE、TRUCE等直接
++> 相关先例已补入[当前路线与核对边界](../../paper/route_update_20261115/RELATED_WORK_AND_BRANCHES.md)。
++> 保留旧原文，不能把未检索到当不存在；不宣称训练或信用机制本身首创。
+ 
+ > 调研员：adjacent-fields-surveyor ｜ 日期：2026-11-11 ｜ 文献截止 2026-11-11
+ > 研究问题：Harness RSI——不改 Executor 权重，优化 Agent Harness（prompt/工具接口/memory/context/planning/error-recovery/verification）。
+--- paper/route_update_20261115/notes__adjacent__prompt-opt.md.before
++++ notes/adjacent/prompt-opt.md
+@@ -1,4 +1,8 @@
+ # 领域1：Automated Prompt Optimization（自动提示优化）
++
++> 2026-11-15更正：下文“乘积空白”“H1完全空白”等为历史主张，已撤回作为当前
++> 新颖性依据。补读训练改写器/反思器与组件信用直接先例，详见
++> [本次调研和条件路线](../../paper/route_update_20261115/RELATED_WORK_AND_BRANCHES.md)。
+ 
+ > 调研员：adjacent-fields-surveyor ｜ 日期：2026-11-11 ｜ 文献截止 2026-11-11
+ > 判别三问：(a) 优化对象单组件还是多组件？(b) 优化者是冻结 LLM 循环/进化搜索还是被梯度训练的 policy？(c) 有无组件级归因？
+--- paper/route_update_20261115/notes__rl-credit__RL_CREDIT_SUMMARY.md.before
++++ notes/rl-credit/RL_CREDIT_SUMMARY.md
+@@ -1,4 +1,9 @@
+ # RL & Credit Assignment 调研总结（rl-credit 方向）
++
++> 2026-11-15更新：本文保留历史条目/勘误；“组件归因空白”或“训练修改器仅有
++> 单prompt先例”的强结论不再适用。当前增加PRewrite/Retroformer/RetroAct/ScoreFlow
++> 与CANTANTE/TRUCE/CEPO，并将SFT/偏好/RL设为条件分支，见
++> [当前证据与调研](../../paper/route_update_20261115/RELATED_WORK_AND_BRANCHES.md)。
+ 
+ 调研员：rl-credit-surveyor ｜ 截止：2026-11-11 ｜ 全部条目经 arXiv 页面/API 核实，勘误已标注
+ 

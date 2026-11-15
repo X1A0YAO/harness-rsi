@@ -1,0 +1,17 @@
+{
+  "source_manifest_sha256": "d20c2353ce09dfe721ec933228f2286ccf7b303baf177b0e23a928f0520e0132",
+  "corpus_sha256": {
+    "grade_school_math/data/train.jsonl": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+    "grade_school_math/data/test.jsonl": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14"
+  },
+  "H0": {
+    "draft_instruction": "DRAFT_BASE",
+    "review_instruction": "REVIEW_BASE"
+  },
+  "H1": {
+    "draft_instruction": "DRAFT_QUANTITIES",
+    "review_instruction": "REVIEW_UNITS"
+  },
+  "protocol_sha256_before_any_scores": "ea5a4dd6a728a65f101851cc1322614a59b46e44639b1a7fe33ecf0adcd55031",
+  "selection_seed": 42
+}

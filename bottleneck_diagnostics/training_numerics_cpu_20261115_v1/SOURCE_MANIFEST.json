@@ -1,0 +1,15 @@
+{
+  "source_sha256": {
+    "bottleneck_diagnostics/training_numerics_cpu_20261115_v1/check_saved.py": "da312d3543e71178411a4d75b55f2c2c7b3a0cf4fca6e37d3e078884f2a85c7a",
+    "bottleneck_diagnostics/training_numerics_cpu_20261115_v1/GPU_ZERO_UPDATE_REVIEW.md": "cd9b2e6844922bf6f012e5b6236ba3b1b7e60a8116459d383f42afa9f9e7060f",
+    "bottleneck_diagnostics/training_numerics_cpu_20261115_v1/PLAN.md": "db00a7c555a8cb7a8231990f0ed0dd848a57a6dc15a860473dc66e7e7f788727",
+    "bottleneck_diagnostics/training_numerics_cpu_20261115_v1/REPORT.md": "108905f7bff60d8a19d0970c712f8a692a2817fb163597fb73ab80e32264804d",
+    "bottleneck_diagnostics/backward_scaling_probe_v1/worker.py": "7d2494ee33365df71391f820f86a47618a563bb2bed03e710dbad458c20f6666",
+    "bottleneck_diagnostics/backward_scaling_probe_v1/execution/result.json": "98826b6947aaa6e2297e6fc46449057d7760dc3442a76f47246659b538e306a9",
+    "bottleneck_diagnostics/optimizer_history_execution_v2/execution/seed42/environment.json": "e7049d13510a565db66c5dfa734787fb03332d3365962ee12ba18e1fdfc70f8a",
+    "bottleneck_diagnostics/objectives.py": "1f665a661fdc874bb4e6ad40866d3c6250b1208b92c27cd8885cd9e2cbb5fc76"
+  },
+  "CPU_result_sha256": "2464f94d9d703df9a841478ec2edcfa079701175597d27efc8ebe8f113d5e64b",
+  "GPU_proposal_executed": false,
+  "current_user_scope": "B CPU only; no GPU budget transferred from A"
+}

@@ -1,0 +1,8 @@
+{
+  "Python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "numpy_version_in_A_B_venv": "See dedicated venv metadata below",
+  "checks_executable": ".venv-round1/bin/python",
+  "saved_array_access": "numpy mmap r; no torch import",
+  "model_imports": 0
+}
