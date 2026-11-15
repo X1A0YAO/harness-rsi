@@ -1,0 +1,12 @@
+{
+  "source_commit": "396a94ecf87268738249723a862aec051eac80fb",
+  "source_sha256": {
+    "bottleneck_diagnostics/config_coverage_20261115_v1/ANALYSIS.json": "dfa7b5a09dae77e09898d4f29ec2ffd22056d61695950f9d1f3fe0c212014de5",
+    "bottleneck_diagnostics/config_coverage_20261115_v1/real_execution/flow/summary.json": "c61d28108763cc22b2d082bf59ccdc6cdcfb37751e84601ed574b45c9abe8464",
+    "bottleneck_diagnostics/config_coverage_20261115_v1/DATA.json": "e7ae98e02aa220db6908190d63db8069a58fdc795ab58012d124263f2b688a06",
+    "bottleneck_diagnostics/config_coverage_20261115_v1/FINAL_RUN_STATE.json": "5b22683c836fc7b4a86e84d8ec9f0f2ad0f2f2d71be4a6d37ea489c6d147b141"
+  },
+  "audit_code_sha256": "ad2f293fa10e07ff956126b6c1018e48b3a24962876981bc5367eac3153bc842",
+  "experience_file_sha256": "f14f76729668d366c474e273817d716883d61add336fcbf2447b60df697b81a1",
+  "no_recomputation_of_model_or_verifier_rewards": true
+}

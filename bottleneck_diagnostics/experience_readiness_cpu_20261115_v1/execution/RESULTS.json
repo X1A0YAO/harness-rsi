@@ -1,0 +1,174 @@
+{
+  "status": "PASS_SAVED_EXPERIENCE_READINESS_AUDIT",
+  "task_ids": [
+    "gsm8k/train/01330",
+    "gsm8k/train/03497",
+    "gsm8k/train/01438",
+    "gsm8k/train/03610"
+  ],
+  "unique_factual_pipelines": 36,
+  "observed_parent_contexts": 36,
+  "ordered_parent_edit_comparisons": 288,
+  "comparison_labels": {
+    "tie": 244,
+    "negative": 22,
+    "positive": 22
+  },
+  "positive_unique_tasks": [
+    "gsm8k/train/03497",
+    "gsm8k/train/03610"
+  ],
+  "negative_unique_tasks": [
+    "gsm8k/train/03497",
+    "gsm8k/train/03610"
+  ],
+  "H0_parent_only_labels": {
+    "tie": 29,
+    "negative": 2,
+    "positive": 1
+  },
+  "H0_nonzero_effects": [
+    {
+      "task_id": "gsm8k/train/03497",
+      "edit": "D1R1",
+      "delta": -1
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "edit": "D1R2",
+      "delta": -1
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "edit": "D1R1",
+      "delta": 1
+    }
+  ],
+  "constant_config_known_development_means": {
+    "D0R0": 0.5,
+    "D0R1": 0.5,
+    "D0R2": 0.5,
+    "D1R0": 0.5,
+    "D1R1": 0.5,
+    "D1R2": 0.25,
+    "D2R0": 0.5,
+    "D2R1": 0.5,
+    "D2R2": 0.5
+  },
+  "uniform_parent_mean": 0.4722222222222222,
+  "always_BASE_known_development_mean": 0.5,
+  "always_BASE_gain_over_uniform_parents": 0.02777777777777779,
+  "posthoc_leave_one_task_out_fixed_selector": [
+    {
+      "heldout_development_task": "gsm8k/train/01330",
+      "selection_tasks": [
+        "gsm8k/train/03497",
+        "gsm8k/train/01438",
+        "gsm8k/train/03610"
+      ],
+      "selected_fixed_config": "D0R0",
+      "selection_scores": {
+        "D0R0": 1,
+        "D0R1": 1,
+        "D0R2": 1,
+        "D1R0": 1,
+        "D1R1": 1,
+        "D1R2": 0,
+        "D2R0": 1,
+        "D2R1": 1,
+        "D2R2": 1
+      },
+      "heldout_saved_reward": 1,
+      "H0_saved_reward": 1,
+      "posthoc_known_development_fold_not_new_final_test": true
+    },
+    {
+      "heldout_development_task": "gsm8k/train/03497",
+      "selection_tasks": [
+        "gsm8k/train/01330",
+        "gsm8k/train/01438",
+        "gsm8k/train/03610"
+      ],
+      "selected_fixed_config": "D1R1",
+      "selection_scores": {
+        "D0R0": 1,
+        "D0R1": 1,
+        "D0R2": 1,
+        "D1R0": 1,
+        "D1R1": 2,
+        "D1R2": 1,
+        "D2R0": 1,
+        "D2R1": 1,
+        "D2R2": 1
+      },
+      "heldout_saved_reward": 0,
+      "H0_saved_reward": 1,
+      "posthoc_known_development_fold_not_new_final_test": true
+    },
+    {
+      "heldout_development_task": "gsm8k/train/01438",
+      "selection_tasks": [
+        "gsm8k/train/01330",
+        "gsm8k/train/03497",
+        "gsm8k/train/03610"
+      ],
+      "selected_fixed_config": "D0R0",
+      "selection_scores": {
+        "D0R0": 2,
+        "D0R1": 2,
+        "D0R2": 2,
+        "D1R0": 2,
+        "D1R1": 2,
+        "D1R2": 1,
+        "D2R0": 2,
+        "D2R1": 2,
+        "D2R2": 2
+      },
+      "heldout_saved_reward": 0,
+      "H0_saved_reward": 0,
+      "posthoc_known_development_fold_not_new_final_test": true
+    },
+    {
+      "heldout_development_task": "gsm8k/train/03610",
+      "selection_tasks": [
+        "gsm8k/train/01330",
+        "gsm8k/train/03497",
+        "gsm8k/train/01438"
+      ],
+      "selected_fixed_config": "D0R0",
+      "selection_scores": {
+        "D0R0": 2,
+        "D0R1": 2,
+        "D0R2": 2,
+        "D1R0": 2,
+        "D1R1": 1,
+        "D1R2": 1,
+        "D2R0": 2,
+        "D2R1": 2,
+        "D2R2": 2
+      },
+      "heldout_saved_reward": 0,
+      "H0_saved_reward": 0,
+      "posthoc_known_development_fold_not_new_final_test": true
+    }
+  ],
+  "posthoc_selector_mean": 0.25,
+  "H0_mean": 0.5,
+  "source_acquisition_already_paid": {
+    "Executor_requests": 72,
+    "new_tokens": 4475,
+    "wall_seconds": 567.30308842659
+  },
+  "new_Executor_Proposer_requests": 0,
+  "new_model_loads": 0,
+  "new_tokenizers": 0,
+  "new_reward_or_task_score_calls": 0,
+  "updates": 0,
+  "GPU_operations": 0,
+  "paid_API_calls": 0,
+  "all_records_quarantined": true,
+  "independent_training_or_preference_validation": false,
+  "conclusion": "22 positive comparisons span only2 known tasks; no independent modification-policy validation",
+  "elapsed_seconds": 0.05581016200000022,
+  "peak_RSS_KiB": 23972
+}

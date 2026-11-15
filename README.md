@@ -8,6 +8,16 @@ improvement. Evidence includes synthetic pilots and a small frozen-model real-ta
 diagnostic, not a completed paper or a validated learned real-Harness method.
 The recommendation remains **MODIFY**.
 
+The latest [saved-grid credit diagnostic](bottleneck_diagnostics/saved_grid_credit_20261115_v1/execution/REPORT.md)
+exactly enumerates three unbiased estimators for a hypothetical uniform categorical
+policy using saved rewards. Full marginal credit lowers single-draw variance, but
+Outcome RLOO has lower error at the specified equal fresh-evaluation budget.
+This is not neural learning evidence or the old deletion estimator.
+The [experience audit](bottleneck_diagnostics/experience_readiness_cpu_20261115_v1/execution/REPORT.md)
+finds22 positive edit comparisons covering only two known tasks; records remain
+quarantined. The [full-upstream CPU implementation](bottleneck_diagnostics/upstream_vjp_preparation_20261115_v2/REPORT.md)
+stops at its512MiB process-memory bound; no B-line GPU run or training follows.
+
 The approved [four-development-task configuration grid](bottleneck_diagnostics/config_coverage_20261115_v1/REPORT.md)
 completes72 Executor calls with no updates. Eight of nine configurations score2/4,
 including the parent; QUANTITIES+UNITS scores1/4. The hindsight per-task oracle is3/4,
@@ -20,8 +30,9 @@ The [research route v3](RESEARCH_ROUTE.md) now treats search distillation,
 preference learning and reward RL as conditional alternatives. Direct learned
 rewriter/reflection and component-credit precedents are [documented with primary
 sources](paper/route_update_20261115/RELATED_WORK_AND_BRANCHES.md); S-CLOO is not
-a predetermined winner. The current result prioritizes action-space/candidate
-coverage analysis; its proposed next diagnostic and all training remain unexecuted.
+a predetermined winner. Coverage is complete; current work concerns reliability
+and cost of modification experience. New training remains unexecuted and requires
+a concrete protocol for review.
 
 The [2026-11-15 independent-task A/B report](bottleneck_diagnostics/newtask_utility_20261115_v2/REPORT_AB.md)
 completes96 fresh draft/review pipelines:200 requests,11,639 generated tokens,

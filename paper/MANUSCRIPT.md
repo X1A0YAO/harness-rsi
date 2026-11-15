@@ -23,8 +23,14 @@ They do not establish performance on actual harness edits. Separate full-informa
 controls improve return but reveal state-level regressions hidden by the mean. A
 subsequent gradient-instrumentation check stops on a prespecified numerical mismatch,
 limiting causal interpretations of reconstructed parameter-gradient directions.
-Subsequent zero-update language-task probes expose output/interface failures; they
-provide no learned-harness, credit-efficiency or transfer result.
+Subsequent zero-update language-task probes first expose output/interface failures.
+After interface repair, a frozen-proposer pilot scores 10/16 versus the parent
+11/16 on project-new query tasks. A four-development-task nine-configuration grid
+shows no better fixed configuration but a hindsight per-task ceiling of 3/4 versus
+2/4. Exact analysis of this saved grid finds that a full policy-marginal baseline
+reduces single-estimator logit variance, while two-sample outcome RLOO has lower
+error under the specified fresh-evaluation budget. These are frozen-policy
+diagnostics, not learned-harness, neural credit-efficiency or transfer results.
 
 ## 1. Research question and contribution boundary
 
@@ -277,6 +283,13 @@ not independently isolated. The 17-backward, 24-forward measurement includes no
 optimizer update, repetition or kernel change; it does not restore the stopped
 long-run comparison. See the [audited path report](../bottleneck_diagnostics/backward_scaling_probe_v1/REPORT.md).
 
+This joint/reconstructed-path discrepancy does not prove that all direct joint-loss
+training is invalid. A later CPU-only full-upstream implementation stops at its
+512MiB process-memory gate (519.355MiB observed in its second preserved version),
+before completing integration. No Qwen or GPU check is performed; a CPU budget
+failure is not evidence of CUDA failure. See the
+[implementation stop report](../bottleneck_diagnostics/upstream_vjp_preparation_20261115_v2/REPORT.md).
+
 The saved t=16 vectors also permit a CPU-only sign check without another backward.
 All eight response intervals `G_i^T d_reconstructed +/- ||G_i|| ||e||` exclude zero
 and agree with direct saved-vector products against the joint-gradient ascent
@@ -456,6 +469,55 @@ no VALUE/Executor output gate is retested, and no parameters are updated. The
 predeclared combined interface gate passes, but utility, credit-learning efficiency
 and transfer remain unmeasured. Earlier syntax/import-isolation failures stay
 preserved. See the [complete factorial report](../bottleneck_diagnostics/menu_footer_real_execution_v6/REPORT.md).
+
+#### Frozen configuration utility after interface repair
+
+A separately approved pilot uses eight support and sixteen project-new GSM8K
+training-split query tasks. Existing project task IDs and normalized duplicates
+are excluded; this does not imply absence from base-model pretraining. H0, fixed
+alternative H1, and support-selected frozen-proposer H2 score 11/16, 9/16 and 10/16
+correct, with 15/16, 14/16 and 15/16 strict outputs. H2 rescues no parent errors and
+introduces one regression. Four complete proposals contain only two unique joint
+configurations; selection is sealed before query scoring. All correctness
+regressions are strict numeric errors. The run consumes 200 requests, 96 fresh
+draft/review pipelines, 11,639 generated tokens and 1,285.455 seconds, with one
+load and no updates. Discovery and evaluation are not equal-budget methods;
+these query tasks are now development evidence. See the
+[frozen utility report](../bottleneck_diagnostics/newtask_utility_20261115_v2/REPORT_AB.md).
+
+A subsequent approved grid evaluates three draft by three review operations on
+four already-seen tasks chosen by task-ID hash. The parent and seven other
+configurations each solve 2/4; one solves 1/4. Hindsight per-task selection solves
+3/4, which is not a deployable policy result. One configuration rescues one task
+and harms another. Collection uses 72 fresh Executor requests, 4,475 generated
+tokens and 567.303 seconds, with no updates. The 36 pipeline observations yield
+288 ordered parent/edit labels, but 22 positive labels cover just two tasks and
+244 comparisons tie. They are not independent new rollouts or a validated
+training set. Constant BASE already improves on the uniformly distributed
+weak-parent average by 1/36 on these tasks. See the
+[coverage report](../bottleneck_diagnostics/config_coverage_20261115_v1/REPORT.md)
+and [experience audit](../bottleneck_diagnostics/experience_readiness_cpu_20261115_v1/execution/REPORT.md).
+
+#### Exact credit moments on the saved task grid
+
+We reuse those rewards without model or verifier calls. For a hypothetical
+independent uniform three-action policy per slot, exact rational enumeration
+compares two-sample outcome RLOO with full and sparse policy-marginal baselines.
+These average one action dimension with the other fixed, differing from the toy's
+literal None-deletion baselines. All three are unbiased for the same six-action-logit
+gradient. Average conditional covariance traces are 0.090534979, 0.047325103 and
+0.109053498. Sparse's additional selection variance is verified exactly; an
+independent central finite-difference check has maximum absolute error 6.522e-12.
+
+Without draft caching, logical pipeline costs are 2, 5 and 3. At a hypothetical
+120-pipeline budget balanced over four tasks, squared-L2 gradient MSEs are
+0.001508916, 0.001971879 and 0.002726337. Full lowers per-estimator variance but
+has higher cost-adjusted error than Outcome here. Both constant-reward tasks have
+zero variance and gradient. These are fixed-table action-logit results, not Qwen
+policy probabilities, parameter covariance, optimizer responses or learning curves.
+Source collection's 72 requests remain charged; hypothetical budgets are not
+additional model execution. Exact covariance, IID results and limits are in the
+[saved-grid credit report](../bottleneck_diagnostics/saved_grid_credit_20261115_v1/execution/REPORT.md).
 
 ### 6.2 Execution-graph reuse and the cost estimand
 
