@@ -1,0 +1,1 @@
+{'status': 'PASS_SAVED_EXPERIENCE_READINESS_AUDIT', 'comparison_labels': {'tie': 244, 'negative': 22, 'positive': 22}, 'positive_unique_tasks': ['gsm8k/train/03497', 'gsm8k/train/03610'], 'H0_parent_only_labels': {'tie': 29, 'negative': 2, 'positive': 1}, 'posthoc_selector_mean': 0.25, 'H0_mean': 0.5, 'elapsed_seconds': 0.05581016200000022, 'peak_RSS_KiB': 23972}

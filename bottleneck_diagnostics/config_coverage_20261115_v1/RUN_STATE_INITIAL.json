@@ -1,0 +1,15 @@
+{
+  "status": "ONE_ATTEMPT_RESERVED_ADMISSION_STARTED",
+  "started_unix": 1794745429.5468717,
+  "caps": {
+    "wall_seconds": 2700,
+    "Executor_requests": 72,
+    "Proposer_requests": 0,
+    "output_tokens": 20736,
+    "input_tokens": 147456,
+    "root_fed_tokens": 168192,
+    "updates": 0,
+    "artifact_bytes": 268435456
+  },
+  "retries": 0
+}

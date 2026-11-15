@@ -1,0 +1,387 @@
+{
+  "status": "COMPLETE_NEW_TASK_INTERACTION_ANALYSIS",
+  "correct_counts": {
+    "D0R0": 6,
+    "D0R1": 4,
+    "D1R0": 5,
+    "D1R1": 5
+  },
+  "strict_counts": {
+    "D0R0": 8,
+    "D0R1": 8,
+    "D1R0": 8,
+    "D1R1": 8
+  },
+  "tasks": [
+    {
+      "task_id": "gsm8k/train/04060",
+      "question": "There is a square playground that has a side length of 12 meters. There is a maintenance building on the playground that measures 8 meters by 5 meters. How many square meters of the playground is not covered by the maintenance building?",
+      "gold": "104",
+      "correct": {
+        "D0R0": 1,
+        "D0R1": 1,
+        "D1R0": 1,
+        "D1R1": 1
+      },
+      "strict": {
+        "D0R0": 1,
+        "D0R1": 1,
+        "D1R0": 1,
+        "D1R1": 1
+      },
+      "review_effect_given_D0": 0,
+      "review_effect_given_D1": 0,
+      "interaction": 0,
+      "D1R1_rescue_vs_H0": false,
+      "D1R1_regression_vs_H0": false,
+      "category": "ALL_SUCCESS"
+    },
+    {
+      "task_id": "gsm8k/train/04989",
+      "question": "Edmund owns a gift wrapping shop, he uses 18 inches of gift wrapper per gift box. If Edmund has 90 inches of gift wrapper per day, how many gift boxes will he be able to wrap every 3 days?",
+      "gold": "15",
+      "correct": {
+        "D0R1": 0,
+        "D1R0": 1,
+        "D1R1": 1,
+        "D0R0": 1
+      },
+      "strict": {
+        "D0R1": 1,
+        "D1R0": 1,
+        "D1R1": 1,
+        "D0R0": 1
+      },
+      "review_effect_given_D0": -1,
+      "review_effect_given_D1": 0,
+      "interaction": 1,
+      "D1R1_rescue_vs_H0": false,
+      "D1R1_regression_vs_H0": false,
+      "category": "MIXED"
+    },
+    {
+      "task_id": "gsm8k/train/07288",
+      "question": "A boat is traveling across a square lake at 10 MPH. It takes 2 hours to go across the length of the lake. It then travels the whole width of the lake at the same speed, which takes 30 minutes. How many square miles is the lake?",
+      "gold": "100",
+      "correct": {
+        "D1R0": 0,
+        "D1R1": 0,
+        "D0R0": 1,
+        "D0R1": 1
+      },
+      "strict": {
+        "D1R0": 1,
+        "D1R1": 1,
+        "D0R0": 1,
+        "D0R1": 1
+      },
+      "review_effect_given_D0": 0,
+      "review_effect_given_D1": 0,
+      "interaction": 0,
+      "D1R1_rescue_vs_H0": false,
+      "D1R1_regression_vs_H0": true,
+      "category": "MIXED"
+    },
+    {
+      "task_id": "gsm8k/train/03859",
+      "question": "During the Christmas holidays, all shops are closed for 3 days. During each day during this time, a shop called \"Surprise\" could have earned 5 thousand dollars. How much potential revenue did the \"Surprise\" shop lose during 6 years of activity?",
+      "gold": "90000",
+      "correct": {
+        "D1R1": 1,
+        "D0R0": 0,
+        "D0R1": 0,
+        "D1R0": 0
+      },
+      "strict": {
+        "D1R1": 1,
+        "D0R0": 1,
+        "D0R1": 1,
+        "D1R0": 1
+      },
+      "review_effect_given_D0": 0,
+      "review_effect_given_D1": 1,
+      "interaction": 1,
+      "D1R1_rescue_vs_H0": true,
+      "D1R1_regression_vs_H0": false,
+      "category": "MIXED"
+    },
+    {
+      "task_id": "gsm8k/train/04084",
+      "question": "Rose bought her mother one dozen flowers. Two of the flowers are daisies. Three-fifths of the remaining flowers are tulips and the rest are sunflowers. How many sunflowers are there?",
+      "gold": "4",
+      "correct": {
+        "D0R0": 1,
+        "D0R1": 0,
+        "D1R0": 1,
+        "D1R1": 1
+      },
+      "strict": {
+        "D0R0": 1,
+        "D0R1": 1,
+        "D1R0": 1,
+        "D1R1": 1
+      },
+      "review_effect_given_D0": -1,
+      "review_effect_given_D1": 0,
+      "interaction": 1,
+      "D1R1_rescue_vs_H0": false,
+      "D1R1_regression_vs_H0": false,
+      "category": "MIXED"
+    },
+    {
+      "task_id": "gsm8k/train/07106",
+      "question": "Alex has 4 new shirts. Joe has 3 more new shirts than Alex. If Ben has eight more new shirts than Joe, how many new shirts does Ben have?",
+      "gold": "15",
+      "correct": {
+        "D0R1": 1,
+        "D1R0": 0,
+        "D1R1": 0,
+        "D0R0": 1
+      },
+      "strict": {
+        "D0R1": 1,
+        "D1R0": 1,
+        "D1R1": 1,
+        "D0R0": 1
+      },
+      "review_effect_given_D0": 0,
+      "review_effect_given_D1": 0,
+      "interaction": 0,
+      "D1R1_rescue_vs_H0": false,
+      "D1R1_regression_vs_H0": true,
+      "category": "MIXED"
+    },
+    {
+      "task_id": "gsm8k/train/04802",
+      "question": "The battery charge in Mary\u2019s cordless vacuum cleaner lasts ten minutes. It takes her four minutes to vacuum each room in her house. Mary has three bedrooms, a kitchen, and a living room. How many times does Mary need to charge her vacuum cleaner to vacuum her whole house?",
+      "gold": "2",
+      "correct": {
+        "D1R0": 1,
+        "D1R1": 0,
+        "D0R0": 0,
+        "D0R1": 0
+      },
+      "strict": {
+        "D1R0": 1,
+        "D1R1": 1,
+        "D0R0": 1,
+        "D0R1": 1
+      },
+      "review_effect_given_D0": 0,
+      "review_effect_given_D1": -1,
+      "interaction": -1,
+      "D1R1_rescue_vs_H0": false,
+      "D1R1_regression_vs_H0": false,
+      "category": "MIXED"
+    },
+    {
+      "task_id": "gsm8k/train/04780",
+      "question": "Last week, Arman worked 35 hours for 5 days at $10 per hour. This week, he will receive an increase of $0.5 per hour if he can work for 40 hours. Suppose he can work for 40 hours this week, how much will Arman receive for working two weeks?",
+      "gold": "770",
+      "correct": {
+        "D1R1": 1,
+        "D0R0": 1,
+        "D0R1": 1,
+        "D1R0": 1
+      },
+      "strict": {
+        "D1R1": 1,
+        "D0R0": 1,
+        "D0R1": 1,
+        "D1R0": 1
+      },
+      "review_effect_given_D0": 0,
+      "review_effect_given_D1": 0,
+      "interaction": 0,
+      "D1R1_rescue_vs_H0": false,
+      "D1R1_regression_vs_H0": false,
+      "category": "ALL_SUCCESS"
+    }
+  ],
+  "D1R1_effects": {
+    "rescues_vs_H0": 1,
+    "regressions_vs_H0": 2,
+    "net_correct_vs_H0": -1,
+    "rescues_switch_R0_to_R1_at_D1": 1,
+    "regressions_switch_R0_to_R1_at_D1": 1
+  },
+  "mean_interaction": 0.25,
+  "best_fixed_hindsight": "D0R0",
+  "best_fixed_hindsight_mean": 0.75,
+  "H0_mean": 0.75,
+  "per_question_hindsight_oracle_mean": 1.0,
+  "duplicate_draft_controls": [
+    {
+      "task_id": "gsm8k/train/04060",
+      "draft_d": 0,
+      "same_generated_ids": true,
+      "same_text": true
+    },
+    {
+      "task_id": "gsm8k/train/04060",
+      "draft_d": 1,
+      "same_generated_ids": true,
+      "same_text": true
+    },
+    {
+      "task_id": "gsm8k/train/04989",
+      "draft_d": 0,
+      "same_generated_ids": true,
+      "same_text": true
+    },
+    {
+      "task_id": "gsm8k/train/04989",
+      "draft_d": 1,
+      "same_generated_ids": true,
+      "same_text": true
+    },
+    {
+      "task_id": "gsm8k/train/07288",
+      "draft_d": 0,
+      "same_generated_ids": true,
+      "same_text": true
+    },
+    {
+      "task_id": "gsm8k/train/07288",
+      "draft_d": 1,
+      "same_generated_ids": true,
+      "same_text": true
+    },
+    {
+      "task_id": "gsm8k/train/03859",
+      "draft_d": 0,
+      "same_generated_ids": true,
+      "same_text": true
+    },
+    {
+      "task_id": "gsm8k/train/03859",
+      "draft_d": 1,
+      "same_generated_ids": true,
+      "same_text": true
+    },
+    {
+      "task_id": "gsm8k/train/04084",
+      "draft_d": 0,
+      "same_generated_ids": true,
+      "same_text": true
+    },
+    {
+      "task_id": "gsm8k/train/04084",
+      "draft_d": 1,
+      "same_generated_ids": true,
+      "same_text": true
+    },
+    {
+      "task_id": "gsm8k/train/07106",
+      "draft_d": 0,
+      "same_generated_ids": true,
+      "same_text": true
+    },
+    {
+      "task_id": "gsm8k/train/07106",
+      "draft_d": 1,
+      "same_generated_ids": true,
+      "same_text": true
+    },
+    {
+      "task_id": "gsm8k/train/04802",
+      "draft_d": 0,
+      "same_generated_ids": true,
+      "same_text": true
+    },
+    {
+      "task_id": "gsm8k/train/04802",
+      "draft_d": 1,
+      "same_generated_ids": true,
+      "same_text": true
+    },
+    {
+      "task_id": "gsm8k/train/04780",
+      "draft_d": 0,
+      "same_generated_ids": true,
+      "same_text": true
+    },
+    {
+      "task_id": "gsm8k/train/04780",
+      "draft_d": 1,
+      "same_generated_ids": true,
+      "same_text": true
+    }
+  ],
+  "all16_duplicate_draft_pairs_exact": true,
+  "all_observed_tasks_now_development_not_final_test": true,
+  "illegal_final_outputs": [],
+  "draft_number_placeholder_count": 30,
+  "draft_length_terminations": 0,
+  "review_length_terminations": 0,
+  "worker": {
+    "status": "COMPLETE_NEW_EIGHT_TASK_FOUR_CONFIG_ZERO_UPDATE",
+    "source_scope_sha256": "63609288c8389d52cc3a22d5fa532333f4cb19a90ae86ab7a121447d00e12fd3",
+    "mode": "REAL",
+    "model_loads": 1,
+    "tokenizer_loads": 1,
+    "CPU_mock_loader_callbacks": 0,
+    "high_level_requests": 64,
+    "Executor_requests": 64,
+    "Proposer_requests": 0,
+    "CPU_task_scores": 32,
+    "pipeline_count": 32,
+    "input_tokens": 14548,
+    "output_tokens": 3934,
+    "root_forward_attempts": 3934,
+    "root_fed_tokens": 18418,
+    "backwards": 0,
+    "updates": 0,
+    "paid_API_calls": 0,
+    "cache_hits": 0,
+    "resources": {
+      "GPU_allocated_bytes": 1358521856,
+      "GPU_reserved_bytes": 2095054848,
+      "GPU_peak_allocated_bytes": 1460530688,
+      "GPU_peak_reserved_bytes": 2095054848
+    },
+    "peak_RSS_KiB": 4357308
+  },
+  "exit": {
+    "status": "COMPLETE",
+    "returncode": 0,
+    "global_elapsed_seconds": 425.2205009460449,
+    "completed_unix": 1794756233.930845,
+    "retries": 0
+  },
+  "controller": {
+    "status": "COMPLETE",
+    "mode": "REAL",
+    "scope_sha256": "63609288c8389d52cc3a22d5fa532333f4cb19a90ae86ab7a121447d00e12fd3",
+    "supervisor_status": "WORKER_EXITED_OK",
+    "final_host_query_attempts": 1,
+    "query_timeout_seconds": 10.0,
+    "fresh_final_telemetry": true,
+    "retries": 0,
+    "artifact_bytes_before_closeout": 3594585,
+    "final_headroom_gib": 46.2487678527832,
+    "artifact_bytes_before_summary": 3594779,
+    "reason": "ALL_CONTROLLER_CHECKS_PASSED",
+    "observed_monotonic": 429.227732728
+  },
+  "actual_new_model_loads": 1,
+  "actual_new_Executor_requests": 64,
+  "actual_new_Proposer_requests": 0,
+  "actual_backwards": 0,
+  "updates": 0,
+  "paid_API_calls": 0,
+  "retries": 0,
+  "sources_sha256": {
+    "EXECUTION_SCOPE.json": "565b3d9b0e22b11ab8680fd9d1c75225191f51a7b1a845801e02738c1441ea59",
+    "IMPLEMENTATION.json": "02ef34c5b0ea1e457b991a77c3010b825a177e866f2659d97df67f9bdff9d3c0",
+    "PLAN.md": "842bc0bcda437ee5577d1976544ac9e65b7564c56ff5c41f976d23912f326fce",
+    "DATA.json": "e09ea4585532a91f3bea7d9946e4baab5eb0ad4bb031a77479b7bada0b5eb6c2",
+    "GOLD.json": "b261d7712c41a28367cf475027090c0e76f708225dd7322204c1b51432fdb8d3",
+    "real_execution/flow/summary.json": "f044f3f5893861f52695fbe80fe2399976b11b2b34f72fcddd7b51e52433a16e",
+    "real_execution/worker_summary.json": "ea9181f4224104a6498dab914d887d8c250c14942a343e2a185131f4998bebb7",
+    "REAL_EXIT.json": "2968e7a593581d78a71ca56658dcf2b61688152a733f02102ba19b5f5d4d2a84",
+    "real_supervision/supervisor.json": "b544c4f6d3ada6c3f77f562a447a28ba9a176930d4c749ad9b12d2198051b8d6",
+    "real_supervision/controller_summary.json": "ad14a0fc0875d6f259ff035080f10e27512162c4f6210c05b484d177c580ccd5"
+  },
+  "analysis_seconds": 0.5264070600000004
+}

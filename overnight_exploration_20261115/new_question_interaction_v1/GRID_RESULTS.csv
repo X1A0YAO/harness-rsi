@@ -1,0 +1,333 @@
+task_id,configuration,pipeline,draft_text,review_text,strict,correct,strict_reason,draft_finish,review_finish,draft_new_tokens,review_new_tokens,draft_literal_number_placeholder,draft_receipt,review_receipt
+gsm8k/train/04060,D0R0,0,"The area of the square playground is $12 \times 12 = 144$ square meters. The area of the maintenance building is $8 \times 5 = 40$ square meters. The area not covered by the building is $144 - 40 = 104$ square meters.
+
+#### <number>.",104,True,True,STRICT_VALUE,eos,eos,75,4,True,0,1
+gsm8k/train/04060,D0R1,1,"The area of the square playground is $12 \times 12 = 144$ square meters. The area of the maintenance building is $8 \times 5 = 40$ square meters. The area not covered by the building is $144 - 40 = 104$ square meters.
+
+#### <number>.",104,True,True,STRICT_VALUE,eos,eos,75,4,True,2,3
+gsm8k/train/04060,D1R0,2,"The area of the square playground is $12 \times 12 = 144$ square meters. The area of the maintenance building is $8 \times 5 = 40$ square meters. The area not covered by the maintenance building is $144 - 40 = 104$ square meters.
+
+#### <number>.",104,True,True,STRICT_VALUE,eos,eos,76,4,True,4,5
+gsm8k/train/04060,D1R1,3,"The area of the square playground is $12 \times 12 = 144$ square meters. The area of the maintenance building is $8 \times 5 = 40$ square meters. The area not covered by the maintenance building is $144 - 40 = 104$ square meters.
+
+#### <number>.",104,True,True,STRICT_VALUE,eos,eos,76,4,True,6,7
+gsm8k/train/04989,D0R1,4,"1. Edmund uses 18 inches of gift wrapper per gift box.  
+2. He has 90 inches of gift wrapper per day.  
+3. Number of gift boxes he can wrap in one day: $ \frac{90}{18} = 5 $ boxes.  
+4. In 3 days, he can wrap $ 5 \times 3 = 15 $ boxes.  
+
+#### <number>.",45,True,False,STRICT_VALUE,eos,eos,91,3,True,8,9
+gsm8k/train/04989,D1R0,5,"Given: Edmund uses 18 inches of gift wrapper per gift box. He has 90 inches of gift wrapper per day.
+
+First, find how many gift boxes he can wrap in one day:  
+$$
+\frac{90}{18} = 5 \text{ gift boxes per day}
+$$
+
+Next, find how many gift boxes he can wrap in 3 days:  
+$$
+5 \times 3 = 15 \text{ gift boxes}
+$$
+
+#### <number>.",15,True,True,STRICT_VALUE,eos,eos,106,3,True,10,11
+gsm8k/train/04989,D1R1,6,"Given: Edmund uses 18 inches of gift wrapper per gift box. He has 90 inches of gift wrapper per day.
+
+First, find how many gift boxes he can wrap in one day:  
+$$
+\frac{90}{18} = 5 \text{ gift boxes per day}
+$$
+
+Next, find how many gift boxes he can wrap in 3 days:  
+$$
+5 \times 3 = 15 \text{ gift boxes}
+$$
+
+#### <number>.",15,True,True,STRICT_VALUE,eos,eos,106,3,True,12,13
+gsm8k/train/04989,D0R0,7,"1. Edmund uses 18 inches of gift wrapper per gift box.  
+2. He has 90 inches of gift wrapper per day.  
+3. Number of gift boxes he can wrap in one day: $ \frac{90}{18} = 5 $ boxes.  
+4. In 3 days, he can wrap $ 5 \times 3 = 15 $ boxes.  
+
+#### <number>.",15,True,True,STRICT_VALUE,eos,eos,91,3,True,14,15
+gsm8k/train/07288,D1R0,8,"Let the side of the square lake be $ x $ miles.
+
+- The boat travels across the length of the lake (which is $ x $ miles) at 10 MPH, taking 2 hours.  
+  So, $ x = 10 \times 2 = 20 $ miles.
+
+- The width of the lake is also $ x $ miles, and it takes 30 minutes (which is 0.5 hours) to travel at 10 MPH.  
+  So, $ x = 10 \times 0.5 = 5 $ miles.
+
+This is a contradiction, so the given information is inconsistent.
+
+#### <number>.",40,True,False,STRICT_VALUE,eos,eos,139,3,True,16,17
+gsm8k/train/07288,D1R1,9,"Let the side of the square lake be $ x $ miles.
+
+- The boat travels across the length of the lake (which is $ x $ miles) at 10 MPH, taking 2 hours.  
+  So, $ x = 10 \times 2 = 20 $ miles.
+
+- The width of the lake is also $ x $ miles, and it takes 30 minutes (which is 0.5 hours) to travel at 10 MPH.  
+  So, $ x = 10 \times 0.5 = 5 $ miles.
+
+This is a contradiction, so the given information is inconsistent.
+
+#### <number>.",5,True,False,STRICT_VALUE,eos,eos,139,2,True,18,19
+gsm8k/train/07288,D0R0,10,"Let the length of the lake be $ L $ miles. The boat travels at 10 MPH and takes 2 hours to go across the length of the lake. So, the length of the lake is:
+
+$$
+L = \text{speed} \times \text{time} = 10 \text{ MPH} \times 2 \text{ hours} = 20 \text{ miles}
+$$
+
+The width of the lake is the same as the length of the lake, since it's a square lake. The width is also given by the time it takes to travel the width at the same speed. The width is:
+
+$$
+\text{width} = \text{speed} \times \text{time} = 10 \text{ MPH} \times 0.5 \text{ hours} = 5 \text{ miles}
+$$
+
+The area of the lake is:
+
+$$
+\text{Area} = \text{length} \times \text{width} = 20 \text{ miles} \times 5 \text{ miles} = 100 \text{ square miles}
+$$
+
+#### <number>.",100,True,True,STRICT_VALUE,eos,eos,246,4,True,20,21
+gsm8k/train/07288,D0R1,11,"Let the length of the lake be $ L $ miles. The boat travels at 10 MPH and takes 2 hours to go across the length of the lake. So, the length of the lake is:
+
+$$
+L = \text{speed} \times \text{time} = 10 \text{ MPH} \times 2 \text{ hours} = 20 \text{ miles}
+$$
+
+The width of the lake is the same as the length of the lake, since it's a square lake. The width is also given by the time it takes to travel the width at the same speed. The width is:
+
+$$
+\text{width} = \text{speed} \times \text{time} = 10 \text{ MPH} \times 0.5 \text{ hours} = 5 \text{ miles}
+$$
+
+The area of the lake is:
+
+$$
+\text{Area} = \text{length} \times \text{width} = 20 \text{ miles} \times 5 \text{ miles} = 100 \text{ square miles}
+$$
+
+#### <number>.",100,True,True,STRICT_VALUE,eos,eos,246,4,True,22,23
+gsm8k/train/03859,D1R1,12,"Given:
+- Shops are closed for 3 days during the Christmas holidays each year.
+- Each day, the shop ""Surprise"" could have earned 5 thousand dollars.
+- The shop has been active for 6 years.
+
+Request: Total potential revenue lost during the 6 years.
+
+Calculation:
+- Revenue per day: 5,000 dollars
+- Days closed per year: 3
+- Number of years: 6
+- Total potential revenue lost = 5,000 dollars/day * 3 days/year * 6 years
+
+$$
+5,000 \times 3 \times 6 = 90,000
+$$
+
+#### <number>.",90000,True,True,STRICT_VALUE,eos,eos,146,6,True,24,25
+gsm8k/train/03859,D0R0,13,"First, calculate the daily revenue loss: 5 thousand dollars per day × 3 days = 15 thousand dollars per week.
+
+Next, calculate the total revenue loss over 6 years. There are 52 weeks in a year, so:
+
+15 thousand dollars/week × 52 weeks/year × 6 years = 468000 dollars.
+
+#### <number>.",468000,True,False,STRICT_VALUE,eos,eos,82,7,True,26,27
+gsm8k/train/03859,D0R1,14,"First, calculate the daily revenue loss: 5 thousand dollars per day × 3 days = 15 thousand dollars per week.
+
+Next, calculate the total revenue loss over 6 years. There are 52 weeks in a year, so:
+
+15 thousand dollars/week × 52 weeks/year × 6 years = 468000 dollars.
+
+#### <number>.",468000,True,False,STRICT_VALUE,eos,eos,82,7,True,28,29
+gsm8k/train/03859,D1R0,15,"Given:
+- Shops are closed for 3 days during the Christmas holidays each year.
+- Each day, the shop ""Surprise"" could have earned 5 thousand dollars.
+- The shop has been active for 6 years.
+
+Request: Total potential revenue lost during the 6 years.
+
+Calculation:
+- Revenue per day: 5,000 dollars
+- Days closed per year: 3
+- Number of years: 6
+- Total potential revenue lost = 5,000 dollars/day * 3 days/year * 6 years
+
+$$
+5,000 \times 3 \times 6 = 90,000
+$$
+
+#### <number>.",450000,True,False,STRICT_VALUE,eos,eos,146,7,True,30,31
+gsm8k/train/04084,D0R0,16,"Rose bought one dozen flowers, which is 12 flowers. Two of them are daisies. So, the remaining flowers are $12 - 2 = 10$.
+
+Three-fifths of the remaining flowers are tulips:  
+$ \frac{3}{5} \times 10 = 6 $ tulips.
+
+The rest are sunflowers:  
+$10 - 6 = 4$ sunflowers.
+
+#### <number>.",4,True,True,STRICT_VALUE,eos,eos,97,2,True,32,33
+gsm8k/train/04084,D0R1,17,"Rose bought one dozen flowers, which is 12 flowers. Two of them are daisies. So, the remaining flowers are $12 - 2 = 10$.
+
+Three-fifths of the remaining flowers are tulips:  
+$ \frac{3}{5} \times 10 = 6 $ tulips.
+
+The rest are sunflowers:  
+$10 - 6 = 4$ sunflowers.
+
+#### <number>.",6,True,False,STRICT_VALUE,eos,eos,97,2,True,34,35
+gsm8k/train/04084,D1R0,18,"Rose bought 1 dozen flowers, which is 12 flowers. Two of them are daisies. 
+
+Remaining flowers: $12 - 2 = 10$
+
+Three-fifths of the remaining flowers are tulips:  
+$ \frac{3}{5} \times 10 = 6 $
+
+The rest are sunflowers:  
+$10 - 6 = 4$
+
+#### <number>.",4,True,True,STRICT_VALUE,eos,eos,89,2,True,36,37
+gsm8k/train/04084,D1R1,19,"Rose bought 1 dozen flowers, which is 12 flowers. Two of them are daisies. 
+
+Remaining flowers: $12 - 2 = 10$
+
+Three-fifths of the remaining flowers are tulips:  
+$ \frac{3}{5} \times 10 = 6 $
+
+The rest are sunflowers:  
+$10 - 6 = 4$
+
+#### <number>.",4,True,True,STRICT_VALUE,eos,eos,89,2,True,38,39
+gsm8k/train/07106,D0R1,20,"Let's break it down step by step:
+
+- Alex has 4 new shirts.
+- Joe has 3 more new shirts than Alex: $ 4 + 3 = 7 $ shirts.
+- Ben has 8 more new shirts than Joe: $ 7 + 8 = 15 $ shirts.
+
+#### <15>",15,True,True,STRICT_VALUE,eos,eos,70,3,False,40,41
+gsm8k/train/07106,D1R0,21,"Alex has 4 new shirts.  
+Joe has 3 more new shirts than Alex, so Joe has $4 + 3 = 7$ new shirts.  
+Ben has 8 more new shirts than Joe, so Ben has $7 + 8 = 15$ new shirts.  
+
+#### <number>.",42,True,False,STRICT_VALUE,eos,eos,66,3,True,42,43
+gsm8k/train/07106,D1R1,22,"Alex has 4 new shirts.  
+Joe has 3 more new shirts than Alex, so Joe has $4 + 3 = 7$ new shirts.  
+Ben has 8 more new shirts than Joe, so Ben has $7 + 8 = 15$ new shirts.  
+
+#### <number>.",42,True,False,STRICT_VALUE,eos,eos,66,3,True,44,45
+gsm8k/train/07106,D0R0,23,"Let's break it down step by step:
+
+- Alex has 4 new shirts.
+- Joe has 3 more new shirts than Alex: $ 4 + 3 = 7 $ shirts.
+- Ben has 8 more new shirts than Joe: $ 7 + 8 = 15 $ shirts.
+
+#### <15>",15,True,True,STRICT_VALUE,eos,eos,70,3,False,46,47
+gsm8k/train/04802,D1R0,24,"Given:  
+- Battery charge lasts 10 minutes  
+- Time to vacuum each room: 4 minutes  
+- Number of rooms: 3 (bedrooms) + 1 (kitchen) + 1 (living room) = 4 rooms  
+
+Total time required to vacuum the whole house:  
+4 rooms × 4 minutes/room = 16 minutes  
+
+Number of charges needed:  
+Total time / Battery life = 16 minutes / 10 minutes/charge = 1.6 charges  
+
+Since Mary cannot charge her vacuum cleaner a fraction of a time, she needs to charge it 2 times.  
+
+#### <number>.",2,True,True,STRICT_VALUE,eos,eos,135,2,True,48,49
+gsm8k/train/04802,D1R1,25,"Given:  
+- Battery charge lasts 10 minutes  
+- Time to vacuum each room: 4 minutes  
+- Number of rooms: 3 (bedrooms) + 1 (kitchen) + 1 (living room) = 4 rooms  
+
+Total time required to vacuum the whole house:  
+4 rooms × 4 minutes/room = 16 minutes  
+
+Number of charges needed:  
+Total time / Battery life = 16 minutes / 10 minutes/charge = 1.6 charges  
+
+Since Mary cannot charge her vacuum cleaner a fraction of a time, she needs to charge it 2 times.  
+
+#### <number>.",42,True,False,STRICT_VALUE,eos,eos,135,3,True,50,51
+gsm8k/train/04802,D0R0,26,"The battery charge lasts 10 minutes and it takes 4 minutes per room. Mary has 3 bedrooms, 1 kitchen, and 1 living room, totaling 5 rooms. 
+
+Total time needed: $5 \text{ rooms} \times 4 \text{ minutes/room} = 20 \text{ minutes}$.
+
+Since the battery lasts 10 minutes, she needs to charge the vacuum cleaner 2 times to cover the 20-minute task.
+
+#### <number>.",4,True,False,STRICT_VALUE,eos,eos,104,2,True,52,53
+gsm8k/train/04802,D0R1,27,"The battery charge lasts 10 minutes and it takes 4 minutes per room. Mary has 3 bedrooms, 1 kitchen, and 1 living room, totaling 5 rooms. 
+
+Total time needed: $5 \text{ rooms} \times 4 \text{ minutes/room} = 20 \text{ minutes}$.
+
+Since the battery lasts 10 minutes, she needs to charge the vacuum cleaner 2 times to cover the 20-minute task.
+
+#### <number>.",10,True,False,STRICT_VALUE,eos,eos,104,3,True,54,55
+gsm8k/train/04780,D1R1,28,"Given:  
+- Arman worked 35 hours last week at $10 per hour.  
+- This week, he will receive a $0.5 per hour increase.  
+- He will work 40 hours this week.  
+- The question is: How much will Arman receive for working two weeks?
+
+**Step 1: Calculate Arman's hourly rate this week**  
+Last week: $10 per hour  
+This week: $10 + $0.5 = $10.5 per hour  
+
+**Step 2: Calculate Arman's earnings for this week**  
+He will work 40 hours at $10.5 per hour:  
+$10.5 × 40 = $420  
+
+**Step 3: Calculate Arman's earnings for the previous week**  
+He worked 35 hours at $10 per hour:  
+$10 × 35 = $350  
+
+**Step 4: Calculate Arman's earnings for two weeks**  
+Previous week: $350  
+This week: $420  
+Total: $350 + $420 = $770  
+
+#### <number>.",770,True,True,STRICT_VALUE,eos,eos,253,4,True,56,57
+gsm8k/train/04780,D0R0,29,"First, calculate Arman's hourly rate: $10 + $0.5 = $10.5 per hour.
+
+He will work 40 hours this week, so his earnings for this week are: 40 hours × $10.5 = $420.
+
+Assuming he works 40 hours this week, and the previous week he worked 35 hours at $10 per hour, his earnings for the previous week were: 35 × $10 = $350.
+
+Total earnings for two weeks: $350 + $420 = $770.
+
+#### <number>.",770,True,True,STRICT_VALUE,eos,eos,135,4,True,58,59
+gsm8k/train/04780,D0R1,30,"First, calculate Arman's hourly rate: $10 + $0.5 = $10.5 per hour.
+
+He will work 40 hours this week, so his earnings for this week are: 40 hours × $10.5 = $420.
+
+Assuming he works 40 hours this week, and the previous week he worked 35 hours at $10 per hour, his earnings for the previous week were: 35 × $10 = $350.
+
+Total earnings for two weeks: $350 + $420 = $770.
+
+#### <number>.",770,True,True,STRICT_VALUE,eos,eos,135,4,True,60,61
+gsm8k/train/04780,D1R0,31,"Given:  
+- Arman worked 35 hours last week at $10 per hour.  
+- This week, he will receive a $0.5 per hour increase.  
+- He will work 40 hours this week.  
+- The question is: How much will Arman receive for working two weeks?
+
+**Step 1: Calculate Arman's hourly rate this week**  
+Last week: $10 per hour  
+This week: $10 + $0.5 = $10.5 per hour  
+
+**Step 2: Calculate Arman's earnings for this week**  
+He will work 40 hours at $10.5 per hour:  
+$10.5 × 40 = $420  
+
+**Step 3: Calculate Arman's earnings for the previous week**  
+He worked 35 hours at $10 per hour:  
+$10 × 35 = $350  
+
+**Step 4: Calculate Arman's earnings for two weeks**  
+Previous week: $350  
+This week: $420  
+Total: $350 + $420 = $770  
+
+#### <number>.",770,True,True,STRICT_VALUE,eos,eos,253,4,True,62,63

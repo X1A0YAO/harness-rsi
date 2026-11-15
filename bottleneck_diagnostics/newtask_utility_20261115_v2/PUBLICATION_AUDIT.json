@@ -1,0 +1,12 @@
+{
+  "status": "PASS_NEW_TASK_PILOT_AND_CPU_NUMERICS_ARCHIVE",
+  "archive_sha256": "6f57fc54db9a0ec61e80ac5f0c73d883bd0ca2d795436ca8e14f099c35c73068",
+  "model_retries": 0,
+  "interface_screen_pass": true,
+  "exploratory_signal": false,
+  "A_queries_are_development_now": true,
+  "B_CPU_pass_does_not_fix_NF4": true,
+  "formal_training_started": false,
+  "postflight_no_python_workers": true,
+  "old_failures_preserved": true
+}

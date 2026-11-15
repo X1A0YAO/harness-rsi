@@ -1,0 +1,17 @@
+{
+  "status": "INITIAL_REMOTE_AUDIT_CAUGHT_INCOMPLETE_TREE_FULL_REBUILD_REQUIRED",
+  "initial_commit": "295b3d028ad06cf9e6cb6d48e768adcedddb1973",
+  "intended_full_base_commit": "7db18d691c12a7bd48bbc351efb55d2adc96279c",
+  "intended_full_base_tree": "1c17cc72101d2098e068164d2ee359ab56fe5998",
+  "root_cause": "Publication orchestration reused historical night* state keys, including old tree/verification cursors and a prior night's verified-file list. Verification did not start from the complete current manifest",
+  "evidence": {
+    "unexpected_old_verified_paths": ["overnight_exploration_20261114/WORK_LOG.md", "paper/NIGHT_EVIDENCE_SUPPLEMENT_20261114.md"],
+    "observed_404_examples": ["overnight_exploration_20261115/documents_before/notes_lead_rrsi-notes.md.before", "overnight_exploration_20261115/documents_before/notes_rl-credit_credit-assignment.md.before"]
+  },
+  "repair": "Build all153 intended paths plus this addendum in one tree call against the explicit full base, preserve the first commit in history, use a new commit with a lease, reset verification to an isolated commit-bound path map, compare against the full baseline to rule out deletions",
+  "publication_manifest_scope": "PUBLICATION_MANIFEST lists the original153 paths; this repair record is an additional154th file",
+  "no_experiments_restarted": true,
+  "extra_model_calls": 0,
+  "extra_backwards_or_updates": 0,
+  "paid_API_calls": 0
+}

@@ -1,4 +1,169 @@
-# Research route v2 — 2026-11-13
+# Research route v3 — 2026-11-15
+
+## 夜间有界包已结束，等待验收；不启动新训练
+
+按22:51侧聊指令完成原文核验、旧日志复核、COMA前提CPU和一次新题零更新探针，
+不为占满整夜延长工作。[验收报告](overnight_exploration_20261115/MORNING_REPORT.md)
+记录64请求/1加载/3934新token/425.221秒/0反向更新重试API。新8题四配置6/4/5/5，
+strict全过；D1R1救回1回归2，仍没有胜过H0的固定改进。逐题oracle8/8不是可复用收益。
+新8题已转开发，旧24题/4题同样不得冒充未见最终测试；预留12题未用于真实模型工作。
+
+CHILL-Harness确有离线配对效果学习和冻结评价模块；CANTANTE已有组内组件文字信用。
+STACKFEED不是原版数值COMA；MultiPrompter确实训练prompter，HarnessX的GRPO更新
+任务执行模型。对照/重叠/未核实项见[原文表](overnight_exploration_20261115/RELATED_WORK_COMPARISON.md)。
+此前宽泛“归因/学习空白”结论撤回作为当前依据，不主张首创。
+
+当前优先审核可复用episode的support/query与parent合同。已有表上490个事后support
+划分不胜H0，不能用逐题oracle、只收成功样本或增加训练步数代替预测性证据。
+[路线条件与反证](overnight_exploration_20261115/CONDITIONAL_RECOMMENDATIONS.md)保留
+搜索蒸馏、偏好学习、整体RL与COMA/S-CLOO分支，不预设赢家。
+[下一步最小方案](overnight_exploration_20261115/NEXT_MINIMAL_REVIEW.md)仅供后续审核。
+
+16步训练worker代码与CPU检查仍保留为待审准备，不在今晚执行或请求新训练批准。
+B线GPU/旧六小时矩阵不恢复；停止本轮自主推进与模型工作，等用户验收，不建循环。
+
+## 下一步实际学习路径：worker已实现，等待短训练审核
+
+已实现规范操作ID+EOS序列energy softmax、G2 Outcome-RLOO直接scalar loss、行为缓存
+绑定和角色/预算合约；CPU核心32项与访问22项独立通过。另预留12道项目记录未见
+官方train题作为2个小型评价episode，训练仍用已见8support。REAL worker/监督器已
+实现，65项CPU流程控制及9类运行时tensor byte检查通过。CPU context为虚拟硬件替身，
+不代表真实NF4/AdamW；HF tokenizer、实际NF4梯度与Executor隔离须在获批运行时验证。
+
+[具体实现报告](bottleneck_diagnostics/finite_menu_training_worker_20261115_v2/REPORT.md)
+与[执行审核方案](bottleneck_diagnostics/finite_menu_training_worker_20261115_v2/IMPLEMENTATION_REVIEW.md)：
+seed42、最多16更新、232Executor、212次Proposer teacher-forced前向、17反向、
+一次基座加载、60分钟。本轮只做CPU，未获准GPU/训练。DRAFT_SCOPE及代码/CPU结果
+已经绑定，最新host≥12GiB和首次实际loss重复性仍为执行前门槛；失败整轮停止不重试。
+scope保留供后续审核，按最新夜间限制不自动开跑或发起新训练，不恢复旧六小时矩阵；
+v1及标量边界探针完整保留。
+
+有限菜单是明确的新策略参数化，不冒充旧自由生成Proposer；该pilot旨在建立真实
+任务RL基线，不取代长期组件信用/可迁移Harness改进目标。后续比较必须包含原始
+Proposer、BASE与忽略反馈对照、完整费用和新的独立评价，不预定S-CLOO获胜。
+
+## 最新CPU证据：训练准入与反事实查询成本
+
+新增模型、GPU、评分、更新均0。已有36条pipeline生成288个有序修改对比，正22/
+负22/平244；正例只涉及2道已见题，全部隔离为诊断数据。固定BASE相对均匀弱父
+配置已有1/36提升，不能将它当作学会利用反馈或迁移。
+[经验审计](bottleneck_diagnostics/experience_readiness_cpu_20261115_v1/execution/REPORT.md)。
+
+同一保存网格上，对假想均匀三值动作策略做精确穷举：Outcome G2、Full边缘化、
+Sparse边缘化均无偏。平均条件方差0.090535/0.047325/0.109053；考虑2/5/3次无缓存
+pipeline成本，平衡四题120次逻辑评价预算MSE为0.001509/0.001972/0.002726。
+Full单次方差低，但本表不抵查询成本。它不是历史None删除估计器，也不代表Qwen
+参数梯度或实际训练排名。
+[精确报告](bottleneck_diagnostics/saved_grid_credit_20261115_v1/execution/REPORT.md)。
+
+B线完整上游实现已保存两个CPU版本；v2在519.355MiB峰值触发512MiB停止，后续
+集成未完成，不启动GPU或重试。夹具预算失败不是CUDA故障；旧联合/分项梯度重构
+差异也不能证明全部直接loss无效。
+[停止报告](bottleneck_diagnostics/upstream_vjp_preparation_20261115_v2/REPORT.md)。
+
+下一次短训练准入应针对实际使用的loss/更新路径，预先固定独立评价、BASE/忽略
+反馈对照、预算与停止条件；不要求冻结Proposer先胜出，不无限追加原四题诊断。
+少量状态可验证学习机制，但不能据此宣称迁移或直接扩为六小时矩阵。当前没有新
+训练批准；大规模实验另审。目标保持未完成，下文历史方案不提供追加执行授权。
+
+## 最新：4题×9配置已批准完成，后续训练保持停止
+
+用户随后明确批准的覆盖诊断已一次完成：72Executor、36全新pipeline、一次加载、
+4475新token、567.303秒、0更新/反向/API/模型重试；B线GPU仍未执行。详情见
+[覆盖证据](paper/config_coverage_evidence_20261115/REPORT.md)与
+[完整报告](bottleneck_diagnostics/config_coverage_20261115_v1/REPORT.md)。
+下方原“72请求覆盖待审”提案已由本次批准执行替代，不能据其重复运行。
+
+按题ID哈希选择的4道已见开发题上，H0和另7配置均2/4，QUANTITIES+UNITS为1/4。
+最佳固定配置不胜H0，逐题gold oracle3/4；H2事后coverage_gap与within_pool_gap均0。
+QUANTITIES+RECOMPUTE一题+1、一题−1，均值抵消。35/36最终输出strict合法，
+不是纯格式故障；也不证明模型能力上限或S-CLOO优势。已见开发oracle不是部署成绩。
+
+据此将下一优先级由“候选覆盖上限检查”更新为“审核任务/语义动作空间和可验证
+修改经验是否有跨题稳定收益”，不直接增加同目录候选或排序，也不立即选SFT/DPO/RL。
+保留成功及回归；若以后出现可靠优例/偏好/奖励差异，再按下方条件分支决策。
+所有后续模型方案另审，未使用余额不补题，正式训练保持STOP。修改前路线副本在
+[RESEARCH_ROUTE_BEFORE_COVERAGE.md](paper/config_coverage_evidence_20261115/RESEARCH_ROUTE_BEFORE_COVERAGE.md)。
+
+本节是当前计划，按用户侧聊新增指令更新；下方v2及其日志作为历史原文保留，不再
+代表最新执行/批准状态。修改前完整副本在
+[RESEARCH_ROUTE_BEFORE.md](paper/route_update_20261115/RESEARCH_ROUTE_BEFORE.md)。
+
+## 当前授权与已完成工作
+
+用户最新要求：当前零更新实验按原预算完成，之后依据结果选择搜索蒸馏、偏好学习
+或RL；不预设S-CLOO更好，暂不启动任何新训练。A线已完成200请求/96完整pipeline、
+1基座加载、11639新token、1285.455秒、0更新/反向/API/模型重试；B线CPU另行完成，
+没有为新调研追加模型调用、改变reward/解析/采样/数据，也没有重复本轮。
+详见[A/B总报告](bottleneck_diagnostics/newtask_utility_20261115_v2/REPORT_AB.md)。
+
+旧四题失败与旧训练停止保留。A线接口筛查通过，但query H0/H1/H2正确11/9/10，
+strict15/14/15（各16题）；H1救回1回归3，H2救回0回归1。4候选合法但只有2个
+独特联合配置，全部support5/8，H2按编号选C0，query前已seal。没有新题平均收益信号。
+H1支持集6/8未复现平均优势，不能据此直接宣布已有可靠蒸馏或偏好样本。
+这些query之后是开发证据，不能再当最终测试；本pilot费用不等，不能宣布算法胜负。
+
+B线fp64合成与保存数组核对通过≤1e−8，但约3.97%/6.04%真实NF4反向失配仍在，
+完整双logit上游残差缺失；不写成修复。独立GPU数值检查只是明确预算的待审方案。
+当前模型工作停止，正式训练/六小时矩阵均未启动，旧自动化保持暂停。
+
+## 长期目标与候选贡献
+
+学习Proposer根据父Harness和执行反馈提出有效修改的能力，并在新任务/新父Harness
+上验证迁移；Executor固定，完整计算数据/搜索/训练/评价费用。S-CLOO是候选信用
+机制，不是预定赢家，也不把研究目标等同于证明必须使用RL。
+
+“冻结Executor训练改写器”“组件信用”“反思修改提示”已有直接相关先例：
+[PRewrite](https://arxiv.org/abs/2401.08189)、
+[Retroformer](https://arxiv.org/abs/2308.02151)、
+[CANTANTE（2026预印本）](https://arxiv.org/abs/2605.13295)、
+[TRUCE（ICML2026）](https://proceedings.mlr.press/v306/wu26bp.html)。
+不能据这些关键词单独主张首创；[CEPO（2026预印本）](https://arxiv.org/abs/2610.34722)
+也要求核对结构优化与训练对象的边界。旧notes“完全空白”等断言撤回作为当前依据。
+候选贡献是：可验证的组件修改经验如何训练可迁移改进策略，以及反事实信用何时
+比搜索蒸馏、偏好学习和整体奖励RL更有效。尚未由本项目实验验证，不承诺ACL录用。
+
+## 根据结果选择路线，不预设固定学习顺序
+
+|观察到的可靠证据|优先候选路线|限制|
+|---|---|---|
+|格式/合法性仍不足|接口与示范诊断|保持strict，不把合规当能力|
+|人工/搜索修改有稳定正效用，提议重复或不足|验证经验蒸馏/成功样本SFT|样本是父＋反馈→修改→执行效果，不是题目→答案|
+|候选上限好但support选择不可靠|评价/排序，可靠同状态偏好学习|小样本微差不是确定偏好|
+|稳定执行且有可靠奖励差异|整体奖励RL/RLOO与组件信用受控比较|实际数值有效、共同初始化/暖启动、全费用|
+|组合修改存在干扰|反事实信用的偏差/方差与回本条件|不预设S-CLOO优于廉价基线|
+|配置收益接近/未见平均改善|任务/动作空间与候选上限检查|不能判模型能力上限，配置穷举需独立新方案|
+|训练域有效、独立域无效|任务/父配置多样性与迁移|固定产物泛化与Proposer适应效率分开|
+
+当前最贴近“候选覆盖有限、平均改进信号不足”分支。先审核现有逐题反例和动作空间，
+提出小型配置覆盖诊断，不立即选择SFT、DPO或RL。推荐方案仅待审：4道已见开发题×
+9配置，36完整pipeline/72Executor，1加载、45分钟、20736输出token、0更新；
+见[具体预算/判断/停止条件](paper/route_update_20261115/NEXT_DIAGNOSTIC_REVIEW.md)。
+它不是新最终测试，不在已结束A线预算内，不自动执行。B GPU方案也单独待审，
+不借A线预算。任何新训练都另立具体任务与资源方案，旧宽泛小规模授权不覆盖这次
+明确的“不启动新训练/不自动开展后续诊断”限制。
+
+## 后续对照与可审计指标（候选，未执行）
+
+冻结原始Proposer、强冻结反思搜索（GEPA/MIPRO等直接相关）；同一验证经验的成功
+样本SFT、偏好学习；共同初始化/共同暖启动的整体奖励RL与Full/Sparse/S-CLOO。
+不把零更新反思（Reflexion）与训练反思器（Retroformer/RetroAct）混为同一方法。
+ScoreFlow提供偏好学习相关先例；ReST-EM是验证过滤经验的可借鉴机制，SCoRe提醒
+离线SFT可能有分布偏移/行为退化，均不保证某条路线必胜。
+
+分开报告候选oracle@N、实际support选择的收益、选择损失、有效修改率、救回/回归、
+canonical候选多样性、收益−预算曲线及端到端成本。oracle用query只作事后上限诊断，
+不得反向参与选择。搜集/教师/反思/反事实/训练/筛选/独立评价全部计费，不能用相同
+步数或免费数据冒充成本匹配。在独立任务及新父Harness上验证改进效率，不能只报告
+一个固定产物分数。具体文献摘要、状态、直接对比边界见
+[调研与条件路线](paper/route_update_20261115/RELATED_WORK_AND_BRANCHES.md)。
+
+本轮未做完整文献复现或方法审计；2026预印本状态明确保留。代码/完整日志/报告及
+研究计划同步GitHub，模型/旧adapter/大梯度数组留本地。下面历史结果不覆盖、不删改。
+
+---
+
+# Research route v2 — 2026-11-13（历史原文）
 
 最新授权更新：研究者已明确“小规模实验不用先询问，大规模的实验再申请批准”。
 已核实原始用户消息，见[授权记录](paper/AUTHORIZATION_UPDATE_20261113.md)。后续必要的

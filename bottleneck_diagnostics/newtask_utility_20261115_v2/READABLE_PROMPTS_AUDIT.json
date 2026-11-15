@@ -1,0 +1,61 @@
+{
+  "status": "PASS_BYTE_VOCABULARY_DECODE_AUDIT",
+  "vocabulary_SHA": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "output_sha256": "2f7a697fe43bae4b9eaa5d73fa2d35ca0c386be3c1cc9e6d4c2bee7d22249ae2",
+  "prompts": 200,
+  "actor_query_checks": [
+    {
+      "receipt": 16,
+      "no_query_full_question_or_ID": true,
+      "phase": "initial",
+      "support_IDs_only": true
+    },
+    {
+      "receipt": 17,
+      "no_query_full_question_or_ID": true,
+      "phase": "initial",
+      "support_IDs_only": true
+    },
+    {
+      "receipt": 18,
+      "no_query_full_question_or_ID": true,
+      "phase": "initial",
+      "support_IDs_only": true
+    },
+    {
+      "receipt": 19,
+      "no_query_full_question_or_ID": true,
+      "phase": "initial",
+      "support_IDs_only": true
+    },
+    {
+      "receipt": 20,
+      "no_query_full_question_or_ID": true,
+      "phase": "initial",
+      "support_IDs_only": true
+    },
+    {
+      "receipt": 21,
+      "no_query_full_question_or_ID": true,
+      "phase": "initial",
+      "support_IDs_only": true
+    },
+    {
+      "receipt": 22,
+      "no_query_full_question_or_ID": true,
+      "phase": "initial",
+      "support_IDs_only": true
+    },
+    {
+      "receipt": 23,
+      "no_query_full_question_or_ID": true,
+      "phase": "initial",
+      "support_IDs_only": true
+    }
+  ],
+  "Qwen_loads": 0,
+  "HF_Rust_tokenizer_instances": 0,
+  "model_calls": 0,
+  "new_task_scores": 0,
+  "updates": 0
+}

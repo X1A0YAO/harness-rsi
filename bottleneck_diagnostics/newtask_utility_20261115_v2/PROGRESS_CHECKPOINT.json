@@ -1,0 +1,10 @@
+{
+  "status": "MODEL_RUNNING_SUPPORT_ONLY",
+  "model_exec_session": 52738,
+  "single_model_attempt": true,
+  "max_requests": 200,
+  "max_wall_seconds": 5400,
+  "B_CPU": "PASS; NF4 gradient mismatch unresolved; GPU proposal not executed",
+  "authorization": "REAL_AUTHORIZATION.json",
+  "no_training": true
+}

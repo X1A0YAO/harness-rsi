@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/upstream_vjp_preparation_20261115_v2/cpu_integration.py", line 105, in <module>
+    try:main()
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/upstream_vjp_preparation_20261115_v2/cpu_integration.py", line 66, in main
+    folder=out/label;folder.mkdir();ctx=Tiny(folder,**kwargs);before=ctx.parameter_hash();result=execute(ctx,folder/'paths',START+120)
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/upstream_vjp_preparation_20261115_v2/vjp_engine.py", line 92, in execute
+    row=flat();save(f'{path}_ROW_{i:02d}.npy',row,True);total+=row
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/upstream_vjp_preparation_20261115_v2/vjp_engine.py", line 24, in save
+    guard()
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/upstream_vjp_preparation_20261115_v2/vjp_engine.py", line 20, in guard
+    ctx.guard()
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/upstream_vjp_preparation_20261115_v2/cpu_integration.py", line 47, in guard
+    dump(self.out/'CPU_RESOURCE_STOP.json',{'elapsed_seconds':elapsed,'peak_RSS_KiB':peak,'limit_KiB':512*1024});raise RuntimeError('Tiny CPU context budget')
+RuntimeError: Tiny CPU context budget

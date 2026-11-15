@@ -1,0 +1,21 @@
+{
+  "approved": false,
+  "kind": "FINITE_MENU_RLOO_SHORT_TRAINING_DRAFT_ONLY",
+  "reason": "REAL worker and CPU integration incomplete; user has not approved training",
+  "caps_draft": {
+    "seed": 42,
+    "model_loads": 1,
+    "tokenizer_loads": 1,
+    "sample_groups": 16,
+    "Executor_requests": 232,
+    "Proposer_teacher_forwards": 212,
+    "parameter_backwards": 17,
+    "updates": 16,
+    "Executor_output_tokens": 66816,
+    "root_forwards": 67028,
+    "root_fed_tokens": 976128,
+    "wall_seconds": 3600,
+    "cleanup_seconds": 30,
+    "artifact_bytes": 536870912
+  }
+}

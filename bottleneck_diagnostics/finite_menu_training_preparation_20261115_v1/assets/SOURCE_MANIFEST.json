@@ -1,0 +1,33 @@
+{
+  "source_sha256": {
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/REVIEW.md": "b6516241d3a6564ea7d7c1d5653dd77cef5b18ed83ce1b59e665477ada9f2df3",
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/DATA_PREPARATION_REVIEW.md": "4ad4eab3d4934c856730f88955dfe491e611853ca3336e5725db8d3db26c5b4d",
+    "bottleneck_diagnostics/newtask_utility_20261115_v2/DATA.json": "0884e6f2afeb6007eaeedfb33c0e2ee60e0fc45ff12f9f7d88c0a86bc94ead3a",
+    "bottleneck_diagnostics/newtask_utility_20261115_v2/GOLD.json": "aa2221c03e018707e59c9992acb01106768434289b146d838dd26b7fd664b9a1",
+    "overnight_exploration_20261113/gsm8k_candidate_v1/SOURCE_MANIFEST.json": "d20c2353ce09dfe721ec933228f2286ccf7b303baf177b0e23a928f0520e0132",
+    "bottleneck_diagnostics/display_boundary_audit_v1/PENDING_SCOPE.json": "2424e53f3f429ffdab3767d816ab5e14d82a2864a9c070f48b6e70e48bc6b1dd",
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/cpu_contract_check.py": "b7913a917c6a5e47630f873fabb80e2f0470c3100fcb6e03a918ea203135ca5f",
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/cpu_policy_check.py": "cc6bd413c279b4c6a0206f63389338e826f8e34625e6e9b4dd63bbaeb53c1656",
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/menu_policy.py": "bb17e73b6c64b8737ea1c3f8307b753ead617e8351a1f85d6da676f0fec9866c",
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/prepare_assets_cpu.py": "546340d8270f1634509b31211015e4dc1079ff770ba35c839e360b77b9f2cfd6",
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/prompts.py": "ca45cc304c3c9ddbd20d831f4e0ab9d2f06137346f656435bc67cb5297e81e5f",
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/study_contract.py": "b0892630d660d0d4076f3d516a584e985c88a39dc255625363622d797087a2fe",
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/torch_scores.py": "fd38ace364ec2edd7d72fa5821ec03dd7eee053d7f72862890ad6df0ea654bc7"
+  },
+  "corpus_sha256": {
+    "overnight_exploration_20261113/gsm8k_candidate_v1/sources/grade_school_math/data/train.jsonl": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+    "overnight_exploration_20261113/gsm8k_candidate_v1/sources/grade_school_math/data/test.jsonl": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14"
+  },
+  "native_tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "saved_data_sha256": {
+    "COMPLETIONS.json": "1b73de311398c53311fc42a745877e0724dc3de65ac4d5c66cb253058b8af9f7",
+    "DATA.json": "cd0b9bcb64596a4dff8d7859ba618d654f1c4590a50ca89a5d7b5d2c0e386010",
+    "EVALUATION_EPISODES.json": "2b7a77cfd4d0171825ad747c01fefff5906c8aa99ea6632136217fa844000d4b",
+    "EVALUATION_GOLD.json": "f6462c62ef34a33c9f4748d89c74a6352cb7410da31a8e0c8e33947a293864b7",
+    "EXCLUSION_AUDIT.json": "8da4613a2b5c7c0821a922608185a3b57cf11edac1b52b85b54e3965a5980ac7",
+    "PROMPT_ENVELOPE_PROBES.json": "651be99d26b9599d2a34c821eab438d7fac88dc39588a615963f244b861396b3",
+    "TRAIN_GOLD.json": "4f76d960c8a37118bef6114835b74e7de80b0616b21fc40ba27d1cb0c06708f5",
+    "TRAIN_SCHEDULE.json": "1baabce1ca8e061315408f84228565ba45808a079fbbfda3d56a2561b612e721"
+  },
+  "selection_commit_parent": "5de2913890ccaa4b65edcc0ab353f4d5c8d6a410"
+}

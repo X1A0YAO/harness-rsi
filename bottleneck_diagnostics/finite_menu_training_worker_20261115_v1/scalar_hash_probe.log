@@ -1,0 +1,1 @@
+{"status": "CONFIRMED_CPU_SCALAR_DTYPE_VIEW_CORNER_CASE", "error": "self.dim() cannot be 0 to view Float as Byte (different element sizes)", "model_loads": 0, "GPU_operations": 0, "updates": 0, "elapsed_seconds": 14.458957265, "peak_RSS_KiB": 481468}

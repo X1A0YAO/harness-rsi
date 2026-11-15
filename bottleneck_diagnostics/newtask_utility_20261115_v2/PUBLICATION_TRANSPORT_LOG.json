@@ -1,0 +1,9 @@
+{
+  "failed_operation": "GitHub create_blob for full4261583-byte ZIP",
+  "attempts": 2,
+  "result": "HTTP500 retryable transport error both times",
+  "immutable_blob_existence_check": "GitHub create_tree rejected original SHA as not a valid blob (422); branch unchanged",
+  "model_retries": 0,
+  "original_zip_sha256": "6f57fc54db9a0ec61e80ac5f0c73d883bd0ca2d795436ca8e14f099c35c73068",
+  "fallback": "17 exact binary parts with per-part and whole SHA256; no logs omitted"
+}

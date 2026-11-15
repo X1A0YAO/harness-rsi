@@ -1,5 +1,52 @@
 # Evidence ledger — 2026-11-13
 
+## 2026-11-15 bounded night package, no training
+
+Source-based comparisons add STACKFEED, Cantante, CHILL-Harness, MultiPrompter and
+HarnessX. CHILL explicitly uses offline paired-effect learning; HarnessX GRPO acts
+on task-model trajectories. Historical overbroad no-learning/no-prior-art claims
+are superseded; see ../overnight_exploration_20261115/RELATED_WORK_COMPARISON.md.
+
+The authorized bounded zero-update probe completes64 new Executor requests/32
+pipelines,1 load,3934 new tokens,425.221s,0 backwards/updates/retries/API. Eight new
+task scores are6/4/5/5 of8 for D0R0/D0R1/D1R0/D1R1, all32 strict. D1R1 rescues1,
+regresses2 versus H0; all16 duplicate-draft token comparisons match. Hindsight
+oracle8/8 is not deployable fixed-policy performance. Known-table split sensitivity
+is explicitly post-hoc, not a new final test. Source/result hashes and controller
+cleanup are preserved in the night package. These eight tasks now become development.
+
+Independent Fraction baseline checks verify factorization/parent/shared-gradient
+identities and supply sequential, same-sample-fitting and missing-detach counterexamples.
+They are not NF4 repairs. The 16-update worker has CPU integration only and remains
+unexecuted; B-line GPU and new training are prohibited by the latest night instruction.
+The bounded work package ends for morning acceptance; the paper goal remains incomplete.
+
+## 2026-11-15 saved-grid and training-readiness refresh
+
+The frozen utility pilot has query H0/H1/H2 correct11/9/10 of16 (200 total requests,
+no updates). The later 72-request development grid has best fixed2/4 and hindsight
+per-task3/4. See the linked reports in the manuscript; these do not show learning.
+The saved-experience audit derives288 ordered comparisons from36 observations:
+22 positive/22 negative/244 ties; positive comparisons cover only two known tasks.
+All derived experience remains quarantined, with no independent validation.
+
+The [saved-grid exact analysis](../bottleneck_diagnostics/saved_grid_credit_20261115_v1/execution/REPORT.md)
+uses rational enumeration for a hypothetical uniform3x3 policy in six logits.
+Outcome G2/Full marginal/Sparse marginal conditional traces are0.090534979/
+0.047325103/0.109053498; costs2/5/3 fresh logical pipelines yield balanced120-budget
+MSE0.001508916/0.001971879/0.002726337. Full lowers single-draw variance but loses
+to Outcome under this specified cost model. Marginal baselines differ from the
+historical None-deletion estimators; no neural or learning claim follows.
+
+Full-upstream [CPU preparation v2](../bottleneck_diagnostics/upstream_vjp_preparation_20261115_v2/REPORT.md)
+stops after21.647s at531820KiB RSS, exceeding524288KiB. The tiny engine records17
+forwards/3 backwards/1 logit derivative, not Qwen calls. Full integration and GPU
+checks are uncompleted. This is a CPU budget stop, not a demonstrated CUDA failure.
+Historical3.97%/6.04% joint/reconstruction discrepancies do not by themselves
+invalidate every direct training loss. No training or GPU run accompanies this
+refresh. Pre-edit manuscript/ledger/route/readme snapshots are preserved in
+saved_grid_credit_update_20261115; subsequent historical statements retain dates.
+
 Current decision framework: [research route v2](../RESEARCH_ROUTE.md). The historical
 failure chronology below is retained. Current evidence supersedes its earlier
 pending-review status: the separately approved 98-update seed42 positive controls

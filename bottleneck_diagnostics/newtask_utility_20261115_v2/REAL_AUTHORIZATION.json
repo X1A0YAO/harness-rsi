@@ -1,0 +1,9 @@
+{
+  "approved": true,
+  "kind": "USER_NEW_TASK_PILOT_20261115",
+  "scope_sha256": "b7b9eb52d1a4405d150d26d95f570eaced022d3c4669ce0a1690d552383889e2",
+  "source_thread_id": "01a1d340-7fed-7a21-84ca-544dd438c3f7",
+  "user_verbatim": "\u628a\u8fd9\u4efd\u8ba1\u5212\u540c\u6b65\u7ed9\u4e3b\u804a\u5929\uff0c\u8ba9\u4ed6\u5148\u6309\u8fd9\u4e2a\u9884\u7b97\u5b8c\u6210\u72ec\u7acb\u65b0\u9898\u4e0a\u7684\u96f6\u66f4\u65b0\u9a8c\u8bc1\uff0c\u8bad\u7ec3\u6570\u503c\u68c0\u67e5\u5355\u72ec\u63a8\u8fdb\uff0c\u5b8c\u6210\u540e\u6c47\u62a5\u7ed3\u679c\uff0c\u6682\u65f6\u4e0d\u8981\u542f\u52a8\u6b63\u5f0f\u8bad\u7ec3\u3002",
+  "scope": "A:8support16query, max200calls/55808newtokens/1load/90min/0updates; B separately CPU only",
+  "recorded_utc": "2026-11-15T10:59:17.596078+00:00"
+}

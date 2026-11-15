@@ -1,0 +1,8 @@
+{
+  "observed_utc": "2026-11-15T10:59:20.6734853Z",
+  "CommitLimit": 85241937920.0,
+  "CommittedBytes": 33774882816.0,
+  "commit_headroom_GiB": 47.932430267333984,
+  "minimum_GiB": 12,
+  "status": "PASS"
+}

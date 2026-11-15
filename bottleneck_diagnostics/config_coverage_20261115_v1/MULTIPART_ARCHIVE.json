@@ -1,0 +1,33 @@
+{
+  "reason": "Use bounded pieces for GitHub connector; no failed model or publication retry",
+  "original_file": "COMPLETE_EXECUTION_LOGS.zip",
+  "original_bytes": 1045594,
+  "original_sha256": "76641f470b28f6f3926d3527a99a610ae7ee59326e2a8b0c8e0c7a5daa810a5b",
+  "parts": [
+    {
+      "file": "archive_parts/COMPLETE_EXECUTION_LOGS.zip.part000",
+      "offset": 0,
+      "bytes": 262144,
+      "sha256": "adb885e56c9d40cd0033a171c6ee6006a677f63a97538af9c936202332b6d5ed"
+    },
+    {
+      "file": "archive_parts/COMPLETE_EXECUTION_LOGS.zip.part001",
+      "offset": 262144,
+      "bytes": 262144,
+      "sha256": "3c732b1e0fe384f7d8d15e0f43b1b6345565e66a87ef8d1eed35a853e756f4ff"
+    },
+    {
+      "file": "archive_parts/COMPLETE_EXECUTION_LOGS.zip.part002",
+      "offset": 524288,
+      "bytes": 262144,
+      "sha256": "30bf0895b4e6e112a08ee4ad60930cd949e60f1c7094c5247eee1f4a74bc52aa"
+    },
+    {
+      "file": "archive_parts/COMPLETE_EXECUTION_LOGS.zip.part003",
+      "offset": 786432,
+      "bytes": 259162,
+      "sha256": "46789434159285cc39e9ac83ea53c5372865a2743357c54041776d3147028b69"
+    }
+  ],
+  "reassembled_sha256_verified": true
+}

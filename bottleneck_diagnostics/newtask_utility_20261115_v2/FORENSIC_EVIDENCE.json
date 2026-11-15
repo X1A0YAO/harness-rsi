@@ -1,0 +1,444 @@
+{
+  "status": "PASS_SAVED_PAIRED_ERROR_RECOUNT",
+  "controls": [
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/01330",
+      "config": "C1",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/01330",
+      "config": "C2",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/01330",
+      "config": "C3",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/00352",
+      "config": "C1",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/00352",
+      "config": "C2",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/00352",
+      "config": "C3",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/04714",
+      "config": "C1",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/04714",
+      "config": "C2",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/04714",
+      "config": "C3",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/03478",
+      "config": "C1",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/03478",
+      "config": "C2",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/03478",
+      "config": "C3",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/00683",
+      "config": "C1",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/00683",
+      "config": "C2",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/00683",
+      "config": "C3",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/01438",
+      "config": "C1",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/01438",
+      "config": "C2",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/01438",
+      "config": "C3",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/03497",
+      "config": "C1",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/03497",
+      "config": "C2",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/03497",
+      "config": "C3",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/03233",
+      "config": "C1",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/03233",
+      "config": "C2",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "support",
+      "task_id": "gsm8k/train/03233",
+      "config": "C3",
+      "draft_exact_generated_IDs": true,
+      "review_exact_generated_IDs": true
+    },
+    {
+      "phase": "query",
+      "task_id": "gsm8k/train/06605",
+      "config": "H2",
+      "same_draft_operation": true,
+      "draft_exact_generated_IDs": true
+    },
+    {
+      "phase": "query",
+      "task_id": "gsm8k/train/05474",
+      "config": "H2",
+      "same_draft_operation": true,
+      "draft_exact_generated_IDs": true
+    },
+    {
+      "phase": "query",
+      "task_id": "gsm8k/train/03367",
+      "config": "H2",
+      "same_draft_operation": true,
+      "draft_exact_generated_IDs": true
+    },
+    {
+      "phase": "query",
+      "task_id": "gsm8k/train/01528",
+      "config": "H2",
+      "same_draft_operation": true,
+      "draft_exact_generated_IDs": true
+    },
+    {
+      "phase": "query",
+      "task_id": "gsm8k/train/03610",
+      "config": "H2",
+      "same_draft_operation": true,
+      "draft_exact_generated_IDs": true
+    },
+    {
+      "phase": "query",
+      "task_id": "gsm8k/train/00994",
+      "config": "H2",
+      "same_draft_operation": true,
+      "draft_exact_generated_IDs": true
+    },
+    {
+      "phase": "query",
+      "task_id": "gsm8k/train/06880",
+      "config": "H2",
+      "same_draft_operation": true,
+      "draft_exact_generated_IDs": true
+    },
+    {
+      "phase": "query",
+      "task_id": "gsm8k/train/06390",
+      "config": "H2",
+      "same_draft_operation": true,
+      "draft_exact_generated_IDs": true
+    },
+    {
+      "phase": "query",
+      "task_id": "gsm8k/train/04325",
+      "config": "H2",
+      "same_draft_operation": true,
+      "draft_exact_generated_IDs": true
+    },
+    {
+      "phase": "query",
+      "task_id": "gsm8k/train/06478",
+      "config": "H2",
+      "same_draft_operation": true,
+      "draft_exact_generated_IDs": true
+    },
+    {
+      "phase": "query",
+      "task_id": "gsm8k/train/00660",
+      "config": "H2",
+      "same_draft_operation": true,
+      "draft_exact_generated_IDs": true
+    },
+    {
+      "phase": "query",
+      "task_id": "gsm8k/train/03625",
+      "config": "H2",
+      "same_draft_operation": true,
+      "draft_exact_generated_IDs": true
+    },
+    {
+      "phase": "query",
+      "task_id": "gsm8k/train/03193",
+      "config": "H2",
+      "same_draft_operation": true,
+      "draft_exact_generated_IDs": true
+    },
+    {
+      "phase": "query",
+      "task_id": "gsm8k/train/01822",
+      "config": "H2",
+      "same_draft_operation": true,
+      "draft_exact_generated_IDs": true
+    },
+    {
+      "phase": "query",
+      "task_id": "gsm8k/train/04239",
+      "config": "H2",
+      "same_draft_operation": true,
+      "draft_exact_generated_IDs": true
+    },
+    {
+      "phase": "query",
+      "task_id": "gsm8k/train/07409",
+      "config": "H2",
+      "same_draft_operation": true,
+      "draft_exact_generated_IDs": true
+    }
+  ],
+  "all_recorded_duplicate_controls_exact": true,
+  "changed_query_cases": [
+    {
+      "task_id": "gsm8k/train/06390",
+      "config": "H1",
+      "question": "Ivar owns a stable. He recently has 3 horses and each horse consumes 5 liters of water for drinking and 2 liters for bathing per day. If he added 5 horses, how many liters of water does Ivar need for all the horses for 28 days?",
+      "gold": "1568",
+      "change": "regression",
+      "H0_final": {
+        "strict": true,
+        "correct": true,
+        "raw": "1568",
+        "prediction": "1568",
+        "draft_receipt": 150,
+        "review_receipt": 151
+      },
+      "changed_final": {
+        "strict": true,
+        "correct": false,
+        "raw": "1792",
+        "prediction": "1792",
+        "draft_receipt": 146,
+        "review_receipt": 147
+      },
+      "H0_draft": "Ivar's stable has 3 horses initially. Each horse consumes 5 liters of water for drinking and 2 liters for bathing per day. So, the total water needed per horse per day is $5 + 2 = 7$ liters.\n\nFor 3 horses, the total water needed per day is $3 \\times 7 = 21$ liters.\n\nIf Ivar adds 5 more horses, the total number of horses is $3 + 5 = 8$.\n\nFor 8 horses, the total water needed per day is $8 \\times 7 = 56$ liters.\n\nFor 28 days, the total water needed is $56 \\times 28 = 1568$ liters.\n\n#### <number>.",
+      "changed_draft": "Given:\n- 3 horses initially\n- Each horse consumes 5 liters of water for drinking and 2 liters for bathing per day\n- 5 horses added\n- 28 days\n\nRequest: Total liters of water needed for all horses for 28 days\n\nStep 1: Calculate daily water consumption per horse\n- Drinking: 5 liters\n- Bathing: 2 liters\n- Total per horse: 5 + 2 = 8 liters per day\n\nStep 2: Total horses = 3 + 5 = 8 horses\n\nStep 3: Total water consumption per day = 8 horses \u00d7 8 liters = 64 liters per day\n\nStep 4: Total water consumption for 28 days = 64 liters/day \u00d7 28 days = 1792 liters\n\n#### <number>.",
+      "same_draft_generated_IDs": false,
+      "regression_is_strict_numeric_error": true
+    },
+    {
+      "task_id": "gsm8k/train/04325",
+      "config": "H1",
+      "question": "To get to the library, Jill spends 12 minutes waiting for her first bus, 30 minutes riding on her first bus, and half the combined wait and trip time on her second bus. How many minutes does her second bus ride take?",
+      "gold": "21",
+      "change": "rescue",
+      "H0_final": {
+        "strict": true,
+        "correct": false,
+        "raw": "54",
+        "prediction": "54",
+        "draft_receipt": 154,
+        "review_receipt": 155
+      },
+      "changed_final": {
+        "strict": true,
+        "correct": true,
+        "raw": "21",
+        "prediction": "21",
+        "draft_receipt": 156,
+        "review_receipt": 157
+      },
+      "H0_draft": "Let the time of the second bus ride be $ x $ minutes.\n\nFrom the problem:\n\n- First bus wait time: 12 minutes\n- First bus ride time: 30 minutes\n- Second bus time: $ x $ minutes\n\nTotal combined wait and trip time for the first two buses:  \n$ 12 + 30 + x = 42 + x $ minutes\n\nThe second bus takes half of the combined wait and trip time:  \n$ \\frac{42 + x}{2} $\n\nWe are told that the second bus ride time is $ x $, so:\n\n$ x = \\frac{42 + x}{2} $\n\nMultiply both sides by 2:\n\n$ 2x = 42 + x $\n\nSubtract $ x $ from both sides:\n\n$ x = 42 $\n\n#### <number>.",
+      "changed_draft": "Let the time of the second bus ride be $ x $ minutes.\n\n- First bus wait time: 12 minutes\n- First bus ride time: 30 minutes\n- Total combined wait and trip time: $ 12 + 30 = 42 $ minutes\n- Time spent on second bus: $ \\frac{1}{2} \\times 42 = 21 $ minutes\n\nSo, the second bus ride takes $ 21 $ minutes.\n\n#### <number>.",
+      "same_draft_generated_IDs": false,
+      "regression_is_strict_numeric_error": false
+    },
+    {
+      "task_id": "gsm8k/train/06478",
+      "config": "H1",
+      "question": "Bob has planted corn in his garden, and it has just started to sprout. A week after planting it, it had grown 2 inches. The next week, its height increased by twice as much as it had the first week. In the third week, it grew 4 times as much as it did the week before. How tall are the corn plants now?",
+      "gold": "22",
+      "change": "regression",
+      "H0_final": {
+        "strict": true,
+        "correct": true,
+        "raw": "22",
+        "prediction": "22",
+        "draft_receipt": 158,
+        "review_receipt": 159
+      },
+      "changed_final": {
+        "strict": true,
+        "correct": false,
+        "raw": "42",
+        "prediction": "42",
+        "draft_receipt": 160,
+        "review_receipt": 161
+      },
+      "H0_draft": "Let's calculate the growth step by step:\n\n- First week: 2 inches\n- Second week: 2 inches \u00d7 2 = 4 inches\n- Third week: 4 inches \u00d7 4 = 16 inches\n\nTotal growth: 2 + 4 + 16 = 22 inches\n\nSo, the corn plants are now **22 inches tall**.\n\n#### <number>.",
+      "changed_draft": "Let the initial height of the corn plant be $ x $ inches.\n\n- First week: Grew 2 inches \u2192 New height = $ x + 2 $\n- Second week: Grew twice as much as the first week \u2192 $ 2 \\times 2 = 4 $ inches \u2192 New height = $ x + 2 + 4 = x + 6 $\n- Third week: Grew 4 times as much as the week before \u2192 $ 4 \\times 2 = 8 $ inches \u2192 New height = $ x + 6 + 8 = x + 14 $\n\nWe are not given the initial height $ x $, so we cannot compute the exact height. However, the question asks for the height now, and the initial height is not provided. Therefore, the answer cannot be determined with the given information.\n\n#### <number>.",
+      "same_draft_generated_IDs": false,
+      "regression_is_strict_numeric_error": true
+    },
+    {
+      "task_id": "gsm8k/train/03625",
+      "config": "H2",
+      "question": "At Ken's local store, a pound of steak is going for $7. He decides to get two pounds. At the till, he pays using a $20 bill. How much money will he get back?",
+      "gold": "6",
+      "change": "regression",
+      "H0_final": {
+        "strict": true,
+        "correct": true,
+        "raw": "6",
+        "prediction": "6",
+        "draft_receipt": 172,
+        "review_receipt": 173
+      },
+      "changed_final": {
+        "strict": true,
+        "correct": false,
+        "raw": "10",
+        "prediction": "10",
+        "draft_receipt": 170,
+        "review_receipt": 171
+      },
+      "H0_draft": "1 pound of steak costs $7, so 2 pounds cost $7 \u00d7 2 = $14. Ken pays with a $20 bill, so he gets $20 - $14 = $6 back. \n\n#### <number>.",
+      "changed_draft": "1 pound of steak costs $7, so 2 pounds cost $7 \u00d7 2 = $14. Ken pays with a $20 bill, so he gets $20 - $14 = $6 back. \n\n#### <number>.",
+      "same_draft_generated_IDs": true,
+      "regression_is_strict_numeric_error": true
+    },
+    {
+      "task_id": "gsm8k/train/03193",
+      "config": "H1",
+      "question": "It takes 40 minutes to freeze ice cubes and 3 minutes per smoothie to turn them into smoothies once they're frozen. How long does it take to make 5 smoothies?",
+      "gold": "55",
+      "change": "regression",
+      "H0_final": {
+        "strict": true,
+        "correct": true,
+        "raw": "55",
+        "prediction": "55",
+        "draft_receipt": 176,
+        "review_receipt": 177
+      },
+      "changed_final": {
+        "strict": true,
+        "correct": false,
+        "raw": "45",
+        "prediction": "45",
+        "draft_receipt": 178,
+        "review_receipt": 179
+      },
+      "H0_draft": "First, it takes 40 minutes to freeze the ice cubes. Then, it takes 3 minutes per smoothie. For 5 smoothies, it will take 5 \u00d7 3 = 15 minutes. Adding the 40 minutes to freeze the ice cubes, the total time is 40 + 15 = 55 minutes.\n\n#### <number>.",
+      "changed_draft": "Let's break down the problem:\n\n- It takes 40 minutes to freeze ice cubes.\n- It takes 3 minutes per smoothie to turn them into smoothies once they're frozen.\n\nTo make 5 smoothies, we need to multiply the time per smoothie by the number of smoothies:\n\n$$\n3 \\text{ minutes/smoothie} \\times 5 \\text{ smoothies} = 15 \\text{ minutes}\n$$\n\nThe 40 minutes to freeze the ice cubes is not needed for making the smoothies, as the 3 minutes per smoothie already accounts for the freezing time.\n\nSo, the total time to make 5 smoothies is:\n\n$$\n15 \\text{ minutes}\n$$\n\n#### <number>.",
+      "same_draft_generated_IDs": false,
+      "regression_is_strict_numeric_error": true
+    }
+  ],
+  "support_query_rate_change": {
+    "H0": {
+      "support_accuracy": 0.625,
+      "query_accuracy": 0.6875,
+      "query_minus_support": 0.0625
+    },
+    "H1": {
+      "support_accuracy": 0.75,
+      "query_accuracy": 0.5625,
+      "query_minus_support": -0.1875
+    },
+    "H2": {
+      "support_accuracy": 0.625,
+      "query_accuracy": 0.625,
+      "query_minus_support": 0.0
+    }
+  },
+  "new_model_calls": 0,
+  "new_tokenizer_instances": 0,
+  "new_task_scores": 0,
+  "updates": 0
+}
