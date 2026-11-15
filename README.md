@@ -8,6 +8,14 @@ improvement. Evidence includes synthetic pilots and a small frozen-model real-ta
 diagnostic, not a completed paper or a validated learned real-Harness method.
 The recommendation remains **MODIFY**.
 
+The [finite-menu RL preparation](bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/REPORT.md)
+now has a tested direct scalar Outcome-RLOO loss, EOS-inclusive canonical sequence
+scores, behavior-cache bindings, phase/budget contracts, and twelve reserved
+evaluation tasks. CPU policy and access suites pass32 and22 controls separately.
+These are not NF4 or complete REAL-worker integration checks. The proposed
+16-update/232-Executor/one-hour pilot is a draft, with no GPU/training approval.
+No model load, GPU operation or parameter update accompanies this preparation.
+
 The latest [saved-grid credit diagnostic](bottleneck_diagnostics/saved_grid_credit_20261115_v1/execution/REPORT.md)
 exactly enumerates three unbiased estimators for a hypothetical uniform categorical
 policy using saved rewards. Full marginal credit lowers single-draw variance, but

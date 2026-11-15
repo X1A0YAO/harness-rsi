@@ -1,0 +1,225 @@
+{
+  "status": "PASS_CPU_ACCESS_RESERVATION_CONTRACTS_NOT_REAL_WORKER",
+  "checks": [
+    "16_deterministic_two_support_two_reward_training_groups",
+    "duplicate_train_ids_denied",
+    "two_disjoint_outer_adaptation_episode_fixtures",
+    "outer_query_before_seal_denied",
+    "query_as_training_reward_denied",
+    "query_as_support_feedback_denied",
+    "masked_feedback_preserves_questions_not_execution_feedback",
+    "extra_gold_answer_field_denied",
+    "wrong_feedback_ids_denied",
+    "17th_update_counter_denied",
+    "training_after_terminal_seal_denied",
+    "update_after_terminal_seal_denied",
+    "resealing_another_checkpoint_denied",
+    "unreserved_request_denied",
+    "partial_pipeline_reservation_denied",
+    "no_closeout_time_reservation_denied",
+    "overlapping_group_reservation_denied",
+    "partial_group_normalization_denied",
+    "17th_training_group_not_funded_by_eval_budget",
+    "all_phase_budgets_232_Executor_conserved",
+    "failure_terminal_no_retry",
+    "no_Torch_or_model_package_imports"
+  ],
+  "check_count": 22,
+  "Python_AST_files": 5,
+  "training_schedule": [
+    {
+      "group": 0,
+      "support_ids": [
+        "gsm8k/train/03497",
+        "gsm8k/train/03233"
+      ],
+      "reward_ids": [
+        "gsm8k/train/03478",
+        "gsm8k/train/01438"
+      ]
+    },
+    {
+      "group": 1,
+      "support_ids": [
+        "gsm8k/train/01438",
+        "gsm8k/train/00683"
+      ],
+      "reward_ids": [
+        "gsm8k/train/03233",
+        "gsm8k/train/03478"
+      ]
+    },
+    {
+      "group": 2,
+      "support_ids": [
+        "gsm8k/train/03478",
+        "gsm8k/train/01438"
+      ],
+      "reward_ids": [
+        "gsm8k/train/01330",
+        "gsm8k/train/03497"
+      ]
+    },
+    {
+      "group": 3,
+      "support_ids": [
+        "gsm8k/train/00352",
+        "gsm8k/train/03497"
+      ],
+      "reward_ids": [
+        "gsm8k/train/03478",
+        "gsm8k/train/01438"
+      ]
+    },
+    {
+      "group": 4,
+      "support_ids": [
+        "gsm8k/train/00683",
+        "gsm8k/train/01438"
+      ],
+      "reward_ids": [
+        "gsm8k/train/03233",
+        "gsm8k/train/04714"
+      ]
+    },
+    {
+      "group": 5,
+      "support_ids": [
+        "gsm8k/train/01438",
+        "gsm8k/train/03497"
+      ],
+      "reward_ids": [
+        "gsm8k/train/03478",
+        "gsm8k/train/03233"
+      ]
+    },
+    {
+      "group": 6,
+      "support_ids": [
+        "gsm8k/train/03497",
+        "gsm8k/train/01330"
+      ],
+      "reward_ids": [
+        "gsm8k/train/00683",
+        "gsm8k/train/01438"
+      ]
+    },
+    {
+      "group": 7,
+      "support_ids": [
+        "gsm8k/train/03497",
+        "gsm8k/train/01438"
+      ],
+      "reward_ids": [
+        "gsm8k/train/01330",
+        "gsm8k/train/03233"
+      ]
+    },
+    {
+      "group": 8,
+      "support_ids": [
+        "gsm8k/train/00683",
+        "gsm8k/train/01438"
+      ],
+      "reward_ids": [
+        "gsm8k/train/01330",
+        "gsm8k/train/00352"
+      ]
+    },
+    {
+      "group": 9,
+      "support_ids": [
+        "gsm8k/train/04714",
+        "gsm8k/train/01438"
+      ],
+      "reward_ids": [
+        "gsm8k/train/00683",
+        "gsm8k/train/03233"
+      ]
+    },
+    {
+      "group": 10,
+      "support_ids": [
+        "gsm8k/train/01438",
+        "gsm8k/train/03497"
+      ],
+      "reward_ids": [
+        "gsm8k/train/01330",
+        "gsm8k/train/03478"
+      ]
+    },
+    {
+      "group": 11,
+      "support_ids": [
+        "gsm8k/train/03497",
+        "gsm8k/train/00683"
+      ],
+      "reward_ids": [
+        "gsm8k/train/00352",
+        "gsm8k/train/03478"
+      ]
+    },
+    {
+      "group": 12,
+      "support_ids": [
+        "gsm8k/train/00352",
+        "gsm8k/train/03478"
+      ],
+      "reward_ids": [
+        "gsm8k/train/00683",
+        "gsm8k/train/01330"
+      ]
+    },
+    {
+      "group": 13,
+      "support_ids": [
+        "gsm8k/train/03233",
+        "gsm8k/train/01330"
+      ],
+      "reward_ids": [
+        "gsm8k/train/03497",
+        "gsm8k/train/00683"
+      ]
+    },
+    {
+      "group": 14,
+      "support_ids": [
+        "gsm8k/train/03478",
+        "gsm8k/train/04714"
+      ],
+      "reward_ids": [
+        "gsm8k/train/01330",
+        "gsm8k/train/01438"
+      ]
+    },
+    {
+      "group": 15,
+      "support_ids": [
+        "gsm8k/train/01330",
+        "gsm8k/train/03478"
+      ],
+      "reward_ids": [
+        "gsm8k/train/01438",
+        "gsm8k/train/00683"
+      ]
+    }
+  ],
+  "evaluation_episodes_use_fixtures_only": true,
+  "new_evaluation_questions_selected": false,
+  "actual_optimizer_steps": 0,
+  "model_loads": 0,
+  "GPU_operations": 0,
+  "new_reward_calls": 0,
+  "complete_REAL_worker": false,
+  "training_authorized": false,
+  "elapsed_seconds": 0.016342578000000163,
+  "source_sha256": {
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/cpu_contract_check.py": "b7913a917c6a5e47630f873fabb80e2f0470c3100fcb6e03a918ea203135ca5f",
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/cpu_policy_check.py": "cc6bd413c279b4c6a0206f63389338e826f8e34625e6e9b4dd63bbaeb53c1656",
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/menu_policy.py": "bb17e73b6c64b8737ea1c3f8307b753ead617e8351a1f85d6da676f0fec9866c",
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/study_contract.py": "b0892630d660d0d4076f3d516a584e985c88a39dc255625363622d797087a2fe",
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/torch_scores.py": "fd38ace364ec2edd7d72fa5821ec03dd7eee053d7f72862890ad6df0ea654bc7",
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/REVIEW.md": "b6516241d3a6564ea7d7c1d5653dd77cef5b18ed83ce1b59e665477ada9f2df3"
+  },
+  "original_training_DATA_sha256": "0884e6f2afeb6007eaeedfb33c0e2ee60e0fc45ff12f9f7d88c0a86bc94ead3a"
+}

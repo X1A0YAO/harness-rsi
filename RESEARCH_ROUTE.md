@@ -1,5 +1,22 @@
 # Research route v3 — 2026-11-15
 
+## 下一步实际学习路径：有限菜单RL的CPU准备
+
+已实现规范操作ID+EOS序列energy softmax、G2 Outcome-RLOO直接scalar loss、行为缓存
+绑定和角色/预算合约；CPU核心32项与访问22项独立通过。另预留12道项目记录未见
+官方train题作为2个小型评价episode，训练仍用已见8support。HF tokenizer、真实
+NF4梯度及Executor/adapter隔离尚未验证，完整REAL worker/监督器尚未实现。
+
+[具体报告](bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/REPORT.md)
+与[草案](bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/REVIEW.md)：
+seed42、最多16更新、232Executor、212次Proposer teacher-forced前向、17反向、
+一次基座加载、60分钟。本轮只做CPU，未获准GPU/训练。实现与完整CPU集成完成后
+才提交可审核scope；不以本草案自动开跑，不恢复旧六小时矩阵。
+
+有限菜单是明确的新策略参数化，不冒充旧自由生成Proposer；该pilot旨在建立真实
+任务RL基线，不取代长期组件信用/可迁移Harness改进目标。后续比较必须包含原始
+Proposer、BASE与忽略反馈对照、完整费用和新的独立评价，不预定S-CLOO获胜。
+
 ## 最新CPU证据：训练准入与反事实查询成本
 
 新增模型、GPU、评分、更新均0。已有36条pipeline生成288个有序修改对比，正22/
