@@ -1,5 +1,24 @@
 # Research route v3 — 2026-11-15
 
+## 最新：4题×9配置已批准完成，后续训练保持停止
+
+用户随后明确批准的覆盖诊断已一次完成：72Executor、36全新pipeline、一次加载、
+4475新token、567.303秒、0更新/反向/API/模型重试；B线GPU仍未执行。详情见
+[覆盖证据](paper/config_coverage_evidence_20261115/REPORT.md)与
+[完整报告](bottleneck_diagnostics/config_coverage_20261115_v1/REPORT.md)。
+下方原“72请求覆盖待审”提案已由本次批准执行替代，不能据其重复运行。
+
+按题ID哈希选择的4道已见开发题上，H0和另7配置均2/4，QUANTITIES+UNITS为1/4。
+最佳固定配置不胜H0，逐题gold oracle3/4；H2事后coverage_gap与within_pool_gap均0。
+QUANTITIES+RECOMPUTE一题+1、一题−1，均值抵消。35/36最终输出strict合法，
+不是纯格式故障；也不证明模型能力上限或S-CLOO优势。已见开发oracle不是部署成绩。
+
+据此将下一优先级由“候选覆盖上限检查”更新为“审核任务/语义动作空间和可验证
+修改经验是否有跨题稳定收益”，不直接增加同目录候选或排序，也不立即选SFT/DPO/RL。
+保留成功及回归；若以后出现可靠优例/偏好/奖励差异，再按下方条件分支决策。
+所有后续模型方案另审，未使用余额不补题，正式训练保持STOP。修改前路线副本在
+[RESEARCH_ROUTE_BEFORE_COVERAGE.md](paper/config_coverage_evidence_20261115/RESEARCH_ROUTE_BEFORE_COVERAGE.md)。
+
 本节是当前计划，按用户侧聊新增指令更新；下方v2及其日志作为历史原文保留，不再
 代表最新执行/批准状态。修改前完整副本在
 [RESEARCH_ROUTE_BEFORE.md](paper/route_update_20261115/RESEARCH_ROUTE_BEFORE.md)。

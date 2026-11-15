@@ -8,6 +8,14 @@ improvement. Evidence includes synthetic pilots and a small frozen-model real-ta
 diagnostic, not a completed paper or a validated learned real-Harness method.
 The recommendation remains **MODIFY**.
 
+The approved [four-development-task configuration grid](bottleneck_diagnostics/config_coverage_20261115_v1/REPORT.md)
+completes72 Executor calls with no updates. Eight of nine configurations score2/4,
+including the parent; QUANTITIES+UNITS scores1/4. The hindsight per-task oracle is3/4,
+while fixed-configuration coverage and H2 within-pool gaps are both zero. The
+[interpretation](bottleneck_diagnostics/config_coverage_20261115_v1/INTERPRETATION.md)
+keeps these development upper bounds separate from deployable improvement.
+No formal training or B-line GPU numerical check follows automatically.
+
 The [research route v3](RESEARCH_ROUTE.md) now treats search distillation,
 preference learning and reward RL as conditional alternatives. Direct learned
 rewriter/reflection and component-credit precedents are [documented with primary

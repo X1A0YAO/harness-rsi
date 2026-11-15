@@ -1,0 +1,35 @@
+{
+  "support": [
+    {
+      "id": "gsm8k/train/01330",
+      "question": "Sara is 6 inches taller than her brother Joe. Joe is 3 inches taller than his friend Roy. If Roy is 36 inches tall, how tall is Sara?",
+      "normalized_question_sha256": "735eaac5a89252fafa27f8abbdafae477f1615cf583e77c4c143167bcad9c49b",
+      "record_sha256": "ad63319057245dc592e3ea517a414aab4be8e16fff6d2d8c9085c6ffd4afbfb1",
+      "previous_partition": "support"
+    },
+    {
+      "id": "gsm8k/train/03497",
+      "question": "Emma can run all-around two arenas in 20 hours. If it takes Fernando twice as long to run his course, what's the total time it takes both of them to run all around the two arenas?",
+      "normalized_question_sha256": "9faab1ccedeb72eae32cd4996c356dfae196eb794dac16dbad19648e678c9ed9",
+      "record_sha256": "f64c575e41eda2bef26d7f729fed447eb7a9b963c47bd72b6b83e91b1e814b40",
+      "previous_partition": "support"
+    },
+    {
+      "id": "gsm8k/train/01438",
+      "question": "Bobby made a big batch of soup weighing 80 kg. Each day the batch gets reduced by half. How many kg will it reach on the fourth day after he made the soup?",
+      "normalized_question_sha256": "a48fe3a614ed815420cf81c6f7f79b8e1dbcf2cbe48ae39349e319c59aa5ab31",
+      "record_sha256": "4c1eb186a0d25f137c1765a01bfe29231fe94f5d1473fdb6b0bcb5615a39fb6f",
+      "previous_partition": "support"
+    },
+    {
+      "id": "gsm8k/train/03610",
+      "question": "Four people in a law firm are planning a party. Mary will buy a platter of pasta for $20 and a loaf of bread for $2. Elle and Andrea will split the cost for buying 4 cans of soda which cost $1.50 each, and chicken wings for $10. Joe will buy a cake that costs $5. How much more will Mary spend than the rest of the firm put together?",
+      "normalized_question_sha256": "bfea523b92b2260cdfa6cc5442885d181369853f15fb10213da1dccdf2fe5f2f",
+      "record_sha256": "9b45d78ea85f5f75112455546163c386c977fee0563a6e239917f26483c3aed7",
+      "previous_partition": "query"
+    }
+  ],
+  "query": [],
+  "purpose": "Four already-seen development tasks; not independent test",
+  "selection": "ascending SHA256(UTF8 task ID), first4 of fixed24; no scores"
+}
