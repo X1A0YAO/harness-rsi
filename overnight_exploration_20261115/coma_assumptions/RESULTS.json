@@ -1,0 +1,81 @@
+{
+  "status": "PASS_EXACT_COMA_ASSUMPTIONS_CPU_NOT_NF4",
+  "factorized_tables_policies": 144,
+  "fixed_parent_baseline_cases": 576,
+  "shared_parameter_direction_cases": 432,
+  "critic_error_cases": 288,
+  "factorized_marginal_and_parent_baselines_unbiased": true,
+  "sequential_example": {
+    "p": {
+      "exact": "1/2",
+      "float": 0.5
+    },
+    "q_b_given_a": [
+      {
+        "exact": "1/4",
+        "float": 0.25
+      },
+      {
+        "exact": "3/4",
+        "float": 0.75
+      }
+    ],
+    "true_draft_gradient": {
+      "exact": "1/8",
+      "float": 0.125
+    },
+    "naive_future_conditioned_baseline_gradient": {
+      "exact": "0",
+      "float": 0.0
+    },
+    "past_only_baseline_gradient": {
+      "exact": "1/8",
+      "float": 0.125
+    }
+  },
+  "critic_bias_identity": "E[sum_j score_j * (Qhat-Q)]; predicted baseline alone with factual R remains unbiased if frozen before current sample",
+  "same_sample_fitting_example": {
+    "true": {
+      "exact": "1/4",
+      "float": 0.25
+    },
+    "baseline_fit_on_same_sample": {
+      "exact": "0",
+      "float": 0.0
+    },
+    "independent_fold_baseline": {
+      "exact": "1/4",
+      "float": 0.25
+    }
+  },
+  "shared_parameter_cancellation_example": {
+    "component_parameter_gradients": [
+      {
+        "exact": "1/4",
+        "float": 0.25
+      },
+      {
+        "exact": "-1/4",
+        "float": -0.25
+      }
+    ],
+    "sum": {
+      "exact": "0",
+      "float": 0.0
+    },
+    "interpretation": "Local shared-parameter cancellation, not a model-capacity bound or estimator bias"
+  },
+  "missing_stop_gradient_example": {
+    "detached_ascent": 0.25,
+    "no_detach_ascent_FD": 0.4232867951314833,
+    "no_detach_ascent_analytic": 0.42328679513998635
+  },
+  "new_model_loads": 0,
+  "new_model_requests": 0,
+  "GPU_operations": 0,
+  "parameter_updates": 0,
+  "paid_API_calls": 0,
+  "CPU_seconds": 0.04938006599999989,
+  "peak_RSS_KiB": 17868,
+  "source_sha256": "ae304190a8d191f669f4d3c48e02250eba6d466789b436b48e6187433efa46c1"
+}

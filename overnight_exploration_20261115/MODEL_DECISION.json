@@ -1,0 +1,17 @@
+{
+  "decision": "RUN_ONE_NEW_EIGHT_TASK_TWO_BY_TWO_ZERO_UPDATE_PROBE",
+  "initial_BOUNDS_strategy_snapshot_was_no_model_selected": true,
+  "reason_for_later_selection": "Saved traces show opposite RECOMPUTE effects after the same exact correct QUANTITIES draft. A preregistered new-question factorial directly tests whether that interaction generalizes beyond the old four tasks, without training or changing reward",
+  "scope_directory": "new_question_interaction_v1",
+  "CPU_controls_passed": 117,
+  "historical_and_reserved_task_IDs_excluded": 213,
+  "new_model_loads_max": 1,
+  "new_requests_max": 64,
+  "model_stage_seconds_max": 1800,
+  "backwards_max": 0,
+  "updates_max": 0,
+  "new_adapters_allowed": false,
+  "paid_API_calls_max": 0,
+  "no_retry_or_second_probe": true,
+  "standing_authority": "Bounded zero-update exploration permitted by forwarded side-chat instruction; conservative side-chat caps, not a new training authorization"
+}

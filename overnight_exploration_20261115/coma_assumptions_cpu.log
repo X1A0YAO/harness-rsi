@@ -1,0 +1,1 @@
+{"status": "PASS_EXACT_COMA_ASSUMPTIONS_CPU_NOT_NF4", "factorized": 144, "parent": 576, "shared": 432, "critic": 288, "sequential_true": "1/8", "sequential_naive": "0", "CPU_seconds": 0.04938006599999989}

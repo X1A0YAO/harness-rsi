@@ -1,0 +1,31 @@
+{
+  "status": "BOUNDED_ANALYSIS_PACKAGE_IN_PROGRESS_NO_TRAINING",
+  "user_steering": "Side-chat instruction forwarded at 2026-11-15 22:51 Asia/Shanghai: continue finite exploration, no new training, finish a bounded informative package and stop for morning review",
+  "latest_acceptance_deadline": "2026-11-16T08:00:00+08:00",
+  "training_authorized": false,
+  "B_line_GPU_backward_authorized": false,
+  "new_model_work_selected": false,
+  "reason_no_model_work": "Prioritize primary-source correction, saved-trace contradictions and baseline validity; no specific probe yet justifies another model load",
+  "conservative_model_caps_if_needed_not_selected": {
+    "model_loads": 1,
+    "all_new_requests_combined": 64,
+    "model_stage_seconds": 1800,
+    "input_tokens_per_request": 2048,
+    "draft_new_tokens_per_request": 512,
+    "review_or_proposer_new_tokens_per_request": 64,
+    "total_new_tokens": 32768,
+    "new_model_artifact_bytes": 536870912,
+    "backwards": 0,
+    "updates": 0,
+    "paid_API_calls": 0,
+    "no_new_adapters": true,
+    "technical_or_resource_failure_stops_model_work_without_retry": true,
+    "numeric_caps_are_side_chat_execution_arrangement_not_user_verbatim": true
+  },
+  "new_CPU_synthetic_seconds_total_cap": 600,
+  "existing_work_kept": "200-request utility pilot, 72-request grid, 32/22 policy-core controls, saved-grid credit audit, worker CPU fixtures and B-line CPU failures",
+  "old_24_and_4_task_data_are_development_only": true,
+  "short_training_worker_is_unexecuted_review_material_only": true,
+  "no_training_approval_request_tonight": true,
+  "no_automation_or_infinite_loop": true
+}

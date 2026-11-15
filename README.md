@@ -8,49 +8,6 @@ improvement. Evidence includes synthetic pilots and a small frozen-model real-ta
 diagnostic, not a completed paper or a validated learned real-Harness method.
 The recommendation remains **MODIFY**.
 
-The [finite-menu RL preparation](bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/REPORT.md)
-now has a tested direct scalar Outcome-RLOO loss, EOS-inclusive canonical sequence
-scores, behavior-cache bindings, phase/budget contracts, and twelve reserved
-evaluation tasks. CPU policy and access suites pass32 and22 controls separately.
-These are not NF4 or complete REAL-worker integration checks. The proposed
-16-update/232-Executor/one-hour pilot is a draft, with no GPU/training approval.
-No model load, GPU operation or parameter update accompanies this preparation.
-
-The latest [saved-grid credit diagnostic](bottleneck_diagnostics/saved_grid_credit_20261115_v1/execution/REPORT.md)
-exactly enumerates three unbiased estimators for a hypothetical uniform categorical
-policy using saved rewards. Full marginal credit lowers single-draw variance, but
-Outcome RLOO has lower error at the specified equal fresh-evaluation budget.
-This is not neural learning evidence or the old deletion estimator.
-The [experience audit](bottleneck_diagnostics/experience_readiness_cpu_20261115_v1/execution/REPORT.md)
-finds22 positive edit comparisons covering only two known tasks; records remain
-quarantined. The [full-upstream CPU implementation](bottleneck_diagnostics/upstream_vjp_preparation_20261115_v2/REPORT.md)
-stops at its512MiB process-memory bound; no B-line GPU run or training follows.
-
-The approved [four-development-task configuration grid](bottleneck_diagnostics/config_coverage_20261115_v1/REPORT.md)
-completes72 Executor calls with no updates. Eight of nine configurations score2/4,
-including the parent; QUANTITIES+UNITS scores1/4. The hindsight per-task oracle is3/4,
-while fixed-configuration coverage and H2 within-pool gaps are both zero. The
-[interpretation](bottleneck_diagnostics/config_coverage_20261115_v1/INTERPRETATION.md)
-keeps these development upper bounds separate from deployable improvement.
-No formal training or B-line GPU numerical check follows automatically.
-
-The [research route v3](RESEARCH_ROUTE.md) now treats search distillation,
-preference learning and reward RL as conditional alternatives. Direct learned
-rewriter/reflection and component-credit precedents are [documented with primary
-sources](paper/route_update_20261115/RELATED_WORK_AND_BRANCHES.md); S-CLOO is not
-a predetermined winner. Coverage is complete; current work concerns reliability
-and cost of modification experience. New training remains unexecuted and requires
-a concrete protocol for review.
-
-The [2026-11-15 independent-task A/B report](bottleneck_diagnostics/newtask_utility_20261115_v2/REPORT_AB.md)
-completes96 fresh draft/review pipelines:200 requests,11,639 generated tokens,
-one model load and zero updates. On16 new project query tasks,H0/H1/H2 score
-11/9/10 correct, with15/14/15 strict numeric outputs. Interface screening passes;
-the selected frozen proposal has0 rescues and1 regression. The [interpretation](bottleneck_diagnostics/newtask_utility_20261115_v2/INTERPRETATION.md)
-does not claim learning or equal-budget superiority. The separate [CPU numerical audit](bottleneck_diagnostics/training_numerics_cpu_20261115_v1/REPORT.md)
-passes its fp64 checks while reproducing the unresolved3.97%/6.04% NF4 discrepancy.
-No formal training or additional GPU numerical check was started.
-
 The completed [overnight report](overnight_exploration_20261114/MORNING_REPORT.md)
 records32 additional frozen-model requests,473 generated tokens and zero updates.
 Numeric fewshot formatting reaches4/4 compliance but3/4 correctness; changing

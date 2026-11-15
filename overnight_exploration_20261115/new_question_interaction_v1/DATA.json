@@ -1,0 +1,55 @@
+{
+  "support": [
+    {
+      "id": "gsm8k/train/04060",
+      "question": "There is a square playground that has a side length of 12 meters. There is a maintenance building on the playground that measures 8 meters by 5 meters. How many square meters of the playground is not covered by the maintenance building?",
+      "normalized_question_sha256": "f8dc2e347490efcd559f72cc54e42afdeb64fdff5567f095bbe244c36b394bb2",
+      "record_sha256": "f26eabe1353d3ba60d3688ba27a8e0813bad5a12bea7718a248ca0db9d72f81e"
+    },
+    {
+      "id": "gsm8k/train/04989",
+      "question": "Edmund owns a gift wrapping shop, he uses 18 inches of gift wrapper per gift box. If Edmund has 90 inches of gift wrapper per day, how many gift boxes will he be able to wrap every 3 days?",
+      "normalized_question_sha256": "8e588205206cd11de241b317af21289619fdae28776f756eb9d36be70dd9caf0",
+      "record_sha256": "4a7513aaaff695eb86fd5af09a24e62b1c1b76b57170f81bb06755c59b03dea9"
+    },
+    {
+      "id": "gsm8k/train/07288",
+      "question": "A boat is traveling across a square lake at 10 MPH. It takes 2 hours to go across the length of the lake. It then travels the whole width of the lake at the same speed, which takes 30 minutes. How many square miles is the lake?",
+      "normalized_question_sha256": "bda6e31e0643f77731443c536e4ecc9216c275b839029b812f52672090031467",
+      "record_sha256": "e0061ffc8e37cf24a5c9fd6019de23feb71d6bb0920ec8f8fbe65a2042796842"
+    },
+    {
+      "id": "gsm8k/train/03859",
+      "question": "During the Christmas holidays, all shops are closed for 3 days. During each day during this time, a shop called \"Surprise\" could have earned 5 thousand dollars. How much potential revenue did the \"Surprise\" shop lose during 6 years of activity?",
+      "normalized_question_sha256": "774801526372e4a83aecc3747b747d3b893a7d2ddc55972cfca3489295fdae64",
+      "record_sha256": "9a22524b4d06254ba35a53c32661b155929bf87fc37e02c66c81d1292b717c1a"
+    },
+    {
+      "id": "gsm8k/train/04084",
+      "question": "Rose bought her mother one dozen flowers. Two of the flowers are daisies. Three-fifths of the remaining flowers are tulips and the rest are sunflowers. How many sunflowers are there?",
+      "normalized_question_sha256": "0453a99c17ed42dd8336b00edae02926683a1144152cf464f16ab69430e35174",
+      "record_sha256": "06a8936946c9ce220c3640c519f63322d058035a61049326bca71bbf7e9baff6"
+    },
+    {
+      "id": "gsm8k/train/07106",
+      "question": "Alex has 4 new shirts. Joe has 3 more new shirts than Alex. If Ben has eight more new shirts than Joe, how many new shirts does Ben have?",
+      "normalized_question_sha256": "73add8c58c01dc7f25848b1fcaa1ceac8e0bb5df9d10bfd1a0935cbfe0055ec5",
+      "record_sha256": "06f4141a62786726395808eca3b3cde0087fc81b75300c92dbd8fefa3424ab61"
+    },
+    {
+      "id": "gsm8k/train/04802",
+      "question": "The battery charge in Mary\u2019s cordless vacuum cleaner lasts ten minutes. It takes her four minutes to vacuum each room in her house. Mary has three bedrooms, a kitchen, and a living room. How many times does Mary need to charge her vacuum cleaner to vacuum her whole house?",
+      "normalized_question_sha256": "176e9f1dafa7f388bf4263faf9c7f130b81aa393bc323f6a18cc29080d26f502",
+      "record_sha256": "2ba2f4479aa08cd49ffb28f99e1e64e61261c823e54ccfc040af238278769bd9"
+    },
+    {
+      "id": "gsm8k/train/04780",
+      "question": "Last week, Arman worked 35 hours for 5 days at $10 per hour. This week, he will receive an increase of $0.5 per hour if he can work for 40 hours. Suppose he can work for 40 hours this week, how much will Arman receive for working two weeks?",
+      "normalized_question_sha256": "eac6dd5e00d12d20e0ea511599be5c9eab33e88c0be0bcacf2859aac123694fe",
+      "record_sha256": "886f47c78fd118892ae61437b53ed43412ca00bcc6826862b830abf67ed23e64"
+    }
+  ],
+  "query": [],
+  "purpose": "Project-record-new zero-update interaction diagnostic; development after this run",
+  "source_revision": "3101c7d5072418e28b9008a6636bde82a006892c"
+}

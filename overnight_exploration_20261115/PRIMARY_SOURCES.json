@@ -1,0 +1,15 @@
+{
+  "reviewed_date": "2026-11-15",
+  "source_type": "primary papers; method statements, not project replications",
+  "papers": [
+    {"title":"Counterfactual Multi-Agent Policy Gradients","url":"https://arxiv.org/html/1705.08926v3","sections":["4, Equation4 and critic output representation"],"status":"COMA original; centralized predicted Q and current-policy marginal baseline"},
+    {"title":"STACKFEED","url":"https://aclanthology.org/2025.emnlp-industry.176.pdf","sections":["4.1,4.2,Figure2,MCTS appendix"],"status":"EMNLP Industry2025; COMA-inspired textual attribution and KB editing"},
+    {"title":"Cantante","url":"https://arxiv.org/html/2605.13295v1","sections":["3.2,4.1,D.2"],"status":"2026 preprint; joint rollout contrastive LLM credit for local prompt optimizers"},
+    {"title":"CHILL-Harness","url":"https://arxiv.org/html/2607.25825v1","sections":["CIEL/ARCO,A.4 EquationsA13-A19,C.4"],"status":"2026 preprint; offline paired-effect training and frozen test-time decision/effect modules","unverified":["complete offline dataset size","specific effect/head network sizes","end-to-end offline acquisition and training budget"]},
+    {"title":"MultiPrompter","url":"https://arxiv.org/pdf/2310.16730v1","sections":["3,A.1 Equations4-6,A.2"],"status":"2023 preprint; GPT-2 policy/value training with PPO/GAE, mainly text-to-image"},
+    {"title":"HarnessX","url":"https://arxiv.org/html/2606.14249v3","sections":["5.1-5.4,6.5"],"status":"2026 preprint; nonparametric harness evolution plus task-model trajectory GRPO, not confirmed Proposer-weight training"}
+  ],
+  "existing_related_work_retained":"PRewrite, Retroformer, RetroAct, ScoreFlow, GEPA, TRUCE and earlier audited works",
+  "exhaustive_search_or_priority_claim":false,
+  "external_results_reproduced":false
+}

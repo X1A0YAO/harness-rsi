@@ -1,0 +1,8 @@
+{
+  "status": "PASS_FROZEN_NEW_EIGHT_DATA_NO_MODELS",
+  "historical_IDs_excluded": 213,
+  "elapsed_seconds": 49.325978937,
+  "peak_RSS_KiB": 163160,
+  "model_loads": 0,
+  "updates": 0
+}

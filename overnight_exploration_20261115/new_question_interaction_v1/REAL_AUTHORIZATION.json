@@ -1,0 +1,11 @@
+{
+  "approved": true,
+  "kind": "USER_SIDE_CHAT_BOUNDED_ZERO_UPDATE_20261115",
+  "scope_sha256": "63609288c8389d52cc3a22d5fa532333f4cb19a90ae86ab7a121447d00e12fd3",
+  "source_thread_id": "01a1d340-7fed-7a21-84ca-544dd438c3f7",
+  "forwarded_at_Asia_Shanghai": "2026-11-15T22:51:00+08:00",
+  "source_user_instruction": "\u6682\u4e14\u4ee5\u6b64\u4e3a\u57fa\u7840\u7ee7\u7eed\uff0c\u5148\u8ba9\u4e3b\u4f1a\u8bdd\u81ea\u5df1\u63a2\u7d22\uff0c\u660e\u5929\u65e9\u4e0a\u6211\u6765\u9a8c\u6536\uff1b\u6682\u4e0d\u542f\u52a8\u65b0\u7684\u8bad\u7ec3\u3001\u4e0d\u9884\u8bbeS-CLOO\u66f4\u597d\u3001\u4e0d\u8c03\u7528\u4ed8\u8d39API",
+  "delegated_execution_boundary": "Necessary small zero-update probes permitted; total1load/64requests/30min;0backwards/updates/newadapters; failure stops without retry",
+  "numeric_caps_are_conservative_side_chat_arrangement_not_user_verbatim": true,
+  "B_GPU_and_training_not_authorized": true
+}

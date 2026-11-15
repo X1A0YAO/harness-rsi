@@ -1,0 +1,97 @@
+{
+  "status": "BOUNDED_PACKAGE_LOCAL_AUDIT_PASS_MODEL_WORK_TERMINAL",
+  "actual_new_model_loads": 1,
+  "actual_new_Executor_requests": 64,
+  "actual_new_Proposer_requests": 0,
+  "input_tokens": 14548,
+  "new_tokens_including_EOS": 3934,
+  "root_forwards": 3934,
+  "root_fed_tokens": 18418,
+  "model_phase_wall_seconds": 425.2205009460449,
+  "actual_backwards": 0,
+  "actual_optimizer_updates": 0,
+  "paid_API_calls": 0,
+  "model_retries": 0,
+  "new_adapters_loaded": 0,
+  "all_new_model_work_finished": true,
+  "owned_processes_cleanup_confirmed": true,
+  "CPU_elapsed_conservative_phases": [
+    {
+      "name": "saved_trace",
+      "observed_elapsed_seconds": 0.07275995899999987,
+      "source_sha256": "6584e2c5558b177bc1db10b43d510fc19f9d2c2872c3acfd9fe5c0a0c6301830"
+    },
+    {
+      "name": "COMA_exact",
+      "observed_elapsed_seconds": 0.04938006599999989,
+      "source_sha256": "3abc8d52aba2a921e4f266dfcf3e0fec7c8ab20919ede1f34018583c7a73e689"
+    },
+    {
+      "name": "known_table_selection",
+      "observed_elapsed_seconds": 0.0038206050000000324,
+      "source_sha256": "f0dd1bc1bf4a29ab52a12b460812abf6373df2fd4865699b00be2e9b9958e625"
+    },
+    {
+      "name": "new_probe_data",
+      "observed_elapsed_seconds": 49.325978937,
+      "source_sha256": "e5f4dc00fcceac4b346a710ab66d1c72daf2cc9994ee43ad89db3a76c87470cb"
+    },
+    {
+      "name": "new_probe_CPU",
+      "observed_elapsed_seconds": 7.383893937000003,
+      "source_sha256": "8ad22785334ff794f83090b4039fb146739fd9f991b4cec6ecdaab2787c15aea"
+    },
+    {
+      "name": "policy_core",
+      "observed_elapsed_seconds": 13.907990274,
+      "source_sha256": "1bc39ca2bccce2ec47a36d8f3159c1ef763ee1ca8e439980fb4a714f2ee137c1"
+    },
+    {
+      "name": "policy_contracts",
+      "observed_elapsed_seconds": 0.016342578000000163,
+      "source_sha256": "cf6c53a6e650ea3dcf86a3d022970c63c589df5de425d007e07c4d6180e8882a"
+    },
+    {
+      "name": "policy_assets",
+      "observed_elapsed_seconds": 88.232440344,
+      "source_sha256": "bbb07ea6378630244436f65806910628310c1ca5a7fbd12919aaee659e2b98aa"
+    },
+    {
+      "name": "policy_finalization",
+      "observed_elapsed_seconds": 0.7846395669999997,
+      "source_sha256": "3755138f92aa6c07d0552773c64318293b1d8aed59df9b6d85b84a5965378034"
+    },
+    {
+      "name": "worker_v1",
+      "observed_elapsed_seconds": 16.255342957,
+      "source_sha256": "f067750865e9c8226172a6a4c4b798c7ef5e54f448633663f9c868960499556f"
+    },
+    {
+      "name": "scalar_probe",
+      "observed_elapsed_seconds": 14.458957265,
+      "source_sha256": "322e0097970630520eba6f5b270a9f14fdb3fd7c1840e8bc17b7145729505175"
+    },
+    {
+      "name": "worker_v2",
+      "observed_elapsed_seconds": 14.391283079,
+      "source_sha256": "eabe22d9a6fd78c1346765a9eaea257f10c1dcff61e80a8a2eb0f09afdd07df3"
+    },
+    {
+      "name": "tensor_utility",
+      "observed_elapsed_seconds": 15.037362546,
+      "source_sha256": "0475dea2cce492ef768728c07451568d8b7c8c90d23afbe82ad0fe5bdc25fa58"
+    }
+  ],
+  "CPU_elapsed_conservative_total_seconds": 219.920192114,
+  "CPU_synthetic_cap_seconds": 600,
+  "current_new_artifact_bytes_including_raw_and_archives": 16831510,
+  "artifact_cap_bytes": 536870912,
+  "source_pin_checks": 771,
+  "Python_AST_files": 44,
+  "external_papers_reproduced": false,
+  "new_training_worker_still_not_executed": true,
+  "B_GPU_still_not_executed": true,
+  "stop_after_package_for_user_morning_acceptance": true,
+  "ACL_paper_goal_complete": false,
+  "local_audit_seconds": 5.946121636
+}

@@ -1,0 +1,56 @@
+{
+  "status": "PASS_CPU_EVIDENCE_AUDIT_NOT_REAL_NF4",
+  "source_pins_checked": 269,
+  "worker_CPU_controls": 65,
+  "runtime_tensor_cases": 9,
+  "new_Python_AST_files": 15,
+  "fault_evidence": {
+    "first_gradient_failure": {
+      "query_requests": 0,
+      "query_gold_reads": 0,
+      "failure_fixture_saved": true,
+      "virtual_updates": 0,
+      "real_updates": 0
+    },
+    "cached_energy_failure": {
+      "query_requests": 0,
+      "query_gold_reads": 0,
+      "failure_fixture_saved": true,
+      "virtual_updates": 0,
+      "real_updates": 0
+    },
+    "parent_isolation_failure": {
+      "query_requests": 0,
+      "query_gold_reads": 0,
+      "failure_fixture_saved": true,
+      "virtual_updates": 0,
+      "real_updates": 0
+    },
+    "request_failure": {
+      "query_requests": 0,
+      "query_gold_reads": 0,
+      "failure_fixture_saved": true,
+      "virtual_updates": 0,
+      "real_updates": 0
+    },
+    "no_learning_signal": {
+      "query_requests": 0,
+      "query_gold_reads": 0,
+      "failure_fixture_saved": true,
+      "virtual_updates": 0,
+      "real_updates": 0
+    },
+    "terminal_restore_failure": {
+      "query_requests": 0,
+      "query_gold_reads": 0,
+      "failure_fixture_saved": true,
+      "virtual_updates": 16,
+      "real_updates": 0
+    }
+  },
+  "default_authorization": false,
+  "new_model_loads": 0,
+  "GPU_operations": 0,
+  "actual_optimizer_steps": 0,
+  "complete_goal_or_learning_result": false
+}
