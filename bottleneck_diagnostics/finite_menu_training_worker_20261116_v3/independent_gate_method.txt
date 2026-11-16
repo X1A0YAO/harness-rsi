@@ -1,0 +1,88 @@
+        def independent_gate(self, prompts):
+            if self.access.training_sealed or self.counter.values['updates'] or optimizer.state:
+                raise PermissionError('Numerical gate requires the fresh no-update state')
+            binding = self.parameter_hash()
+            state = (torch.get_rng_state(), torch.cuda.get_rng_state_all())
+            record = {'purpose': 'NUMERICAL_ONLY_ARTIFICIAL_COEFFICIENTS_NOT_TASK_REWARDS',
+                      'actions': [[0, 0], [1, 0]], 'artificial_energy_coefficients': {'0:0': -.5, '0:1': .5},
+                      'optimizer_steps': 0, 'passed': False, 'phase': 'cache',
+                      'thresholds': {'energy_abs': 1e-5, 'probability_abs': 1e-5, 'loss_abs': 1e-5,
+                                     'relative_gradient_l2': 1e-3, 'gradient_cosine_min': .999999}}
+            try:
+                cached = cache(self.energies(prompts), context_sha256=digest(prompts),
+                               parameter_sha256=binding, completion_sha256=digest(completions))
+                record['behavior_cache'] = cached
+                save(out/'INDEPENDENT_GATE_CACHE.json', record)
+                selected_keys = ((0, 0), (0, 1))
+                def do_backward(full):
+                    optimizer.zero_grad(set_to_none=True)
+                    if full:
+                        values = {(s, a): self.one_energy(prompts, s, a, grad=(s, a) in selected_keys)
+                                  for s in range(2) for a in range(3)}
+                        selected = {key: values[key] for key in selected_keys}
+                        rebuilt_energy = [[float(values[s, a].detach()) for a in range(3)] for s in range(2)]
+                        rebuilt_cache = cache(rebuilt_energy, context_sha256=digest(prompts),
+                                              parameter_sha256=binding, completion_sha256=digest(completions))
+                        record['recomputed_probabilities'] = rebuilt_cache['probabilities']
+                        record['cache_probability_max_difference'] = max(abs(x-y) for s in range(2)
+                            for x, y in zip(cached['probabilities'][s], rebuilt_cache['probabilities'][s]))
+                        maximum = max(abs(rebuilt_energy[s][a]-cached['energies'][s][a]) for s in range(2) for a in range(3))
+                        if maximum > 1e-5 or record['cache_probability_max_difference'] > 1e-5:
+                            raise RuntimeError('Independent full-menu cache recomputation mismatch')
+                        norm_loss = -.5*(rebuilt_cache['log_probs'][0][0]-rebuilt_cache['log_probs'][0][1])
+                        record['normalized_full_menu_scalar_loss'] = norm_loss
+                    else:
+                        selected = {key: self.one_energy(prompts, *key, grad=True) for key in selected_keys}
+                        maximum = max(abs(float(value.detach())-cached['energies'][s][a]) for (s, a), value in selected.items())
+                        if maximum > 1e-5:
+                            raise RuntimeError('Independent selected energy differs from frozen cache')
+                    loss = -.5*selected[0, 0]+.5*selected[0, 1]
+                    if not bool(torch.isfinite(loss)):
+                        raise RuntimeError('Nonfinite independent direct scalar loss')
+                    if full and abs(float(loss.detach())-record['normalized_full_menu_scalar_loss']) > 1e-5:
+                        raise RuntimeError('Independent normalized/direct scalar mismatch')
+                    counter.add('parameter_backwards')
+                    with roles.use('Proposer'):
+                        loss.backward()
+                    torch.cuda.synchronize()
+                    gradient = self.grad_vector()
+                    if not bool(torch.isfinite(gradient).all()) or not float(gradient.double().norm()) > 0:
+                        raise RuntimeError('Independent gradient is zero or nonfinite')
+                    return float(loss.detach()), gradient, maximum, {str(k): float(v.detach()) for k, v in selected.items()}
+                record['phase'] = 'A1_full_cache_recompute_and_direct_backward'
+                torch.set_rng_state(state[0]); torch.cuda.set_rng_state_all(state[1])
+                loss1, grad1, diff1, energies1 = do_backward(True)
+                torch.save(grad1, out/'independent_A1_gradient.pt')
+                record['A1_gradient_norm'] = float(grad1.double().norm())
+                record['A1_scalar_loss'] = loss1
+                record['phase'] = 'A2_repeated_direct_backward'
+                torch.set_rng_state(state[0]); torch.cuda.set_rng_state_all(state[1])
+                loss2, grad2, diff2, energies2 = do_backward(False)
+                torch.save(grad2, out/'independent_A2_gradient.pt')
+                a, b = grad1.double(), grad2.double()
+                relative = float((a-b).norm())/float(a.norm())
+                cosine = float(torch.dot(a, b))/(float(a.norm())*float(b.norm()))
+                record.update(relative_l2=relative, cosine=cosine, loss_difference=abs(loss1-loss2),
+                              selected_energy_repeat_max_difference=max(abs(energies1[k]-energies2[k]) for k in energies1),
+                              selected_energy_max_difference=max(diff1, diff2), A2_scalar_loss=loss2,
+                              A2_gradient_norm=float(b.norm()), direct_normalized_loss_difference=abs(loss1-record['normalized_full_menu_scalar_loss']))
+                if relative > 1e-3 or cosine < .999999 or record['loss_difference'] > 1e-5 or record['selected_energy_repeat_max_difference'] > 1e-5:
+                    raise RuntimeError('Independent actual scalar gradient repeatability gate')
+                if self.parameter_hash() != binding or optimizer.state or self.attempts['optimizer_step_attempts']:
+                    raise RuntimeError('Numerical gate changed parameters or optimizer state')
+                record['phase'] = 'passed_before_gradient_cleanup'
+                record['passed'] = True
+            except BaseException as exc:
+                record['error'] = repr(exc)
+                raise
+            finally:
+                optimizer.zero_grad(set_to_none=True)
+                torch.set_rng_state(state[0]); torch.cuda.set_rng_state_all(state[1])
+                record['test_gradients_cleared'] = all(p.grad is None for p in params)
+                record['parameter_sha256_after'] = self.parameter_hash()
+                record['optimizer_state_entries_after'] = len(optimizer.state)
+                save(out/'INDEPENDENT_NUMERICAL_GATE.json', record)
+            if not record['test_gradients_cleared']:
+                raise RuntimeError('Gate test gradients not cleared')
+            self.gate_passed = True
+            return record

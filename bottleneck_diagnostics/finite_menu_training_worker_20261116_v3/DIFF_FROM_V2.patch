@@ -1,0 +1,374 @@
+--- v2/fm_common.py
++++ v3/fm_common.py
+@@ -12,8 +12,8 @@
+ sys.path.insert(0, str(PREP))
+ from menu_policy import CAPS, digest
+ 
+-KIND = 'USER_FINITE_MENU_RLOO_16_UPDATES_232_EXECUTOR'
+-STATUS = 'COMPLETE_FINITE_MENU_RLOO_SHORT_PILOT'
++KIND = 'USER_FINITE_MENU_RLOO_DECOUPLED_GATE_DISTINCT_IS_V3'
++STATUS = 'COMPLETE_DISTINCT_IS_RLOO_SHORT_PILOT'
+ 
+ 
+ def setup():
+--- v2/fm_contracts.py
++++ v3/fm_contracts.py
+@@ -5,6 +5,7 @@
+ 
+ 
+ class WholeGroups(Reservations):
++    LIMITS = {'train_parent': 16, 'train_reward': 120, 'eval_parent': 8, 'eval_query': 80}
+     SIZE = {'train_parent': 16, 'train_reward': 8, 'eval_parent': 8, 'eval_query': 8}
+ 
+     def __init__(self, trace=lambda row: None):
+--- v2/fm_engine.py
++++ v3/fm_engine.py
+@@ -5,6 +5,7 @@
+ from fm_common import ASSETS, CAPS, append, digest, read, save, STATUS
+ from fm_contracts import WholeGroups
+ from menu_policy import OPS, cache, coefficients, diagnostics, kl, sample_pair, validate_cache
++from distinct_pair import sample_distinct_pair, NUM_TRAIN_GROUPS, gate_rows
+ from study_contract import Access
+ from asset_reader import Assets
+ 
+@@ -24,7 +25,7 @@
+     by_id = {r['id']: r for split in ('train_development', 'evaluation_support', 'evaluation_query') for r in data[split]}
+     pipeline_index, pipeline_records, parent = 0, [], {}
+     train_gold, support_gold = source.training_gold(), source.evaluation_support_gold()
+-    gate_passed, step_records, behavior_records = False, [], []
++    learning_started, step_records, behavior_records = False, [], []
+     rng = random.Random(42)
+     completion_hash = digest(read(ASSETS/'COMPLETIONS.json'))
+ 
+@@ -56,6 +57,12 @@
+     def reserve(role):
+         ledger.reserve(role, WholeGroups.SIZE[role], seconds_left=deadline-time.monotonic())
+ 
++    ctx.save_initial()
++    gate_ids, test_rows = gate_rows(data, read(ASSETS/'TRAIN_SCHEDULE.json'))
++    ctx.independent_gate(ctx.prompts(test_rows, gate_ids, False))
++    if not ctx.gate_passed or ctx.parameter_hash() != ctx.initial_hash:
++        raise RuntimeError('Independent no-update gate did not preserve initial parameters')
++
+     for role, ids, gold in (('train_parent', train, train_gold), ('eval_parent', support, support_gold)):
+         reserve(role)
+         for key in ids:
+@@ -66,9 +73,8 @@
+     save(out/'PARENT_FEEDBACK.json', parent)
+     if ctx.parameter_hash() != ctx.initial_hash:
+         raise RuntimeError('Parent Executor feedback changed initial proposer parameters')
+-    ctx.save_initial()
+ 
+-    for group in read(ASSETS/'TRAIN_SCHEDULE.json'):
++    for group in read(ASSETS/'TRAIN_SCHEDULE.json')[:NUM_TRAIN_GROUPS]:
+         guard()
+         ids = group['support_ids']
+         if set(ids)&set(group['reward_ids']):
+@@ -80,7 +86,7 @@
+         energies = ctx.energies(prompts)
+         behavior = cache(energies, context_sha256=digest(prompts), parameter_sha256=before, completion_sha256=completion_hash)
+         state_before = rng.getstate()
+-        actions = sample_pair(behavior, rng)
++        actions, proposal = sample_distinct_pair(behavior, rng)
+         rewards, details = [], []
+         for index, action in enumerate(actions):
+             operations = {'draft_instruction': OPS[0][action[0]], 'review_instruction': OPS[1][action[1]]}
+@@ -95,28 +101,30 @@
+         record = {'group': group, 'behavior': behavior, 'diagnostics': diagnostics(behavior), 'actions': actions,
+                   'rewards': rewards, 'advantages': [rewards[0]-rewards[1], rewards[1]-rewards[0]],
+                   'candidate_pipelines': details, 'sampler_rng_before': state_before, 'sampler_rng_after': rng.getstate(),
+-                  'parameter_hash_before': before, 'updates_before': access.updates}
++                  'parameter_hash_before': before, 'updates_before': access.updates, 'proposal': proposal,
++                  'estimator': 'OUTCOME_RLOO_DISTINCT_ORDERED_PAIR_WITH_DETACHED_IMPORTANCE_CORRECTION'}
+         save(out/f'behavior_{group["group"]:02d}.json', record)
+         behavior_records.append({'group': group['group'], 'behavior_sha256': digest(record), 'informative': bool(terms)})
+-        if not gate_passed and not terms:
+-            record['update'] = {'skipped_before_gate': True}
++        if not learning_started and not terms:
++            record['update'] = {'skipped_before_learning_signal': True}
+             save(out/f'step_{group["group"]:02d}.json', record)
+             step_records.append(record['update'])
+             if group['group'] >= 3:
+                 raise RuntimeError('STOP_NO_LEARNING_SIGNAL_IN_FIRST_FOUR_GROUPS')
+             continue
+-        update = ctx.backward_and_step(prompts, actions, rewards, behavior, repeat_gate=not gate_passed)
++        update = ctx.backward_and_step(prompts, actions, rewards, behavior, repeat_gate=False,
++                                       importance_weight=proposal['detached_importance_weight'])
+         # Context executes step only after its own gate; synchronize Access immediately.
+         access.step()
+         if not update.get('gate_passed') or update['parameter_hash_before'] != before:
+             raise RuntimeError('Context step lacks gate or correct behavior binding')
+-        gate_passed = True
++        learning_started = True
+         record['update'] = update
+         record['parameter_hash_after'] = ctx.parameter_hash()
+         save(out/f'step_{group["group"]:02d}.json', record)
+         step_records.append(update)
+ 
+-    if not gate_passed or access.updates < 1 or ctx.parameter_hash() == ctx.initial_hash:
++    if not learning_started or access.updates < 1 or ctx.parameter_hash() == ctx.initial_hash:
+         raise RuntimeError('No verified nonzero adapter update')
+     terminal = ctx.parameter_hash()
+     ctx.save_terminal()
+@@ -149,7 +157,7 @@
+             for key in episode['query_ids']:
+                 pipeline(key, operations, 'eval_query', gold, name)
+             ledger.finish()
+-    if ledger.used != ledger.LIMITS or any(ledger.reserved.values()) or pipeline_index != 116:
++    if ledger.used != ledger.LIMITS or any(ledger.reserved.values()) or pipeline_index != 112:
+         raise RuntimeError('Phase/pipeline conservation')
+     eval_stats = {name: {'correct': sum(int(p['score']['correct']) for p in pipeline_records if p['purpose'] == 'eval_query' and p['label'] == name),
+                          'strict': sum(int(p['score']['strict']) for p in pipeline_records if p['purpose'] == 'eval_query' and p['label'] == name)}
+@@ -167,7 +175,7 @@
+             divergences.append({'episode': episode, 'condition': suffix, 'KL_terminal_initial': kl(final['behavior'], prior['behavior'])})
+     base_check = ctx.final_checks()
+     result = {'status': STATUS, 'mode': ctx.kind, 'pipeline_count': pipeline_index, 'phase_requests': ledger.used,
+-              'sample_groups': len(behavior_records), 'updates': access.updates, 'gradient_gate_passed': gate_passed,
++              'sample_groups': len(behavior_records), 'updates': access.updates, 'gradient_gate_passed': ctx.gate_passed,
+               'initial_adapter_sha256': ctx.initial_hash, 'terminal_adapter_sha256': terminal,
+               'evaluation': eval_stats, 'exact_finite_menu_KL': divergences,
+               'counter': ctx.counter.values, 'isolation': base_check,
+--- v2/fm_runtime.py
++++ v3/fm_runtime.py
+@@ -240,7 +240,98 @@
+             with torch.no_grad():
+                 for p, weight in zip(params, weights): p.copy_(weight.to(p.device))
+ 
+-        def backward_and_step(self, prompts, actions, rewards, behavior, repeat_gate):
++        def independent_gate(self, prompts):
++            if self.access.training_sealed or self.counter.values['updates'] or optimizer.state:
++                raise PermissionError('Numerical gate requires the fresh no-update state')
++            binding = self.parameter_hash()
++            state = (torch.get_rng_state(), torch.cuda.get_rng_state_all())
++            record = {'purpose': 'NUMERICAL_ONLY_ARTIFICIAL_COEFFICIENTS_NOT_TASK_REWARDS',
++                      'actions': [[0, 0], [1, 0]], 'artificial_energy_coefficients': {'0:0': -.5, '0:1': .5},
++                      'optimizer_steps': 0, 'passed': False, 'phase': 'cache',
++                      'thresholds': {'energy_abs': 1e-5, 'probability_abs': 1e-5, 'loss_abs': 1e-5,
++                                     'relative_gradient_l2': 1e-3, 'gradient_cosine_min': .999999}}
++            try:
++                cached = cache(self.energies(prompts), context_sha256=digest(prompts),
++                               parameter_sha256=binding, completion_sha256=digest(completions))
++                record['behavior_cache'] = cached
++                save(out/'INDEPENDENT_GATE_CACHE.json', record)
++                selected_keys = ((0, 0), (0, 1))
++                def do_backward(full):
++                    optimizer.zero_grad(set_to_none=True)
++                    if full:
++                        values = {(s, a): self.one_energy(prompts, s, a, grad=(s, a) in selected_keys)
++                                  for s in range(2) for a in range(3)}
++                        selected = {key: values[key] for key in selected_keys}
++                        rebuilt_energy = [[float(values[s, a].detach()) for a in range(3)] for s in range(2)]
++                        rebuilt_cache = cache(rebuilt_energy, context_sha256=digest(prompts),
++                                              parameter_sha256=binding, completion_sha256=digest(completions))
++                        record['recomputed_probabilities'] = rebuilt_cache['probabilities']
++                        record['cache_probability_max_difference'] = max(abs(x-y) for s in range(2)
++                            for x, y in zip(cached['probabilities'][s], rebuilt_cache['probabilities'][s]))
++                        maximum = max(abs(rebuilt_energy[s][a]-cached['energies'][s][a]) for s in range(2) for a in range(3))
++                        if maximum > 1e-5 or record['cache_probability_max_difference'] > 1e-5:
++                            raise RuntimeError('Independent full-menu cache recomputation mismatch')
++                        norm_loss = -.5*(rebuilt_cache['log_probs'][0][0]-rebuilt_cache['log_probs'][0][1])
++                        record['normalized_full_menu_scalar_loss'] = norm_loss
++                    else:
++                        selected = {key: self.one_energy(prompts, *key, grad=True) for key in selected_keys}
++                        maximum = max(abs(float(value.detach())-cached['energies'][s][a]) for (s, a), value in selected.items())
++                        if maximum > 1e-5:
++                            raise RuntimeError('Independent selected energy differs from frozen cache')
++                    loss = -.5*selected[0, 0]+.5*selected[0, 1]
++                    if not bool(torch.isfinite(loss)):
++                        raise RuntimeError('Nonfinite independent direct scalar loss')
++                    if full and abs(float(loss.detach())-record['normalized_full_menu_scalar_loss']) > 1e-5:
++                        raise RuntimeError('Independent normalized/direct scalar mismatch')
++                    counter.add('parameter_backwards')
++                    with roles.use('Proposer'):
++                        loss.backward()
++                    torch.cuda.synchronize()
++                    gradient = self.grad_vector()
++                    if not bool(torch.isfinite(gradient).all()) or not float(gradient.double().norm()) > 0:
++                        raise RuntimeError('Independent gradient is zero or nonfinite')
++                    return float(loss.detach()), gradient, maximum, {str(k): float(v.detach()) for k, v in selected.items()}
++                record['phase'] = 'A1_full_cache_recompute_and_direct_backward'
++                torch.set_rng_state(state[0]); torch.cuda.set_rng_state_all(state[1])
++                loss1, grad1, diff1, energies1 = do_backward(True)
++                torch.save(grad1, out/'independent_A1_gradient.pt')
++                record['A1_gradient_norm'] = float(grad1.double().norm())
++                record['A1_scalar_loss'] = loss1
++                record['phase'] = 'A2_repeated_direct_backward'
++                torch.set_rng_state(state[0]); torch.cuda.set_rng_state_all(state[1])
++                loss2, grad2, diff2, energies2 = do_backward(False)
++                torch.save(grad2, out/'independent_A2_gradient.pt')
++                a, b = grad1.double(), grad2.double()
++                relative = float((a-b).norm())/float(a.norm())
++                cosine = float(torch.dot(a, b))/(float(a.norm())*float(b.norm()))
++                record.update(relative_l2=relative, cosine=cosine, loss_difference=abs(loss1-loss2),
++                              selected_energy_repeat_max_difference=max(abs(energies1[k]-energies2[k]) for k in energies1),
++                              selected_energy_max_difference=max(diff1, diff2), A2_scalar_loss=loss2,
++                              A2_gradient_norm=float(b.norm()), direct_normalized_loss_difference=abs(loss1-record['normalized_full_menu_scalar_loss']))
++                if relative > 1e-3 or cosine < .999999 or record['loss_difference'] > 1e-5 or record['selected_energy_repeat_max_difference'] > 1e-5:
++                    raise RuntimeError('Independent actual scalar gradient repeatability gate')
++                if self.parameter_hash() != binding or optimizer.state or self.attempts['optimizer_step_attempts']:
++                    raise RuntimeError('Numerical gate changed parameters or optimizer state')
++                record['phase'] = 'passed_before_gradient_cleanup'
++                record['passed'] = True
++            except BaseException as exc:
++                record['error'] = repr(exc)
++                raise
++            finally:
++                optimizer.zero_grad(set_to_none=True)
++                torch.set_rng_state(state[0]); torch.cuda.set_rng_state_all(state[1])
++                record['test_gradients_cleared'] = all(p.grad is None for p in params)
++                record['parameter_sha256_after'] = self.parameter_hash()
++                record['optimizer_state_entries_after'] = len(optimizer.state)
++                save(out/'INDEPENDENT_NUMERICAL_GATE.json', record)
++            if not record['test_gradients_cleared']:
++                raise RuntimeError('Gate test gradients not cleared')
++            self.gate_passed = True
++            return record
++
++        def backward_and_step(self, prompts, actions, rewards, behavior, repeat_gate, importance_weight):
++            if repeat_gate or not self.gate_passed or not 0 < importance_weight <= 1:
++                raise PermissionError('Independent gate and finite detached importance weight required')
+             if self.access.training_sealed or self.parameter_hash() != behavior['parameter_sha256']:
+                 raise PermissionError('Stale/terminal update')
+             before = self.vector()
+@@ -254,7 +345,7 @@
+                 maximum = max(abs(float(value.detach())-behavior['energies'][s][a]) for (s, a), value in selected.items())
+                 if maximum > 1e-5:
+                     raise RuntimeError('Selected sequence energy differs from behavior cache')
+-                loss = selected_loss(selected, actions, rewards)
++                loss = selected_loss(selected, actions, rewards) * float(importance_weight)
+                 if not bool(torch.isfinite(loss)):
+                     raise RuntimeError('Nonfinite direct scalar loss')
+                 counter.add('parameter_backwards')
+@@ -267,34 +358,11 @@
+                     raise RuntimeError('Nonfinite LoRA gradient')
+                 return float(loss.detach()), grad, maximum, {f'{s}:{a}': float(v.detach()) for (s, a), v in selected.items()}
+             loss_value, gradient, maximum, selected_energies = backward()
+-            gate = None
+-            if repeat_gate:
+-                if not terms:
+-                    raise RuntimeError('Cannot qualify first gradient using a zero-credit anchor')
+-                torch.save(gradient, out/'gate_A1_gradient.pt')
+-                torch.set_rng_state(state[0]); torch.cuda.set_rng_state_all(state[1])
+-                repeated_loss, repeated, repeated_max, repeated_energies = backward()
+-                torch.save(repeated, out/'gate_A2_gradient.pt')
+-                a, b = gradient.double(), repeated.double()
+-                ref, other = float(a.norm()), float(b.norm())
+-                if not ref or not other:
+-                    raise RuntimeError('Zero informative reference gradient')
+-                relative = float((a-b).norm())/ref
+-                cosine = float(torch.dot(a, b))/(ref*other)
+-                energy_repeat = max(abs(selected_energies[k]-repeated_energies[k]) for k in selected_energies)
+-                gate = {'relative_l2': relative, 'cosine': cosine, 'loss_difference': abs(loss_value-repeated_loss),
+-                        'selected_energy_repeat_max_difference': energy_repeat,
+-                        'passed': relative <= 1e-3 and cosine >= .999999 and energy_repeat <= 1e-5 and abs(loss_value-repeated_loss) <= 1e-5,
+-                        'selected_energy_max_difference': max(maximum, repeated_max)}
+-                save(out/'FIRST_UPDATE_GRADIENT_GATE.json', gate)
+-                if not gate['passed']:
+-                    raise RuntimeError('First actual scalar-loss gradient repeatability gate')
+-                self.gate_passed = True
+-                gradient = repeated
++            gate = None  # Independent gate has already completed without an optimizer step.
+             if not self.gate_passed:
+                 raise PermissionError('Optimizer step before gradient gate')
+             norm = float(torch.nn.utils.clip_grad_norm_(params, 1.0, error_if_nonfinite=True))
+-            if self.access.updates >= 16:
++            if self.access.updates >= 15:
+                 raise RuntimeError('Optimizer step cap')
+             counter.add('updates')
+             self.attempts['optimizer_step_attempts'] += 1
+@@ -308,7 +376,7 @@
+             mom2 = sum(float(v['exp_avg_sq'].double().square().sum()) for v in optimizer.state.values())
+             steps = sorted({int(v['step'].item()) for v in optimizer.state.values()})
+             return {'gate_passed': True, 'new_gate': gate, 'parameter_hash_before': binding,
+-                    'parameter_hash_after': self.parameter_hash(), 'scalar_loss': loss_value,
++                    'parameter_hash_after': self.parameter_hash(), 'scalar_loss': loss_value, 'detached_importance_weight': importance_weight,
+                     'selected_energy_max_difference': maximum, 'raw_gradient_norm': float(gradient.norm()),
+                     'preclip_norm': norm, 'clip_factor': min(1.0, 1.0/(norm+1e-6)), 'update_norm': float(delta.norm()),
+                     'update_dot_unclipped_gradient': float(torch.dot(delta.double(), gradient.double())),
+--- v2/cpu_fixture.py
++++ v3/cpu_fixture.py
+@@ -42,8 +42,6 @@
+     def energies(self, prompts):
+         self.guard()
+         for _ in range(6): self._teacher()
+-        if self.fault == 'no_signal':
+-            return [[0., -10000., -10000.] for _ in (0, 1)]
+         return [[-.1*a+.01*self.revision*(a+s) for a in range(3)] for s in (0, 1)]
+ 
+     def generate(self, key, operations, stage, purpose, pipeline, draft):
+@@ -68,7 +66,7 @@
+             gold = read(ASSETS/'EVALUATION_QUERY_GOLD.json')[key]
+         # Fixture gold is used only to create controlled parser/correctness branches.
+         # It is not a model prediction or a real Executor result.
+-        right = operations['draft_instruction'] == 'DRAFT_QUANTITIES'
++        right = operations['draft_instruction'] == 'DRAFT_QUANTITIES' and self.fault != 'no_signal'
+         text = gold if right else str(self.metric.parse_number(gold)+1)
+         return {'text': text if stage == 'review' else 'CPU fixture draft', 'kept_ids': [1],
+                 'generated_ids': [1], 'CPU_fixture': True, 'receipt': n-1}
+@@ -93,7 +91,20 @@
+         if self.fault == 'bad_restore' and name == 'terminal':
+             self.revision += 1
+ 
+-    def backward_and_step(self, prompts, actions, rewards, behavior, repeat_gate):
++    def independent_gate(self, prompts):
++        if self.fault == 'energy_drift':
++            raise RuntimeError('Injected selected-energy cache drift')
++        for _ in range(14): self._teacher()
++        self.counter.add('parameter_backwards', 2)
++        gate = gradient_gate([1., 2.], [1.1, 2.] if self.fault == 'gradient_mismatch' else [1., 2.])
++        save(self.out/'INDEPENDENT_NUMERICAL_GATE.json', {**gate, 'CPU_fixture_only': True, 'optimizer_steps': 0})
++        if not gate['passed']: raise RuntimeError('Injected first-gradient mismatch')
++        self.gate_passed = True
++        return gate
++
++    def backward_and_step(self, prompts, actions, rewards, behavior, repeat_gate, importance_weight):
++        if repeat_gate or not self.gate_passed or not 0 < importance_weight <= 1:
++            raise PermissionError('Independent gate and importance weight required')
+         if self.access.training_sealed or self.parameter_hash() != behavior['parameter_sha256']:
+             raise PermissionError('Stale fixture behavior or terminal training')
+         terms = coefficients(actions, rewards)
+@@ -103,14 +114,6 @@
+             raise RuntimeError('Injected selected-energy cache drift')
+         self.counter.add('parameter_backwards')
+         gate = None
+-        if repeat_gate:
+-            for _ in range(amount): self._teacher()
+-            self.counter.add('parameter_backwards')
+-            gate = gradient_gate([1., 2.], [1.1, 2.] if self.fault == 'gradient_mismatch' else [1., 2.])
+-            save(self.out/'FIRST_UPDATE_GRADIENT_GATE.json', {**gate, 'CPU_fixture_only': True})
+-            if not gate['passed']:
+-                raise RuntimeError('Injected first-gradient mismatch')
+-            self.gate_passed = True
+         if not self.gate_passed:
+             raise PermissionError('Virtual optimizer callback before gate')
+         before = self.parameter_hash()
+@@ -118,7 +121,7 @@
+         self.attempts['virtual_optimizer_callbacks'] += 1
+         self.revision += 1
+         return {'parameter_hash_before': before, 'gate_passed': True, 'new_gate': gate,
+-                'scalar_loss': objective(behavior['energies'], actions, rewards), 'CPU_virtual_step_only': True}
++                'scalar_loss': importance_weight*objective(behavior['energies'], actions, rewards), 'CPU_virtual_step_only': True}
+ 
+     def final_checks(self):
+         return {'CPU_fixture_only': True, 'real_NF4_base_or_optimizer_tested': False,
+--- v2/cpu_integration.py
++++ v3/cpu_integration.py
+@@ -108,14 +108,14 @@
+                 check(name+'_zero_virtual_step_before_gate', value['counters']['updates'] == 0)
+             check(name+'_no_query_gold_read', not any(x.get('file') == 'EVALUATION_QUERY_GOLD.json' for x in [json.loads(line) for line in (folder/'worker/access.jsonl').read_text().splitlines()]))
+         else:
+-            check('full_flow_116_pipeline_232_Executor_callbacks', value['pipeline_count'] == 116 and value['counter']['Executor_requests'] == 232)
+-            check('full_flow_16_virtual_update_callbacks', value['updates'] == 16 and value['counter']['updates'] == 16)
+-            check('full_flow_17_virtual_backward_callbacks', value['counter']['parameter_backwards'] == 17)
++            check('full_flow_112_pipeline_224_Executor_callbacks', value['pipeline_count'] == 112 and value['counter']['Executor_requests'] == 224)
++            check('full_flow_at_most15_virtual_update_callbacks', 1 <= value['updates'] <= 15 and value['counter']['updates'] == value['updates'])
++            check('full_flow_at_most17_virtual_backward_callbacks', value['counter']['parameter_backwards'] == value['updates']+2 and value['counter']['parameter_backwards'] <= 17)
+             check('full_flow_teacher_budget', value['counter']['Proposer_teacher_forwards'] <= 212)
+             check('full_flow_five_by_eight_query_scores', all(v['correct'] <= 8 for v in value['evaluation'].values()) and len(value['evaluation']) == 5)
+             check('full_flow_terminal_and_policy_seals_exist', (folder/'worker/TERMINAL_ADAPTER_SEAL.json').exists() and (folder/'worker/EVALUATION_POLICY_SEAL.json').exists())
+             summary = read(folder/'worker/worker_summary.json')
+-            check('worker_summary_marks_zero_actual_training', summary['actual_model_updates'] == 0 and summary['CPU_virtual_optimizer_callbacks'] == 16 and summary['mode'] == 'CPU_FIXTURE')
++            check('worker_summary_marks_zero_actual_training', summary['actual_model_updates'] == 0 and summary['CPU_virtual_optimizer_callbacks'] == value['updates'] and summary['mode'] == 'CPU_FIXTURE')
+             events = [json.loads(line) for line in (folder/'worker/access.jsonl').read_text().splitlines()]
+             check('phase_reader_query_gold_read_only_after_both_seals', events[-1]['file'] == 'EVALUATION_QUERY_GOLD.json')
+             deny('same_output_cannot_be_retried', lambda: run(folder/'scope.json', B/'AUTHORIZATION_PENDING.json', START+170,

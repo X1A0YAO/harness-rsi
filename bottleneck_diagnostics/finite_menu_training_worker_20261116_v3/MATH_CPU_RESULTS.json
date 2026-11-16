@@ -1,0 +1,17 @@
+{
+  "status": "PASS_EXACT_DISTINCT_PAIR_TARGET_GRADIENT_AND_VARIANCE_CPU",
+  "binary_reward_tables": 2048,
+  "energy_cases": 4,
+  "ordered_pairs_per_table": 72,
+  "parameter_logits": 6,
+  "maximum_gradient_bias": 1.942890293094024e-16,
+  "maximum_uncorrected_gradient_bias": 0.31341256221881664,
+  "maximum_corrected_minus_IID_trace_variance": 0.0,
+  "mean_corrected_trace_variance": 0.10359617211611852,
+  "mean_IID_trace_variance": 0.13790131850465082,
+  "interpretation": "Exact finite-bandit score estimator only; not Qwen gradient variance or a learning result.",
+  "new_model_loads": 0,
+  "GPU_operations": 0,
+  "actual_updates": 0,
+  "seconds": 0.2825892679999997
+}

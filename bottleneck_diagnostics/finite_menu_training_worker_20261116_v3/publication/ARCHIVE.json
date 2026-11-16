@@ -1,0 +1,2584 @@
+{
+  "archive_bytes": 12684888,
+  "archive_sha256": "b2e62238c4b437bb4de27bad8256629088d2567e7114626b69d4a1e6885ec9b5",
+  "members": [
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/ANALYSIS.json",
+      "bytes": 7019,
+      "sha256": "9dfe872729de05bd10683306178fbf84596a6b13a4ff10b246816272edae5eb2"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/AUTHORIZATION_PENDING.json",
+      "bytes": 88,
+      "sha256": "1fd5a3887b77bcfaba869105d910ded1448dee666842404ff53bc36622a2c202"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/CPU_RESULTS.json",
+      "bytes": 6165,
+      "sha256": "33755e6ef0d131438ff8f3e4cbb68980ecc7af7a1b69e198cf3dcf36c34426ab"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/CPU_TENSOR_RESULTS.json",
+      "bytes": 2233,
+      "sha256": "0475dea2cce492ef768728c07451568d8b7c8c90d23afbe82ad0fe5bdc25fa58"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/DIFF_FROM_V2.patch",
+      "bytes": 25159,
+      "sha256": "b4ec42ffa0925ed068d6e18191ff10972015e3c6ea33a58e483fa0b3daf63775"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/DRAFT_SCOPE.json",
+      "bytes": 1338,
+      "sha256": "36c6fa56f10aa1d985b2764710f102ca98622c6263739df6654c82fa4a4d2fae"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/IMPLEMENTATION.json",
+      "bytes": 43172,
+      "sha256": "b8aea685c3902999a511ef2e382099c98653f1cceabc0a5f16aff31cd6e6e478"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/MATH_CPU_RESULTS.json",
+      "bytes": 672,
+      "sha256": "3ea51f3606b18a9aaca415384d62aa078cc5a06667a2da8c5d201d11cee6b0d8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/MODEL_SPEC.json",
+      "bytes": 1916,
+      "sha256": "14a6ef41dfd459d7741f69c2dfb9d666b5298cec524c4f3e1a1afaf378743e96"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/REAL_EXIT.json",
+      "bytes": 168,
+      "sha256": "7ed6c20ae190536889d0f62ba891039a19294bbdf11bbe5b97177c63339d90af"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/REAL_LAUNCH_ATTEMPT.json",
+      "bytes": 118,
+      "sha256": "473bd7e5de5009cc506045f06834c75242a7179b7855d8c4dcde4ddc926eff04"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/REAL_RESERVATION.json",
+      "bytes": 172,
+      "sha256": "4aba8af6cf0f40f1091e0315bc7f9ebbb52c3e7ed7fbdc6de882448a06c9b6b7"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/REPORT.md",
+      "bytes": 8979,
+      "sha256": "c2ece631d78a7c64ad2665cbd026f83a5c7da9ff4ead9fea3995ab5543b629b8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/RUN_PLAN.md",
+      "bytes": 4685,
+      "sha256": "e2b09a982d828f0f542c4f3d1b14919aaba690329725e3fd65d2094f974ec0cb"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/STOP_AUDIT.json",
+      "bytes": 1744,
+      "sha256": "a09e01cf9010c0a287a0721f4b2c5cea3e387c987f6df08908df1f0c8214a5c6"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/TRAINING_CURVE.csv",
+      "bytes": 26,
+      "sha256": "d6cc88ff154123dc9c1146ed6f30deb3270803bfbe3548222a1777d3d711a99e"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/USER_AUTHORIZATION.json",
+      "bytes": 650,
+      "sha256": "fa6e86eec0039f5e76a20d0700641041439d1b413e0373e6cfa48fddce952738"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/analysis.log",
+      "bytes": 3165,
+      "sha256": "4693a701d75371c4d4645eba7321784e03b911ad54c04746c7ebcd32cb944a00"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/analyze.py",
+      "bytes": 10514,
+      "sha256": "17c20f25a70b4a4cac65e5e007cfd5724b009db069a55113a6336c7411166d07"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/audit_stop.py",
+      "bytes": 4941,
+      "sha256": "f47ca2544cf3d704e32148ef46fc4a46fff4d5a9f6795c213e781749de643d8a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/authorization.log",
+      "bytes": 146,
+      "sha256": "1a679dad96e92aee1635ecd238cd9eda64e950d8a0af005f3ffb2a5b488cac28"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/build.log",
+      "bytes": 100,
+      "sha256": "92b5fa3be77aff5d1a7490d55ba314b3b4af9bbe2f754e3cf8938bb0a013916c"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/build_v3.py",
+      "bytes": 9164,
+      "sha256": "5b923b8547a8bbbe4e845579e2bc835fe0c22a31979ded839ff2c7a76b867446"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu.log",
+      "bytes": 5218,
+      "sha256": "18b9487b580a1e2dc5b0fd49dbb101d6574c9546ba15f64674f5cbc2444e3315"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_child.py",
+      "bytes": 473,
+      "sha256": "54b9e0057c3a033c20b4e8969fb6b178815f9ba6bbbb5cbdfc839b1d9eb29719"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/cached_energy_failure/scope.json",
+      "bytes": 574,
+      "sha256": "4bf5089df17e0119635f48ccf950db80714e3127f65121c4cea2c0a45c48c59a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/cached_energy_failure/worker/FAILURE_FIXTURE_ONLY.json",
+      "bytes": 53,
+      "sha256": "e4c803d0d50cabf2d5f702b70de552c3f8ed060874b849e3ebae5efe7375fde8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/cached_energy_failure/worker/INITIAL_FIXTURE_ONLY.json",
+      "bytes": 53,
+      "sha256": "e4c803d0d50cabf2d5f702b70de552c3f8ed060874b849e3ebae5efe7375fde8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/cached_energy_failure/worker/WORKER_ATTEMPT.json",
+      "bytes": 129,
+      "sha256": "24da5dcc3895313a514982406a7b58559319108224193f2c04d85c834e59149c"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/cached_energy_failure/worker/access.jsonl",
+      "bytes": 123,
+      "sha256": "36e913581553f2c318b8918b7c30fe51733d2a14ed58d1b3988a3ab0814e089b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/cached_energy_failure/worker/phase_ledger.jsonl",
+      "bytes": 219,
+      "sha256": "e1bfa66c5177fb60da015d75026a7e7606c5d1e9742b27eb7b765e2ef5a78641"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/cached_energy_failure/worker/worker_failure.json",
+      "bytes": 1594,
+      "sha256": "30e9c4ec55806f9aa106a531851a8efa36587e76fb6a2350a903fed1decc2e44"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/child_summary.json",
+      "bytes": 171,
+      "sha256": "f6ee1c9df775107c568e1630c54d3439e249652294371b56139a2311743ec16a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/closeout_late.json",
+      "bytes": 482,
+      "sha256": "1b64e4897437f0253f8dcd73b9f0336905db7ba5317f294b102c0b43c12465c5"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/closeout_success.json",
+      "bytes": 462,
+      "sha256": "fbef22e3e7b31cac33d8f0a452b311444fb65fe92677f4fed324d8758b9be5ca"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/first_gradient_failure/scope.json",
+      "bytes": 575,
+      "sha256": "32af40e90686b05840c1a9f7b1fec4d1a612546f94878a27bfb51306dc82d271"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/first_gradient_failure/worker/FAILURE_FIXTURE_ONLY.json",
+      "bytes": 53,
+      "sha256": "e4c803d0d50cabf2d5f702b70de552c3f8ed060874b849e3ebae5efe7375fde8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/first_gradient_failure/worker/INDEPENDENT_NUMERICAL_GATE.json",
+      "bytes": 144,
+      "sha256": "0425a61f5928ee1121c611cc443b174a382507ad26e12aeedb41fb3b60474a9c"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/first_gradient_failure/worker/INITIAL_FIXTURE_ONLY.json",
+      "bytes": 53,
+      "sha256": "e4c803d0d50cabf2d5f702b70de552c3f8ed060874b849e3ebae5efe7375fde8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/first_gradient_failure/worker/WORKER_ATTEMPT.json",
+      "bytes": 129,
+      "sha256": "5286063c74091ab7af3498a76c2293897fa6e326a684ea0470709c853ff879f3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/first_gradient_failure/worker/access.jsonl",
+      "bytes": 123,
+      "sha256": "36e913581553f2c318b8918b7c30fe51733d2a14ed58d1b3988a3ab0814e089b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/first_gradient_failure/worker/phase_ledger.jsonl",
+      "bytes": 219,
+      "sha256": "e1bfa66c5177fb60da015d75026a7e7606c5d1e9742b27eb7b765e2ef5a78641"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/first_gradient_failure/worker/worker_failure.json",
+      "bytes": 1609,
+      "sha256": "49f84ca08c8165541a61e504d805f39718d45852ec3ee407d092c86a9780d9e0"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/fm_activate.py.stderr",
+      "bytes": 663,
+      "sha256": "43c557bd1661ed39c7a3b78f050d1eeadaed14d76ba43028c4d3d3a719b2faf4"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/fm_activate.py.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/fm_launch.py.stderr",
+      "bytes": 669,
+      "sha256": "9cf0b3f25801c39ab803e9ff0a23f22ae8ab2e882281887e42340b81b9743458"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/fm_launch.py.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/fm_worker.py.stderr",
+      "bytes": 863,
+      "sha256": "b1dfbd1fd81c9c0b7e95795307e5fecbafed3847f09d3598b6170a2ae8ba1fa3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/fm_worker.py.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/scope.json",
+      "bytes": 557,
+      "sha256": "13a8899226471ae5173a7432e46c57525444ee40dc55e6da247a08bb483967ca"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/EVALUATION_POLICY_SEAL.json",
+      "bytes": 11734,
+      "sha256": "39b74560e917051ed5694083baa5e30668e263d2f8679cbc4dee5cd52837adec"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/EXPERIMENT_SUMMARY.json",
+      "bytes": 1874,
+      "sha256": "783e77260750153eaedb4909abf6f883fa69b7085f780951148ec3c5090a3e0b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/INDEPENDENT_NUMERICAL_GATE.json",
+      "bytes": 111,
+      "sha256": "6d955571c33c3a3745b2cf00f663437a2128ec3eba5d2dd039d1320736d34f4b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/INITIAL_FIXTURE_ONLY.json",
+      "bytes": 53,
+      "sha256": "e4c803d0d50cabf2d5f702b70de552c3f8ed060874b849e3ebae5efe7375fde8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/PARENT_FEEDBACK.json",
+      "bytes": 4393,
+      "sha256": "ee9e6c0974e996302d1ccf780d4962bc6738cb4e4e0fd58edd2d598ef04a948d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/TERMINAL_ADAPTER_SEAL.json",
+      "bytes": 186,
+      "sha256": "9b4da3e931429e1de7b6200648c0854f55f043bff9cc9a97ce6ddba482f2f108"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/TERMINAL_FIXTURE_ONLY.json",
+      "bytes": 54,
+      "sha256": "f092bdeff9a89ad2368a3010bd75e394a2dfad3462628f458e83c941dd79c74b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/WORKER_ATTEMPT.json",
+      "bytes": 129,
+      "sha256": "a46d3680fe9ef0713cda61778971be87259e694ec959d8163090a6c3b5bc8047"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/access.jsonl",
+      "bytes": 189,
+      "sha256": "1200c843e16666b626a4f064e39d8fd96b6d1d01263899eb41f2ca2a3624c285"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/behavior_00.json",
+      "bytes": 24750,
+      "sha256": "97e501e12a5cc9a88343b80f1b736faba27eaee227e6d06a84a6bcc6d832353d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/behavior_01.json",
+      "bytes": 24724,
+      "sha256": "bc28f42fd568cc80922e14416c50c21fe25f02bef4e47e06ca76700fd7c30d9a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/behavior_02.json",
+      "bytes": 24720,
+      "sha256": "e0791b4ce4853840b99e5455b5e66cb4a5baeb3e6f190815189f2be4eafa4a75"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/behavior_03.json",
+      "bytes": 24735,
+      "sha256": "d1911b7912f375393b0e6dd285b671777941ff728fc685a3f9fbcb9925314c2f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/behavior_04.json",
+      "bytes": 24764,
+      "sha256": "c610cfb0ab9ae095122efe0e912c6c602e96408783ef6610e968dedb93892259"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/behavior_05.json",
+      "bytes": 24716,
+      "sha256": "4230b30fc14e72256e08b0b4329cf9e447524273eeffb279e10339a7d352094c"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/behavior_06.json",
+      "bytes": 24757,
+      "sha256": "ad7d96b0c3bc85664be39c756675764e80d86dfb487ed4dc8c22e8cd8063713e"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/behavior_07.json",
+      "bytes": 24731,
+      "sha256": "fe26ca77266df79f7f66935c732ea3ed3bc30b4288362ef8e1a46ffc1de41814"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/behavior_08.json",
+      "bytes": 24746,
+      "sha256": "43204361cb0e25419b63dcb6eced18b15371cf48fbfd199b7cb8ea63fc9acbf3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/behavior_09.json",
+      "bytes": 24746,
+      "sha256": "cf679e679a2449f1a717b6dc4d31abf924f37689e35f68c0b0558cdbc9c0b714"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/behavior_10.json",
+      "bytes": 24689,
+      "sha256": "57e2bbb376da28ad123fed278b8a4e44dce361ceb74d44a69166b8b4179db6cc"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/behavior_11.json",
+      "bytes": 24732,
+      "sha256": "a4fe24d5c1b4ec83e0822710b259317814cd5718a53cde000e98416d3b11ec82"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/behavior_12.json",
+      "bytes": 24758,
+      "sha256": "c374bdd10eeafe8b64835d63c26fdfacae72087f49903201890c818c35c2a06a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/behavior_13.json",
+      "bytes": 24697,
+      "sha256": "5c7955f29d901c27d068c85e965a693aacff3bd1a5cea2271fcc505e1dec14dc"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/behavior_14.json",
+      "bytes": 24760,
+      "sha256": "24c01d52fe3d940e3878ad401aa417054dbf982585f7024ff8d521f1a943c218"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/phase_ledger.jsonl",
+      "bytes": 76547,
+      "sha256": "8d66905bde29a532cdcc502982195ab0b40fddffae2d3913accfb5cc1e5469a0"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_000.json",
+      "bytes": 608,
+      "sha256": "89a35d6096187c32cc0567db11509265c671bcfd9398209facf56e4ce808e43a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_001.json",
+      "bytes": 608,
+      "sha256": "efb064d71ce44ef1a2d7026a28a74cb7eab7c148dae5d5c59989c8fbf093202a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_002.json",
+      "bytes": 608,
+      "sha256": "a70bc0e5d600e49eece3853668471a210dd7cf8316141d98a3535469fe2db16d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_003.json",
+      "bytes": 608,
+      "sha256": "195cfbcd313f6a743ceee8eb10f1977acea7b4185f6bb1da0f5ebc571d3035b5"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_004.json",
+      "bytes": 608,
+      "sha256": "642973a17247c0098839988e669cff6b67525371c7f1db5eda65b8dfc9bebfe4"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_005.json",
+      "bytes": 609,
+      "sha256": "97e460cdba029a47db50e902d476aa52952e5268f5940d0c12f03583ee23e75e"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_006.json",
+      "bytes": 610,
+      "sha256": "1fa5a0ba0c7a65bb52a7aaa1a94dbe8e274cdcb2d4754664f49293e27d83ce56"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_007.json",
+      "bytes": 610,
+      "sha256": "16da68b2da3c224870b09fe7ce159f3d6db768787fce414f981e2326c5de997f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_008.json",
+      "bytes": 608,
+      "sha256": "5e5464d64f3544d30e8429ed950b6fc3d1562c4c584850483f78a64c8ee1b566"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_009.json",
+      "bytes": 610,
+      "sha256": "dd1b177dde9e4d8b460e656f8d29e60245c4b7d3d1807df2a7d987cc5eded31f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_010.json",
+      "bytes": 609,
+      "sha256": "cfa5242324b4933cabd77787add6fa69d75141f841ae9952a278022df0ab3bca"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_011.json",
+      "bytes": 609,
+      "sha256": "9cca726592553b58b2395bb8101a0c25522f5f504c90190de9ac30b728774da5"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_012.json",
+      "bytes": 623,
+      "sha256": "a9a62f3f124d7fc01b34eb77ed9cfe56bc8f045c0e3296e8c25a4afd986b1ab3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_013.json",
+      "bytes": 622,
+      "sha256": "0cfc454e25c8c5187937efe6d5a8ad6e6f4ba75309a12ee9457b1135fbaf8398"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_014.json",
+      "bytes": 617,
+      "sha256": "c888fc9038fef37882b44ef597b08a5f638479fe173364e350670fd05bf950f7"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_015.json",
+      "bytes": 616,
+      "sha256": "0f6394ff259c81d027a76eaca2e9eaa16f3b1348c1e895845db2e10b99da823f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_016.json",
+      "bytes": 618,
+      "sha256": "1794155ab8de098252f924dd6799dd8e45d945c3e320c68b783cd57f3d12abb9"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_017.json",
+      "bytes": 618,
+      "sha256": "6f0fe3e7b3da8e897d4ee0fef67ba3a8bfba10ae32c0a65e14ef1aecd756685f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_018.json",
+      "bytes": 622,
+      "sha256": "b4548835408dbacb62b09fcdbde02feb7716432f8822d9c4a814fd8a0de027a2"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_019.json",
+      "bytes": 622,
+      "sha256": "4c1f25360b9324bc7692c0f68a32f5fb27f09511bb7e9f53ea48a6af7b1de40f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_020.json",
+      "bytes": 621,
+      "sha256": "e669694b74fe3997655ab0684c86e03fd01985ee6101d29bacca2431e452444d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_021.json",
+      "bytes": 621,
+      "sha256": "09faa9acacae28c8db68e9bb3e8d41772725efb3d2a5fdc928f1aa09b3cee0bf"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_022.json",
+      "bytes": 623,
+      "sha256": "9b5829b618826634b8f512790ddf0660a521db0152a48fe5cd2a19a3b2da46b4"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_023.json",
+      "bytes": 623,
+      "sha256": "97c0869af29a7d3cbef2be2263f8e71bcf0c2a77a4b2c3dd4cbf624380bb85eb"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_024.json",
+      "bytes": 626,
+      "sha256": "8e441d2a23ae33d6180fa558d37b2900a539463ccdd5680bed2983224a4f60d8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_025.json",
+      "bytes": 625,
+      "sha256": "b267bf58109b4563673b10706cabc6a80f268b66f7ebf863269a958c82c2e8d5"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_026.json",
+      "bytes": 617,
+      "sha256": "99cdce987c61f0af03c540bb122b0dc764ad243ac08bbcf5bf5aeb1a3835bfc3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_027.json",
+      "bytes": 616,
+      "sha256": "d7f29c03925695829b47f0cbcdd25a29497bb0d218268ac213471e093fc17c6a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_028.json",
+      "bytes": 622,
+      "sha256": "38c262844ce6d090c7cdef37d9890735c18ada90b8c3e66555be02fcea7b3cf3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_029.json",
+      "bytes": 622,
+      "sha256": "acc8ae78dc6a39e36b5d7dc163a0ac2959a8f8fd94b7acb4434e867c4ebee126"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_030.json",
+      "bytes": 617,
+      "sha256": "5f5ac4ab66df4c4b01da01b9b332d023c6217229cf2b7d23ea9bd22d1877fa52"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_031.json",
+      "bytes": 617,
+      "sha256": "c14e91f98fde238ebde4695c3228b4a61e3e53b5c6dbbc887a214d26ec7bd979"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_032.json",
+      "bytes": 622,
+      "sha256": "0b58d0e48efd3fbcd2c7dc9d4b169e1553eac5f83639928f240ebfb7c6653c81"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_033.json",
+      "bytes": 622,
+      "sha256": "bf9a6737077bfed7302e6d4751b70ced5cd1d3c90aca941f5ec491659a713056"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_034.json",
+      "bytes": 627,
+      "sha256": "988ec7fc1fc7da74ff57ddeb1ff69b56aa870735a286793f2421036d3419a903"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_035.json",
+      "bytes": 627,
+      "sha256": "adabab32ef1cfdc2fe6b4bd91415d70568be2b5cb02def7157cf5d447eafe7f8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_036.json",
+      "bytes": 617,
+      "sha256": "8e26097252b885de056055b26b82de8eed4a667ef25016fa266de2dc53ea3d64"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_037.json",
+      "bytes": 616,
+      "sha256": "1e68de9c83a75ca0b72bff047169e3179909934e87394ce5bfcfb73ce6496a23"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_038.json",
+      "bytes": 618,
+      "sha256": "a640c5770da7376ab7cf9f089716c33257e41d409f461da79b401fa416aed18b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_039.json",
+      "bytes": 617,
+      "sha256": "4d11ebbbde7b50f955d901470f8489c6f65d69022e243583cf71441745ff031c"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_040.json",
+      "bytes": 623,
+      "sha256": "7972ec50006a5c3041a4703f035f29fa7991e05bd4d58acc99ec59e187271a8a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_041.json",
+      "bytes": 623,
+      "sha256": "c8acbb40ee7acede5b09e730f2829e442200d0b4d8938553e8186b26a440a965"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_042.json",
+      "bytes": 627,
+      "sha256": "df43e6adbde8dc5b8abd325f5d034fb365af39c9aaa17341a3688424c02d86c6"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_043.json",
+      "bytes": 627,
+      "sha256": "76e1ce4457e3933eab02b5725a6a01c6893eb8891f9713208c1e05f3c120d1b0"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_044.json",
+      "bytes": 622,
+      "sha256": "be62b6069eb8b0d97e21ae2afd7d74580fe71903815311856489c6ad5c25cb90"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_045.json",
+      "bytes": 622,
+      "sha256": "570a40ccb09c39a4a48f29546490c29b0d3f60c297c6b9e2b10159a44dc8b603"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_046.json",
+      "bytes": 623,
+      "sha256": "a6cbe7fe611f48b5ba415675ff00a557a97337ad427b928155e26bac22545abc"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_047.json",
+      "bytes": 623,
+      "sha256": "9e1eb58f088059c0d3c4d21bfb7e9a07266c50ad63e8ed000f1c2710ed49060f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_048.json",
+      "bytes": 626,
+      "sha256": "43c5c9e2034e58499be888b96d46193e78726dec91cee004d2e0bb6754a16721"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_049.json",
+      "bytes": 626,
+      "sha256": "68fa9522c703aec828819c703e6dd1ddb5532a490efae55d22ddf25bacf4c918"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_050.json",
+      "bytes": 619,
+      "sha256": "91ffad01c3ea67497facad6d5a7a5b276a7c01bab18479daef7de784608a274d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_051.json",
+      "bytes": 619,
+      "sha256": "f657dcb14533570280b6deac99058e63da298efcf32e9dc5fab5eb4c317fd398"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_052.json",
+      "bytes": 629,
+      "sha256": "d980d4983ff2602466a21b591b01e2283aeeeac01b116ac8a1943b6b83213b63"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_053.json",
+      "bytes": 629,
+      "sha256": "67f50a6f030704a180aa090a68e64b31561752effb8cccd52e88674036e1535b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_054.json",
+      "bytes": 626,
+      "sha256": "47ad49fa808fa73bd7cabce7c6ba8b7239cc565c0e3ea3e579d94232bc1142ce"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_055.json",
+      "bytes": 626,
+      "sha256": "709d4945faa41b9fb5c70c7a68c2301d05b7542040e21d22de1eefd6063b301f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_056.json",
+      "bytes": 625,
+      "sha256": "edf7083aedf091ae58cde06915ac3f57a7beec7f2c0173445597dd374a4128ef"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_057.json",
+      "bytes": 625,
+      "sha256": "df9f690ab9a25307160a288910da3ec304b92cd4961a758c67eef8bc100faccc"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_058.json",
+      "bytes": 625,
+      "sha256": "faa2dbe89e7bcb742ce801d5f688825d39c05607be376c011e8e3dd03838be45"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_059.json",
+      "bytes": 625,
+      "sha256": "ff5226cadf0b2ff076b58f3bfaf227cb48a4e3a23182f70961564b096ab91cfc"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_060.json",
+      "bytes": 625,
+      "sha256": "8617b937f2cfaedb601757b0858da9fc0f1a7ca899d71bb526b53ca5f84dbdd4"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_061.json",
+      "bytes": 625,
+      "sha256": "7565d327c27c2038b8d5a999ce4c7ba48ab1412dba2c2b5fd129c5fcb2482fa3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_062.json",
+      "bytes": 621,
+      "sha256": "f24faf94095555f464c2c23aa2fab40cbea74c82d6dc7396727341da0c0afec0"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_063.json",
+      "bytes": 621,
+      "sha256": "813c36ea35a9a83b1d3656b47525e1350f467fc6ba495664e8931b40298a6b25"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_064.json",
+      "bytes": 620,
+      "sha256": "120d389ca77d0d571c4a1a9b24ac46443e4cfe4f5a82afddf1902df2d4fd17f9"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_065.json",
+      "bytes": 620,
+      "sha256": "10c1b3b658b7c5d8e63e9fade7b25dace3e8f61ef273c350c92514f7ef3b7ed1"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_066.json",
+      "bytes": 625,
+      "sha256": "45ef934a8b7f1bba8eba76aba2d482def9151b5f871df3b6ff295beafdacf47b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_067.json",
+      "bytes": 625,
+      "sha256": "64e372713e27e652abf4df8ddd8d652af6ca73672b375aba792a899d2c952eb2"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_068.json",
+      "bytes": 629,
+      "sha256": "fe5ba128b915221339d18e7092edc4c16b9992f008238368c0423096ceca8c41"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_069.json",
+      "bytes": 628,
+      "sha256": "bebb4ab90e0a402300d15ae84f7ed3d37a6f85c5cf7f441e8c218b54ab04e23f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_070.json",
+      "bytes": 630,
+      "sha256": "a83f99ef34323506693d7a74524ec4f9d750421242879f03e81ea842a4b7274f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_071.json",
+      "bytes": 629,
+      "sha256": "c0c1266f7d21491faf380ded9b5a51f79d96558ef06a8407e749a78d15e5f21d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_072.json",
+      "bytes": 601,
+      "sha256": "1416344ae673a0add56935562565ff9035752f03c192f2a5fabdfb3e16f28342"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_073.json",
+      "bytes": 603,
+      "sha256": "0314146035446a621464c3362b91167d6e2a12e1df04bd9560b56f8213a59638"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_074.json",
+      "bytes": 602,
+      "sha256": "667e33cb42ebc51b989624c16d03de402363033d78b625847e35afa71cb40431"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_075.json",
+      "bytes": 603,
+      "sha256": "fb4a5e9c96ae23a54995e296ca04c4af8b23e7c6ac635c103b5512fac441cd2d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_076.json",
+      "bytes": 611,
+      "sha256": "4093d4d7d59b4600bafbdbf84aa864c3d9f206e12c3692db29ce9af041230f38"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_077.json",
+      "bytes": 613,
+      "sha256": "a98d27bcd4bb2a49d0f44cc0dce4450f6d1f8734f60af0755fb4b5717bb35a29"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_078.json",
+      "bytes": 612,
+      "sha256": "57ae506ef4a44574292807f723778c7dab57c08358c9cb4de514189045ad6a4d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_079.json",
+      "bytes": 613,
+      "sha256": "e2a8e9bc35922ae2a6d931b6700084699397aa711173e32e9a3e4630e36583c8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_080.json",
+      "bytes": 613,
+      "sha256": "d4433d3bfe65840854baf7a63f317132223a72fd41e14ab36e1bbeeb61a6e3a1"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_081.json",
+      "bytes": 615,
+      "sha256": "0ee158312b63d3d82aacb011435248b8f0b32fed6a505bf1265b4746e10b27fd"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_082.json",
+      "bytes": 614,
+      "sha256": "e49122b7bc3a0e6a52b6b4a2c474528dae6331fa28065a5e83d9af01d3f8fc70"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_083.json",
+      "bytes": 615,
+      "sha256": "9b686603b40cf10c78b90116931479fe3c73b31383928a1f8d2b7340241dcfc2"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_084.json",
+      "bytes": 617,
+      "sha256": "c7e24a5e8613750284e6266e6e49b8ad35fb359af684278480550ed2165cfbc9"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_085.json",
+      "bytes": 619,
+      "sha256": "c5513be6b6d4cada48435d3611af463b2fc2af8cfee0ef0c73c7e3fb3e728545"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_086.json",
+      "bytes": 618,
+      "sha256": "b86da5f5aa29e3a199fe1f0fd3c540274a36912c6248dfd51e48cec991a8c6cc"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_087.json",
+      "bytes": 619,
+      "sha256": "9d51473031fa78bd9ff3b85aa3b9f0113d2694fec36d20ac6ea8c1ce7a0e77f3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_088.json",
+      "bytes": 619,
+      "sha256": "d977af410d31e5caa3412b3a819671ddcfcb61b67f6b0263ae546590c230418c"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_089.json",
+      "bytes": 621,
+      "sha256": "a062369de76b40944fcd76b526af4e133d4140304dee1890a1f1ea2e067bd613"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_090.json",
+      "bytes": 620,
+      "sha256": "f0558dcbba09e6d924d11dd2ff8daf5accf87ac504d706d85a69d9b009ed25bd"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_091.json",
+      "bytes": 621,
+      "sha256": "496f6aadd8215c715032cfb795e73a6aaa16884653cbc56590682bae35d7e373"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_092.json",
+      "bytes": 603,
+      "sha256": "2aed0d7ad078885034a66ed76e1cf26f5b9283740d1c9e0694869a02ac629d43"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_093.json",
+      "bytes": 603,
+      "sha256": "8bcaf1385a5bb0e014ff9bc211bed1134dabea7485706957f3f3ce560bc16c87"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_094.json",
+      "bytes": 602,
+      "sha256": "fac658c17b35173c4b3274700b3df152879fddfea953036bc0bcd4cb28bd6b88"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_095.json",
+      "bytes": 602,
+      "sha256": "cdae6f99f51803a0bee5744851c00c590c1d51448be0ee498679232c79681542"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_096.json",
+      "bytes": 613,
+      "sha256": "4467453d0973829d09110aa5e4578e602de0685fc8ad2f8451b42a9ee6f3db15"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_097.json",
+      "bytes": 613,
+      "sha256": "6413b56e73dad525136db7a952c178545e88cec9dde78267e0a3df0a614c4537"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_098.json",
+      "bytes": 612,
+      "sha256": "059e86e0a012945b46fc97c220b141b7e5dd81b796580f6c2c6a1add08798485"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_099.json",
+      "bytes": 612,
+      "sha256": "c22a6ad5a5917032dfd8468ae209e84b9021c421609301a8ccc44f67db4b4d9d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_100.json",
+      "bytes": 616,
+      "sha256": "9cf2325ba12d09cb8ac7319121d9b0b4bbe647f97945ff7e117b5c8105cfc9bd"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_101.json",
+      "bytes": 616,
+      "sha256": "e4374c5257c1e96b105549e7c94be0b5a119d63144f6a809f51e3f19d4c510fd"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_102.json",
+      "bytes": 615,
+      "sha256": "b379e1de9316ba84bd553df5c8a3464deb0f922c4f9afd6a9938c5b6ab8a7ba8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_103.json",
+      "bytes": 615,
+      "sha256": "b3f168a639b040fc86842b9ee949b2d22ae0410821745dcbf69795773b082ed9"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_104.json",
+      "bytes": 620,
+      "sha256": "de1a949340b29a0db037c22a0e9d87d002a4e51ccd28da14a201dc0cbf55f930"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_105.json",
+      "bytes": 620,
+      "sha256": "86d6a41068960fe0e8675a46037b62950f405137c8ae7e07772e3513e77b3566"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_106.json",
+      "bytes": 619,
+      "sha256": "a716f50e111a616a8f735e698835af93b5cdfaaf708b847b3b7244f3d246e9b5"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_107.json",
+      "bytes": 619,
+      "sha256": "9c279566b5226280b7ef4814f55e76c7e45dd8ffeb9fcb1d7fb2cd9520097405"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_108.json",
+      "bytes": 622,
+      "sha256": "e6d448a684513f398529f1e9acbbdfbed84d3104add05f8e7378e14134e618fb"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_109.json",
+      "bytes": 622,
+      "sha256": "d349b7a716029a84567457e54660317d0c966722c80ab55abff4365b9f9fdc50"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_110.json",
+      "bytes": 621,
+      "sha256": "2da46c1e1db4c411d3f1c6e0e36af2e9f33ed0d2d81e7dacfc7a4e4e2821da9a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/pipeline_111.json",
+      "bytes": 621,
+      "sha256": "1fa3c35c2d2e15aa05554dbbde45d96eabb017bb91ef56f9cf2a15846f13ff9b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/step_00.json",
+      "bytes": 25081,
+      "sha256": "9123730f03709c1d10888b8196f5e232c03cc5dd7a7b5253988dfce157549a0d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/step_01.json",
+      "bytes": 25039,
+      "sha256": "e579a9cd69a5d673185a345b20c263ba0f8371014c4d7b6486ac5e229c412b50"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/step_02.json",
+      "bytes": 25050,
+      "sha256": "bf4c7b8b681f752762f0010fe5201d1966a89d4a0ba9b1dd806b8f5efef8f87b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/step_03.json",
+      "bytes": 25050,
+      "sha256": "0a58e6b3916b4dd5643e7a7d87c2736c5352d2ef0bfd333779ffeb8a734c5a0b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/step_04.json",
+      "bytes": 25096,
+      "sha256": "1a39c32039eb66cedcb39b519b145888617529d229b238eee57458c2f043f0ac"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/step_05.json",
+      "bytes": 25048,
+      "sha256": "1b4ac8e4c400ac642b1434675090124321a4506d0831e50381145dc822997dc5"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/step_06.json",
+      "bytes": 25072,
+      "sha256": "d141ba3831f94fe384e359fd6e12ea0991d30fe287331ea097f34f3cdb29c278"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/step_07.json",
+      "bytes": 25046,
+      "sha256": "034009599f1c6a695d62f529f19fa84909690b72300868f30ccaad4cec05a412"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/step_08.json",
+      "bytes": 25078,
+      "sha256": "f3d6e41a1f8bdf521d07be5cc0aaf38bb9303e2efc9fc8ae26394c65dab2ce24"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/step_09.json",
+      "bytes": 25061,
+      "sha256": "01d58497ed776af6f369d3552ca50a4d66e29ab87b117744898e80b45b8fa4d8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/step_10.json",
+      "bytes": 25024,
+      "sha256": "e6596d9f548b7caa0b3b40171ced6b95b56d8c28b00592cdfc63f6c13c46bab6"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/step_11.json",
+      "bytes": 25047,
+      "sha256": "5d76d09ba0b13a52ae7394338701e0e090b69dfb01035f44f1766161b95c648a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/step_12.json",
+      "bytes": 25073,
+      "sha256": "e6f44d841251afd2cc5fe64aa66d6eb1c9b065e1f07123b9cc6ae362b8689d10"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/step_13.json",
+      "bytes": 25012,
+      "sha256": "cbf58cc0962839f296fe64b19180985148cc306e4a93d5fc6b6e9108ed3c4825"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/step_14.json",
+      "bytes": 25092,
+      "sha256": "46130e167267d2f3c9392506a671a0369c80c6844c35ab0f19b343c0defa5230"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/full/worker/worker_summary.json",
+      "bytes": 2475,
+      "sha256": "6870c54927b0cf0910315e001c813961f371cdd0a38745b2009b5c618e53254b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/scope.json",
+      "bytes": 571,
+      "sha256": "95fc4ee67a16af8c44511593bbe84f548a829bb77094bed2a749c26d6b22df66"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/FAILURE_FIXTURE_ONLY.json",
+      "bytes": 53,
+      "sha256": "e4c803d0d50cabf2d5f702b70de552c3f8ed060874b849e3ebae5efe7375fde8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/INDEPENDENT_NUMERICAL_GATE.json",
+      "bytes": 111,
+      "sha256": "6d955571c33c3a3745b2cf00f663437a2128ec3eba5d2dd039d1320736d34f4b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/INITIAL_FIXTURE_ONLY.json",
+      "bytes": 53,
+      "sha256": "e4c803d0d50cabf2d5f702b70de552c3f8ed060874b849e3ebae5efe7375fde8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/PARENT_FEEDBACK.json",
+      "bytes": 4393,
+      "sha256": "ee9e6c0974e996302d1ccf780d4962bc6738cb4e4e0fd58edd2d598ef04a948d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/WORKER_ATTEMPT.json",
+      "bytes": 129,
+      "sha256": "ba00b65ca1855eca38161d9a05766e7d3f34176f6ae2cf8df3b80c06b18c164d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/access.jsonl",
+      "bytes": 123,
+      "sha256": "36e913581553f2c318b8918b7c30fe51733d2a14ed58d1b3988a3ab0814e089b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/behavior_00.json",
+      "bytes": 24749,
+      "sha256": "72bb44a101f5b022dc5095acfedf5555c086b41dd9efee79ff0ac0ca28ef3939"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/behavior_01.json",
+      "bytes": 24693,
+      "sha256": "ee8a22ae42a960b7491cb98bb0043ecdc72d5cd9839f2d7e1473f7cba2087df8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/behavior_02.json",
+      "bytes": 24694,
+      "sha256": "8774bcdfa2164a0bc15475e12ab014246b738a848dd7d1d8217011dee1595da4"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/behavior_03.json",
+      "bytes": 24695,
+      "sha256": "740236f4848fe255c5d86a2b174b7702489caed4c0d7057885094ed8c7d6e234"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/phase_ledger.jsonl",
+      "bytes": 18963,
+      "sha256": "90ccc40ab2b0d408a44eb9c9f00b04d7bf89cf5f1c480fc143aa639b681c28fa"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_000.json",
+      "bytes": 608,
+      "sha256": "89a35d6096187c32cc0567db11509265c671bcfd9398209facf56e4ce808e43a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_001.json",
+      "bytes": 608,
+      "sha256": "efb064d71ce44ef1a2d7026a28a74cb7eab7c148dae5d5c59989c8fbf093202a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_002.json",
+      "bytes": 608,
+      "sha256": "a70bc0e5d600e49eece3853668471a210dd7cf8316141d98a3535469fe2db16d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_003.json",
+      "bytes": 608,
+      "sha256": "195cfbcd313f6a743ceee8eb10f1977acea7b4185f6bb1da0f5ebc571d3035b5"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_004.json",
+      "bytes": 608,
+      "sha256": "642973a17247c0098839988e669cff6b67525371c7f1db5eda65b8dfc9bebfe4"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_005.json",
+      "bytes": 609,
+      "sha256": "97e460cdba029a47db50e902d476aa52952e5268f5940d0c12f03583ee23e75e"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_006.json",
+      "bytes": 610,
+      "sha256": "1fa5a0ba0c7a65bb52a7aaa1a94dbe8e274cdcb2d4754664f49293e27d83ce56"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_007.json",
+      "bytes": 610,
+      "sha256": "16da68b2da3c224870b09fe7ce159f3d6db768787fce414f981e2326c5de997f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_008.json",
+      "bytes": 608,
+      "sha256": "5e5464d64f3544d30e8429ed950b6fc3d1562c4c584850483f78a64c8ee1b566"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_009.json",
+      "bytes": 610,
+      "sha256": "dd1b177dde9e4d8b460e656f8d29e60245c4b7d3d1807df2a7d987cc5eded31f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_010.json",
+      "bytes": 609,
+      "sha256": "cfa5242324b4933cabd77787add6fa69d75141f841ae9952a278022df0ab3bca"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_011.json",
+      "bytes": 609,
+      "sha256": "9cca726592553b58b2395bb8101a0c25522f5f504c90190de9ac30b728774da5"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_012.json",
+      "bytes": 624,
+      "sha256": "43725b03426bd437ba8c8915781fe1bbcda1bb3858b87fc45d28fb8d36939340"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_013.json",
+      "bytes": 623,
+      "sha256": "331fbd0b9067a885fa07561d4092ed8796668afc2260fb4bb474dfe90a9652d9"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_014.json",
+      "bytes": 617,
+      "sha256": "c888fc9038fef37882b44ef597b08a5f638479fe173364e350670fd05bf950f7"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_015.json",
+      "bytes": 616,
+      "sha256": "0f6394ff259c81d027a76eaca2e9eaa16f3b1348c1e895845db2e10b99da823f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_016.json",
+      "bytes": 618,
+      "sha256": "1794155ab8de098252f924dd6799dd8e45d945c3e320c68b783cd57f3d12abb9"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_017.json",
+      "bytes": 618,
+      "sha256": "6f0fe3e7b3da8e897d4ee0fef67ba3a8bfba10ae32c0a65e14ef1aecd756685f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_018.json",
+      "bytes": 622,
+      "sha256": "b4548835408dbacb62b09fcdbde02feb7716432f8822d9c4a814fd8a0de027a2"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_019.json",
+      "bytes": 622,
+      "sha256": "4c1f25360b9324bc7692c0f68a32f5fb27f09511bb7e9f53ea48a6af7b1de40f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_020.json",
+      "bytes": 621,
+      "sha256": "e669694b74fe3997655ab0684c86e03fd01985ee6101d29bacca2431e452444d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_021.json",
+      "bytes": 621,
+      "sha256": "09faa9acacae28c8db68e9bb3e8d41772725efb3d2a5fdc928f1aa09b3cee0bf"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_022.json",
+      "bytes": 624,
+      "sha256": "6bb13213c2f58ef913874e2ccc23a523b3c36c17f05824b930fba79bbf42e24a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_023.json",
+      "bytes": 624,
+      "sha256": "8a3041c63a5853553822b43d36cb9c7d6ad989939494fd52abad284c9dfc5e88"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_024.json",
+      "bytes": 626,
+      "sha256": "8e441d2a23ae33d6180fa558d37b2900a539463ccdd5680bed2983224a4f60d8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_025.json",
+      "bytes": 625,
+      "sha256": "b267bf58109b4563673b10706cabc6a80f268b66f7ebf863269a958c82c2e8d5"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_026.json",
+      "bytes": 617,
+      "sha256": "99cdce987c61f0af03c540bb122b0dc764ad243ac08bbcf5bf5aeb1a3835bfc3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/pipeline_027.json",
+      "bytes": 616,
+      "sha256": "d7f29c03925695829b47f0cbcdd25a29497bb0d218268ac213471e093fc17c6a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/step_00.json",
+      "bytes": 24811,
+      "sha256": "583577b0d098ea04dd31e6f29084ed3f98405670ff2c2fa86de09ae3e5e3d41f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/step_01.json",
+      "bytes": 24755,
+      "sha256": "2eb0ed004ba51cbff2c5000ac95b7f74daccb14e38ffb9df62699708829bf4ae"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/step_02.json",
+      "bytes": 24756,
+      "sha256": "4035b4b6b2bdde2a5e6026fd3d9b3a34a4f3b26d76cbc6a9e4272868dd94fcbd"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/step_03.json",
+      "bytes": 24757,
+      "sha256": "4c947761f8d8885db0c2d788d65497a7189222ac9da0eadbf668d91459952c5f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/no_learning_signal/worker/worker_failure.json",
+      "bytes": 1416,
+      "sha256": "5bac778d595dc8c55fe9ef1c1aadc25aba084b7c5565f46e352b5e19f2b4acfb"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/scope.json",
+      "bytes": 577,
+      "sha256": "1ebff23f5c2e5ff5caea4c39417348b91afeb2608a1efd00cb6f8ee144604334"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/FAILURE_FIXTURE_ONLY.json",
+      "bytes": 53,
+      "sha256": "ac8c1fe2f1efd5f3da7b0c3b5990b73ed601ceec3d093e9bea8ee917f9c1a51a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/INDEPENDENT_NUMERICAL_GATE.json",
+      "bytes": 111,
+      "sha256": "6d955571c33c3a3745b2cf00f663437a2128ec3eba5d2dd039d1320736d34f4b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/INITIAL_FIXTURE_ONLY.json",
+      "bytes": 53,
+      "sha256": "e4c803d0d50cabf2d5f702b70de552c3f8ed060874b849e3ebae5efe7375fde8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/PARENT_FEEDBACK.json",
+      "bytes": 4393,
+      "sha256": "ee9e6c0974e996302d1ccf780d4962bc6738cb4e4e0fd58edd2d598ef04a948d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/WORKER_ATTEMPT.json",
+      "bytes": 129,
+      "sha256": "e324c7b355b8fbb13fface29cad500fba9fb5baac1d2796a84ec55aa548beefe"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/access.jsonl",
+      "bytes": 123,
+      "sha256": "36e913581553f2c318b8918b7c30fe51733d2a14ed58d1b3988a3ab0814e089b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/phase_ledger.jsonl",
+      "bytes": 7970,
+      "sha256": "ee7f2b388e20d9c2ba2a1baa1b07cb4053880994a2bd85645e7a44d11dbcc206"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/pipeline_000.json",
+      "bytes": 608,
+      "sha256": "89a35d6096187c32cc0567db11509265c671bcfd9398209facf56e4ce808e43a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/pipeline_001.json",
+      "bytes": 608,
+      "sha256": "efb064d71ce44ef1a2d7026a28a74cb7eab7c148dae5d5c59989c8fbf093202a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/pipeline_002.json",
+      "bytes": 608,
+      "sha256": "a70bc0e5d600e49eece3853668471a210dd7cf8316141d98a3535469fe2db16d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/pipeline_003.json",
+      "bytes": 608,
+      "sha256": "195cfbcd313f6a743ceee8eb10f1977acea7b4185f6bb1da0f5ebc571d3035b5"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/pipeline_004.json",
+      "bytes": 608,
+      "sha256": "642973a17247c0098839988e669cff6b67525371c7f1db5eda65b8dfc9bebfe4"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/pipeline_005.json",
+      "bytes": 609,
+      "sha256": "97e460cdba029a47db50e902d476aa52952e5268f5940d0c12f03583ee23e75e"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/pipeline_006.json",
+      "bytes": 610,
+      "sha256": "1fa5a0ba0c7a65bb52a7aaa1a94dbe8e274cdcb2d4754664f49293e27d83ce56"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/pipeline_007.json",
+      "bytes": 610,
+      "sha256": "16da68b2da3c224870b09fe7ce159f3d6db768787fce414f981e2326c5de997f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/pipeline_008.json",
+      "bytes": 608,
+      "sha256": "5e5464d64f3544d30e8429ed950b6fc3d1562c4c584850483f78a64c8ee1b566"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/pipeline_009.json",
+      "bytes": 610,
+      "sha256": "dd1b177dde9e4d8b460e656f8d29e60245c4b7d3d1807df2a7d987cc5eded31f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/pipeline_010.json",
+      "bytes": 609,
+      "sha256": "cfa5242324b4933cabd77787add6fa69d75141f841ae9952a278022df0ab3bca"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/pipeline_011.json",
+      "bytes": 609,
+      "sha256": "9cca726592553b58b2395bb8101a0c25522f5f504c90190de9ac30b728774da5"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/parent_isolation_failure/worker/worker_failure.json",
+      "bytes": 1462,
+      "sha256": "f5777238718270309ebf199953bbb36a364fd9c221cca43f8356d71687500400"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/request_failure/scope.json",
+      "bytes": 568,
+      "sha256": "f93fc060c1597926dc2f20fb0419e3a943d4de159068aa8c7a4674eebab46b93"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/request_failure/worker/FAILURE_FIXTURE_ONLY.json",
+      "bytes": 53,
+      "sha256": "e4c803d0d50cabf2d5f702b70de552c3f8ed060874b849e3ebae5efe7375fde8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/request_failure/worker/INDEPENDENT_NUMERICAL_GATE.json",
+      "bytes": 111,
+      "sha256": "6d955571c33c3a3745b2cf00f663437a2128ec3eba5d2dd039d1320736d34f4b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/request_failure/worker/INITIAL_FIXTURE_ONLY.json",
+      "bytes": 53,
+      "sha256": "e4c803d0d50cabf2d5f702b70de552c3f8ed060874b849e3ebae5efe7375fde8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/request_failure/worker/WORKER_ATTEMPT.json",
+      "bytes": 129,
+      "sha256": "f4043c88ff0bce1111f643660318a35d0a101195ad7c2757b40931746aff597d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/request_failure/worker/access.jsonl",
+      "bytes": 123,
+      "sha256": "36e913581553f2c318b8918b7c30fe51733d2a14ed58d1b3988a3ab0814e089b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/request_failure/worker/phase_ledger.jsonl",
+      "bytes": 2529,
+      "sha256": "e60f5e60de85d9cc68a22064e22c5f970f817d7558cea71dbfcc14362ac2c7ca"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/request_failure/worker/pipeline_000.json",
+      "bytes": 608,
+      "sha256": "89a35d6096187c32cc0567db11509265c671bcfd9398209facf56e4ce808e43a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/request_failure/worker/pipeline_001.json",
+      "bytes": 608,
+      "sha256": "efb064d71ce44ef1a2d7026a28a74cb7eab7c148dae5d5c59989c8fbf093202a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/request_failure/worker/pipeline_002.json",
+      "bytes": 608,
+      "sha256": "a70bc0e5d600e49eece3853668471a210dd7cf8316141d98a3535469fe2db16d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/request_failure/worker/worker_failure.json",
+      "bytes": 1886,
+      "sha256": "81c6437ad65aae6cf816d07567d40e5c32d316db0368a9670622e1dbded26656"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/supervision_low_memory/admission.json",
+      "bytes": 73,
+      "sha256": "f9f7e630893cf133448280b86ced3ea25c55b67732be592641b479d536c4298e"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/supervision_low_memory/supervisor.json",
+      "bytes": 178,
+      "sha256": "655053ecc0eb4309c18f55a688abfc973e78fa4f61cb597a04e25bc2b57eb010"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/supervision_success/admission.json",
+      "bytes": 96,
+      "sha256": "7b58716fa0d80668a176af2d2cd19261f430ab7691d9ee8f771dfc28991424d5"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/supervision_success/ownership.json",
+      "bytes": 640,
+      "sha256": "cff1fa865ee4f3ed56529515dfa4ac8b6b04edce70d76a6d8dd9823510e90e9b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/supervision_success/supervisor.json",
+      "bytes": 364,
+      "sha256": "92d7b2fe83bf881934e19055aa45b2d37a36e22cd0f12d81ce2d37bb7cda8e16"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/supervision_success/telemetry.jsonl",
+      "bytes": 162,
+      "sha256": "3224b380196af416557d5aeb716092ac74dabd67513ae83fa56bdfbe53bc3bf3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/supervision_success/worker.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/supervision_timeout/admission.json",
+      "bytes": 96,
+      "sha256": "7b58716fa0d80668a176af2d2cd19261f430ab7691d9ee8f771dfc28991424d5"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/supervision_timeout/cleanup_signals.jsonl",
+      "bytes": 70,
+      "sha256": "eee2a8e48f7fc8c7c9497b6266b8067f78ea075da45db241b5832e68be10d9b7"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/supervision_timeout/ownership.json",
+      "bytes": 428,
+      "sha256": "b7a476e754d7e72e8029108c0f329bad2d7d57243287777c3bfeac264183635e"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/supervision_timeout/supervisor.json",
+      "bytes": 340,
+      "sha256": "bcb446e0f02926b755e2262d6a85d4fcf05f385ecd0549c1cf178f2ecb6b0d51"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/supervision_timeout/telemetry.jsonl",
+      "bytes": 808,
+      "sha256": "c0e307a10c272ae1efe1e44f1777dc2393d06a630f6126c8c0e15c6cc6ed9e37"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/supervision_timeout/worker.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/scope.json",
+      "bytes": 577,
+      "sha256": "0bd89e3eb3b7d39c4c016d68782d54cb20255933ba638b422586b6d0dcb3722c"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/FAILURE_FIXTURE_ONLY.json",
+      "bytes": 54,
+      "sha256": "778d3da329ba74ba82e62dd1592abe97c81fe42e59346769da5abefb5a7e5992"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/INDEPENDENT_NUMERICAL_GATE.json",
+      "bytes": 111,
+      "sha256": "6d955571c33c3a3745b2cf00f663437a2128ec3eba5d2dd039d1320736d34f4b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/INITIAL_FIXTURE_ONLY.json",
+      "bytes": 53,
+      "sha256": "e4c803d0d50cabf2d5f702b70de552c3f8ed060874b849e3ebae5efe7375fde8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/PARENT_FEEDBACK.json",
+      "bytes": 4393,
+      "sha256": "ee9e6c0974e996302d1ccf780d4962bc6738cb4e4e0fd58edd2d598ef04a948d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/TERMINAL_ADAPTER_SEAL.json",
+      "bytes": 186,
+      "sha256": "9b4da3e931429e1de7b6200648c0854f55f043bff9cc9a97ce6ddba482f2f108"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/TERMINAL_FIXTURE_ONLY.json",
+      "bytes": 54,
+      "sha256": "f092bdeff9a89ad2368a3010bd75e394a2dfad3462628f458e83c941dd79c74b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/WORKER_ATTEMPT.json",
+      "bytes": 129,
+      "sha256": "df69677ff9e5f0ffdc42b4e067b083260e62cc25aa384d6eb24cb799e8f13d6e"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/access.jsonl",
+      "bytes": 123,
+      "sha256": "36e913581553f2c318b8918b7c30fe51733d2a14ed58d1b3988a3ab0814e089b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/behavior_00.json",
+      "bytes": 24750,
+      "sha256": "97e501e12a5cc9a88343b80f1b736faba27eaee227e6d06a84a6bcc6d832353d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/behavior_01.json",
+      "bytes": 24724,
+      "sha256": "bc28f42fd568cc80922e14416c50c21fe25f02bef4e47e06ca76700fd7c30d9a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/behavior_02.json",
+      "bytes": 24720,
+      "sha256": "e0791b4ce4853840b99e5455b5e66cb4a5baeb3e6f190815189f2be4eafa4a75"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/behavior_03.json",
+      "bytes": 24735,
+      "sha256": "d1911b7912f375393b0e6dd285b671777941ff728fc685a3f9fbcb9925314c2f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/behavior_04.json",
+      "bytes": 24764,
+      "sha256": "c610cfb0ab9ae095122efe0e912c6c602e96408783ef6610e968dedb93892259"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/behavior_05.json",
+      "bytes": 24716,
+      "sha256": "4230b30fc14e72256e08b0b4329cf9e447524273eeffb279e10339a7d352094c"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/behavior_06.json",
+      "bytes": 24757,
+      "sha256": "ad7d96b0c3bc85664be39c756675764e80d86dfb487ed4dc8c22e8cd8063713e"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/behavior_07.json",
+      "bytes": 24731,
+      "sha256": "fe26ca77266df79f7f66935c732ea3ed3bc30b4288362ef8e1a46ffc1de41814"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/behavior_08.json",
+      "bytes": 24746,
+      "sha256": "43204361cb0e25419b63dcb6eced18b15371cf48fbfd199b7cb8ea63fc9acbf3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/behavior_09.json",
+      "bytes": 24746,
+      "sha256": "cf679e679a2449f1a717b6dc4d31abf924f37689e35f68c0b0558cdbc9c0b714"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/behavior_10.json",
+      "bytes": 24689,
+      "sha256": "57e2bbb376da28ad123fed278b8a4e44dce361ceb74d44a69166b8b4179db6cc"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/behavior_11.json",
+      "bytes": 24732,
+      "sha256": "a4fe24d5c1b4ec83e0822710b259317814cd5718a53cde000e98416d3b11ec82"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/behavior_12.json",
+      "bytes": 24758,
+      "sha256": "c374bdd10eeafe8b64835d63c26fdfacae72087f49903201890c818c35c2a06a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/behavior_13.json",
+      "bytes": 24697,
+      "sha256": "5c7955f29d901c27d068c85e965a693aacff3bd1a5cea2271fcc505e1dec14dc"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/behavior_14.json",
+      "bytes": 24760,
+      "sha256": "24c01d52fe3d940e3878ad401aa417054dbf982585f7024ff8d521f1a943c218"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/phase_ledger.jsonl",
+      "bytes": 49251,
+      "sha256": "098f42637af44984dcff8f2b4340425f046897c13f5549aca8dee1879d215c39"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_000.json",
+      "bytes": 608,
+      "sha256": "89a35d6096187c32cc0567db11509265c671bcfd9398209facf56e4ce808e43a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_001.json",
+      "bytes": 608,
+      "sha256": "efb064d71ce44ef1a2d7026a28a74cb7eab7c148dae5d5c59989c8fbf093202a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_002.json",
+      "bytes": 608,
+      "sha256": "a70bc0e5d600e49eece3853668471a210dd7cf8316141d98a3535469fe2db16d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_003.json",
+      "bytes": 608,
+      "sha256": "195cfbcd313f6a743ceee8eb10f1977acea7b4185f6bb1da0f5ebc571d3035b5"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_004.json",
+      "bytes": 608,
+      "sha256": "642973a17247c0098839988e669cff6b67525371c7f1db5eda65b8dfc9bebfe4"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_005.json",
+      "bytes": 609,
+      "sha256": "97e460cdba029a47db50e902d476aa52952e5268f5940d0c12f03583ee23e75e"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_006.json",
+      "bytes": 610,
+      "sha256": "1fa5a0ba0c7a65bb52a7aaa1a94dbe8e274cdcb2d4754664f49293e27d83ce56"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_007.json",
+      "bytes": 610,
+      "sha256": "16da68b2da3c224870b09fe7ce159f3d6db768787fce414f981e2326c5de997f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_008.json",
+      "bytes": 608,
+      "sha256": "5e5464d64f3544d30e8429ed950b6fc3d1562c4c584850483f78a64c8ee1b566"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_009.json",
+      "bytes": 610,
+      "sha256": "dd1b177dde9e4d8b460e656f8d29e60245c4b7d3d1807df2a7d987cc5eded31f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_010.json",
+      "bytes": 609,
+      "sha256": "cfa5242324b4933cabd77787add6fa69d75141f841ae9952a278022df0ab3bca"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_011.json",
+      "bytes": 609,
+      "sha256": "9cca726592553b58b2395bb8101a0c25522f5f504c90190de9ac30b728774da5"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_012.json",
+      "bytes": 623,
+      "sha256": "a9a62f3f124d7fc01b34eb77ed9cfe56bc8f045c0e3296e8c25a4afd986b1ab3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_013.json",
+      "bytes": 622,
+      "sha256": "0cfc454e25c8c5187937efe6d5a8ad6e6f4ba75309a12ee9457b1135fbaf8398"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_014.json",
+      "bytes": 617,
+      "sha256": "c888fc9038fef37882b44ef597b08a5f638479fe173364e350670fd05bf950f7"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_015.json",
+      "bytes": 616,
+      "sha256": "0f6394ff259c81d027a76eaca2e9eaa16f3b1348c1e895845db2e10b99da823f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_016.json",
+      "bytes": 618,
+      "sha256": "1794155ab8de098252f924dd6799dd8e45d945c3e320c68b783cd57f3d12abb9"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_017.json",
+      "bytes": 618,
+      "sha256": "6f0fe3e7b3da8e897d4ee0fef67ba3a8bfba10ae32c0a65e14ef1aecd756685f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_018.json",
+      "bytes": 622,
+      "sha256": "b4548835408dbacb62b09fcdbde02feb7716432f8822d9c4a814fd8a0de027a2"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_019.json",
+      "bytes": 622,
+      "sha256": "4c1f25360b9324bc7692c0f68a32f5fb27f09511bb7e9f53ea48a6af7b1de40f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_020.json",
+      "bytes": 621,
+      "sha256": "e669694b74fe3997655ab0684c86e03fd01985ee6101d29bacca2431e452444d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_021.json",
+      "bytes": 621,
+      "sha256": "09faa9acacae28c8db68e9bb3e8d41772725efb3d2a5fdc928f1aa09b3cee0bf"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_022.json",
+      "bytes": 623,
+      "sha256": "9b5829b618826634b8f512790ddf0660a521db0152a48fe5cd2a19a3b2da46b4"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_023.json",
+      "bytes": 623,
+      "sha256": "97c0869af29a7d3cbef2be2263f8e71bcf0c2a77a4b2c3dd4cbf624380bb85eb"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_024.json",
+      "bytes": 626,
+      "sha256": "8e441d2a23ae33d6180fa558d37b2900a539463ccdd5680bed2983224a4f60d8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_025.json",
+      "bytes": 625,
+      "sha256": "b267bf58109b4563673b10706cabc6a80f268b66f7ebf863269a958c82c2e8d5"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_026.json",
+      "bytes": 617,
+      "sha256": "99cdce987c61f0af03c540bb122b0dc764ad243ac08bbcf5bf5aeb1a3835bfc3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_027.json",
+      "bytes": 616,
+      "sha256": "d7f29c03925695829b47f0cbcdd25a29497bb0d218268ac213471e093fc17c6a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_028.json",
+      "bytes": 622,
+      "sha256": "38c262844ce6d090c7cdef37d9890735c18ada90b8c3e66555be02fcea7b3cf3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_029.json",
+      "bytes": 622,
+      "sha256": "acc8ae78dc6a39e36b5d7dc163a0ac2959a8f8fd94b7acb4434e867c4ebee126"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_030.json",
+      "bytes": 617,
+      "sha256": "5f5ac4ab66df4c4b01da01b9b332d023c6217229cf2b7d23ea9bd22d1877fa52"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_031.json",
+      "bytes": 617,
+      "sha256": "c14e91f98fde238ebde4695c3228b4a61e3e53b5c6dbbc887a214d26ec7bd979"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_032.json",
+      "bytes": 622,
+      "sha256": "0b58d0e48efd3fbcd2c7dc9d4b169e1553eac5f83639928f240ebfb7c6653c81"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_033.json",
+      "bytes": 622,
+      "sha256": "bf9a6737077bfed7302e6d4751b70ced5cd1d3c90aca941f5ec491659a713056"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_034.json",
+      "bytes": 627,
+      "sha256": "988ec7fc1fc7da74ff57ddeb1ff69b56aa870735a286793f2421036d3419a903"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_035.json",
+      "bytes": 627,
+      "sha256": "adabab32ef1cfdc2fe6b4bd91415d70568be2b5cb02def7157cf5d447eafe7f8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_036.json",
+      "bytes": 617,
+      "sha256": "8e26097252b885de056055b26b82de8eed4a667ef25016fa266de2dc53ea3d64"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_037.json",
+      "bytes": 616,
+      "sha256": "1e68de9c83a75ca0b72bff047169e3179909934e87394ce5bfcfb73ce6496a23"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_038.json",
+      "bytes": 618,
+      "sha256": "a640c5770da7376ab7cf9f089716c33257e41d409f461da79b401fa416aed18b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_039.json",
+      "bytes": 617,
+      "sha256": "4d11ebbbde7b50f955d901470f8489c6f65d69022e243583cf71441745ff031c"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_040.json",
+      "bytes": 623,
+      "sha256": "7972ec50006a5c3041a4703f035f29fa7991e05bd4d58acc99ec59e187271a8a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_041.json",
+      "bytes": 623,
+      "sha256": "c8acbb40ee7acede5b09e730f2829e442200d0b4d8938553e8186b26a440a965"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_042.json",
+      "bytes": 627,
+      "sha256": "df43e6adbde8dc5b8abd325f5d034fb365af39c9aaa17341a3688424c02d86c6"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_043.json",
+      "bytes": 627,
+      "sha256": "76e1ce4457e3933eab02b5725a6a01c6893eb8891f9713208c1e05f3c120d1b0"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_044.json",
+      "bytes": 622,
+      "sha256": "be62b6069eb8b0d97e21ae2afd7d74580fe71903815311856489c6ad5c25cb90"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_045.json",
+      "bytes": 622,
+      "sha256": "570a40ccb09c39a4a48f29546490c29b0d3f60c297c6b9e2b10159a44dc8b603"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_046.json",
+      "bytes": 623,
+      "sha256": "a6cbe7fe611f48b5ba415675ff00a557a97337ad427b928155e26bac22545abc"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_047.json",
+      "bytes": 623,
+      "sha256": "9e1eb58f088059c0d3c4d21bfb7e9a07266c50ad63e8ed000f1c2710ed49060f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_048.json",
+      "bytes": 626,
+      "sha256": "43c5c9e2034e58499be888b96d46193e78726dec91cee004d2e0bb6754a16721"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_049.json",
+      "bytes": 626,
+      "sha256": "68fa9522c703aec828819c703e6dd1ddb5532a490efae55d22ddf25bacf4c918"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_050.json",
+      "bytes": 619,
+      "sha256": "91ffad01c3ea67497facad6d5a7a5b276a7c01bab18479daef7de784608a274d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_051.json",
+      "bytes": 619,
+      "sha256": "f657dcb14533570280b6deac99058e63da298efcf32e9dc5fab5eb4c317fd398"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_052.json",
+      "bytes": 629,
+      "sha256": "d980d4983ff2602466a21b591b01e2283aeeeac01b116ac8a1943b6b83213b63"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_053.json",
+      "bytes": 629,
+      "sha256": "67f50a6f030704a180aa090a68e64b31561752effb8cccd52e88674036e1535b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_054.json",
+      "bytes": 626,
+      "sha256": "47ad49fa808fa73bd7cabce7c6ba8b7239cc565c0e3ea3e579d94232bc1142ce"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_055.json",
+      "bytes": 626,
+      "sha256": "709d4945faa41b9fb5c70c7a68c2301d05b7542040e21d22de1eefd6063b301f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_056.json",
+      "bytes": 625,
+      "sha256": "edf7083aedf091ae58cde06915ac3f57a7beec7f2c0173445597dd374a4128ef"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_057.json",
+      "bytes": 625,
+      "sha256": "df9f690ab9a25307160a288910da3ec304b92cd4961a758c67eef8bc100faccc"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_058.json",
+      "bytes": 625,
+      "sha256": "faa2dbe89e7bcb742ce801d5f688825d39c05607be376c011e8e3dd03838be45"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_059.json",
+      "bytes": 625,
+      "sha256": "ff5226cadf0b2ff076b58f3bfaf227cb48a4e3a23182f70961564b096ab91cfc"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_060.json",
+      "bytes": 625,
+      "sha256": "8617b937f2cfaedb601757b0858da9fc0f1a7ca899d71bb526b53ca5f84dbdd4"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_061.json",
+      "bytes": 625,
+      "sha256": "7565d327c27c2038b8d5a999ce4c7ba48ab1412dba2c2b5fd129c5fcb2482fa3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_062.json",
+      "bytes": 621,
+      "sha256": "f24faf94095555f464c2c23aa2fab40cbea74c82d6dc7396727341da0c0afec0"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_063.json",
+      "bytes": 621,
+      "sha256": "813c36ea35a9a83b1d3656b47525e1350f467fc6ba495664e8931b40298a6b25"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_064.json",
+      "bytes": 620,
+      "sha256": "120d389ca77d0d571c4a1a9b24ac46443e4cfe4f5a82afddf1902df2d4fd17f9"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_065.json",
+      "bytes": 620,
+      "sha256": "10c1b3b658b7c5d8e63e9fade7b25dace3e8f61ef273c350c92514f7ef3b7ed1"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_066.json",
+      "bytes": 625,
+      "sha256": "45ef934a8b7f1bba8eba76aba2d482def9151b5f871df3b6ff295beafdacf47b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_067.json",
+      "bytes": 625,
+      "sha256": "64e372713e27e652abf4df8ddd8d652af6ca73672b375aba792a899d2c952eb2"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_068.json",
+      "bytes": 629,
+      "sha256": "fe5ba128b915221339d18e7092edc4c16b9992f008238368c0423096ceca8c41"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_069.json",
+      "bytes": 628,
+      "sha256": "bebb4ab90e0a402300d15ae84f7ed3d37a6f85c5cf7f441e8c218b54ab04e23f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_070.json",
+      "bytes": 630,
+      "sha256": "a83f99ef34323506693d7a74524ec4f9d750421242879f03e81ea842a4b7274f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/pipeline_071.json",
+      "bytes": 629,
+      "sha256": "c0c1266f7d21491faf380ded9b5a51f79d96558ef06a8407e749a78d15e5f21d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/step_00.json",
+      "bytes": 25081,
+      "sha256": "9123730f03709c1d10888b8196f5e232c03cc5dd7a7b5253988dfce157549a0d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/step_01.json",
+      "bytes": 25039,
+      "sha256": "e579a9cd69a5d673185a345b20c263ba0f8371014c4d7b6486ac5e229c412b50"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/step_02.json",
+      "bytes": 25050,
+      "sha256": "bf4c7b8b681f752762f0010fe5201d1966a89d4a0ba9b1dd806b8f5efef8f87b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/step_03.json",
+      "bytes": 25050,
+      "sha256": "0a58e6b3916b4dd5643e7a7d87c2736c5352d2ef0bfd333779ffeb8a734c5a0b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/step_04.json",
+      "bytes": 25096,
+      "sha256": "1a39c32039eb66cedcb39b519b145888617529d229b238eee57458c2f043f0ac"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/step_05.json",
+      "bytes": 25048,
+      "sha256": "1b4ac8e4c400ac642b1434675090124321a4506d0831e50381145dc822997dc5"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/step_06.json",
+      "bytes": 25072,
+      "sha256": "d141ba3831f94fe384e359fd6e12ea0991d30fe287331ea097f34f3cdb29c278"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/step_07.json",
+      "bytes": 25046,
+      "sha256": "034009599f1c6a695d62f529f19fa84909690b72300868f30ccaad4cec05a412"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/step_08.json",
+      "bytes": 25078,
+      "sha256": "f3d6e41a1f8bdf521d07be5cc0aaf38bb9303e2efc9fc8ae26394c65dab2ce24"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/step_09.json",
+      "bytes": 25061,
+      "sha256": "01d58497ed776af6f369d3552ca50a4d66e29ab87b117744898e80b45b8fa4d8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/step_10.json",
+      "bytes": 25024,
+      "sha256": "e6596d9f548b7caa0b3b40171ced6b95b56d8c28b00592cdfc63f6c13c46bab6"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/step_11.json",
+      "bytes": 25047,
+      "sha256": "5d76d09ba0b13a52ae7394338701e0e090b69dfb01035f44f1766161b95c648a"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/step_12.json",
+      "bytes": 25073,
+      "sha256": "e6f44d841251afd2cc5fe64aa66d6eb1c9b065e1f07123b9cc6ae362b8689d10"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/step_13.json",
+      "bytes": 25012,
+      "sha256": "cbf58cc0962839f296fe64b19180985148cc306e4a93d5fc6b6e9108ed3c4825"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/step_14.json",
+      "bytes": 25092,
+      "sha256": "46130e167267d2f3c9392506a671a0369c80c6844c35ab0f19b343c0defa5230"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_execution/terminal_restore_failure/worker/worker_failure.json",
+      "bytes": 1380,
+      "sha256": "4272eca6cd7d8e36870f8cd5df40df17901acabeac5a9d208b98d592df4692bd"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_fixture.py",
+      "bytes": 6606,
+      "sha256": "19b2d608733f9cb8eec67b56c750eec8f661543f93fc2b7717ab4c51fa07256e"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_integration.py",
+      "bytes": 11788,
+      "sha256": "377b7599ef6a39b9e3e21287c4b72c2937138f53150e58cbc74973bf35afed25"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/cpu_tensor_check.py",
+      "bytes": 3307,
+      "sha256": "3a605647e71e1e9aa18b9fda31c3fef87380c420e98e187b6df912845dc0ca38"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/distinct_pair.py",
+      "bytes": 2149,
+      "sha256": "ea46b093db7841a5c2bbedb43959cff949b0012b64a15ff2b2706a607f6737e8"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/fm_activate.py",
+      "bytes": 982,
+      "sha256": "5d5173071bf67a5bb49e95497a10ac105ed2f389f0f555465dce23f0f0948208"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/fm_common.py",
+      "bytes": 3394,
+      "sha256": "26457f43ee45d2e07cb5cdd1e2c1f71b738bc32c5bdd65837d14b58f55891e72"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/fm_contracts.py",
+      "bytes": 2376,
+      "sha256": "316f391d880569e455a69384dd19a70b6da254ea2e2f07d779fcfd32d50720c3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/fm_engine.py",
+      "bytes": 11468,
+      "sha256": "d8076f97bfc1ecf524c415230ad438280936c870c184ae04dbc045bbb89f7e5d"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/fm_launch.py",
+      "bytes": 3209,
+      "sha256": "995b75a14c49cd74cd5b4526a47898bf57756513ce878ed4e308c87c76273d00"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/fm_roles.py",
+      "bytes": 1538,
+      "sha256": "73385cf2acb19e62e2a0dc52103747145d15fae31610677873cab335dd74fc43"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/fm_runtime.py",
+      "bytes": 26650,
+      "sha256": "a75e3befa92d85dd457c605822befdcc167f9f1f9b66bba2f004052f885a32ca"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/fm_tensor.py",
+      "bytes": 570,
+      "sha256": "afd9ab4cf9529463746f8273c3ab9d86ba42b8f03c43a66d8d989323226f9c8e"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/fm_worker.py",
+      "bytes": 3330,
+      "sha256": "f25f5785b7434bb846b80950012f9988f74d73c74043eb9b5df9f94d1ef6384e"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/freeze.log",
+      "bytes": 73,
+      "sha256": "5696340b6927f43f43da2dbb2a139ab47ad9bd5cb058043b254b132c5bc1874b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/independent_gate_method.txt",
+      "bytes": 6791,
+      "sha256": "2650b01b612c847dc35b27ff56483ab9bae32fa021bb827ef5e5dba508aa347f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/launcher.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/math_cpu.log",
+      "bytes": 641,
+      "sha256": "2678d3fcc81237d62a542e561a41f597892983720d0263b2506375535ddc7bb7"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/math_cpu.py",
+      "bytes": 4454,
+      "sha256": "eb6c5def67d6c73a4bda1204fbf77be7e27591841a45a862a7da9bccb54355bf"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/package.py",
+      "bytes": 2925,
+      "sha256": "2b86d0d661ea55a5f4adb5ad0ce4ad11b718e40946fd41aa8cd3f8072ac4a2c6"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/prepare.py",
+      "bytes": 3388,
+      "sha256": "b65c90236dfbc26fda4fbd3e4017ef872a997de536dd0394ad7ad80cf3b3074f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/INDEPENDENT_GATE_CACHE.json",
+      "bytes": 1532,
+      "sha256": "ef88f896092c64d8277f742a51125dc71517e5d2ebc4e347b6be05a1b5fe22ff"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/INDEPENDENT_NUMERICAL_GATE.json",
+      "bytes": 2523,
+      "sha256": "c48b458a5d45c5db58d017ef5b7a8726a9709560e8681f729e6d890d03551ff9"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/LoRA_LAYOUT.json",
+      "bytes": 20878,
+      "sha256": "88c3dec8264a4924ac737bbbe752c5f5aaeaa81760e139cfead9b73a4e816abf"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/WORKER_ATTEMPT.json",
+      "bytes": 122,
+      "sha256": "592a04c157538e86cb3f6f12bd33075350e7515a91fd0b7e22d50f8741794c3e"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/access.jsonl",
+      "bytes": 123,
+      "sha256": "36e913581553f2c318b8918b7c30fe51733d2a14ed58d1b3988a3ab0814e089b"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/failure_adapter_optimizer.pt",
+      "bytes": 6472939,
+      "sha256": "980f6349507e4e0a176464577f9339b2a7235e6acbcdff8a8809cfef9f44dd98"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/independent_A1_gradient.pt",
+      "bytes": 6424281,
+      "sha256": "08f1de7cd1166f241adb3bd75ab3db1d10801178642dc61ce65df276d939c649"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/independent_A2_gradient.pt",
+      "bytes": 6424281,
+      "sha256": "f7f7956ceeb7683a2b8bb64a4c4d58da9269e305e7f7476427b6d88f8b243aab"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/initial_adapter.pt",
+      "bytes": 6470991,
+      "sha256": "1a8ad24fe052f6977a5d41948629c0865a5405a1ed636700997dda16dd957929"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/model_load_attempt.json",
+      "bytes": 76,
+      "sha256": "d5cfd237dd012044dc2f5ee60d2e45453589838fcff15735cc63b16e257a0589"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/model_metadata.json",
+      "bytes": 228,
+      "sha256": "71c76c05e7250f938888d99b80d65b7ef8a8b11eabd8c527ed6e4fd6e5647611"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/native_verified.json",
+      "bytes": 1434,
+      "sha256": "7d3502d84865d48187747c2557a103dd85c0138296b8ed86bc9f515df250fb22"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/phase_ledger.jsonl",
+      "bytes": 219,
+      "sha256": "e1bfa66c5177fb60da015d75026a7e7606c5d1e9742b27eb7b765e2ef5a78641"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/preimport_memory.json",
+      "bytes": 195,
+      "sha256": "54dae21d24b411ad82aea79e91e22768401e5ce30bcdfc67e935de00e4e870a0"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/preload_memory.json",
+      "bytes": 194,
+      "sha256": "011968e84281245613fe4f2c610ad2cca0a84468933ba572951935149a35d659"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/root_trace.jsonl",
+      "bytes": 1419,
+      "sha256": "cb0252a1e5d4d25567598caa54d655bb7e1239bcde395377b9eb5e64f4d58f51"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/runtime_metadata.json",
+      "bytes": 729,
+      "sha256": "13ee5985eb9ca4e35248d8aa0dc1935ca8a3049570b3f61fbcad7dc351dc9cb3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/teacher_001.json",
+      "bytes": 4312,
+      "sha256": "388c3a4bbea7087ed0504ae3bbd3eb309efcf2117a1fdedc5aa63305ee03d0b9"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/teacher_002.json",
+      "bytes": 4353,
+      "sha256": "22e7a174b7e7d8b33c72b5c10769c1991b35886c300e88924100b936f887dbbe"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/teacher_003.json",
+      "bytes": 4350,
+      "sha256": "022086990994a6ea09a2ffe77de605ec039a45ce4f52161cfbe20a6e9a83fc9e"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/teacher_004.json",
+      "bytes": 4268,
+      "sha256": "ce2791874501977f0946cff74212e677b61d7839270319cfde2da50ddecaab5c"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/teacher_005.json",
+      "bytes": 4305,
+      "sha256": "7c120e6713c53c2a8c16fb9b23e595da78c05ac1029e90d294135299c84fc605"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/teacher_006.json",
+      "bytes": 4263,
+      "sha256": "f685678fc1d7065b858003ff5fa974bb828ded22268bb5ebd76f0d3eee709196"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/teacher_007.json",
+      "bytes": 4312,
+      "sha256": "8196328647ba563f33978b32db197a8087d3de335669140a48538f20ae71e9d6"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/teacher_008.json",
+      "bytes": 4353,
+      "sha256": "2501b8be37de7e55e188f56fe0ae4a1494a98234d35c344407f11d5b2557c717"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/teacher_009.json",
+      "bytes": 4349,
+      "sha256": "71dfa93408da2392883e3b5caadcee3eb7c69d6c426659ec1c73d437171c46aa"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/teacher_010.json",
+      "bytes": 4270,
+      "sha256": "78b637632956b327977bdc826b9abae6e869d5b685ff545cb2f696693320fb8e"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/teacher_011.json",
+      "bytes": 4306,
+      "sha256": "ac174df42beb8661b3460849ddca5eb8624249a7c034a185d92be64adc44876f"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/teacher_012.json",
+      "bytes": 4265,
+      "sha256": "395227c8fe0f04077ddaef72d316c0154b24def7b03cc04c3c9f024a8b959aa3"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/teacher_013.json",
+      "bytes": 4313,
+      "sha256": "2ac987d0796e1426824dcf0a8394c26605f9e6d7513f9e860f463ec16b7ec0f4"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/teacher_014.json",
+      "bytes": 4355,
+      "sha256": "5f3a61fb2e93ef72c32c0bc992b90e0920ae614f15535258707345b5cde8cdbb"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_execution/worker_failure.json",
+      "bytes": 1622,
+      "sha256": "b4874ac81f31531e43c3240eca052f318aefd99d8dc0ac8379ab4018150902c1"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_supervision/admission.json",
+      "bytes": 195,
+      "sha256": "eb9321bb53e7cad55c5cb489b24c36e55504fcbd58223cbfc296966da23f8ae7"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_supervision/controller_summary.json",
+      "bytes": 435,
+      "sha256": "00291d6e7f5d28204c90acd0f0a383953f47626e9b1f33ad27df9f846fa8d455"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_supervision/ownership.json",
+      "bytes": 774,
+      "sha256": "ee9a1d93b1ab26c8adb237ff5048ddd1a6ae7d7286b295fe681198b14939ab85"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_supervision/supervisor.json",
+      "bytes": 368,
+      "sha256": "98240817bc2508ab709779c2351213573275e7899481e84e6948069861af3256"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_supervision/telemetry.jsonl",
+      "bytes": 5917,
+      "sha256": "b8fbf37d470d6baa1c2bd59c50023f05f8d29c91ba9ca90585dc7100bf6a3a11"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/real_supervision/worker.log",
+      "bytes": 1923,
+      "sha256": "bf5c46b37416954f25755f27985516c32d30ae25de40756e6e1435c558050df4"
+    },
+    {
+      "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v3/stop_audit.log",
+      "bytes": 119,
+      "sha256": "83613b1ae93024a5d06b45d9f57ddff13a348a95fc80ad0c7895e0532b0c6a96"
+    }
+  ],
+  "parts": [
+    {
+      "path": "ATTEMPT.part000.bin",
+      "bytes": 262144,
+      "sha256": "cafcb37b83ba0ad8722f565eef20a5952885bfadd1e6b16d8f0d676a5101af5b"
+    },
+    {
+      "path": "ATTEMPT.part001.bin",
+      "bytes": 262144,
+      "sha256": "a4b848e0a9aae58fe0646cf45426e87fea153203614db69b18052f73b33a4c09"
+    },
+    {
+      "path": "ATTEMPT.part002.bin",
+      "bytes": 262144,
+      "sha256": "3c6f571fd2b487afdf3607cdb0e12bc20e158b7753e335a8211bd7a6fbc70065"
+    },
+    {
+      "path": "ATTEMPT.part003.bin",
+      "bytes": 262144,
+      "sha256": "98d73c270b2072c4e6a8bc90034ce5ce0be0c46f79c178d81e0a59ee671ac823"
+    },
+    {
+      "path": "ATTEMPT.part004.bin",
+      "bytes": 262144,
+      "sha256": "4046e7259a71cd0704dde3872eb01a37c4770b626322eb45711ea37858e9c77f"
+    },
+    {
+      "path": "ATTEMPT.part005.bin",
+      "bytes": 262144,
+      "sha256": "b676615dc22e5b33783f57a4149fe3c4c452901a4cb4cc4d116001269b9514db"
+    },
+    {
+      "path": "ATTEMPT.part006.bin",
+      "bytes": 262144,
+      "sha256": "d14128a54d3f1e8d4bb2139dc794acba61d69d59b2084a37242dab7001c7d98b"
+    },
+    {
+      "path": "ATTEMPT.part007.bin",
+      "bytes": 262144,
+      "sha256": "347c87cb6ffc09c0a56fc87327f4f2b0a422cb05be790403e040bb60d7a5f290"
+    },
+    {
+      "path": "ATTEMPT.part008.bin",
+      "bytes": 262144,
+      "sha256": "e5cf9571f9a11629e8760c0dc06dff55434d9d7b62861b71da060e62ce3c66fe"
+    },
+    {
+      "path": "ATTEMPT.part009.bin",
+      "bytes": 262144,
+      "sha256": "8525f9c1b2add53685d4574f8cab2fb1319d7f3a84c2fd6d500264fb78b637c1"
+    },
+    {
+      "path": "ATTEMPT.part010.bin",
+      "bytes": 262144,
+      "sha256": "1e7ebf436998e8494c95fe9e728c2a0ef9bb98d9ecb4509032dd15c1fd4fd278"
+    },
+    {
+      "path": "ATTEMPT.part011.bin",
+      "bytes": 262144,
+      "sha256": "01c2e27154b5afa879bd03057a7faf457205f5a7adfe281d709321d48be5f595"
+    },
+    {
+      "path": "ATTEMPT.part012.bin",
+      "bytes": 262144,
+      "sha256": "918b33f907d2dacef831630aba2c08ec9dfe54a6781d79519ce7894974e76def"
+    },
+    {
+      "path": "ATTEMPT.part013.bin",
+      "bytes": 262144,
+      "sha256": "a236e3864388ab876d5b1802e3d931eebffbe3057c151bf185fddabf7545b023"
+    },
+    {
+      "path": "ATTEMPT.part014.bin",
+      "bytes": 262144,
+      "sha256": "eed32cac710947f5acf05c56971a6fe8357492e25abb3063ec7a5587d39778bb"
+    },
+    {
+      "path": "ATTEMPT.part015.bin",
+      "bytes": 262144,
+      "sha256": "93f0fa4654da82118974c1416cd1bf406f22c626de7a21af5dad09ea85765caa"
+    },
+    {
+      "path": "ATTEMPT.part016.bin",
+      "bytes": 262144,
+      "sha256": "4bf7a49bdb20e207637a24f245f597c2225028ed53af9ff1bf381e5be26ee152"
+    },
+    {
+      "path": "ATTEMPT.part017.bin",
+      "bytes": 262144,
+      "sha256": "fa0a1496372911f1da0e0e409705d135032613f7b04d0d5b4a688d196b820a80"
+    },
+    {
+      "path": "ATTEMPT.part018.bin",
+      "bytes": 262144,
+      "sha256": "6c2676132d757c2ddb09a8a676267457563cc98a034f5778f1bc4727889afc34"
+    },
+    {
+      "path": "ATTEMPT.part019.bin",
+      "bytes": 262144,
+      "sha256": "acb1ec8441866eec88ef7405947801c0986b1804ee2e5ebd33e26932c5ca5918"
+    },
+    {
+      "path": "ATTEMPT.part020.bin",
+      "bytes": 262144,
+      "sha256": "d673e8e31d8c730dceaf6cb8bb105709ae023450cf772940d5c327ff35674172"
+    },
+    {
+      "path": "ATTEMPT.part021.bin",
+      "bytes": 262144,
+      "sha256": "963d313a2ba2a6f20cfeb07c333b9076b412db576c894d512d2dfc5abb3b9488"
+    },
+    {
+      "path": "ATTEMPT.part022.bin",
+      "bytes": 262144,
+      "sha256": "60201aea2e05ba804c8412cb4a4011c370de3932b1ced10c52dcca727b6ffdcd"
+    },
+    {
+      "path": "ATTEMPT.part023.bin",
+      "bytes": 262144,
+      "sha256": "d1c2cfe1e246914eb5895836bdae79e77436b5af776335f00598adb099b4409d"
+    },
+    {
+      "path": "ATTEMPT.part024.bin",
+      "bytes": 262144,
+      "sha256": "26eaeb2fd3664d1b9093a5be24fc7c8a63757fdd53d2edd8b2fe873f79f4c171"
+    },
+    {
+      "path": "ATTEMPT.part025.bin",
+      "bytes": 262144,
+      "sha256": "6127319b811fc7252e64ce342059afbb73c38eeabd7bd2027d111a5ee878172c"
+    },
+    {
+      "path": "ATTEMPT.part026.bin",
+      "bytes": 262144,
+      "sha256": "08f8590b0329877a983e3886e2e740080c2dd59ea725d925a469db3082f39877"
+    },
+    {
+      "path": "ATTEMPT.part027.bin",
+      "bytes": 262144,
+      "sha256": "4affbae30ceba348ccc6cc70416189fe243c2e4f8c4417d88e91aa953e0c501f"
+    },
+    {
+      "path": "ATTEMPT.part028.bin",
+      "bytes": 262144,
+      "sha256": "129823fd8d8c9af8b646f2c1a4907fa34545ed1321ad5e1c0a08d077027012bf"
+    },
+    {
+      "path": "ATTEMPT.part029.bin",
+      "bytes": 262144,
+      "sha256": "6728dd6ea6840b466e77aebf5cb296599e9fe67792d9289ad8272104372c1526"
+    },
+    {
+      "path": "ATTEMPT.part030.bin",
+      "bytes": 262144,
+      "sha256": "bc4c2ce06c16e7b38f23d7214cedf29faef9133d91380d574654b9c30cc8b455"
+    },
+    {
+      "path": "ATTEMPT.part031.bin",
+      "bytes": 262144,
+      "sha256": "a2f71a09ce7566b0ffa8ec52d00a7cc8f793ede1da625bc9d5d0a7af91060eb8"
+    },
+    {
+      "path": "ATTEMPT.part032.bin",
+      "bytes": 262144,
+      "sha256": "da815acb7fbe56e890cc56430ac75d4e74f9a398e7517c1f70d447149a06daa9"
+    },
+    {
+      "path": "ATTEMPT.part033.bin",
+      "bytes": 262144,
+      "sha256": "d747b502311ace0c86a4bf426569d0b5069bf15924b58720c6be0a96d2f4a80b"
+    },
+    {
+      "path": "ATTEMPT.part034.bin",
+      "bytes": 262144,
+      "sha256": "efc0ec1bb57eb4bcbc2ca3fea65381f82100aaa7a0cdaa54ef71f2e73c039e3d"
+    },
+    {
+      "path": "ATTEMPT.part035.bin",
+      "bytes": 262144,
+      "sha256": "4d77afa71e65c4a2e6f32416bc40014c3ec9143e91bd8bd152f0b79b0940cb6e"
+    },
+    {
+      "path": "ATTEMPT.part036.bin",
+      "bytes": 262144,
+      "sha256": "cfd4db43729669bf396e86a0b24b4a87db0ab1bb181c6af44ce29030568b6ed2"
+    },
+    {
+      "path": "ATTEMPT.part037.bin",
+      "bytes": 262144,
+      "sha256": "51d2b33aecb5da11fa01682524033855f86813fac16f40b82e00e56c23b343fa"
+    },
+    {
+      "path": "ATTEMPT.part038.bin",
+      "bytes": 262144,
+      "sha256": "32335136ed3b73e452638a870c4740ad613128d36075f05ec6fd7ae23767060c"
+    },
+    {
+      "path": "ATTEMPT.part039.bin",
+      "bytes": 262144,
+      "sha256": "0823adf635d5f21d89f663e4861227161e41f3bba4c7d5297c36bb86eed7fd0f"
+    },
+    {
+      "path": "ATTEMPT.part040.bin",
+      "bytes": 262144,
+      "sha256": "3df5956386b40a52d2e01740ca7342248cbd027b96a1d5414e9c0fe7887c5236"
+    },
+    {
+      "path": "ATTEMPT.part041.bin",
+      "bytes": 262144,
+      "sha256": "d804e2a8b9c6752f597c1b65e0715fa12a007f430c467b585ebf6fd825ed7332"
+    },
+    {
+      "path": "ATTEMPT.part042.bin",
+      "bytes": 262144,
+      "sha256": "89a607ee79446e8d0dffb9eaa50e00095ce70b7dbfbaf18e48534da76c5f0962"
+    },
+    {
+      "path": "ATTEMPT.part043.bin",
+      "bytes": 262144,
+      "sha256": "e92ff2fba84c40dcd5384134ea8973e6cecc0756254b39a08e4deb5d4ced7f82"
+    },
+    {
+      "path": "ATTEMPT.part044.bin",
+      "bytes": 262144,
+      "sha256": "f189921d57923ffaf763005de84700a3186c289646c6122d14401919b41f4d8e"
+    },
+    {
+      "path": "ATTEMPT.part045.bin",
+      "bytes": 262144,
+      "sha256": "b575083efef5b1d01664ba6eb9cb90c86cc7db90cc597cbfab488cf03f5404d6"
+    },
+    {
+      "path": "ATTEMPT.part046.bin",
+      "bytes": 262144,
+      "sha256": "a0c55570d8d85da9dd6a4f0bb3c9a9e6c93a11a557430ffc4f774fd27db13fdf"
+    },
+    {
+      "path": "ATTEMPT.part047.bin",
+      "bytes": 262144,
+      "sha256": "a19b21e323e1857a61dffc3b07f2feaa4a016bf0345b882da5e499016a4e318b"
+    },
+    {
+      "path": "ATTEMPT.part048.bin",
+      "bytes": 101976,
+      "sha256": "1a97c7976e2f438d8051f07933b030d7651d8f6c6d9eebb16cd512efa9a729da"
+    }
+  ],
+  "all_members_and_parts_verified": true,
+  "includes_initial_and_failure_adapter_optimizer": true,
+  "base_model_cache_credentials_excluded": true,
+  "original_files_preserved": true,
+  "worker_context_files_are_existing_CPU_evidence_not_new_experiments": true,
+  "restore": "Use finite_menu_training_worker_20261115_v2/reassemble_cpu_logs.py publication --out NEW.zip"
+}

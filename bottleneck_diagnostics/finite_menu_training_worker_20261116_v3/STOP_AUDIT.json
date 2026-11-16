@@ -1,0 +1,44 @@
+{
+  "status": "PASS_READ_ONLY_NUMERICAL_FAILURE_AND_PRESERVATION_AUDIT",
+  "source_pins_unchanged": 289,
+  "previous_published_files_preserved": 54,
+  "previous_adapter_states_preserved": 2,
+  "gate_status": "FAIL_GRADIENT_CONSISTENCY_TWO_THRESHOLDS",
+  "actual_counters": {
+    "Executor_requests": 0,
+    "Proposer_teacher_forwards": 14,
+    "parameter_backwards": 2,
+    "updates": 0,
+    "Executor_output_tokens": 0,
+    "root_forwards": 14,
+    "root_fed_tokens": 5696
+  },
+  "actual_train_groups": 0,
+  "duplicate_action_ratio": null,
+  "zero_advantage_ratio": null,
+  "ratio_missing_reason": "No actual training group; denominator zero.",
+  "query_gold_reads": 0,
+  "owned_cleanup_confirmed": true,
+  "raw_tensors_preserved": {
+    "initial_adapter.pt": {
+      "bytes": 6470991,
+      "sha256": "1a8ad24fe052f6977a5d41948629c0865a5405a1ed636700997dda16dd957929"
+    },
+    "failure_adapter_optimizer.pt": {
+      "bytes": 6472939,
+      "sha256": "980f6349507e4e0a176464577f9339b2a7235e6acbcdff8a8809cfef9f44dd98"
+    },
+    "independent_A1_gradient.pt": {
+      "bytes": 6424281,
+      "sha256": "08f1de7cd1166f241adb3bd75ab3db1d10801178642dc61ce65df276d939c649"
+    },
+    "independent_A2_gradient.pt": {
+      "bytes": 6424281,
+      "sha256": "f7f7956ceeb7683a2b8bb64a4c4d58da9269e305e7f7476427b6d88f8b243aab"
+    }
+  },
+  "no_extra_model_operation_for_this_audit": true,
+  "call_schedule_caveat": "A1 includes four unused no-grad menu forwards after its two selected grad forwards; A2 has only the two selected forwards. Same selected inputs/energies/scalar/parameters/RNG, but not byte-identical whole call schedules.",
+  "final_base_quantization_hash_check_missing": true,
+  "fresh_final_host_snapshot_missing_on_failure": true
+}

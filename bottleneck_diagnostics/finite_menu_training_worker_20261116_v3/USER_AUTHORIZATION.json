@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "kind": "USER_FINITE_MENU_RLOO_DECOUPLED_GATE_DISTINCT_IS_V3",
+  "scope_sha256": "57c22d100347c864d051794e1a07843e32d8bf9650bb1a27dcea3a94e1f40fe8",
+  "human_message_reference": {
+    "source_thread_id": "01a1d340-7fed-7a21-84ca-544dd438c3f7",
+    "instruction": "\u5148\u628a\u771f\u5b9e\u6a21\u578b\u6570\u503c\u68c0\u67e5\u548c\u975e\u96f6\u5956\u52b1\u4fe1\u53f7\u5206\u5f00\uff0c\u518d\u5904\u7406\u91cd\u590d\u91c7\u6837\uff1b\u68c0\u67e5\u901a\u8fc7\u540e\u5355seed\u6700\u591a16\u6b65\uff0c\u539f\u9884\u7b97\u5185\uff0c\u5931\u8d25\u505c\u6b62\u4e0d\u91cd\u8bd5",
+    "new_attempt_after_previous_terminal": true
+  }
+}

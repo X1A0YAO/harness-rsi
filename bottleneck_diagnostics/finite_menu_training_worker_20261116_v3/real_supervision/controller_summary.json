@@ -1,0 +1,13 @@
+{
+  "status": "STOP_NO_RETRY",
+  "mode": "REAL",
+  "scope_sha256": "57c22d100347c864d051794e1a07843e32d8bf9650bb1a27dcea3a94e1f40fe8",
+  "supervisor_status": "STOP_WORKER_EXIT",
+  "final_host_query_attempts": 0,
+  "query_timeout_seconds": null,
+  "fresh_final_telemetry": false,
+  "retries": 0,
+  "failure_phase": "worker_validation",
+  "error": "StopCloseout('WORKER_OR_CLEANUP_NOT_COMPLETE')",
+  "observed_monotonic": 206.403821852
+}
