@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_role_cpu_20261116_v2/fm_worker.py", line 75, in <module>
+    main()
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_role_cpu_20261116_v2/fm_worker.py", line 71, in main
+    run(args.scope, args.authorization, args.deadline)
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_role_cpu_20261116_v2/fm_worker.py", line 12, in run
+    scope = fixture_scope(read(scope_path)) if _cpu_fixture else authority(scope_path, auth_path)
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_role_cpu_20261116_v2/fm_common.py", line 69, in authority
+    raise PermissionError('Separate explicit evaluation approval required')
+PermissionError: Separate explicit evaluation approval required

@@ -1,0 +1,9 @@
+# PEFT冻结角色修复：仅CPU检查
+
+本轮最新用户指令授权修复及实际依赖CPU集成，不授权恢复64题评价。新目录不含approved授权、REAL scope或reservation。复制的RUN_PLAN.md仅是旧评价设计参考，其历史执行授权已结束，不能用于启动本版本。
+
+FrozenEvaluationRoles仅用于冻结评价。在角色入口及每次forward校验全部参数requires_grad=False、grad=None；整个角色在no_grad下执行。PEFT禁用/重新启用adapter上下文退出后，finally再次冻结，正常与异常退出都覆盖；保留旧Proposer严格确定性和Executor eval/禁用adapter语义。训练使用的旧Roles不修改。
+
+实际已安装PEFT、Torch、Transformers接口在随机两个Linear层的CPU夹具中测试，不加载Qwen或保存的adapter。真实PeftModelForCausalLM和LoRA层将覆盖旧角色负对照、32次Executor后恢复、192次Proposer评分、异常/嵌套/非法forward、两份CPU夹具参数切换的Executor不变与Proposer变化。禁止CUDA、backward、optimizer、文件权重读取及网络。
+
+本次不能证明NF4/CUDA或真实Qwen端到端通过。复制相同64题资产仅为保留冻结方案；CPU检查不执行新64题模型评价。审核后仍需另一次明确评价授权。

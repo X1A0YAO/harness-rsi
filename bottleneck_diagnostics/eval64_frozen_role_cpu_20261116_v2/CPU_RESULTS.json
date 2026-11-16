@@ -1,0 +1,3037 @@
+{
+  "status": "PASS_ACTUAL_PEFT_FROZEN_ROLE_CPU",
+  "checks": [
+    "CUDA_hidden",
+    "actual_causal_LM_PEFT_wrapper",
+    "actual_PEFT_LoRA_layers",
+    "old_role_reproduces_active_adapter_trainability",
+    "hook_no_grad_frozen_0",
+    "Executor_no_graph_0",
+    "outside_owner_cleared_1",
+    "outside_flags_frozen_1",
+    "outside_determinism_restored_1",
+    "hook_no_grad_frozen_1",
+    "Executor_no_graph_1",
+    "outside_owner_cleared_2",
+    "outside_flags_frozen_2",
+    "outside_determinism_restored_2",
+    "hook_no_grad_frozen_2",
+    "Executor_no_graph_2",
+    "outside_owner_cleared_3",
+    "outside_flags_frozen_3",
+    "outside_determinism_restored_3",
+    "hook_no_grad_frozen_3",
+    "Executor_no_graph_3",
+    "outside_owner_cleared_4",
+    "outside_flags_frozen_4",
+    "outside_determinism_restored_4",
+    "hook_no_grad_frozen_4",
+    "Executor_no_graph_4",
+    "outside_owner_cleared_5",
+    "outside_flags_frozen_5",
+    "outside_determinism_restored_5",
+    "hook_no_grad_frozen_5",
+    "Executor_no_graph_5",
+    "outside_owner_cleared_6",
+    "outside_flags_frozen_6",
+    "outside_determinism_restored_6",
+    "hook_no_grad_frozen_6",
+    "Executor_no_graph_6",
+    "outside_owner_cleared_7",
+    "outside_flags_frozen_7",
+    "outside_determinism_restored_7",
+    "hook_no_grad_frozen_7",
+    "Executor_no_graph_7",
+    "outside_owner_cleared_8",
+    "outside_flags_frozen_8",
+    "outside_determinism_restored_8",
+    "hook_no_grad_frozen_8",
+    "Executor_no_graph_8",
+    "outside_owner_cleared_9",
+    "outside_flags_frozen_9",
+    "outside_determinism_restored_9",
+    "hook_no_grad_frozen_9",
+    "Executor_no_graph_9",
+    "outside_owner_cleared_10",
+    "outside_flags_frozen_10",
+    "outside_determinism_restored_10",
+    "hook_no_grad_frozen_10",
+    "Executor_no_graph_10",
+    "outside_owner_cleared_11",
+    "outside_flags_frozen_11",
+    "outside_determinism_restored_11",
+    "hook_no_grad_frozen_11",
+    "Executor_no_graph_11",
+    "outside_owner_cleared_12",
+    "outside_flags_frozen_12",
+    "outside_determinism_restored_12",
+    "hook_no_grad_frozen_12",
+    "Executor_no_graph_12",
+    "outside_owner_cleared_13",
+    "outside_flags_frozen_13",
+    "outside_determinism_restored_13",
+    "hook_no_grad_frozen_13",
+    "Executor_no_graph_13",
+    "outside_owner_cleared_14",
+    "outside_flags_frozen_14",
+    "outside_determinism_restored_14",
+    "hook_no_grad_frozen_14",
+    "Executor_no_graph_14",
+    "outside_owner_cleared_15",
+    "outside_flags_frozen_15",
+    "outside_determinism_restored_15",
+    "hook_no_grad_frozen_15",
+    "Executor_no_graph_15",
+    "outside_owner_cleared_16",
+    "outside_flags_frozen_16",
+    "outside_determinism_restored_16",
+    "hook_no_grad_frozen_16",
+    "Executor_no_graph_16",
+    "outside_owner_cleared_17",
+    "outside_flags_frozen_17",
+    "outside_determinism_restored_17",
+    "hook_no_grad_frozen_17",
+    "Executor_no_graph_17",
+    "outside_owner_cleared_18",
+    "outside_flags_frozen_18",
+    "outside_determinism_restored_18",
+    "hook_no_grad_frozen_18",
+    "Executor_no_graph_18",
+    "outside_owner_cleared_19",
+    "outside_flags_frozen_19",
+    "outside_determinism_restored_19",
+    "hook_no_grad_frozen_19",
+    "Executor_no_graph_19",
+    "outside_owner_cleared_20",
+    "outside_flags_frozen_20",
+    "outside_determinism_restored_20",
+    "hook_no_grad_frozen_20",
+    "Executor_no_graph_20",
+    "outside_owner_cleared_21",
+    "outside_flags_frozen_21",
+    "outside_determinism_restored_21",
+    "hook_no_grad_frozen_21",
+    "Executor_no_graph_21",
+    "outside_owner_cleared_22",
+    "outside_flags_frozen_22",
+    "outside_determinism_restored_22",
+    "hook_no_grad_frozen_22",
+    "Executor_no_graph_22",
+    "outside_owner_cleared_23",
+    "outside_flags_frozen_23",
+    "outside_determinism_restored_23",
+    "hook_no_grad_frozen_23",
+    "Executor_no_graph_23",
+    "outside_owner_cleared_24",
+    "outside_flags_frozen_24",
+    "outside_determinism_restored_24",
+    "hook_no_grad_frozen_24",
+    "Executor_no_graph_24",
+    "outside_owner_cleared_25",
+    "outside_flags_frozen_25",
+    "outside_determinism_restored_25",
+    "hook_no_grad_frozen_25",
+    "Executor_no_graph_25",
+    "outside_owner_cleared_26",
+    "outside_flags_frozen_26",
+    "outside_determinism_restored_26",
+    "hook_no_grad_frozen_26",
+    "Executor_no_graph_26",
+    "outside_owner_cleared_27",
+    "outside_flags_frozen_27",
+    "outside_determinism_restored_27",
+    "hook_no_grad_frozen_27",
+    "Executor_no_graph_27",
+    "outside_owner_cleared_28",
+    "outside_flags_frozen_28",
+    "outside_determinism_restored_28",
+    "hook_no_grad_frozen_28",
+    "Executor_no_graph_28",
+    "outside_owner_cleared_29",
+    "outside_flags_frozen_29",
+    "outside_determinism_restored_29",
+    "hook_no_grad_frozen_29",
+    "Executor_no_graph_29",
+    "outside_owner_cleared_30",
+    "outside_flags_frozen_30",
+    "outside_determinism_restored_30",
+    "hook_no_grad_frozen_30",
+    "Executor_no_graph_30",
+    "outside_owner_cleared_31",
+    "outside_flags_frozen_31",
+    "outside_determinism_restored_31",
+    "hook_no_grad_frozen_31",
+    "Executor_no_graph_31",
+    "outside_owner_cleared_32",
+    "outside_flags_frozen_32",
+    "outside_determinism_restored_32",
+    "restore_after32_Executor_roles_passes",
+    "hook_no_grad_frozen_32",
+    "Proposer_no_graph_0",
+    "outside_owner_cleared_33",
+    "outside_flags_frozen_33",
+    "outside_determinism_restored_33",
+    "hook_no_grad_frozen_33",
+    "Proposer_no_graph_1",
+    "outside_owner_cleared_34",
+    "outside_flags_frozen_34",
+    "outside_determinism_restored_34",
+    "hook_no_grad_frozen_34",
+    "Proposer_no_graph_2",
+    "outside_owner_cleared_35",
+    "outside_flags_frozen_35",
+    "outside_determinism_restored_35",
+    "hook_no_grad_frozen_35",
+    "Proposer_no_graph_3",
+    "outside_owner_cleared_36",
+    "outside_flags_frozen_36",
+    "outside_determinism_restored_36",
+    "hook_no_grad_frozen_36",
+    "Proposer_no_graph_4",
+    "outside_owner_cleared_37",
+    "outside_flags_frozen_37",
+    "outside_determinism_restored_37",
+    "hook_no_grad_frozen_37",
+    "Proposer_no_graph_5",
+    "outside_owner_cleared_38",
+    "outside_flags_frozen_38",
+    "outside_determinism_restored_38",
+    "hook_no_grad_frozen_38",
+    "Proposer_no_graph_6",
+    "outside_owner_cleared_39",
+    "outside_flags_frozen_39",
+    "outside_determinism_restored_39",
+    "hook_no_grad_frozen_39",
+    "Proposer_no_graph_7",
+    "outside_owner_cleared_40",
+    "outside_flags_frozen_40",
+    "outside_determinism_restored_40",
+    "hook_no_grad_frozen_40",
+    "Proposer_no_graph_8",
+    "outside_owner_cleared_41",
+    "outside_flags_frozen_41",
+    "outside_determinism_restored_41",
+    "hook_no_grad_frozen_41",
+    "Proposer_no_graph_9",
+    "outside_owner_cleared_42",
+    "outside_flags_frozen_42",
+    "outside_determinism_restored_42",
+    "hook_no_grad_frozen_42",
+    "Proposer_no_graph_10",
+    "outside_owner_cleared_43",
+    "outside_flags_frozen_43",
+    "outside_determinism_restored_43",
+    "hook_no_grad_frozen_43",
+    "Proposer_no_graph_11",
+    "outside_owner_cleared_44",
+    "outside_flags_frozen_44",
+    "outside_determinism_restored_44",
+    "hook_no_grad_frozen_44",
+    "Proposer_no_graph_12",
+    "outside_owner_cleared_45",
+    "outside_flags_frozen_45",
+    "outside_determinism_restored_45",
+    "hook_no_grad_frozen_45",
+    "Proposer_no_graph_13",
+    "outside_owner_cleared_46",
+    "outside_flags_frozen_46",
+    "outside_determinism_restored_46",
+    "hook_no_grad_frozen_46",
+    "Proposer_no_graph_14",
+    "outside_owner_cleared_47",
+    "outside_flags_frozen_47",
+    "outside_determinism_restored_47",
+    "hook_no_grad_frozen_47",
+    "Proposer_no_graph_15",
+    "outside_owner_cleared_48",
+    "outside_flags_frozen_48",
+    "outside_determinism_restored_48",
+    "hook_no_grad_frozen_48",
+    "Proposer_no_graph_16",
+    "outside_owner_cleared_49",
+    "outside_flags_frozen_49",
+    "outside_determinism_restored_49",
+    "hook_no_grad_frozen_49",
+    "Proposer_no_graph_17",
+    "outside_owner_cleared_50",
+    "outside_flags_frozen_50",
+    "outside_determinism_restored_50",
+    "hook_no_grad_frozen_50",
+    "Proposer_no_graph_18",
+    "outside_owner_cleared_51",
+    "outside_flags_frozen_51",
+    "outside_determinism_restored_51",
+    "hook_no_grad_frozen_51",
+    "Proposer_no_graph_19",
+    "outside_owner_cleared_52",
+    "outside_flags_frozen_52",
+    "outside_determinism_restored_52",
+    "hook_no_grad_frozen_52",
+    "Proposer_no_graph_20",
+    "outside_owner_cleared_53",
+    "outside_flags_frozen_53",
+    "outside_determinism_restored_53",
+    "hook_no_grad_frozen_53",
+    "Proposer_no_graph_21",
+    "outside_owner_cleared_54",
+    "outside_flags_frozen_54",
+    "outside_determinism_restored_54",
+    "hook_no_grad_frozen_54",
+    "Proposer_no_graph_22",
+    "outside_owner_cleared_55",
+    "outside_flags_frozen_55",
+    "outside_determinism_restored_55",
+    "hook_no_grad_frozen_55",
+    "Proposer_no_graph_23",
+    "outside_owner_cleared_56",
+    "outside_flags_frozen_56",
+    "outside_determinism_restored_56",
+    "hook_no_grad_frozen_56",
+    "Proposer_no_graph_24",
+    "outside_owner_cleared_57",
+    "outside_flags_frozen_57",
+    "outside_determinism_restored_57",
+    "hook_no_grad_frozen_57",
+    "Proposer_no_graph_25",
+    "outside_owner_cleared_58",
+    "outside_flags_frozen_58",
+    "outside_determinism_restored_58",
+    "hook_no_grad_frozen_58",
+    "Proposer_no_graph_26",
+    "outside_owner_cleared_59",
+    "outside_flags_frozen_59",
+    "outside_determinism_restored_59",
+    "hook_no_grad_frozen_59",
+    "Proposer_no_graph_27",
+    "outside_owner_cleared_60",
+    "outside_flags_frozen_60",
+    "outside_determinism_restored_60",
+    "hook_no_grad_frozen_60",
+    "Proposer_no_graph_28",
+    "outside_owner_cleared_61",
+    "outside_flags_frozen_61",
+    "outside_determinism_restored_61",
+    "hook_no_grad_frozen_61",
+    "Proposer_no_graph_29",
+    "outside_owner_cleared_62",
+    "outside_flags_frozen_62",
+    "outside_determinism_restored_62",
+    "hook_no_grad_frozen_62",
+    "Proposer_no_graph_30",
+    "outside_owner_cleared_63",
+    "outside_flags_frozen_63",
+    "outside_determinism_restored_63",
+    "hook_no_grad_frozen_63",
+    "Proposer_no_graph_31",
+    "outside_owner_cleared_64",
+    "outside_flags_frozen_64",
+    "outside_determinism_restored_64",
+    "hook_no_grad_frozen_64",
+    "Proposer_no_graph_32",
+    "outside_owner_cleared_65",
+    "outside_flags_frozen_65",
+    "outside_determinism_restored_65",
+    "hook_no_grad_frozen_65",
+    "Proposer_no_graph_33",
+    "outside_owner_cleared_66",
+    "outside_flags_frozen_66",
+    "outside_determinism_restored_66",
+    "hook_no_grad_frozen_66",
+    "Proposer_no_graph_34",
+    "outside_owner_cleared_67",
+    "outside_flags_frozen_67",
+    "outside_determinism_restored_67",
+    "hook_no_grad_frozen_67",
+    "Proposer_no_graph_35",
+    "outside_owner_cleared_68",
+    "outside_flags_frozen_68",
+    "outside_determinism_restored_68",
+    "hook_no_grad_frozen_68",
+    "Proposer_no_graph_36",
+    "outside_owner_cleared_69",
+    "outside_flags_frozen_69",
+    "outside_determinism_restored_69",
+    "hook_no_grad_frozen_69",
+    "Proposer_no_graph_37",
+    "outside_owner_cleared_70",
+    "outside_flags_frozen_70",
+    "outside_determinism_restored_70",
+    "hook_no_grad_frozen_70",
+    "Proposer_no_graph_38",
+    "outside_owner_cleared_71",
+    "outside_flags_frozen_71",
+    "outside_determinism_restored_71",
+    "hook_no_grad_frozen_71",
+    "Proposer_no_graph_39",
+    "outside_owner_cleared_72",
+    "outside_flags_frozen_72",
+    "outside_determinism_restored_72",
+    "hook_no_grad_frozen_72",
+    "Proposer_no_graph_40",
+    "outside_owner_cleared_73",
+    "outside_flags_frozen_73",
+    "outside_determinism_restored_73",
+    "hook_no_grad_frozen_73",
+    "Proposer_no_graph_41",
+    "outside_owner_cleared_74",
+    "outside_flags_frozen_74",
+    "outside_determinism_restored_74",
+    "hook_no_grad_frozen_74",
+    "Proposer_no_graph_42",
+    "outside_owner_cleared_75",
+    "outside_flags_frozen_75",
+    "outside_determinism_restored_75",
+    "hook_no_grad_frozen_75",
+    "Proposer_no_graph_43",
+    "outside_owner_cleared_76",
+    "outside_flags_frozen_76",
+    "outside_determinism_restored_76",
+    "hook_no_grad_frozen_76",
+    "Proposer_no_graph_44",
+    "outside_owner_cleared_77",
+    "outside_flags_frozen_77",
+    "outside_determinism_restored_77",
+    "hook_no_grad_frozen_77",
+    "Proposer_no_graph_45",
+    "outside_owner_cleared_78",
+    "outside_flags_frozen_78",
+    "outside_determinism_restored_78",
+    "hook_no_grad_frozen_78",
+    "Proposer_no_graph_46",
+    "outside_owner_cleared_79",
+    "outside_flags_frozen_79",
+    "outside_determinism_restored_79",
+    "hook_no_grad_frozen_79",
+    "Proposer_no_graph_47",
+    "outside_owner_cleared_80",
+    "outside_flags_frozen_80",
+    "outside_determinism_restored_80",
+    "hook_no_grad_frozen_80",
+    "Proposer_no_graph_48",
+    "outside_owner_cleared_81",
+    "outside_flags_frozen_81",
+    "outside_determinism_restored_81",
+    "hook_no_grad_frozen_81",
+    "Proposer_no_graph_49",
+    "outside_owner_cleared_82",
+    "outside_flags_frozen_82",
+    "outside_determinism_restored_82",
+    "hook_no_grad_frozen_82",
+    "Proposer_no_graph_50",
+    "outside_owner_cleared_83",
+    "outside_flags_frozen_83",
+    "outside_determinism_restored_83",
+    "hook_no_grad_frozen_83",
+    "Proposer_no_graph_51",
+    "outside_owner_cleared_84",
+    "outside_flags_frozen_84",
+    "outside_determinism_restored_84",
+    "hook_no_grad_frozen_84",
+    "Proposer_no_graph_52",
+    "outside_owner_cleared_85",
+    "outside_flags_frozen_85",
+    "outside_determinism_restored_85",
+    "hook_no_grad_frozen_85",
+    "Proposer_no_graph_53",
+    "outside_owner_cleared_86",
+    "outside_flags_frozen_86",
+    "outside_determinism_restored_86",
+    "hook_no_grad_frozen_86",
+    "Proposer_no_graph_54",
+    "outside_owner_cleared_87",
+    "outside_flags_frozen_87",
+    "outside_determinism_restored_87",
+    "hook_no_grad_frozen_87",
+    "Proposer_no_graph_55",
+    "outside_owner_cleared_88",
+    "outside_flags_frozen_88",
+    "outside_determinism_restored_88",
+    "hook_no_grad_frozen_88",
+    "Proposer_no_graph_56",
+    "outside_owner_cleared_89",
+    "outside_flags_frozen_89",
+    "outside_determinism_restored_89",
+    "hook_no_grad_frozen_89",
+    "Proposer_no_graph_57",
+    "outside_owner_cleared_90",
+    "outside_flags_frozen_90",
+    "outside_determinism_restored_90",
+    "hook_no_grad_frozen_90",
+    "Proposer_no_graph_58",
+    "outside_owner_cleared_91",
+    "outside_flags_frozen_91",
+    "outside_determinism_restored_91",
+    "hook_no_grad_frozen_91",
+    "Proposer_no_graph_59",
+    "outside_owner_cleared_92",
+    "outside_flags_frozen_92",
+    "outside_determinism_restored_92",
+    "hook_no_grad_frozen_92",
+    "Proposer_no_graph_60",
+    "outside_owner_cleared_93",
+    "outside_flags_frozen_93",
+    "outside_determinism_restored_93",
+    "hook_no_grad_frozen_93",
+    "Proposer_no_graph_61",
+    "outside_owner_cleared_94",
+    "outside_flags_frozen_94",
+    "outside_determinism_restored_94",
+    "hook_no_grad_frozen_94",
+    "Proposer_no_graph_62",
+    "outside_owner_cleared_95",
+    "outside_flags_frozen_95",
+    "outside_determinism_restored_95",
+    "hook_no_grad_frozen_95",
+    "Proposer_no_graph_63",
+    "outside_owner_cleared_96",
+    "outside_flags_frozen_96",
+    "outside_determinism_restored_96",
+    "hook_no_grad_frozen_96",
+    "Proposer_no_graph_64",
+    "outside_owner_cleared_97",
+    "outside_flags_frozen_97",
+    "outside_determinism_restored_97",
+    "hook_no_grad_frozen_97",
+    "Proposer_no_graph_65",
+    "outside_owner_cleared_98",
+    "outside_flags_frozen_98",
+    "outside_determinism_restored_98",
+    "hook_no_grad_frozen_98",
+    "Proposer_no_graph_66",
+    "outside_owner_cleared_99",
+    "outside_flags_frozen_99",
+    "outside_determinism_restored_99",
+    "hook_no_grad_frozen_99",
+    "Proposer_no_graph_67",
+    "outside_owner_cleared_100",
+    "outside_flags_frozen_100",
+    "outside_determinism_restored_100",
+    "hook_no_grad_frozen_100",
+    "Proposer_no_graph_68",
+    "outside_owner_cleared_101",
+    "outside_flags_frozen_101",
+    "outside_determinism_restored_101",
+    "hook_no_grad_frozen_101",
+    "Proposer_no_graph_69",
+    "outside_owner_cleared_102",
+    "outside_flags_frozen_102",
+    "outside_determinism_restored_102",
+    "hook_no_grad_frozen_102",
+    "Proposer_no_graph_70",
+    "outside_owner_cleared_103",
+    "outside_flags_frozen_103",
+    "outside_determinism_restored_103",
+    "hook_no_grad_frozen_103",
+    "Proposer_no_graph_71",
+    "outside_owner_cleared_104",
+    "outside_flags_frozen_104",
+    "outside_determinism_restored_104",
+    "hook_no_grad_frozen_104",
+    "Proposer_no_graph_72",
+    "outside_owner_cleared_105",
+    "outside_flags_frozen_105",
+    "outside_determinism_restored_105",
+    "hook_no_grad_frozen_105",
+    "Proposer_no_graph_73",
+    "outside_owner_cleared_106",
+    "outside_flags_frozen_106",
+    "outside_determinism_restored_106",
+    "hook_no_grad_frozen_106",
+    "Proposer_no_graph_74",
+    "outside_owner_cleared_107",
+    "outside_flags_frozen_107",
+    "outside_determinism_restored_107",
+    "hook_no_grad_frozen_107",
+    "Proposer_no_graph_75",
+    "outside_owner_cleared_108",
+    "outside_flags_frozen_108",
+    "outside_determinism_restored_108",
+    "hook_no_grad_frozen_108",
+    "Proposer_no_graph_76",
+    "outside_owner_cleared_109",
+    "outside_flags_frozen_109",
+    "outside_determinism_restored_109",
+    "hook_no_grad_frozen_109",
+    "Proposer_no_graph_77",
+    "outside_owner_cleared_110",
+    "outside_flags_frozen_110",
+    "outside_determinism_restored_110",
+    "hook_no_grad_frozen_110",
+    "Proposer_no_graph_78",
+    "outside_owner_cleared_111",
+    "outside_flags_frozen_111",
+    "outside_determinism_restored_111",
+    "hook_no_grad_frozen_111",
+    "Proposer_no_graph_79",
+    "outside_owner_cleared_112",
+    "outside_flags_frozen_112",
+    "outside_determinism_restored_112",
+    "hook_no_grad_frozen_112",
+    "Proposer_no_graph_80",
+    "outside_owner_cleared_113",
+    "outside_flags_frozen_113",
+    "outside_determinism_restored_113",
+    "hook_no_grad_frozen_113",
+    "Proposer_no_graph_81",
+    "outside_owner_cleared_114",
+    "outside_flags_frozen_114",
+    "outside_determinism_restored_114",
+    "hook_no_grad_frozen_114",
+    "Proposer_no_graph_82",
+    "outside_owner_cleared_115",
+    "outside_flags_frozen_115",
+    "outside_determinism_restored_115",
+    "hook_no_grad_frozen_115",
+    "Proposer_no_graph_83",
+    "outside_owner_cleared_116",
+    "outside_flags_frozen_116",
+    "outside_determinism_restored_116",
+    "hook_no_grad_frozen_116",
+    "Proposer_no_graph_84",
+    "outside_owner_cleared_117",
+    "outside_flags_frozen_117",
+    "outside_determinism_restored_117",
+    "hook_no_grad_frozen_117",
+    "Proposer_no_graph_85",
+    "outside_owner_cleared_118",
+    "outside_flags_frozen_118",
+    "outside_determinism_restored_118",
+    "hook_no_grad_frozen_118",
+    "Proposer_no_graph_86",
+    "outside_owner_cleared_119",
+    "outside_flags_frozen_119",
+    "outside_determinism_restored_119",
+    "hook_no_grad_frozen_119",
+    "Proposer_no_graph_87",
+    "outside_owner_cleared_120",
+    "outside_flags_frozen_120",
+    "outside_determinism_restored_120",
+    "hook_no_grad_frozen_120",
+    "Proposer_no_graph_88",
+    "outside_owner_cleared_121",
+    "outside_flags_frozen_121",
+    "outside_determinism_restored_121",
+    "hook_no_grad_frozen_121",
+    "Proposer_no_graph_89",
+    "outside_owner_cleared_122",
+    "outside_flags_frozen_122",
+    "outside_determinism_restored_122",
+    "hook_no_grad_frozen_122",
+    "Proposer_no_graph_90",
+    "outside_owner_cleared_123",
+    "outside_flags_frozen_123",
+    "outside_determinism_restored_123",
+    "hook_no_grad_frozen_123",
+    "Proposer_no_graph_91",
+    "outside_owner_cleared_124",
+    "outside_flags_frozen_124",
+    "outside_determinism_restored_124",
+    "hook_no_grad_frozen_124",
+    "Proposer_no_graph_92",
+    "outside_owner_cleared_125",
+    "outside_flags_frozen_125",
+    "outside_determinism_restored_125",
+    "hook_no_grad_frozen_125",
+    "Proposer_no_graph_93",
+    "outside_owner_cleared_126",
+    "outside_flags_frozen_126",
+    "outside_determinism_restored_126",
+    "hook_no_grad_frozen_126",
+    "Proposer_no_graph_94",
+    "outside_owner_cleared_127",
+    "outside_flags_frozen_127",
+    "outside_determinism_restored_127",
+    "hook_no_grad_frozen_127",
+    "Proposer_no_graph_95",
+    "outside_owner_cleared_128",
+    "outside_flags_frozen_128",
+    "outside_determinism_restored_128",
+    "hook_no_grad_frozen_128",
+    "Proposer_no_graph_96",
+    "outside_owner_cleared_129",
+    "outside_flags_frozen_129",
+    "outside_determinism_restored_129",
+    "hook_no_grad_frozen_129",
+    "Proposer_no_graph_97",
+    "outside_owner_cleared_130",
+    "outside_flags_frozen_130",
+    "outside_determinism_restored_130",
+    "hook_no_grad_frozen_130",
+    "Proposer_no_graph_98",
+    "outside_owner_cleared_131",
+    "outside_flags_frozen_131",
+    "outside_determinism_restored_131",
+    "hook_no_grad_frozen_131",
+    "Proposer_no_graph_99",
+    "outside_owner_cleared_132",
+    "outside_flags_frozen_132",
+    "outside_determinism_restored_132",
+    "hook_no_grad_frozen_132",
+    "Proposer_no_graph_100",
+    "outside_owner_cleared_133",
+    "outside_flags_frozen_133",
+    "outside_determinism_restored_133",
+    "hook_no_grad_frozen_133",
+    "Proposer_no_graph_101",
+    "outside_owner_cleared_134",
+    "outside_flags_frozen_134",
+    "outside_determinism_restored_134",
+    "hook_no_grad_frozen_134",
+    "Proposer_no_graph_102",
+    "outside_owner_cleared_135",
+    "outside_flags_frozen_135",
+    "outside_determinism_restored_135",
+    "hook_no_grad_frozen_135",
+    "Proposer_no_graph_103",
+    "outside_owner_cleared_136",
+    "outside_flags_frozen_136",
+    "outside_determinism_restored_136",
+    "hook_no_grad_frozen_136",
+    "Proposer_no_graph_104",
+    "outside_owner_cleared_137",
+    "outside_flags_frozen_137",
+    "outside_determinism_restored_137",
+    "hook_no_grad_frozen_137",
+    "Proposer_no_graph_105",
+    "outside_owner_cleared_138",
+    "outside_flags_frozen_138",
+    "outside_determinism_restored_138",
+    "hook_no_grad_frozen_138",
+    "Proposer_no_graph_106",
+    "outside_owner_cleared_139",
+    "outside_flags_frozen_139",
+    "outside_determinism_restored_139",
+    "hook_no_grad_frozen_139",
+    "Proposer_no_graph_107",
+    "outside_owner_cleared_140",
+    "outside_flags_frozen_140",
+    "outside_determinism_restored_140",
+    "hook_no_grad_frozen_140",
+    "Proposer_no_graph_108",
+    "outside_owner_cleared_141",
+    "outside_flags_frozen_141",
+    "outside_determinism_restored_141",
+    "hook_no_grad_frozen_141",
+    "Proposer_no_graph_109",
+    "outside_owner_cleared_142",
+    "outside_flags_frozen_142",
+    "outside_determinism_restored_142",
+    "hook_no_grad_frozen_142",
+    "Proposer_no_graph_110",
+    "outside_owner_cleared_143",
+    "outside_flags_frozen_143",
+    "outside_determinism_restored_143",
+    "hook_no_grad_frozen_143",
+    "Proposer_no_graph_111",
+    "outside_owner_cleared_144",
+    "outside_flags_frozen_144",
+    "outside_determinism_restored_144",
+    "hook_no_grad_frozen_144",
+    "Proposer_no_graph_112",
+    "outside_owner_cleared_145",
+    "outside_flags_frozen_145",
+    "outside_determinism_restored_145",
+    "hook_no_grad_frozen_145",
+    "Proposer_no_graph_113",
+    "outside_owner_cleared_146",
+    "outside_flags_frozen_146",
+    "outside_determinism_restored_146",
+    "hook_no_grad_frozen_146",
+    "Proposer_no_graph_114",
+    "outside_owner_cleared_147",
+    "outside_flags_frozen_147",
+    "outside_determinism_restored_147",
+    "hook_no_grad_frozen_147",
+    "Proposer_no_graph_115",
+    "outside_owner_cleared_148",
+    "outside_flags_frozen_148",
+    "outside_determinism_restored_148",
+    "hook_no_grad_frozen_148",
+    "Proposer_no_graph_116",
+    "outside_owner_cleared_149",
+    "outside_flags_frozen_149",
+    "outside_determinism_restored_149",
+    "hook_no_grad_frozen_149",
+    "Proposer_no_graph_117",
+    "outside_owner_cleared_150",
+    "outside_flags_frozen_150",
+    "outside_determinism_restored_150",
+    "hook_no_grad_frozen_150",
+    "Proposer_no_graph_118",
+    "outside_owner_cleared_151",
+    "outside_flags_frozen_151",
+    "outside_determinism_restored_151",
+    "hook_no_grad_frozen_151",
+    "Proposer_no_graph_119",
+    "outside_owner_cleared_152",
+    "outside_flags_frozen_152",
+    "outside_determinism_restored_152",
+    "hook_no_grad_frozen_152",
+    "Proposer_no_graph_120",
+    "outside_owner_cleared_153",
+    "outside_flags_frozen_153",
+    "outside_determinism_restored_153",
+    "hook_no_grad_frozen_153",
+    "Proposer_no_graph_121",
+    "outside_owner_cleared_154",
+    "outside_flags_frozen_154",
+    "outside_determinism_restored_154",
+    "hook_no_grad_frozen_154",
+    "Proposer_no_graph_122",
+    "outside_owner_cleared_155",
+    "outside_flags_frozen_155",
+    "outside_determinism_restored_155",
+    "hook_no_grad_frozen_155",
+    "Proposer_no_graph_123",
+    "outside_owner_cleared_156",
+    "outside_flags_frozen_156",
+    "outside_determinism_restored_156",
+    "hook_no_grad_frozen_156",
+    "Proposer_no_graph_124",
+    "outside_owner_cleared_157",
+    "outside_flags_frozen_157",
+    "outside_determinism_restored_157",
+    "hook_no_grad_frozen_157",
+    "Proposer_no_graph_125",
+    "outside_owner_cleared_158",
+    "outside_flags_frozen_158",
+    "outside_determinism_restored_158",
+    "hook_no_grad_frozen_158",
+    "Proposer_no_graph_126",
+    "outside_owner_cleared_159",
+    "outside_flags_frozen_159",
+    "outside_determinism_restored_159",
+    "hook_no_grad_frozen_159",
+    "Proposer_no_graph_127",
+    "outside_owner_cleared_160",
+    "outside_flags_frozen_160",
+    "outside_determinism_restored_160",
+    "hook_no_grad_frozen_160",
+    "Proposer_no_graph_128",
+    "outside_owner_cleared_161",
+    "outside_flags_frozen_161",
+    "outside_determinism_restored_161",
+    "hook_no_grad_frozen_161",
+    "Proposer_no_graph_129",
+    "outside_owner_cleared_162",
+    "outside_flags_frozen_162",
+    "outside_determinism_restored_162",
+    "hook_no_grad_frozen_162",
+    "Proposer_no_graph_130",
+    "outside_owner_cleared_163",
+    "outside_flags_frozen_163",
+    "outside_determinism_restored_163",
+    "hook_no_grad_frozen_163",
+    "Proposer_no_graph_131",
+    "outside_owner_cleared_164",
+    "outside_flags_frozen_164",
+    "outside_determinism_restored_164",
+    "hook_no_grad_frozen_164",
+    "Proposer_no_graph_132",
+    "outside_owner_cleared_165",
+    "outside_flags_frozen_165",
+    "outside_determinism_restored_165",
+    "hook_no_grad_frozen_165",
+    "Proposer_no_graph_133",
+    "outside_owner_cleared_166",
+    "outside_flags_frozen_166",
+    "outside_determinism_restored_166",
+    "hook_no_grad_frozen_166",
+    "Proposer_no_graph_134",
+    "outside_owner_cleared_167",
+    "outside_flags_frozen_167",
+    "outside_determinism_restored_167",
+    "hook_no_grad_frozen_167",
+    "Proposer_no_graph_135",
+    "outside_owner_cleared_168",
+    "outside_flags_frozen_168",
+    "outside_determinism_restored_168",
+    "hook_no_grad_frozen_168",
+    "Proposer_no_graph_136",
+    "outside_owner_cleared_169",
+    "outside_flags_frozen_169",
+    "outside_determinism_restored_169",
+    "hook_no_grad_frozen_169",
+    "Proposer_no_graph_137",
+    "outside_owner_cleared_170",
+    "outside_flags_frozen_170",
+    "outside_determinism_restored_170",
+    "hook_no_grad_frozen_170",
+    "Proposer_no_graph_138",
+    "outside_owner_cleared_171",
+    "outside_flags_frozen_171",
+    "outside_determinism_restored_171",
+    "hook_no_grad_frozen_171",
+    "Proposer_no_graph_139",
+    "outside_owner_cleared_172",
+    "outside_flags_frozen_172",
+    "outside_determinism_restored_172",
+    "hook_no_grad_frozen_172",
+    "Proposer_no_graph_140",
+    "outside_owner_cleared_173",
+    "outside_flags_frozen_173",
+    "outside_determinism_restored_173",
+    "hook_no_grad_frozen_173",
+    "Proposer_no_graph_141",
+    "outside_owner_cleared_174",
+    "outside_flags_frozen_174",
+    "outside_determinism_restored_174",
+    "hook_no_grad_frozen_174",
+    "Proposer_no_graph_142",
+    "outside_owner_cleared_175",
+    "outside_flags_frozen_175",
+    "outside_determinism_restored_175",
+    "hook_no_grad_frozen_175",
+    "Proposer_no_graph_143",
+    "outside_owner_cleared_176",
+    "outside_flags_frozen_176",
+    "outside_determinism_restored_176",
+    "hook_no_grad_frozen_176",
+    "Proposer_no_graph_144",
+    "outside_owner_cleared_177",
+    "outside_flags_frozen_177",
+    "outside_determinism_restored_177",
+    "hook_no_grad_frozen_177",
+    "Proposer_no_graph_145",
+    "outside_owner_cleared_178",
+    "outside_flags_frozen_178",
+    "outside_determinism_restored_178",
+    "hook_no_grad_frozen_178",
+    "Proposer_no_graph_146",
+    "outside_owner_cleared_179",
+    "outside_flags_frozen_179",
+    "outside_determinism_restored_179",
+    "hook_no_grad_frozen_179",
+    "Proposer_no_graph_147",
+    "outside_owner_cleared_180",
+    "outside_flags_frozen_180",
+    "outside_determinism_restored_180",
+    "hook_no_grad_frozen_180",
+    "Proposer_no_graph_148",
+    "outside_owner_cleared_181",
+    "outside_flags_frozen_181",
+    "outside_determinism_restored_181",
+    "hook_no_grad_frozen_181",
+    "Proposer_no_graph_149",
+    "outside_owner_cleared_182",
+    "outside_flags_frozen_182",
+    "outside_determinism_restored_182",
+    "hook_no_grad_frozen_182",
+    "Proposer_no_graph_150",
+    "outside_owner_cleared_183",
+    "outside_flags_frozen_183",
+    "outside_determinism_restored_183",
+    "hook_no_grad_frozen_183",
+    "Proposer_no_graph_151",
+    "outside_owner_cleared_184",
+    "outside_flags_frozen_184",
+    "outside_determinism_restored_184",
+    "hook_no_grad_frozen_184",
+    "Proposer_no_graph_152",
+    "outside_owner_cleared_185",
+    "outside_flags_frozen_185",
+    "outside_determinism_restored_185",
+    "hook_no_grad_frozen_185",
+    "Proposer_no_graph_153",
+    "outside_owner_cleared_186",
+    "outside_flags_frozen_186",
+    "outside_determinism_restored_186",
+    "hook_no_grad_frozen_186",
+    "Proposer_no_graph_154",
+    "outside_owner_cleared_187",
+    "outside_flags_frozen_187",
+    "outside_determinism_restored_187",
+    "hook_no_grad_frozen_187",
+    "Proposer_no_graph_155",
+    "outside_owner_cleared_188",
+    "outside_flags_frozen_188",
+    "outside_determinism_restored_188",
+    "hook_no_grad_frozen_188",
+    "Proposer_no_graph_156",
+    "outside_owner_cleared_189",
+    "outside_flags_frozen_189",
+    "outside_determinism_restored_189",
+    "hook_no_grad_frozen_189",
+    "Proposer_no_graph_157",
+    "outside_owner_cleared_190",
+    "outside_flags_frozen_190",
+    "outside_determinism_restored_190",
+    "hook_no_grad_frozen_190",
+    "Proposer_no_graph_158",
+    "outside_owner_cleared_191",
+    "outside_flags_frozen_191",
+    "outside_determinism_restored_191",
+    "hook_no_grad_frozen_191",
+    "Proposer_no_graph_159",
+    "outside_owner_cleared_192",
+    "outside_flags_frozen_192",
+    "outside_determinism_restored_192",
+    "hook_no_grad_frozen_192",
+    "Proposer_no_graph_160",
+    "outside_owner_cleared_193",
+    "outside_flags_frozen_193",
+    "outside_determinism_restored_193",
+    "hook_no_grad_frozen_193",
+    "Proposer_no_graph_161",
+    "outside_owner_cleared_194",
+    "outside_flags_frozen_194",
+    "outside_determinism_restored_194",
+    "hook_no_grad_frozen_194",
+    "Proposer_no_graph_162",
+    "outside_owner_cleared_195",
+    "outside_flags_frozen_195",
+    "outside_determinism_restored_195",
+    "hook_no_grad_frozen_195",
+    "Proposer_no_graph_163",
+    "outside_owner_cleared_196",
+    "outside_flags_frozen_196",
+    "outside_determinism_restored_196",
+    "hook_no_grad_frozen_196",
+    "Proposer_no_graph_164",
+    "outside_owner_cleared_197",
+    "outside_flags_frozen_197",
+    "outside_determinism_restored_197",
+    "hook_no_grad_frozen_197",
+    "Proposer_no_graph_165",
+    "outside_owner_cleared_198",
+    "outside_flags_frozen_198",
+    "outside_determinism_restored_198",
+    "hook_no_grad_frozen_198",
+    "Proposer_no_graph_166",
+    "outside_owner_cleared_199",
+    "outside_flags_frozen_199",
+    "outside_determinism_restored_199",
+    "hook_no_grad_frozen_199",
+    "Proposer_no_graph_167",
+    "outside_owner_cleared_200",
+    "outside_flags_frozen_200",
+    "outside_determinism_restored_200",
+    "hook_no_grad_frozen_200",
+    "Proposer_no_graph_168",
+    "outside_owner_cleared_201",
+    "outside_flags_frozen_201",
+    "outside_determinism_restored_201",
+    "hook_no_grad_frozen_201",
+    "Proposer_no_graph_169",
+    "outside_owner_cleared_202",
+    "outside_flags_frozen_202",
+    "outside_determinism_restored_202",
+    "hook_no_grad_frozen_202",
+    "Proposer_no_graph_170",
+    "outside_owner_cleared_203",
+    "outside_flags_frozen_203",
+    "outside_determinism_restored_203",
+    "hook_no_grad_frozen_203",
+    "Proposer_no_graph_171",
+    "outside_owner_cleared_204",
+    "outside_flags_frozen_204",
+    "outside_determinism_restored_204",
+    "hook_no_grad_frozen_204",
+    "Proposer_no_graph_172",
+    "outside_owner_cleared_205",
+    "outside_flags_frozen_205",
+    "outside_determinism_restored_205",
+    "hook_no_grad_frozen_205",
+    "Proposer_no_graph_173",
+    "outside_owner_cleared_206",
+    "outside_flags_frozen_206",
+    "outside_determinism_restored_206",
+    "hook_no_grad_frozen_206",
+    "Proposer_no_graph_174",
+    "outside_owner_cleared_207",
+    "outside_flags_frozen_207",
+    "outside_determinism_restored_207",
+    "hook_no_grad_frozen_207",
+    "Proposer_no_graph_175",
+    "outside_owner_cleared_208",
+    "outside_flags_frozen_208",
+    "outside_determinism_restored_208",
+    "hook_no_grad_frozen_208",
+    "Proposer_no_graph_176",
+    "outside_owner_cleared_209",
+    "outside_flags_frozen_209",
+    "outside_determinism_restored_209",
+    "hook_no_grad_frozen_209",
+    "Proposer_no_graph_177",
+    "outside_owner_cleared_210",
+    "outside_flags_frozen_210",
+    "outside_determinism_restored_210",
+    "hook_no_grad_frozen_210",
+    "Proposer_no_graph_178",
+    "outside_owner_cleared_211",
+    "outside_flags_frozen_211",
+    "outside_determinism_restored_211",
+    "hook_no_grad_frozen_211",
+    "Proposer_no_graph_179",
+    "outside_owner_cleared_212",
+    "outside_flags_frozen_212",
+    "outside_determinism_restored_212",
+    "hook_no_grad_frozen_212",
+    "Proposer_no_graph_180",
+    "outside_owner_cleared_213",
+    "outside_flags_frozen_213",
+    "outside_determinism_restored_213",
+    "hook_no_grad_frozen_213",
+    "Proposer_no_graph_181",
+    "outside_owner_cleared_214",
+    "outside_flags_frozen_214",
+    "outside_determinism_restored_214",
+    "hook_no_grad_frozen_214",
+    "Proposer_no_graph_182",
+    "outside_owner_cleared_215",
+    "outside_flags_frozen_215",
+    "outside_determinism_restored_215",
+    "hook_no_grad_frozen_215",
+    "Proposer_no_graph_183",
+    "outside_owner_cleared_216",
+    "outside_flags_frozen_216",
+    "outside_determinism_restored_216",
+    "hook_no_grad_frozen_216",
+    "Proposer_no_graph_184",
+    "outside_owner_cleared_217",
+    "outside_flags_frozen_217",
+    "outside_determinism_restored_217",
+    "hook_no_grad_frozen_217",
+    "Proposer_no_graph_185",
+    "outside_owner_cleared_218",
+    "outside_flags_frozen_218",
+    "outside_determinism_restored_218",
+    "hook_no_grad_frozen_218",
+    "Proposer_no_graph_186",
+    "outside_owner_cleared_219",
+    "outside_flags_frozen_219",
+    "outside_determinism_restored_219",
+    "hook_no_grad_frozen_219",
+    "Proposer_no_graph_187",
+    "outside_owner_cleared_220",
+    "outside_flags_frozen_220",
+    "outside_determinism_restored_220",
+    "hook_no_grad_frozen_220",
+    "Proposer_no_graph_188",
+    "outside_owner_cleared_221",
+    "outside_flags_frozen_221",
+    "outside_determinism_restored_221",
+    "hook_no_grad_frozen_221",
+    "Proposer_no_graph_189",
+    "outside_owner_cleared_222",
+    "outside_flags_frozen_222",
+    "outside_determinism_restored_222",
+    "hook_no_grad_frozen_222",
+    "Proposer_no_graph_190",
+    "outside_owner_cleared_223",
+    "outside_flags_frozen_223",
+    "outside_determinism_restored_223",
+    "hook_no_grad_frozen_223",
+    "Proposer_no_graph_191",
+    "outside_owner_cleared_224",
+    "outside_flags_frozen_224",
+    "outside_determinism_restored_224",
+    "weights_unchanged_after_full_score_schedule",
+    "hook_no_grad_frozen_224",
+    "outside_owner_cleared_225",
+    "outside_flags_frozen_225",
+    "outside_determinism_restored_225",
+    "Executor_exception_restores_mode",
+    "hook_no_grad_frozen_225",
+    "outside_owner_cleared_226",
+    "outside_flags_frozen_226",
+    "outside_determinism_restored_226",
+    "Proposer_exception_restores_mode",
+    "nested_role_denied",
+    "hook_no_grad_frozen_226",
+    "outside_owner_cleared_227",
+    "outside_flags_frozen_227",
+    "outside_determinism_restored_227",
+    "unknown_role_denied",
+    "unowned_forward_denied",
+    "stale_trainability_refused_at_entry",
+    "forward_rejects_unexpected_trainability",
+    "outside_owner_cleared_227",
+    "outside_flags_frozen_227",
+    "outside_determinism_restored_227",
+    "hook_no_grad_frozen_227",
+    "hook_no_grad_frozen_228",
+    "hook_no_grad_frozen_229",
+    "hook_no_grad_frozen_230",
+    "Executor_ignores_fixture_adapter_swap",
+    "Proposer_uses_fixture_adapter_swap",
+    "outside_owner_cleared_231",
+    "outside_flags_frozen_231",
+    "outside_determinism_restored_231",
+    "fixture_weights_restored_exactly",
+    "all_Python_syntax",
+    "CUDA_never_initialized"
+  ],
+  "check_count": 1160,
+  "actual_dependency_versions": {
+    "torch": "2.9.1+cu128",
+    "peft": "0.17.1",
+    "transformers": "4.57.1"
+  },
+  "dependency_source_sha256": {
+    "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/peft/peft_model.py": "2307ebeb101baff53b19ce5a0f109885d99b64ab147d67cba19719b6097c3e10",
+    "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/peft/tuners/tuners_utils.py": "d5b6a92d8f0b5325951519e81d2ed9debcba6ace1028e887958dd5e5188be66a"
+  },
+  "frozen_role_source_sha256": "a287df40cc08cae61b20323cbbadb6a56517c02259452514e8794d8af0de9d05",
+  "actual_PEFT_root_forwards": 231,
+  "role_forward_trace": [
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    },
+    {
+      "role": "Executor",
+      "adapters_disabled": [
+        true,
+        true
+      ],
+      "training": false
+    },
+    {
+      "role": "Proposer",
+      "adapters_disabled": [
+        false,
+        false
+      ],
+      "training": true
+    }
+  ],
+  "negative_control_old_role_failed_as_expected": true,
+  "Qwen_or_saved_adapter_loads": 0,
+  "GPU_operations": 0,
+  "backwards": 0,
+  "optimizer_constructions": 0,
+  "optimizer_steps": 0,
+  "paid_API_calls": 0,
+  "fixture": "Random two-linear-layer CPU module, wrapped by actual PeftModelForCausalLM; fixture assignments are not Qwen training",
+  "elapsed_seconds": 86.741468307,
+  "peak_RSS_KiB": 682496
+}

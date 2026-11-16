@@ -1,0 +1,5 @@
+{
+  "approved": false,
+  "kind": "USER_FROZEN_EVAL64_ROLE_V2",
+  "instruction": "CPU repair only; wait for human review before64-query evaluation"
+}

@@ -1,0 +1,9 @@
+# 当前范围：CPU修复与审核
+
+用户仅批准修复PEFT角色切换后的冻结恢复，完成实际依赖CPU集成检查，保存报告并同步GitHub。检查通过后等待审核，不能恢复64题评价。
+
+无Qwen/已保存adapter加载，无GPU，无backward或optimizer，无付费API。随机双Linear夹具使用实际PeftModelForCausalLM/LoRA接口；最多300秒CPU检查。
+
+LEGACY_EVALUATION_PLAN.md保留旧评价协议供审核，不构成本版本执行授权。AUTHORIZATION_PENDING.json为false；默认worker/activate/launch应在加载前拒绝。
+
+修复：FrozenEvaluationRoles在PEFT adapter上下文退出后恢复requires_grad=False，并检查grad=None；角色内强制no_grad、冻结检查与原确定性/Executor隔离语义。详细检查见REVIEW.md和CPU结果。

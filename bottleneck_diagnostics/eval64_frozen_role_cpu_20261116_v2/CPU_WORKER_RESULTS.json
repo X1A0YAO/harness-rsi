@@ -1,0 +1,22 @@
+{
+  "status": "PASS_SOURCE_ASSET_AND_UNAPPROVED_ENTRY_DENIAL_CPU",
+  "old_direct_files_verified": 66,
+  "all_copied_assets_identical": {
+    "COMPLETIONS.json": "1b73de311398c53311fc42a745877e0724dc3de65ac4d5c66cb253058b8af9f7",
+    "DATA.json": "525ead128e8a1ac9959690ba904790d44ec6232e6b5716d2f0ad703d215ddc23",
+    "EVALUATION_EPISODES.json": "e0f5a4b39e65b338663ab053f5e51897a5d5b1966215daa0646d1f4c8165b1c7",
+    "EVALUATION_QUERY_GOLD.json": "3344f711cbec9734107436545b4d053bde5f8f784c6944bb93c22a35291fdfb5",
+    "EVALUATION_SUPPORT_GOLD.json": "e72edff99a2071a8842177d59eb71ee12c5368a28b278e513d2be8f904697a8f",
+    "EXECUTOR_TEMPLATES.json": "11ace8c184165e13203d9a35dd2c8cee698b40f762c9002a6eac079781890ff6"
+  },
+  "runtime_uses_FrozenEvaluationRoles": true,
+  "default_entries_denied_before_loader": [
+    "fm_worker.py",
+    "fm_activate.py",
+    "fm_launch.py"
+  ],
+  "REAL_artifacts_created": false,
+  "model_loads": 0,
+  "GPU_operations": 0,
+  "updates": 0
+}
