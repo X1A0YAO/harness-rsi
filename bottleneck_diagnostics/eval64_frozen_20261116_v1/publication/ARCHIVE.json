@@ -1,0 +1,2510 @@
+{
+  "archive_bytes": 722904,
+  "archive_sha256": "215b9be2c2272a1bc7614159f482bd97c40b316631001b6a69aaa8b30228c523",
+  "members": [
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/ADAPTER_SOURCES.json",
+      "bytes": 634,
+      "sha256": "42f7f90070aa2a6d7bf60d6e92eccf3e7aa8ec130ee8148a878b93937475fd14"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/ANALYSIS.json",
+      "bytes": 2972,
+      "sha256": "3e0c819c0ab2110853cafb994f8a2a93e49de3beba3f3179faa3fee10eacbf82"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/ANALYSIS_GENERATED_UNCORRECTED.json",
+      "bytes": 1107,
+      "sha256": "cf393ca239eb5e649bbce44e0c3f403e287db7af4fd14b73d2c2ea17769b19fe"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/AUDIT.json",
+      "bytes": 461,
+      "sha256": "7187fc9730194371ba37e2b4d7038885292daae5327485d57a4fceda651cfba5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/AUTHORIZATION_PENDING.json",
+      "bytes": 58,
+      "sha256": "73a92926862634658f4683d2892c42521904566472e2c83e7413b157fabb7285"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/COSTS.json",
+      "bytes": 571,
+      "sha256": "31f51e34ab82827d1afefdd193b9eec97fe1a78e2a0d581c037515abbad83e3d"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/CPU_RESULTS.json",
+      "bytes": 625,
+      "sha256": "4ecd9148e2b1d4ddec9fa59223fee039864ab1d8ca2a47686881bdb5b2d9d03e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/DATA_AUDIT.json",
+      "bytes": 1277198,
+      "sha256": "2d1cc637703203040b1ea7bf3db36f613024fd003e03d66ed3cc2337c291bb8f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/DRAFT_SCOPE.json",
+      "bytes": 828,
+      "sha256": "d8bb9a51a85c2c4a0aa027b35285ca4f3e98298915272154886b7f784a68b320"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/FAILURE_DIAGNOSIS_CPU.json",
+      "bytes": 618,
+      "sha256": "7c16331fbc9f8e6a0209979a44dd82c2c1ca96a8c7c582dd7455bbf6b3ed1f1b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/IMPLEMENTATION.json",
+      "bytes": 58369,
+      "sha256": "15731d7c05dd2ed324a53578a0e069f934224cb41cf30ddfb6a38efb247ae3b5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/MODEL_SPEC.json",
+      "bytes": 1916,
+      "sha256": "14a6ef41dfd459d7741f69c2dfb9d666b5298cec524c4f3e1a1afaf378743e96"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/PAIRED_OUTPUTS.csv",
+      "bytes": 9,
+      "sha256": "fc579c169d9f2b3abba8902ac5cbfc1f55b38fd2597e76a7e91c673234885590"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/REAL_EXIT.json",
+      "bytes": 168,
+      "sha256": "86af3b5ba1a55417a1da2bef36d56ad53b51918a6537273b7f9adea75e518aa5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/REAL_LAUNCH_ATTEMPT.json",
+      "bytes": 118,
+      "sha256": "69c2c5288ac1951640c2da72f61d2c43fc4fbbadf22f3445747793b8b2747085"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/REAL_RESERVATION.json",
+      "bytes": 172,
+      "sha256": "79012075c49fc7e13b9ef845a7eb0320e136968a147a31215bcf90be6d79f25e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/REPORT.md",
+      "bytes": 3405,
+      "sha256": "6055fa12aaae5b12e9434febd215305ddba8163a5dab91ea9c85306271a5ddf4"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/REPORT_GENERATED_UNCORRECTED.md",
+      "bytes": 2901,
+      "sha256": "fc6555dfa60286a9e4fc787e06987bbea21a1613c19ff4a66831bcc6ce062825"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/RUN_PLAN.md",
+      "bytes": 3627,
+      "sha256": "d1ff7fbbc48828735fa36c3ec9cdf61cdeada9474b3ba961142800612735e6eb"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/USER_AUTHORIZATION.json",
+      "bytes": 458,
+      "sha256": "b06b73ce324eb2a4a61fc6a2feee342380c7f66a78d79d0480d9fbbef6e40952"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/analyze.log",
+      "bytes": 24,
+      "sha256": "a0e61e9c7e32f4b772da73a6e14adc63d138126feb6ed31dbfd68943333ef448"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/analyze.py",
+      "bytes": 7987,
+      "sha256": "8f65e75fc2af07543a1f1cdb6f25955b648a25a5e5f5e50f9dd4d57afcf3b76f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/assets/COMPLETIONS.json",
+      "bytes": 859,
+      "sha256": "1b73de311398c53311fc42a745877e0724dc3de65ac4d5c66cb253058b8af9f7"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/assets/DATA.json",
+      "bytes": 39036,
+      "sha256": "525ead128e8a1ac9959690ba904790d44ec6232e6b5716d2f0ad703d215ddc23"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/assets/EVALUATION_EPISODES.json",
+      "bytes": 2786,
+      "sha256": "e0f5a4b39e65b338663ab053f5e51897a5d5b1966215daa0646d1f4c8165b1c7"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/assets/EVALUATION_QUERY_GOLD.json",
+      "bytes": 1878,
+      "sha256": "3344f711cbec9734107436545b4d053bde5f8f784c6944bb93c22a35291fdfb5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/assets/EVALUATION_SUPPORT_GOLD.json",
+      "bytes": 472,
+      "sha256": "e72edff99a2071a8842177d59eb71ee12c5368a28b278e513d2be8f904697a8f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/assets/EXECUTOR_TEMPLATES.json",
+      "bytes": 423403,
+      "sha256": "11ace8c184165e13203d9a35dd2c8cee698b40f762c9002a6eac079781890ff6"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/assets_cpu.log",
+      "bytes": 81,
+      "sha256": "b3052ffe5af457c2edff1cf7356f418827eab25aade0dab5d954f680055e1829"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/assets_cpu.py",
+      "bytes": 5219,
+      "sha256": "b4335f4c064f105d9458a822b300e295532607c58655d406843eb7c0253f7bb9"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/audit.log",
+      "bytes": 52,
+      "sha256": "de3576de7f0611aadb5f4cdad9aad0644736c97e49f255bbd95f79af40ebc43e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/audit_results.py",
+      "bytes": 2359,
+      "sha256": "d224cf1e742a5cf8858a46ac6ddb3efaa8d63443c5a74a3b9f57649d21bee78c"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/authorize.log",
+      "bytes": 90,
+      "sha256": "5a4534828c1036240589532c34f56bbe58b5852fd70d988898fbaba652f57eb5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_check.log",
+      "bytes": 59,
+      "sha256": "4943117a45bb174c1f7f909efee3e59fe82fec0e65528fefde4fd998fe8d6f79"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_check.py",
+      "bytes": 3336,
+      "sha256": "c21dde8c073e3e91a947ee81a0a5381c5eb1e5f1639e4aa66f3d6bd80d2ec441"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/EVALUATION_POLICY_SEAL.json",
+      "bytes": 44626,
+      "sha256": "1aae74366a3c899beb4e799f84863a42023203ea3c13d2c6b1d8da0aa5e2244c"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/EXPERIMENT_SUMMARY.json",
+      "bytes": 800,
+      "sha256": "1117030adcf66646e80626a28d0de41a1a6090aa620a5101123f2981200844b9"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/PARENT_FEEDBACK.json",
+      "bytes": 6266,
+      "sha256": "4a2156c3ae813c39233880b2797b9fb793ac6b9194cd84dc27f6b47769becb6b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/QUERY_ACCESS_SEAL.json",
+      "bytes": 87,
+      "sha256": "8564a34fef145feaa88c71f2c589348a080ee87f55ab4b2fba51e42af80ed357"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/QUERY_GOLD_ACCESS.json",
+      "bytes": 31,
+      "sha256": "48109b472a7620158923c816feeced75ca7dfea622e7e4febaacd090f494fed7"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_000.json",
+      "bytes": 479,
+      "sha256": "09a1bbe0caee00bf77a239b92dc8a271cf5e7e8aaf37ecc669d2dfd49ffd6c2a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_001.json",
+      "bytes": 479,
+      "sha256": "c665b825e3db605b8da77f75f0ceef192cf4f45d4541dc97654ea546e8b4c9d9"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_002.json",
+      "bytes": 479,
+      "sha256": "9b3c1bd8ca86abf469bb946dc43676543ffeb82ba64edad1814837aaa5423ce1"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_003.json",
+      "bytes": 479,
+      "sha256": "b426525cf7f9229d7cd08c01bbae0bc46e64d8e4eabcf6c8dda1707320249d36"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_004.json",
+      "bytes": 479,
+      "sha256": "572050c2af002fec223ba72924a8e1e312812c27aef68b6f7f31322f9555c070"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_005.json",
+      "bytes": 479,
+      "sha256": "c78355080f8d95854c8116317e2b47eda3e3621ed42d1b26bb91a326a9dd9b72"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_006.json",
+      "bytes": 479,
+      "sha256": "45ff8aca4aed53daa23c4ffe0b627f8febb0d1507656ef7d6279065fd5231c17"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_007.json",
+      "bytes": 479,
+      "sha256": "6c5832ede1df52457c9643c3d102b6c39cf734ea8db43f8b52f9ec122f13bc6a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_008.json",
+      "bytes": 479,
+      "sha256": "fe56d489390f8b3bdc50a945b1b4732c24c53774586552e97b110cae3b4e6a24"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_009.json",
+      "bytes": 479,
+      "sha256": "34cb6c30fa8867ff9a80fee8aebb884221de2c033b18b33c0f2e5b60e37ff51c"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_010.json",
+      "bytes": 480,
+      "sha256": "7cc30eb368ddaa0403792061617bee43ef20b0390f2c5b1d4a3d33555b2df23b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_011.json",
+      "bytes": 480,
+      "sha256": "aa8ae6d3e90150871791dd0f552452509216c81fc20e7291614e85b9303031b9"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_012.json",
+      "bytes": 480,
+      "sha256": "c5d14fd772221cc1054522c8a05578c4fcd120d9703904446bf22952a1baa514"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_013.json",
+      "bytes": 480,
+      "sha256": "a9907bff00bd036a79ee9901ac2a40429f4e753463e7aa7f7dd2799a84973cc5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_014.json",
+      "bytes": 480,
+      "sha256": "27df16635ea082f4ed606fc91d171d554eb136d215986635c3833d793b6ead22"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_015.json",
+      "bytes": 480,
+      "sha256": "e8dcfaa88d3d0fde2de4ce06d7f4246b3fa3f58878cf211c5f6e4ec0ccd0dbb9"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_016.json",
+      "bytes": 470,
+      "sha256": "0f0a4c75acf3c2f80470571ba947e0ab752f982f7e21004dede068de9e4a0a53"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_017.json",
+      "bytes": 470,
+      "sha256": "9b44b5cdacd182390d9723a98f3b1c2de69a5cd070d128ad0613d42afa713b9c"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_018.json",
+      "bytes": 470,
+      "sha256": "a33d1bceead78a00346ecf43df62de4f57e0a5ce29e62407eb57d275d5acf9ae"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_019.json",
+      "bytes": 470,
+      "sha256": "7422b2b9eaec808a3873cc0d51f579c819ee962b4bfc3c0f3b34546111890920"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_020.json",
+      "bytes": 470,
+      "sha256": "3972c00bfdcae8b3b078067cd5e1707b76323b0defaa91ffaf6a631066ede229"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_021.json",
+      "bytes": 470,
+      "sha256": "75167460fda4fcb2e7eab9efd8d452bd724f8f5e56238134451db8497ebfca74"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_022.json",
+      "bytes": 470,
+      "sha256": "92862b59bcd52f3d892dc8f8da13e407ee45847235c3d06d132e892e9e135ac6"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_023.json",
+      "bytes": 470,
+      "sha256": "74ad6eb029ed5660eb55186c3e933b6245037afd0f8127a69e97b381e1c24bf0"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_024.json",
+      "bytes": 480,
+      "sha256": "6afe12494b41c1b7b1fc8dc80ab94653f7667b56fe50ee0efd52740e1a40bf54"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_025.json",
+      "bytes": 480,
+      "sha256": "ead80b56dfc6ff884c509e60236cfe83dd24a868ae5d94533a5d0ee43b8879cd"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_026.json",
+      "bytes": 480,
+      "sha256": "b603728eea1481e1615f270d4e0305af00103b19f58768b3f96d9ea7f603311a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_027.json",
+      "bytes": 480,
+      "sha256": "022ca675a0546961974b9834f9d11f2832eeb5b9f1985879f310f6c193b0f7cf"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_028.json",
+      "bytes": 480,
+      "sha256": "d305a2863e5406661f7be8641a1c4d5d0e2605fc8e23239aa0d65dbe9cbbe858"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_029.json",
+      "bytes": 480,
+      "sha256": "0e9f4ff2f3b42465514bfbf9f96f1aed5a4be8da36c1a99efa77f8bad78fbb99"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_030.json",
+      "bytes": 480,
+      "sha256": "a07f9ffa88f3216d7fef58fc3d0bf2a6c7832d3e9e484115b6025a9b8a080df0"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_031.json",
+      "bytes": 480,
+      "sha256": "585f4170fc8a49e710f956b52e19846da939dce4acb2157d78959862aa1fc0a5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_032.json",
+      "bytes": 482,
+      "sha256": "0d96646de7eedb7ebfc2a23283d46459a1cf1b0b10739f076e4d8fd4c9753617"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_033.json",
+      "bytes": 482,
+      "sha256": "00e8be2bd77e1286a71ebcce12500dfd80ab785e19d8686cf7c99236d0fb0ce3"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_034.json",
+      "bytes": 482,
+      "sha256": "0c712f5ac8a9e3fbd919c8ee56d9af0cc75866efede943c4aaef39f67bf1246d"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_035.json",
+      "bytes": 482,
+      "sha256": "96c2a9eb2e7fb7e9abc92afbe9bf1761065916064616767b7717cfa717278024"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_036.json",
+      "bytes": 482,
+      "sha256": "d25b1e23ca08cb660bd84c15599de5d028ccb7b1c4ce82d03e1eee8f43e42a98"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_037.json",
+      "bytes": 482,
+      "sha256": "9af402000931d773e99cd1ccda72596c60194f326cdecebce7e1dfa7c2458110"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_038.json",
+      "bytes": 482,
+      "sha256": "a84604a7089a8024e57647c62506d09cf87c7e863e951487c168050fa9d07e34"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_039.json",
+      "bytes": 482,
+      "sha256": "939338aa0df72e12d6b22887321a9a8693b16b77977942910b881b2f8391864b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_040.json",
+      "bytes": 481,
+      "sha256": "c5d496fce8d0bdaa99a7c1b16ebc6e14c14e4b0bf7c96bd686d3c1de0f874ee1"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_041.json",
+      "bytes": 481,
+      "sha256": "ba6639569650c2ae6aee3b0eab756a674812c8835b23c03393291c7ad31e8b18"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_042.json",
+      "bytes": 481,
+      "sha256": "38da65d2ae860c0ebb2365295800092289b7cef97a9537bdb0917dbf3358842f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_043.json",
+      "bytes": 481,
+      "sha256": "863c5306d150bdfac1aa67db88db9b17aa1c533b4af42044496a8170b6a1a525"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_044.json",
+      "bytes": 481,
+      "sha256": "b38f969bf994d142fbe0ffb4e4a4b9f22da0998e795dfc24953842ec73beebf7"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_045.json",
+      "bytes": 481,
+      "sha256": "a964401ee1b7c97e87cc145e5085756a76016e49add54f7d9aa932578665aab7"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_046.json",
+      "bytes": 481,
+      "sha256": "3faf6c722de81ae5ba98b31b7168d5c9280c9c23c489580feff67810ebe0a9b0"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_047.json",
+      "bytes": 481,
+      "sha256": "c2cb820a536302cf893721a1323875e34256fb45ac009e3629cb460446ed9e04"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_048.json",
+      "bytes": 483,
+      "sha256": "12c01ca19975726727610ec67f1cbe91571e741f0c0cdd8520804ce8a4568b26"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_049.json",
+      "bytes": 483,
+      "sha256": "908dc53ed4c9474ab79f8db78c7afb4d8250ebdbf7fb1b03adab382f9fd13126"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_050.json",
+      "bytes": 483,
+      "sha256": "152e218b560e5bfdc159c69a25fc3c462203eb34e4a5ddca004c8d9bd204d4e5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_051.json",
+      "bytes": 483,
+      "sha256": "cf2acb5d21c42641595dc00c9d03e57275c967115b4626994c376a9764b03cdf"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_052.json",
+      "bytes": 483,
+      "sha256": "8fa6a6ef3a29a101a788de72e90af28355182f1e5f4f16c76e1f77d403ca3c2d"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_053.json",
+      "bytes": 483,
+      "sha256": "12ca9a72bd89674e7a135ee6e81d96241b0eb587465714fc705e3e4e92805d39"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_054.json",
+      "bytes": 483,
+      "sha256": "084e844abe8b975245d4bc2960a3bf157d961396a280be46a83d7a72533d2310"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_055.json",
+      "bytes": 483,
+      "sha256": "ec82a424ae455ef9100810493d9d7ed2fe1b566bb681e093f354e690739e7d47"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_056.json",
+      "bytes": 470,
+      "sha256": "37f20b5b073b9b15382e536d7da62493e63f2830310e7dcbd8b6597561d769a8"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_057.json",
+      "bytes": 470,
+      "sha256": "04aee24294363787a859cbd2b8140e52d9e363e09cda8f82e89cea703fcf10a2"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_058.json",
+      "bytes": 470,
+      "sha256": "3f52654ab544029b12ba917df5d57cce8eebe68f47ffb43c5e13939eefab9ead"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_059.json",
+      "bytes": 470,
+      "sha256": "ba59b91e0eab0fcc9555a09b12e472e6ad08744dc13fbc40dba9baa24f5c47ee"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_060.json",
+      "bytes": 470,
+      "sha256": "9d3122c9659314b2e27d570f2afbf6245a88cddfed73a9f5eb952f74614c238a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_061.json",
+      "bytes": 470,
+      "sha256": "d3493aa34da1559da7e19feb268066de0c96cda43b7411d6561cb8af9f729305"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_062.json",
+      "bytes": 470,
+      "sha256": "d092e45cfa6b8950a178999c127fdbe279ea2ebea13fdf2426e12c481b3b1617"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_063.json",
+      "bytes": 470,
+      "sha256": "843f20b125437572a010cb62c05d60f1976dc3538f4342d71705391d4524bdbf"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_064.json",
+      "bytes": 480,
+      "sha256": "6b3732c24e4f8ea2b4ddba5de3343ad4e5abc20faa83fa744b0e7696017e8019"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_065.json",
+      "bytes": 480,
+      "sha256": "feb1c889462426991e721ad09f8b82602701c7b1e6561ea43dbb133a97edeb14"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_066.json",
+      "bytes": 480,
+      "sha256": "feeaad95a8f1bb3d83d26461452d419102724d8f5c4aadc6e390308a5250108a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_067.json",
+      "bytes": 480,
+      "sha256": "5ab6b2562e0193393adac6b1f9b74ee719ca62a8f7d34310832b2e32eb8ee4ef"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_068.json",
+      "bytes": 480,
+      "sha256": "8a51f773263432c139587fa96ec42f08d5cf19aa831951e2633279f9576e8df7"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_069.json",
+      "bytes": 480,
+      "sha256": "b70ef9aa71879e26c4572ac325722c74657560ec3dd49c45ec050cae1a75ec56"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_070.json",
+      "bytes": 480,
+      "sha256": "9b20274c52528768ac834d58e8484fcbee20870a8636de8be160c39bfd25925b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_071.json",
+      "bytes": 480,
+      "sha256": "ec6ac4a69c90a61dd84118a6099d5cbee53923241f17b4e1948402b6c79c1bec"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_072.json",
+      "bytes": 482,
+      "sha256": "cca42e3b835e9215140018589f548bd91d8fc0cdcb25848549edf3181eabab96"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_073.json",
+      "bytes": 482,
+      "sha256": "abaa00e8ab430690204be470840e955c62d7086e9f2c51deb84ecaad21f1322a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_074.json",
+      "bytes": 482,
+      "sha256": "8bcbd137c9fc51df077d30ed349c95eae7052b3486140957ee71698245e3d3e5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_075.json",
+      "bytes": 482,
+      "sha256": "e9af92b71311b85cb1b9a8045f8cdfb012a27abb3b415b9e7d2f13210f0ad459"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_076.json",
+      "bytes": 482,
+      "sha256": "036f50796572f333c2642d58f8c5014e28c16948189ffde7b2502d68b2338a0a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_077.json",
+      "bytes": 482,
+      "sha256": "7a33adc774b2a0bf34a53046b4cef1e16074e7507224df712cca5bc75c4a14c4"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_078.json",
+      "bytes": 482,
+      "sha256": "ec20f5b3f9fc13b24d7037220ff0ab37b0f5f7ccd04c1188a01720a38108af3b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_079.json",
+      "bytes": 482,
+      "sha256": "1a53d6f1aceb506faa25805cda8fa51ccce9f2b17b18d0a60ef582e8424f52be"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_080.json",
+      "bytes": 481,
+      "sha256": "ab7cda27651e02a73c801c995ff010a3c5c871621db0cfc998f29dee38c07fb4"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_081.json",
+      "bytes": 481,
+      "sha256": "af3c409410d8b199636e6eb7d3aea1a964e4aa9b137de8aee71d91c5fe1710fa"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_082.json",
+      "bytes": 481,
+      "sha256": "4d3a641271b9d4928426f8ba6ca12ccc7e0a1ffde1913814566e3235d8ece75a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_083.json",
+      "bytes": 481,
+      "sha256": "3f77406f30a6c690180923179f83d8643953a4890bd0fe65460643493ec1911f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_084.json",
+      "bytes": 481,
+      "sha256": "899f34e95dac74bbd4dc5faac74817d7c0e5f3379d1544b4483d0fbb9c867063"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_085.json",
+      "bytes": 481,
+      "sha256": "8ea7d2776cb729747c77913dd5f690cc09f835d0af18e4aa9887d75d3a8bea69"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_086.json",
+      "bytes": 481,
+      "sha256": "579323b3918e876b88ae145d1b425141bacb5a6cd611a1bfd5ddb63ba4bb3c95"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_087.json",
+      "bytes": 481,
+      "sha256": "ada78e4af31db215b0a8c5581a41bb2a02eebb1f9ecf3dd24808ddb392d6eff5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_088.json",
+      "bytes": 483,
+      "sha256": "38284cf7f98c4d65d26d20590507285a4ed63a60f386154f03272f831427742a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_089.json",
+      "bytes": 483,
+      "sha256": "9dde6343395028f8d4b2be8499bcd0a7d40f8f7eca7c12929a38fd8a24bd55aa"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_090.json",
+      "bytes": 483,
+      "sha256": "583ccf8c05f15621d146a3c412d0d09a887438744c34243bd76c568261c8842f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_091.json",
+      "bytes": 483,
+      "sha256": "5e2981deec353ce2b15ae7dd48d0c9f89c48cedd9972b92844cf7636e13f0919"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_092.json",
+      "bytes": 483,
+      "sha256": "ee94320d0f8e601b0354057f582a8f3c69157891ab398de302254f77b299ef8e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_093.json",
+      "bytes": 483,
+      "sha256": "d62176a690e1eb7a8c07d0e1b9a5442123e2210f83b176d0db8580f323818b20"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_094.json",
+      "bytes": 483,
+      "sha256": "08033d724b08f22a367356287fb8915762b760b57a71f77ba35645c7131bcf30"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_095.json",
+      "bytes": 483,
+      "sha256": "9b448fcbcbd0dc0e75dad6552ee4c85c5bceadd1faa26f88d927d2f50b7f3610"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_096.json",
+      "bytes": 470,
+      "sha256": "6ea0682f2765206ba53f49cd1c52d87b78524f1cf1123f463e2cf1873521afe9"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_097.json",
+      "bytes": 470,
+      "sha256": "cb79b5c24e1fdacd3feeaea2d62d678415f138d1cb2543ecec366a281167aa54"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_098.json",
+      "bytes": 470,
+      "sha256": "d0a0e9d0cda1bcb16d14555b424ee4acae26e351bfd9f30d65cd97e059aba7dc"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_099.json",
+      "bytes": 470,
+      "sha256": "be15f8981f4d6b5bb18bdc76eeede5816d87b00ec4d6cd7d6f01f104cab578dc"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_100.json",
+      "bytes": 471,
+      "sha256": "0b9a6f380b05d64de0e74883206b9612e36b30e3f44556412336ea2afe3e86f8"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_101.json",
+      "bytes": 471,
+      "sha256": "91d3869fbf27d2c6a8986a7267dcfd7e257a70294f832fe5f84e880e092c7c79"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_102.json",
+      "bytes": 471,
+      "sha256": "2fc62d076e96e3c694429a5b2cd9abd327fbbab1382c13bfffcb160c8055f6cf"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_103.json",
+      "bytes": 471,
+      "sha256": "9573cc0935b62ced95dd5ac1b5f9313df5bc8d8b3e11ff4db2fbb79de951d859"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_104.json",
+      "bytes": 481,
+      "sha256": "d894d21d284e234ddec2f8d9461b1b17b7656559d7df8e28fb48e537a36e503a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_105.json",
+      "bytes": 481,
+      "sha256": "e0ccdb5e3fd16810cb633e4757eb5145d7075095cc03e6e441cfb2d304d23d4f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_106.json",
+      "bytes": 481,
+      "sha256": "3a238e7d9f10dec4e63368e475e9ded4d3f19c8a01f77a85e901a013bb5cc9f3"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_107.json",
+      "bytes": 481,
+      "sha256": "8d1e3dbdb948d62b29714b240ae3f25b50c531faad778ca16237216060dbfa2c"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_108.json",
+      "bytes": 481,
+      "sha256": "dfabf3c3f0a75760c1a4a6915572d66c8f07cc380c96ead3145d50e4a42f27ac"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_109.json",
+      "bytes": 481,
+      "sha256": "99d7242380287d71052d2c865abdb4178d45c51528a68ba713637cfa81bb0698"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_110.json",
+      "bytes": 481,
+      "sha256": "c407e76c518fc67de76c4f99137aa787e16418001d98e9026495e235fee5fce6"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_111.json",
+      "bytes": 481,
+      "sha256": "f87f086fb3aadfb20f81b772fb99b058bdb5e48b16d99dba378c932f25f57700"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_112.json",
+      "bytes": 483,
+      "sha256": "c724f97d7921c8bf805dbf36164b696999abeb256bd8e9e7240c5ae54743d069"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_113.json",
+      "bytes": 483,
+      "sha256": "cc238c931965b0d6965844f5800efd8467de256ad9bfc80965e965e108e757e8"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_114.json",
+      "bytes": 483,
+      "sha256": "9c227e2ac314761566af4b6d99363f91f5936e47440261e2bee7a8653bc95f46"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_115.json",
+      "bytes": 483,
+      "sha256": "ed9cb8eaa444d909be3038848434912b765c3a0f0f213e783187c92732c7f81a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_116.json",
+      "bytes": 483,
+      "sha256": "e33f0e284b59fe210ab9d7ee24322770284c51f16d6a7920e8269a6d39957077"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_117.json",
+      "bytes": 483,
+      "sha256": "819d4107d14a781239da7ab9c97d9b40eb93ea4cf450cd65b74ccc895ddb3499"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_118.json",
+      "bytes": 483,
+      "sha256": "ae55c5fae6462f29e1bbf76da20696d6735826206f66478aed41742bc6da4a37"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_119.json",
+      "bytes": 483,
+      "sha256": "cb075790fadcaaa4b8fb1dd6a1ca07f70d7bea57d766a82e46d5e338e019c7f5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_120.json",
+      "bytes": 482,
+      "sha256": "9bdb14642a8c79c1d2876e0ff0b01e186921b7ea92503eb35bfc768dba649173"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_121.json",
+      "bytes": 482,
+      "sha256": "4122d3a9e087e59df723b5e8f4c5ad82fa5433d1616991762ee759da5ce27b8a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_122.json",
+      "bytes": 482,
+      "sha256": "c781f9e8a8ef9982d3c33397e22c0966b58a0527f184be699a821475efa664b2"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_123.json",
+      "bytes": 482,
+      "sha256": "48d8815bce8d06f72ac1d1bb975b3a459f2c76029a44712ba888a439a3860476"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_124.json",
+      "bytes": 482,
+      "sha256": "3486643ee913c708d83c137f6f8cae48d2ec0154ce528ee58914eef7bc1617d5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_125.json",
+      "bytes": 482,
+      "sha256": "4bcb64e9ecbdb375fa879c1a98da59a1eeb05431331776b37694cc34debf5990"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_126.json",
+      "bytes": 482,
+      "sha256": "8dbf249aa75cd2cbc3a3325069516415ff55c874f82ccf82f78fc4af682718d2"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_127.json",
+      "bytes": 482,
+      "sha256": "a2589a1b6a3edde42e6383a2e357612cd2a3c7550f1fa08f57acc878c7812ece"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_128.json",
+      "bytes": 484,
+      "sha256": "fbaf1cc752a3ca898996149c31e55d9b6eadfecd38427458e160d3c9b909504b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_129.json",
+      "bytes": 484,
+      "sha256": "04d94332759f7305d6ae3a261cf346b1d421a008ccbba97001e6a1667cb16501"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_130.json",
+      "bytes": 484,
+      "sha256": "88db3d2998b68cc997495487d77446cbe430cc9b304c172c2dbd55850e918575"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_131.json",
+      "bytes": 484,
+      "sha256": "b5466a57c689d0d23309d7985548b3a182c5fff5ca1d458737faf9d21cd8caa0"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_132.json",
+      "bytes": 484,
+      "sha256": "e0adfc51700b25cf5e13bf21f202877cdacdb1950c316a6e6d2434829f850d81"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_133.json",
+      "bytes": 484,
+      "sha256": "3f4bff9e7c26b8e61658809e74bd7ff59b0d294495d24c9f4c7a6e41be41e9de"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_134.json",
+      "bytes": 484,
+      "sha256": "8f40bd358d932a95eac477c52a6650c36e4f4db2b11828aa339dcf0aae1fd1ab"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_135.json",
+      "bytes": 484,
+      "sha256": "3d183e96370763d88143eed89bf51c6e7c5548fc95352fded029388cc2d2fb86"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_136.json",
+      "bytes": 471,
+      "sha256": "98077c8f0c5a61a3d1518fb6ef8c307f12a5c4670db5401c9fcfabb91ca3efc7"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_137.json",
+      "bytes": 471,
+      "sha256": "1857de0ff24a4e4cb50366749a9d32cd4d319dbad1aa2a21e2568c8d3dd1a212"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_138.json",
+      "bytes": 471,
+      "sha256": "0c5821ec59f325f4e5a492c25decd96b77ceb78c8a401acd7253245592c2ec69"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_139.json",
+      "bytes": 471,
+      "sha256": "362818588f2b765a4466b16f796fc290dba307ee88e1731e3d1c804f599410c2"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_140.json",
+      "bytes": 471,
+      "sha256": "5bafb39dd5ae13db39a0e6a78ce7529aa9dc6f2624fc90e1a0d0e5552327bcc2"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_141.json",
+      "bytes": 471,
+      "sha256": "17d7835949c053ca9fd23ecef8e67da662871f6b2fa594233295cc27677f14e1"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_142.json",
+      "bytes": 471,
+      "sha256": "eda7b0dff516fbcdfd296b29438ffa5cd415adf62a0c2a5e153b468247b97093"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_143.json",
+      "bytes": 471,
+      "sha256": "809cf03215cfa300f327241c17c46f69f2ee565d1432908843233a404e214421"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_144.json",
+      "bytes": 481,
+      "sha256": "ab3bc339756f0d9b9126b58aaf7687dc95840e5b928e064536dfbec77838b68d"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_145.json",
+      "bytes": 481,
+      "sha256": "70e1d81ca601e507762ea0d3588c9ebd1318c6e865fcf2b35dbc04cfeffa1788"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_146.json",
+      "bytes": 481,
+      "sha256": "f906c157dc8ee4aa78cf4d1e392a5fb61dab6a78388ea70bd41c440d61c60b66"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_147.json",
+      "bytes": 481,
+      "sha256": "b5a86e247b12022ab7f2f41bde248ed06dacd526b77b80e8bfdbd3e80b6c4781"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_148.json",
+      "bytes": 481,
+      "sha256": "86e7796181b01c9ef15c0f96e33aafa3ea6a7f20605f7d0c624ed9eeb89f1fda"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_149.json",
+      "bytes": 481,
+      "sha256": "e10ba2502fe57bc070ad8756f78af38d35ab645a4a31474ac56da496198ddf33"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_150.json",
+      "bytes": 481,
+      "sha256": "2bfdd6c7205ffe5b0bba074cc18ced3295ccfa12b7140dd7c01b5ccc5afa4c2c"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_151.json",
+      "bytes": 481,
+      "sha256": "7a579745ee5b406db6b137762db5a2df9fcf188b4fec98a3e2c445f72f5f9e03"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_152.json",
+      "bytes": 483,
+      "sha256": "072e1d0b828138db31a23513f7cdbb215f922bc470ac8f55cef7a49d0bf46e8f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_153.json",
+      "bytes": 483,
+      "sha256": "acae63c504ddf69fa2afe54cbbcae06589e9647086427e61bbc45e801f4c0f3b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_154.json",
+      "bytes": 483,
+      "sha256": "f5e985fb21225c6c2c7ec2389c74a9e0c1b74d4641722004da025bf12e307251"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_155.json",
+      "bytes": 483,
+      "sha256": "d6ea9f34d9d86cd07de28f74b2df0594c5b2f1c4ed5361335697a883b46c3169"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_156.json",
+      "bytes": 483,
+      "sha256": "330404a8fa0263f1a2947866221004cb0886e6876b3872e5c46385f551108ba6"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_157.json",
+      "bytes": 483,
+      "sha256": "ddef2baba6113b4bc3c45eff06d51f4f07c9ce9d6e26d7014aad01bb88676fc0"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_158.json",
+      "bytes": 483,
+      "sha256": "0f08f9cd0117bbaebe29baa7ea7d1fe8bb53bc193727d96bf2c3674a7c6af36e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_159.json",
+      "bytes": 483,
+      "sha256": "339fb1cdad649a4da59131697df562aaa05e28af1c8cfe594f750a23187d15e6"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_160.json",
+      "bytes": 482,
+      "sha256": "9848a55e0eda594ed38afb8888f05d2e551696a76758d14307ada258ec3456b9"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_161.json",
+      "bytes": 482,
+      "sha256": "1949a7e961e271e89b78e54d61ed96703f5ab930fb9bc05c92de53209b7fe35b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_162.json",
+      "bytes": 482,
+      "sha256": "2f1cc3465707c48e0a4e64ecf956450dea7e3274f525ae659970f84769db1c9e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_163.json",
+      "bytes": 482,
+      "sha256": "1d185655425f5340d483cfb3a4dc06024f7d89b383a417ec23cf070b196334bc"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_164.json",
+      "bytes": 482,
+      "sha256": "64b4014fae4c700aad6ca217ab7cba6df14e48817b69223bfcb06b1796b5d6a7"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_165.json",
+      "bytes": 482,
+      "sha256": "264ac9882cdf3afd94898c1986564fe3fc4601f7ef3e48579f568b4d34ea48c0"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_166.json",
+      "bytes": 482,
+      "sha256": "6a4e62e99e3a632585f16fa77bdc28fd4f6936bb420459f1cb5c3ee45dd19142"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_167.json",
+      "bytes": 482,
+      "sha256": "d032e0e671b1ba3b68c9d46ab3a1da7266b77df6ea6270903d20df1dcf7e4579"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_168.json",
+      "bytes": 484,
+      "sha256": "d386903642da74c61f18589587c12e49090ab1b4ff23b6458af99ae2cd9d256a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_169.json",
+      "bytes": 484,
+      "sha256": "4d648a01eea32ed99ee713b095caad62233caef0dcf8d748576643837543e59c"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_170.json",
+      "bytes": 484,
+      "sha256": "5e5e7d3ca3a7eed4882308fb69d22d5a4933b517cdb734ea673a12e08ecf9378"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_171.json",
+      "bytes": 484,
+      "sha256": "bf3b23791fa261403b489aaa1d9f16b0d63192b3ba76bbf570ee315037b0d74e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_172.json",
+      "bytes": 484,
+      "sha256": "6df40807ed1174d7bec99d6f9b229ee50ad418f328585eca72fae9ac90590987"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_173.json",
+      "bytes": 484,
+      "sha256": "14e2b802b94b3817c76ad09ee5737487ad77547d66d99ac0d65426efb0717dd1"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_174.json",
+      "bytes": 484,
+      "sha256": "e2fd08c5e2786a209a75e3ad7ad24a49ce3f82df11abda9b504cd274a0d986e0"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_175.json",
+      "bytes": 484,
+      "sha256": "a70fad34e5e83ca8ed64f22cd774318ca26a61d5f43344d9c637c04923c523c5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_176.json",
+      "bytes": 471,
+      "sha256": "d85f3465e780d176ca4a78249f83aa03722574027257c1d0d5b3c0a0195a2ee6"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_177.json",
+      "bytes": 471,
+      "sha256": "d976f6ef37f2a2179682a902c25f222f88c6f82e850d9880d717d8bb9caea325"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_178.json",
+      "bytes": 471,
+      "sha256": "f196a9a94de568509a94f4fbdc73bc795e6c122661d55e59e2d743d048173c91"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_179.json",
+      "bytes": 471,
+      "sha256": "f6d9bdeeee1491d03bcb937a934254075504a90a0ba28335b74115a16a4dda25"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_180.json",
+      "bytes": 471,
+      "sha256": "ca179d863980537c9fb405edc1135b7e5080ad9a6985ab2e03d5d610971a82cd"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_181.json",
+      "bytes": 471,
+      "sha256": "c279929a9561d5fbd214b4a7f25d7b6af33e296f3d7b7ea9dc88a8f500350030"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_182.json",
+      "bytes": 471,
+      "sha256": "26c355869bdec52d0510be7e4656476c9d80c3f7b10fe41522be00560fd38fb8"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_183.json",
+      "bytes": 471,
+      "sha256": "e612416eeb3c399e95e733436f4a4b207edb09497bf4623a1656034c305158b5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_184.json",
+      "bytes": 481,
+      "sha256": "0d86862046d9f207610538a4f9b70c1d6022e0ee6f68d5d355e710069830d6ae"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_185.json",
+      "bytes": 481,
+      "sha256": "68b30c86dc588e33c330c0ed1aaa20066618bd84da48ea0b26f08e7c8df0144b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_186.json",
+      "bytes": 481,
+      "sha256": "a6217499a51aa9dec82a8c406563c6d5ebc939b01c4c6e5e10b5698fb87616af"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_187.json",
+      "bytes": 481,
+      "sha256": "294ad3d806b1ac9aa532e7c764b20e8243f47bdf0eaae3b1caa3ba11faaf644e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_188.json",
+      "bytes": 481,
+      "sha256": "c9b9bc277386c3fa3d11a3a3481e91d8ef6d194e5d4ee1ea53391f49b6db5e82"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_189.json",
+      "bytes": 481,
+      "sha256": "092d1790e89b701ceaf0866bdb85a8f60fb6083a36947e23ce40eb0f8bf461be"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_190.json",
+      "bytes": 481,
+      "sha256": "bf47d97069c6a8ed21984ba5ecb72b7a1a276958da55d7c643d3778892aba726"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_191.json",
+      "bytes": 481,
+      "sha256": "06213d10b33e58c1ad782da45fb1f4598fa43bcc5909644312c5a6bbb9588115"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_192.json",
+      "bytes": 483,
+      "sha256": "876a9d9e74d1cb8e58988f8022ccba1c6dbe1c51fb4fd1ec6772c65272406762"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_193.json",
+      "bytes": 483,
+      "sha256": "0e331b15d37fc8c05cc6d16cfaa3aae661b73ea37b3b29c128ecae2a65ba6ccd"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_194.json",
+      "bytes": 483,
+      "sha256": "d5aed9459b027c68c4a7bcee014b486f911677a5d7c3b92ecf5c373ae7f9b3cc"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_195.json",
+      "bytes": 483,
+      "sha256": "bb3486f163596e1acdaa7975237e5ec03be5dc5fa49a22ae88d080500f167614"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_196.json",
+      "bytes": 483,
+      "sha256": "3050ac61e8e3fff0399c4681947e3e2fe5ead706e75661a0369085b22d39c7fd"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_197.json",
+      "bytes": 483,
+      "sha256": "d044613e7100dd5336f381f10496e3fc53633022b4921c4d63e1af302a6c458d"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_198.json",
+      "bytes": 483,
+      "sha256": "d9a09a7c2a05fc68e59870205082f51abd1d470e5ba1ea3b8950900dbf3ddd59"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_199.json",
+      "bytes": 483,
+      "sha256": "e996ff6e7a57c27e3fb58ecd05dac80a243c49b7e11699144c2605afa2e3b79b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_200.json",
+      "bytes": 482,
+      "sha256": "0e956a9c4d30a138c7ed2a0d8e187efde5b7cc510b9710994cd9c98dd3484e6c"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_201.json",
+      "bytes": 482,
+      "sha256": "07794d8b25659b1a7732f297b899c658e03ab42cd1c692367d7492d7ef83a372"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_202.json",
+      "bytes": 482,
+      "sha256": "663615e1c65d4cc8812c980f7fbe14ef1a6c6abf4cbbeb92990dfa2fbfd4b23f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_203.json",
+      "bytes": 482,
+      "sha256": "fb4df1db3970ff627dd3b4cf711adbaf98042e7faf47aaa7f51f6c9e42a0669c"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_204.json",
+      "bytes": 482,
+      "sha256": "bda353063de40c7bc7a175dc93d9a6f38ae20b42f211ba2c17530449c3f83292"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_205.json",
+      "bytes": 482,
+      "sha256": "0ed5d056181c4feb426aafc4bfdcb3a7cd10778efa9943e8e6591ae0048be46e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_206.json",
+      "bytes": 482,
+      "sha256": "07d9a68dff127d7dc2b482281c1b2fdec9fc133f63ea8a1e5cb5966162dd92d1"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_207.json",
+      "bytes": 482,
+      "sha256": "aada7ef938bd2362e32b88626e537049222fc72f4138c9c0211b3739f73b0c97"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_208.json",
+      "bytes": 484,
+      "sha256": "e3d9e238808e08cceb1e777697d025b40dc0fee4ba9e1502f4734677d0fe4121"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_209.json",
+      "bytes": 484,
+      "sha256": "df9e2e3e001eb7b99063be3eaf2ca688e5f91dab17671fffca759009b2c9558a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_210.json",
+      "bytes": 484,
+      "sha256": "e11b470f3f16befce00d003a86b21c7fc0e9072d906a6d1197a4bc3de99283e7"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_211.json",
+      "bytes": 484,
+      "sha256": "8147abbdc16d754b374a1a0040c7de8859b0ec866ef8949f4e2a05289f8773ec"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_212.json",
+      "bytes": 484,
+      "sha256": "75cd969277d7c56d304ef0e5a980959fb6cc64d84b45387b5b87efe5f68962a1"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_213.json",
+      "bytes": 484,
+      "sha256": "8bf08da47d1e5d28778b624a15ee6ff85662153d713e5f9e81f2277c0c07d2df"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_214.json",
+      "bytes": 484,
+      "sha256": "41cfe900c4cc82e0890ed9ac4febf9f6516089fcf7aae444b89d66b86ae6e24a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_215.json",
+      "bytes": 484,
+      "sha256": "d7b45c4981f06c27060ba9d8c35cafaaebc75554c83ec66c9e0404e3dd59a349"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_216.json",
+      "bytes": 471,
+      "sha256": "a5f15c3a85fb10e49a316937eb6edd85557af64352418f231dd64fd42171b4b9"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_217.json",
+      "bytes": 471,
+      "sha256": "b5400565c35bdca06f248e3ebc2903c45cd2e6352ed48c0ec5f3b3f73e3a2144"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_218.json",
+      "bytes": 471,
+      "sha256": "274fbff577a94af083d67fac2ec934bfa22300f1d711c75845cc94c355bca4a4"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_219.json",
+      "bytes": 471,
+      "sha256": "efe688e78f7e919dbea81d1ece7babdfc3f76a60f755f6066ca5bb7511e57fca"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_220.json",
+      "bytes": 471,
+      "sha256": "62315c61303887b321329e717d8c4f1e113b0f0eff494c813a1c70ddc43274d0"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_221.json",
+      "bytes": 471,
+      "sha256": "d5e9171c98e8ef4a1a513c35107fbfecb8e3198ea22a3c7356801f60a09dccee"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_222.json",
+      "bytes": 471,
+      "sha256": "5e31600aad420b8ea5d96615e1d0667b9b6acc31c1f3605fa4b68879d267d058"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_223.json",
+      "bytes": 471,
+      "sha256": "48df9ea478be00fd8ff8fed89a549142fe5e8c04caae7f3371bff54658c28e26"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_224.json",
+      "bytes": 481,
+      "sha256": "1366bac03f0c01180ef023722d4af7fd59633dd2699092a4e4b2e8d7f5bb849d"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_225.json",
+      "bytes": 481,
+      "sha256": "895597c44ed67200322982374014fc79ef35da02e4cec3700e61b39dbb6263ca"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_226.json",
+      "bytes": 481,
+      "sha256": "beda42a3011758f3314d393fb998ecb60447dfca761f7ba4553340bcdc08db5d"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_227.json",
+      "bytes": 481,
+      "sha256": "447a9725c80cbe2b6794c3427f622b6f1ceaa729b15bf7a5532a3a1f45ed2733"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_228.json",
+      "bytes": 481,
+      "sha256": "05597932bbdc562233849f6fdecfd581dc418f8a589f863d4fc0409b74525110"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_229.json",
+      "bytes": 481,
+      "sha256": "19579e9c67d4601bc08e043e8d32332d9cdbcb49f5a67cc2263598327d5b92cd"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_230.json",
+      "bytes": 481,
+      "sha256": "6befba23c9dfea6d6914489ce920d997145d197cef9684b7ca915e4d3a066807"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_231.json",
+      "bytes": 481,
+      "sha256": "a1dbe341c5dd44e9095f796b73d9ce0051a8efca12f0a8282219c93d1369a717"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_232.json",
+      "bytes": 483,
+      "sha256": "2621ae990c4995ca6fa9eaac8c978f97dd121fdcdeb19156db928b91d423f6ec"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_233.json",
+      "bytes": 483,
+      "sha256": "d16443af102b4645e25536ea05eeb5b9526c17bb1627f7c720766072dbe97e81"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_234.json",
+      "bytes": 483,
+      "sha256": "30235bd0959d367c5f463a407a541eb3a3c3578fe68f0e59e135526e158dbd86"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_235.json",
+      "bytes": 483,
+      "sha256": "0f8fc77f1c303c0b4c301e3e7e86e3c2e69060024d69f13640dd088be920096e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_236.json",
+      "bytes": 483,
+      "sha256": "3b0b16084ffe7e74964142f2930a4eea73d0e0f7521524c8d1865b4b18ea43a5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_237.json",
+      "bytes": 483,
+      "sha256": "f3ad8902968522600af203a4427adafd47f006e9b5389f8f6b74c2ce1ce8779f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_238.json",
+      "bytes": 483,
+      "sha256": "a35a0227d76543cf9f80bae3ae6b859b46894e727d51787c6fca7da5f7f909d0"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_239.json",
+      "bytes": 483,
+      "sha256": "9b573457057cf5ef5816a5dbfcb2f7ed662a690e349d6d1b417769762dd90d5a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_240.json",
+      "bytes": 482,
+      "sha256": "fd5a7dd1efb73422ad91ff1762a73b53088ee867a35aa133ce0d3d1823ec0325"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_241.json",
+      "bytes": 482,
+      "sha256": "65676fca168a89d2f3b2fe3264fd8b5da6c2879a78f02ae5a779c87737ca3963"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_242.json",
+      "bytes": 482,
+      "sha256": "6bacce50bd5aa6055e9b1e2d370c46574e5578a2b50f0c85715172ceb3150855"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_243.json",
+      "bytes": 482,
+      "sha256": "4368b51374e03bf155881c9a36515fe6600eca901295cd76b983f93974303fe9"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_244.json",
+      "bytes": 482,
+      "sha256": "f0c66a887f29aaee80ef52663cd83243a4d410d4cb7048ef8d73e59f275caa33"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_245.json",
+      "bytes": 482,
+      "sha256": "f93afeb586b31d7a80b7bd08a082a470d416e34b837df2a39db7061e3e81c0da"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_246.json",
+      "bytes": 482,
+      "sha256": "4a65085f50b9193f2c2d901f53f1438095fe31ecf96089dff5d11a257960be6d"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_247.json",
+      "bytes": 482,
+      "sha256": "978af80f913aaad3f4c386a290a15edfa8bdca3a33fbf1023f0d48eb44a73fb4"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_248.json",
+      "bytes": 484,
+      "sha256": "5d88d4f5f8619fb637ad6b334454c18224a20374f7168b09416380f2680fbbc5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_249.json",
+      "bytes": 484,
+      "sha256": "fee63cbb14a96fc3b1191f7df61262924fd32214d24eb2465dccd0e277648304"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_250.json",
+      "bytes": 484,
+      "sha256": "7b3db4444b43b0a25af1d4e87ffd1265891aec31c936ab43057956b0d0e2aa51"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_251.json",
+      "bytes": 484,
+      "sha256": "8d13b68c32571d84f682ab7ebbedd00b701bc1fb508d7e2597acd700fbd7efce"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_252.json",
+      "bytes": 484,
+      "sha256": "9dce03f3d7b6ac88d869a34f9e1d5d2a80c5409fe9be117d9f4f02ad328cd7be"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_253.json",
+      "bytes": 484,
+      "sha256": "a4e4e7415c80956e7842e56fb8f106096ffb1bb02731935dc023f7b8eeb9302e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_254.json",
+      "bytes": 484,
+      "sha256": "e682e1bf334b138391d09a0abc15d2c792166bcc8e0b238e82a8264a070de80f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_255.json",
+      "bytes": 484,
+      "sha256": "505aedca76134f89799924285fdac99f968a7e590d3b43de22b8d7dd5b3ca5fe"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_256.json",
+      "bytes": 471,
+      "sha256": "fe2a065337575f3dd2f44da0ff987fc54e6e04b77df3c6ebd269742b04f7d2f2"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_257.json",
+      "bytes": 471,
+      "sha256": "b14c5647d63c59651f202ce53a8c28c2e76a540495c122b6b8f533502543e492"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_258.json",
+      "bytes": 471,
+      "sha256": "a2d64c19a3c8d1c2ca192ea4ed5210346b13fc1605bd89a2e7c62bff02f5db1a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_259.json",
+      "bytes": 471,
+      "sha256": "c72f950dd78dde511fb13b64c28b6ef25f8152e5bf6c8ecc9549fad0f073ad1e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_260.json",
+      "bytes": 471,
+      "sha256": "716916613efe580a5ed1bf3f716a176556627761829174f6378c00a4d178c347"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_261.json",
+      "bytes": 471,
+      "sha256": "e7ce32fa2e67784ee415107681fae3678ff790ecd6ed64b54473c1c1c5619446"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_262.json",
+      "bytes": 471,
+      "sha256": "de33519a4790238649a4da39ffe6549940d8f2562ab1c39001c97eb304a2e1f2"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_263.json",
+      "bytes": 471,
+      "sha256": "69d77635b2e3350310d84a218ab8add87365692145bdf613fd97f9417c2e3d5b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_264.json",
+      "bytes": 481,
+      "sha256": "bc659baf8ac56a89d993e3de6651e2217a54dc3bb8a43c39975eed2ea8263d76"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_265.json",
+      "bytes": 481,
+      "sha256": "4be34afd9a825daf1d5fed6d0c273c6d83649119c61ae0ade786e2e7c21acd7a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_266.json",
+      "bytes": 481,
+      "sha256": "d0f0a4baa4681c3ad636f5e56722a2967e5a26c6a6eac3fbf16ffbbda179d972"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_267.json",
+      "bytes": 481,
+      "sha256": "ac7124f9da287445f2c486c0fdaf47bb03332589b5534a4a2ea179fa18812ada"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_268.json",
+      "bytes": 481,
+      "sha256": "17ed1e010a38126b9e4397ccb207b51773a6034a86c84f6624aca430cf94f038"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_269.json",
+      "bytes": 481,
+      "sha256": "f0561222f050bbd1c14bd6746296b0ff0fd6227073c6bd6982aed54407995c68"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_270.json",
+      "bytes": 481,
+      "sha256": "4461b7a58f5edfb361b7495c01693827e25e18205bf54cfa17abddff26aea908"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_271.json",
+      "bytes": 481,
+      "sha256": "4f5f894076c70c265358b0e52e13c2f859fe49ee97e5b9da5db8439876198ac0"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_272.json",
+      "bytes": 483,
+      "sha256": "0ed41d18b93b6223029be87986b272c00bcb895bafc94546a909e0f3175aac2f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_273.json",
+      "bytes": 483,
+      "sha256": "1510740ec9219f877d9bb16821945ec203579c1b01c73208e6a338a214d315d1"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_274.json",
+      "bytes": 483,
+      "sha256": "60ebaac0bda5f0b809e4250eaa46c89c18dc295ee9ba1bcdac2ba7242943b9c7"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_275.json",
+      "bytes": 483,
+      "sha256": "2da5ae379d70db80ef213db74c3d08674f0a4102d3eded8bb833a2aa73bc4a02"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_276.json",
+      "bytes": 483,
+      "sha256": "67d1c25442389559fc1f176ea44da64865f346057c22edb6e52a9687d6fbcc81"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_277.json",
+      "bytes": 483,
+      "sha256": "f61dfebe0bf78f91151f6739590979d4c9e6b2b48a87a0a2a5fd0e50762884df"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_278.json",
+      "bytes": 483,
+      "sha256": "43da595b2ed9a243025bdea8739438bee157047f2841bd9058ab378d74f79c08"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_279.json",
+      "bytes": 483,
+      "sha256": "d2bb59f4a362f72767a3f0516c755ce03c5f3e4bc631335bef43c91c60513c9f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_280.json",
+      "bytes": 482,
+      "sha256": "bf0cbd53df7253ac72b555f909e11461d924ee362879bd60e598b4a667b07290"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_281.json",
+      "bytes": 482,
+      "sha256": "20c1c72278eec5ce49761fb6097d183fe5d7d507df5a8b815670a55c6ded37df"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_282.json",
+      "bytes": 482,
+      "sha256": "00d63513e129c18e48d6b08f2e1fa917c62cebbf374087e6436f728145b8b417"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_283.json",
+      "bytes": 482,
+      "sha256": "2840694c1f4cd7dc99ea32c56ebacb95315e4402c35ebe4a0c0e4d0dbf0dff24"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_284.json",
+      "bytes": 482,
+      "sha256": "8c61babe0551a1c4015122e152b2eebf2447aee83d5bf0bac8498c1e465e8ef1"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_285.json",
+      "bytes": 482,
+      "sha256": "1fd8df66ac1dd4a96d7eaca101f57b8a7d431665b98ca8a152ca9359d2b5cd99"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_286.json",
+      "bytes": 482,
+      "sha256": "13f007225de68e607698b70b878b32adc07591c1521078f5ace50a5399805daf"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_287.json",
+      "bytes": 482,
+      "sha256": "de5f2e4617ec9780c5a7d67cabf63ffb5014fb3d2b9f4c37bd41009b05314534"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_288.json",
+      "bytes": 484,
+      "sha256": "4e22b8c1d00e825814ee5820f9de9092db588182a736892de502c04612528ae6"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_289.json",
+      "bytes": 484,
+      "sha256": "a1f3df4c1102420b82174e51d88c396890a9f4dea01314697582a47718112502"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_290.json",
+      "bytes": 484,
+      "sha256": "cf7ec40dfe954135ba8c124938dd86522f0bed70404bdcc052f783534548c153"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_291.json",
+      "bytes": 484,
+      "sha256": "93b4d99f61fe628c12d4534abcc2325023fd0de7396328e175bfdfd4f87bf424"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_292.json",
+      "bytes": 484,
+      "sha256": "3c361edfad10b7777e8d41f09183b464cd2950848d44b2f0329949a4417243a9"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_293.json",
+      "bytes": 484,
+      "sha256": "c80ae9446ff218ba689de9506ed2f7af6d22c9c17c4106a358ef2bfac78e810b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_294.json",
+      "bytes": 484,
+      "sha256": "476b0f33aa255df3812f12f664b3a105e00b7f11d739e22073362e044a57e5fd"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_295.json",
+      "bytes": 484,
+      "sha256": "3bf7c0296ba11092c70b3adb56ee257910618189263519b96374de298c69c8d6"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_296.json",
+      "bytes": 471,
+      "sha256": "2d50dd07b7316c4d3287d6743fab384a6ce8659eb84d57724107dc147aaba486"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_297.json",
+      "bytes": 471,
+      "sha256": "f9b27d12cc1ec98f5a02d9c799a708ae1776e84bb5290fbccebae7f842eb1ab7"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_298.json",
+      "bytes": 471,
+      "sha256": "c3ad695511a665b27284565f8b1220eba406c7eea3a49acacb8d400738865f36"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_299.json",
+      "bytes": 471,
+      "sha256": "98159b015daef8f4da583a69b6ddc9a3b8fbec04a3b62c6b877501b1055784ef"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_300.json",
+      "bytes": 471,
+      "sha256": "610718f363ea68635803c023413916888164a01351a535189ebef65acb47c182"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_301.json",
+      "bytes": 471,
+      "sha256": "232dab7a0ecc9282a8e8c6266dc511308bf322d6bfdba26f66ada048b7bb78d4"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_302.json",
+      "bytes": 471,
+      "sha256": "4dd7c0802423ec0dcfcb096ee7841287c5bc6042b400f72fcca7365ed5d92c92"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_303.json",
+      "bytes": 471,
+      "sha256": "0897f4970644f151498d3da26b08559924bd664fc458ead5754d5574112dd35f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_304.json",
+      "bytes": 481,
+      "sha256": "b2750eb857709d534c26fbfc73c3265bf631940f2ad60e41096fdcaf36367e8b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_305.json",
+      "bytes": 481,
+      "sha256": "80914196bdadf922aed7df070cafdd48ff25e870263daacbed76c597568e1094"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_306.json",
+      "bytes": 481,
+      "sha256": "887a9f69bf7ea16698ee502b689c8d832761c5506e303977180c9ee4454eb65c"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_307.json",
+      "bytes": 481,
+      "sha256": "804c5ab54e6f09d8f179e2244958c94096d375e2c2cb8282a497132d51881639"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_308.json",
+      "bytes": 481,
+      "sha256": "49316568691f4533dcb12f405ec047d26fa4cc8efff460ac26c4ae3f233e0df8"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_309.json",
+      "bytes": 481,
+      "sha256": "3b4d9d3251bd5ea82f90c9098fa452764dafef8c3736874a1bd7de5f993a1cdb"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_310.json",
+      "bytes": 481,
+      "sha256": "e9c4f3bc30b3395c8310cf37dd7064597590c42b54551f7ec8e6fe40cfa1e332"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_311.json",
+      "bytes": 481,
+      "sha256": "328d237c07850c16f1a56c8594c778a50760547c075438b579e41de06cba5795"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_312.json",
+      "bytes": 483,
+      "sha256": "d82af1a750723a961f0c9cfe200498a50e39e13ab0ced47af8ca9790d414b7d6"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_313.json",
+      "bytes": 483,
+      "sha256": "37a4fbd53845271ddbc5e73a010f4c45328bbaefa945f410265e1ede795b4232"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_314.json",
+      "bytes": 483,
+      "sha256": "e882c5b4fcbb8d98c872ea2d260ba3342865a1756e3ab076d3cc613cd04e7092"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_315.json",
+      "bytes": 483,
+      "sha256": "0eb3d2beaf4b4828f6d78035e4a02446ec54943ee6a341f3393375cd3d0ff424"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_316.json",
+      "bytes": 483,
+      "sha256": "479e94cd9d42b85fc2f2458703d976046bd924e4ea8545a8ca3c090de41062e2"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_317.json",
+      "bytes": 483,
+      "sha256": "fb3c8a51dc5865890ef8607ea457e1d4359068532a607b7deba915d6e2b9dd35"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_318.json",
+      "bytes": 483,
+      "sha256": "701e9dd3c557afe2085561dd2d598a93780fdff95e3df0aa9f8bc458a1526082"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_319.json",
+      "bytes": 483,
+      "sha256": "299c75f9be463ac9d702f5e46c189ac811fe3f286c89d9c6d8b8e651c3fed1ae"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_320.json",
+      "bytes": 482,
+      "sha256": "082390cec161212c987b89a558fcffe25eb710dbe82f9eae0cf671f565dde22c"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_321.json",
+      "bytes": 482,
+      "sha256": "0203176fdf50d8800438d8de6b29eeceb63753c3116c77e0688916a7f64c8654"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_322.json",
+      "bytes": 482,
+      "sha256": "e1f8120967e288e467c14acabf3f5b72f72910aa3531fce93dc59eacfd382545"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_323.json",
+      "bytes": 482,
+      "sha256": "cc67e76dfee9685403a8787d01a19d240793fa3ab0e064b8a79aa4afa0b265b1"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_324.json",
+      "bytes": 482,
+      "sha256": "4545be09d335e6d0bf45ba63b66e8e3bbf5143c9c05eee989b51d9431c4deaec"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_325.json",
+      "bytes": 482,
+      "sha256": "ce6ed00f1a2cc9f6a36e8ecef7691ba1f3a32d71984a07176cee6682ff4b4b7e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_326.json",
+      "bytes": 482,
+      "sha256": "b7ddb56a1a86f1fc311ecc932b25641c99fd9f29491e7816ea982fee87ab128d"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_327.json",
+      "bytes": 482,
+      "sha256": "cd6c68b8a83f572662e6c97dd9a83cb4139886f3f49bde3ba7cd9705a0d4c28b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_328.json",
+      "bytes": 484,
+      "sha256": "6aa16df312054273d671298afa1882d832e9d5f3a9cf2fb7e656c0d6ffe6b74a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_329.json",
+      "bytes": 484,
+      "sha256": "b8fc8a002e2903345927097d01f6b6a31e182b7f13d407ee0c5ffc07f9942aba"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_330.json",
+      "bytes": 484,
+      "sha256": "b397afc54c913415f3f218550c6f9274aa505af77c5259f0fbe27db1169b6939"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_331.json",
+      "bytes": 484,
+      "sha256": "2b8fd3c38c1145c9ea32100c0561a850e0dc7550025df85e9ec2662108289578"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_332.json",
+      "bytes": 484,
+      "sha256": "62dd3c6ed19355b801a28a6c969676243948cb69c3a6665685ddb4c1fffcd1e1"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_333.json",
+      "bytes": 484,
+      "sha256": "4a94904e3ca895405c70661fd9dcfa3cdefac9db9bb68ae2c13cd8768941ada2"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_334.json",
+      "bytes": 484,
+      "sha256": "d1e2d1f11b9c9a2e1fd69e4b2aa2330072c55f9b84b6d648c04a983a6d762ccf"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_execution/pipeline_335.json",
+      "bytes": 484,
+      "sha256": "5badf6246bf2ce42e8ff43a8f3184e31909b768599e734f8f2dd165d6633e588"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/cpu_failure_fixture/pipeline_000.json",
+      "bytes": 479,
+      "sha256": "09a1bbe0caee00bf77a239b92dc8a271cf5e7e8aaf37ecc669d2dfd49ffd6c2a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/deterministic_role.py",
+      "bytes": 1096,
+      "sha256": "33314e2b6771b8f7402dd878e9764916ae719bacf6ad4d7e433564254fe4b7c7"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/failure_diagnosis_cpu.log",
+      "bytes": 694,
+      "sha256": "5c04e3e8e21a03e7f4260f2bda8429b958aa981db2eda59a50a6be17b0d1bfbf"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/failure_diagnosis_cpu.py",
+      "bytes": 6307,
+      "sha256": "21dfb323882de4b0f3b2669d0075ca01b41389f7b5bbf4b747d953d8d29f6fce"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/failure_diagnosis_cpu_v2.log",
+      "bytes": 90,
+      "sha256": "9a1e5491ed1a5a1439749928665b3f3c955ee083c93cefa5d5b54f27d3a71fa1"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/failure_diagnosis_cpu_v2.py",
+      "bytes": 6434,
+      "sha256": "5534c6c717ddf6a1aa90b58c49832974d2ec9adc110c407e0e2dadd939ba1e1b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/fm_activate.py",
+      "bytes": 982,
+      "sha256": "5d5173071bf67a5bb49e95497a10ac105ed2f389f0f555465dce23f0f0948208"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/fm_common.py",
+      "bytes": 3306,
+      "sha256": "54d950b4af899e18ccdba3c253c46ad87499787c46984128f428bc1e3290ec9e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/fm_contracts.py",
+      "bytes": 2300,
+      "sha256": "a87556dbf093a767414ad1599dc4e1f3f15722524b3117f9081d8c3909082200"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/fm_engine.py",
+      "bytes": 4579,
+      "sha256": "1d47a2c5a0839da9f60ac7ade4279fed8e82cfeedeab2addeb6155151ccf6a9a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/fm_launch.py",
+      "bytes": 3209,
+      "sha256": "995b75a14c49cd74cd5b4526a47898bf57756513ce878ed4e308c87c76273d00"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/fm_roles.py",
+      "bytes": 1538,
+      "sha256": "73385cf2acb19e62e2a0dc52103747145d15fae31610677873cab335dd74fc43"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/fm_runtime.py",
+      "bytes": 16346,
+      "sha256": "d348282cbbb57a898a8c0b41ff1ffa207d6014a508a51814061429d0ad4edb72"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/fm_tensor.py",
+      "bytes": 570,
+      "sha256": "afd9ab4cf9529463746f8273c3ab9d86ba42b8f03c43a66d8d989323226f9c8e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/fm_worker.py",
+      "bytes": 3330,
+      "sha256": "f25f5785b7434bb846b80950012f9988f74d73c74043eb9b5df9f94d1ef6384e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/freeze.log",
+      "bytes": 11,
+      "sha256": "1f022ee956ac0f214ebea8c88b62302d35d5087212298cead910472692efc762"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/launch.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/package_results.py",
+      "bytes": 1615,
+      "sha256": "fa571c7cbbc89d72b8bed03f3cb2cf42fc8cf18214fb1e33b34999e4c9a7a648"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/prepare.py",
+      "bytes": 1695,
+      "sha256": "8ab4bbaa5f1a0277d8fb31448edf74ad55e8a2e459025baac58da70cc49873ed"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/progress.py",
+      "bytes": 986,
+      "sha256": "bf58e957a7dbfbae272440496d56396a636b820d035effaca6cfdb1a45a02583"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/ADAPTER_LOAD_VERIFICATION.json",
+      "bytes": 727,
+      "sha256": "cdecbc61a140e2e432096ff4e6efdbd22a443ac35bf7f220c593a4ac56f35428"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/LoRA_LAYOUT.json",
+      "bytes": 20878,
+      "sha256": "88c3dec8264a4924ac737bbbe752c5f5aaeaa81760e139cfead9b73a4e816abf"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/PARENT_FEEDBACK.json",
+      "bytes": 6275,
+      "sha256": "bd22a04d52ebc2134126af19ff318245848d2d8e7e9f14a3f34db077c7739734"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/WORKER_ATTEMPT.json",
+      "bytes": 122,
+      "sha256": "3dcd7ef287eafeafa75fea047e0aa2dc5aa478ecabf032256648d1b9bb062128"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/backend_trace.jsonl",
+      "bytes": 561838,
+      "sha256": "0452ef8f1af37545ffba44afc51428f25c844857192ada43545f8339f3f322c5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/model_load_attempt.json",
+      "bytes": 76,
+      "sha256": "d5cfd237dd012044dc2f5ee60d2e45453589838fcff15735cc63b16e257a0589"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/model_metadata.json",
+      "bytes": 228,
+      "sha256": "71c76c05e7250f938888d99b80d65b7ef8a8b11eabd8c527ed6e4fd6e5647611"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/native_verified.json",
+      "bytes": 1434,
+      "sha256": "7d3502d84865d48187747c2557a103dd85c0138296b8ed86bc9f515df250fb22"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/pipeline_000.json",
+      "bytes": 5690,
+      "sha256": "c64e2dd92125e581c6a6b20faca54a32cc9f1ae39573ed62bc462dba26d3e265"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/pipeline_001.json",
+      "bytes": 12109,
+      "sha256": "dcd273f08f666ef7886ea68ef29c9b924a1d072c199a808cfa3edbc72b0e1ac0"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/pipeline_002.json",
+      "bytes": 4185,
+      "sha256": "2cdb4b477f8b8f67a6f35289cfce92008ad12ad31c909c88861962e24b96614f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/pipeline_003.json",
+      "bytes": 2897,
+      "sha256": "88a6c3f69686bd32489f97292c378fbe857e4c480bbcef654eb34176ffc00463"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/pipeline_004.json",
+      "bytes": 5633,
+      "sha256": "a070b573f12175a05f7fb72c7bd922b0e8a6fa64e28dc82a122c7a172a23e9ca"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/pipeline_005.json",
+      "bytes": 16798,
+      "sha256": "a8a393bf3b05730079cea0ed70e563ca46a499857ec12e0da98939dfc4e21a7f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/pipeline_006.json",
+      "bytes": 7783,
+      "sha256": "d14189539e46ee56fc4c25fc13cb4c136c3ad286df67d366417a24a47ec5ce0b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/pipeline_007.json",
+      "bytes": 9081,
+      "sha256": "c582be4ace11e851fc023126238690b9b5083b70cdb0da65dae0451acb8832a4"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/pipeline_008.json",
+      "bytes": 4494,
+      "sha256": "bbfdd47fccc6ace8a43a186f382a81a59cbc2a6e1fff453400ce7e1ec39bd951"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/pipeline_009.json",
+      "bytes": 3274,
+      "sha256": "bd8096c5fd3e7eae966646017fba996dc8baf2b9fdf3ccdd9cb6b9a73e502711"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/pipeline_010.json",
+      "bytes": 5304,
+      "sha256": "aaf2ab4c69201018757e235bd6ec0ae3c43996676aac29f07a97f366a4cac852"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/pipeline_011.json",
+      "bytes": 4367,
+      "sha256": "999be4c43027f519ad7655ee83a799b1266999cdb49cd6308475397f91d3fecd"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/pipeline_012.json",
+      "bytes": 6823,
+      "sha256": "102589a48c7a04e238cebe8049cc0976f3965177c093aafbefa054cb3dada4b6"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/pipeline_013.json",
+      "bytes": 10978,
+      "sha256": "ba71b2f772859b601610ed9b85ab0574a5527a69d51f0c65fa89243f4337c4d0"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/pipeline_014.json",
+      "bytes": 4139,
+      "sha256": "5fa6e4596fce5afdbc5c39fb181bad0e9ab3c8a1a7568fc434cfcb3d9d988369"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/pipeline_015.json",
+      "bytes": 5721,
+      "sha256": "436db353baecea54b8178ad07e719a8e08c920a9e8aa3c0e511bdd639e05b997"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/preimport_memory.json",
+      "bytes": 195,
+      "sha256": "daad4e81340f76ddf952cb48d6df84116b21b75105a1349a6d9f7e2ca2b71feb"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/preload_memory.json",
+      "bytes": 194,
+      "sha256": "6083a9feab93a36bf9c2babd34e5d3bc240de08c58a7b51e85de521af2f31027"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_000.json",
+      "bytes": 5553,
+      "sha256": "6d4b4ce6349f92a34adf46f6fccab76002e4a73bf24ab4272c7531f2fe74e719"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_001.json",
+      "bytes": 7451,
+      "sha256": "92f2231f0b559c1d468466d3b795c8a4d539b5ebc0afcb187c522db3c476eb4f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_002.json",
+      "bytes": 6166,
+      "sha256": "ebc925dfb5b5b4998a787e95c7bc766029862172ec05dc94a4db765596e1048d"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_003.json",
+      "bytes": 9600,
+      "sha256": "bf7889f145ef0e689aed9f427e5aa78bfa3cb4100c263befb4edbd933ebc36cf"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_004.json",
+      "bytes": 5875,
+      "sha256": "79b8e6c5ef9d35de5adbf975a249fb14a969757baa0740d7201dbb93b707dd8a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_005.json",
+      "bytes": 7421,
+      "sha256": "08e7c514297547f9035ed5a34abb604fd51b9a4afc8f17796f688d1bac98f261"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_006.json",
+      "bytes": 5747,
+      "sha256": "f2536d6ba9bab295f4333441507a4bec9b537f852e61dbe2c094ff894dbb3f61"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_007.json",
+      "bytes": 6993,
+      "sha256": "1f0e6a533ca48dd41b70479edf62f75fa53f89aa80bdaa2bebb51f8d143b3529"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_008.json",
+      "bytes": 5606,
+      "sha256": "07b97cea5a2c13ee0124c6ab6ae41816b431f6f816806667fcd04efcc679aa03"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_009.json",
+      "bytes": 7491,
+      "sha256": "c73513767a1521850b85d264dc3e316f203581adac2f2d217b99e10c489eaa9b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_010.json",
+      "bytes": 5889,
+      "sha256": "a340cacef683f729e2ad1210e2af1e7be2e34a302bccc2d36abcc26c9cccc8f8"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_011.json",
+      "bytes": 10446,
+      "sha256": "c670e686537df8b287e59f09c086ef20c8bdf34661a6a3fcaeb2e23b2488779e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_012.json",
+      "bytes": 5906,
+      "sha256": "9a75cf5991ebab6ed0c0f97b7ebb3742bc44a08867dd74068076aaf98d7fcb96"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_013.json",
+      "bytes": 8330,
+      "sha256": "9bfbed3e0ec127cdbb80275d3d3b80ea40e7af2e9578cda21d8a8412eda20f2d"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_014.json",
+      "bytes": 5774,
+      "sha256": "1d0d8afaf03dd872acc0a009c6a57c908bd9f31e8246addbd6bffad48a9e0f3f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_015.json",
+      "bytes": 8468,
+      "sha256": "d8cee64c09cf999715d3d1542a635bd61d813058c08fe197ae187e15d81b1a03"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_016.json",
+      "bytes": 5613,
+      "sha256": "770f1ef405c2e484879cf48f3bffdd2002f80b8f7cb69814e56f84d3e89a39da"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_017.json",
+      "bytes": 7219,
+      "sha256": "bf54ad84ce39d59b359ff9c1725fe6750d22c84fc0e06d9f235a1385f4b17a79"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_018.json",
+      "bytes": 5677,
+      "sha256": "6c1c276572e4bbac48a748c7f945d8e6a2c0fa2d0fd97efba079734e029d27cc"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_019.json",
+      "bytes": 7017,
+      "sha256": "d536e64c1da3ef396e7bb0d26366d72b79552be4d5f7cc4a09ae104bf4f3aed5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_020.json",
+      "bytes": 5687,
+      "sha256": "03479784ea817f71d0825b44bbf590119cf0d6e9d50699e17f963e981f0cbba6"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_021.json",
+      "bytes": 7507,
+      "sha256": "7bcc756fbdf9a649a34aa6069fb23fe3f19e61f4e6c62ba402219d2967c6039a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_022.json",
+      "bytes": 5622,
+      "sha256": "a93bcab4967494c6c86bf60e5905fa8acf9accdc6a80804786623fa0e946987b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_023.json",
+      "bytes": 7220,
+      "sha256": "3cb8363f74edec031bdaeb7a42c498fa27db0af887956ee978c836d1b8bf5246"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_024.json",
+      "bytes": 5841,
+      "sha256": "068bbb1b85f66f4ffbd30f5549189715ba107c2192c706738dbc814a33180896"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_025.json",
+      "bytes": 8019,
+      "sha256": "4750e8844a832af6d2660f92be754fa28b0e97863143409f9d88c7a2ea5699a5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_026.json",
+      "bytes": 6015,
+      "sha256": "e90771ba51b9d303cb7e5543b1f7e88c50022a3595baad008aa01e137b6da60a"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_027.json",
+      "bytes": 9198,
+      "sha256": "4da577678c933e3ac63afaeaa7c0e17d4deddf4c419680df54ad42e2a9775b0c"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_028.json",
+      "bytes": 5940,
+      "sha256": "64094822cd28e1ecf05642e07985ba60a3cdeef5365bad36fa2c3985751d85a5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_029.json",
+      "bytes": 7464,
+      "sha256": "6a1458def343f040b1045643e65deb4eacd4bd75d72810c2d0a29e7e10b3c5b7"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_030.json",
+      "bytes": 5471,
+      "sha256": "bc7eed29ee28cc4d754da690ce43a0db8afb04875333e90767b6f50be1c1c5c2"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/request_031.json",
+      "bytes": 7381,
+      "sha256": "b50a305cb59fdf17640ef84989bbf5a58c62df64e430c7f18f2636ca3f5d37f9"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_000.json",
+      "bytes": 3838,
+      "sha256": "f18391b42cf7f786b72b1c4b1ad2dd020b8ab94e730b34ace91a9089c6667d78"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_001.json",
+      "bytes": 600,
+      "sha256": "c3e2bc93be0b8829f434c04c395de877014614fbf65692880d53e125df7a69ec"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_002.json",
+      "bytes": 9184,
+      "sha256": "23d27600f86c41320c214f59eb21d1c6a43641f560cd3760a6667b5c36b208c6"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_003.json",
+      "bytes": 626,
+      "sha256": "73f9ec95746493f6a1da3f549b61f7c4b2274fc00fae3aef5ed496f38ffadea5"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_004.json",
+      "bytes": 2548,
+      "sha256": "fe84d82862f6f1c640b74e761803709c41ad08f7b36c586f4d7fc65df2ee6c30"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_005.json",
+      "bytes": 601,
+      "sha256": "0fa7e414a143e8a30aeb53887e93ac5a7503f7045a2536e73b8a57f15da5d840"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_006.json",
+      "bytes": 1455,
+      "sha256": "5eacb385049362972b3965a6f5bdf47ea21166448bad0c8164c40636fa59aa4f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_007.json",
+      "bytes": 600,
+      "sha256": "a2ae260afd60ddfd716d9042268e5f2e3d2cf26668c3ae142e0e7e750277d956"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_008.json",
+      "bytes": 3783,
+      "sha256": "7a269179c56e07d0853d5df6453709c92c2019c5ed3787f74faa98a4d655e33f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_009.json",
+      "bytes": 600,
+      "sha256": "798f806012cde3e3805ed391d620e0ae731039ad4cd28e850de774c6fde7d1b7"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_010.json",
+      "bytes": 13252,
+      "sha256": "52515d5c446538e1b545ae93c6d2df125e57a8b844e56309028779da8d8b7609"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_011.json",
+      "bytes": 602,
+      "sha256": "58571d9431fc9b73e3de96972ade32126e6178c0cfa8c13755a612201d7ad83f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_012.json",
+      "bytes": 5620,
+      "sha256": "b39117a51fbf625b3eced8685745248c0da47f4f7533853e2119a53e81ef8b41"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_013.json",
+      "bytes": 574,
+      "sha256": "b757992908be509e196771ee9d572876e1224ab64553b6b242a8718312b2440e"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_014.json",
+      "bytes": 6712,
+      "sha256": "30c685965d60d05bb99675e09403462df909ca14ecbce0e0b793df6a3c745926"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_015.json",
+      "bytes": 601,
+      "sha256": "e8076e39f4023b3c0e9852d2698c108fa69afaf340a1b03e5673ba0996a42f69"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_016.json",
+      "bytes": 2793,
+      "sha256": "807cccffbc56a753b68763b900ce8c7960e6c9d53ae9b59af0c02ddd95a722f4"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_017.json",
+      "bytes": 628,
+      "sha256": "3814f4b06fefd4dc016b508f08a87af87f4373554c1ac83dbfb9bdcaeea4a2b9"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_018.json",
+      "bytes": 1819,
+      "sha256": "0f421bd073a7f939f555faca0f08c3019f8e4ef2d8e80441e696eddee993e734"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_019.json",
+      "bytes": 572,
+      "sha256": "2ca2d4135e3898c89e17aa0c700896e9f0c827e56d8d1d6eeab02ae4e5641006"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_020.json",
+      "bytes": 3492,
+      "sha256": "53517ca87fcb334ac565cc3ca5e5324bb36cdff6af7944e3201e42bf4976419b"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_021.json",
+      "bytes": 601,
+      "sha256": "5c99b9308cf46e03ba67b54f2efd5f8a2d38e98c68511521d7c0916496f4dba8"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_022.json",
+      "bytes": 2748,
+      "sha256": "d210888ec9bf443a9239977e8cc728b8ff45092dfb4cffc3ef00316f18b980b8"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_023.json",
+      "bytes": 575,
+      "sha256": "707dcd1650cbdfd4b19e0194aa3d85395c32b6109779b84f640b97aff6bc2938"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_024.json",
+      "bytes": 4824,
+      "sha256": "f765794cd551382221b3104eb47aa7344b9a4cc5066a4a36697425dc9dbd91de"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_025.json",
+      "bytes": 575,
+      "sha256": "0b05100d13483270906f7fb1029f7e522f08c3eeb651eb60e2c9c2ccdd0f0761"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_026.json",
+      "bytes": 8279,
+      "sha256": "7273b7752904c853962c9e209a5b9c45f06b8f450c73746a1d84aeaf4dfe715c"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_027.json",
+      "bytes": 600,
+      "sha256": "a570f57daf2c3bd6271d33cfd9d47a63b4fd89b824c29c30f35e60be6e3358b6"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_028.json",
+      "bytes": 2484,
+      "sha256": "7260842a4700e1656e63f052e47311a657e65b02930c50460247eca660548303"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_029.json",
+      "bytes": 629,
+      "sha256": "13375b91ae959796740b400b200fc29730c56fe517295052f8ed15b3c3e5052f"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_030.json",
+      "bytes": 3808,
+      "sha256": "b3beb4fca6eefc53773704c6d1bf0581a40afbf85059f2cf860849b8b02256f1"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/response_031.json",
+      "bytes": 629,
+      "sha256": "37a27992369bd910afad5b41bc1c9b58226c1735795e677b93d79bdf41930482"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/root_trace.jsonl",
+      "bytes": 211022,
+      "sha256": "72d6103d4d27b01c1b5327b93c76e562f95d3a7e70e6c980ac141f709621f7bc"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/runtime_metadata.json",
+      "bytes": 602,
+      "sha256": "cf8efe77062b5da88d80df6793f6999839aa590f846f1ecf2e54062cc8ee64f6"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_execution/worker_failure.json",
+      "bytes": 1402,
+      "sha256": "9a28189014ad98e555614eecee81342434c25442f0928223215bc08a5117f5be"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_supervision/admission.json",
+      "bytes": 195,
+      "sha256": "4b670abf6fea4fce98d0ef389aed8c3408875c5d2a71a1d8c40b1defc92d5027"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_supervision/controller_summary.json",
+      "bytes": 435,
+      "sha256": "4172565460b414f36fea5ef4b12fb439970f99ab34af895aea31c02fc030a283"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_supervision/ownership.json",
+      "bytes": 733,
+      "sha256": "f569710230ae92e7292620848cdfb30718aa5ee1fd9a49a507cfa39332ee81d1"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_supervision/supervisor.json",
+      "bytes": 370,
+      "sha256": "a5fe5bfbfd120826329596d7305c7e1147639658c828943be80f94cd9046f7ef"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_supervision/telemetry.jsonl",
+      "bytes": 16993,
+      "sha256": "65dd822b73328d5f8ad522b192b0e0cb8052a7ea64bea05cf474369e904fd7ac"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/real_supervision/worker.log",
+      "bytes": 1392,
+      "sha256": "aa4c854b40105bf42f732c6b5686cfe50599c6ea52390c2e5e0761e6ea54bc86"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/supplement.log",
+      "bytes": 44,
+      "sha256": "3f4d156a5b812cb832a92f4d133ab3d977e8c882088a55b597b5c399e0dee891"
+    },
+    {
+      "path": "bottleneck_diagnostics/eval64_frozen_20261116_v1/supplement.py",
+      "bytes": 2235,
+      "sha256": "815b626037ccc7433a62c921eb284f61ec1d9bf35bedbdf5562fd302c9eb3e3e"
+    }
+  ],
+  "parts": [
+    {
+      "path": "EVALUATION.part000.bin",
+      "bytes": 262144,
+      "sha256": "7de33d5946645ca62b647b99fcc6065c978bd8ceca3836a23f69fba629d60c29"
+    },
+    {
+      "path": "EVALUATION.part001.bin",
+      "bytes": 262144,
+      "sha256": "97304fab86ce12138b76a80d0f39e43ed3c85e7c4c4a4f6565f70e7d4f61403a"
+    },
+    {
+      "path": "EVALUATION.part002.bin",
+      "bytes": 198616,
+      "sha256": "02e54e62656efef8bcdca43b9e5477bcc748517fd70712c97bce7aba6990d829"
+    }
+  ],
+  "all_members_and_parts_verified": true,
+  "source_adapters_referenced_by_hash_not_duplicated": true
+}

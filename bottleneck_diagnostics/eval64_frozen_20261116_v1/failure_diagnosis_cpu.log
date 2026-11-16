@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v1/failure_diagnosis_cpu.py", line 57, in <module>
+    if __name__=='__main__':main()
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v1/failure_diagnosis_cpu.py", line 17, in main
+    flags=[p.requires_grad];obj.enable_adapters(False);flags.append(p.requires_grad);obj.enable_adapters(True);flags.append(p.requires_grad)
+  File "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/peft/tuners/tuners_utils.py", line 988, in enable_adapters
+    layer.requires_grad_(False)
+AttributeError: 'dict' object has no attribute 'requires_grad_'

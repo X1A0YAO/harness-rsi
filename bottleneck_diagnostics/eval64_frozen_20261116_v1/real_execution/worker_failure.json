@@ -1,0 +1,37 @@
+{
+  "status": "STOP_NO_RETRY",
+  "error": "RuntimeError('Evaluation acquired gradient state')",
+  "traceback": "Traceback (most recent call last):\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v1/fm_worker.py\", line 31, in run\n    result = execute(ctx, out, deadline)\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v1/fm_engine.py\", line 43, in execute\n    ctx.restore(checkpoint)\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v1/fm_runtime.py\", line 258, in restore\n    raise RuntimeError('Evaluation acquired gradient state')\nRuntimeError: Evaluation acquired gradient state\n",
+  "mode": "REAL",
+  "failure_checkpoint": {
+    "saved": false,
+    "reason": "Frozen source weights preserved; zero updates"
+  },
+  "phase_ledger": {
+    "used": {
+      "eval_parent": 32,
+      "eval_query": 0
+    },
+    "reserved": {
+      "eval_parent": 0,
+      "eval_query": 0
+    },
+    "ticket": null
+  },
+  "counters": {
+    "Executor_requests": 32,
+    "Proposer_teacher_forwards": 0,
+    "parameter_backwards": 0,
+    "updates": 0,
+    "Executor_output_tokens": 2148,
+    "root_forwards": 2148,
+    "root_fed_tokens": 9732
+  },
+  "runtime_attempts": {
+    "model_load_attempts": 1,
+    "model_loads": 1,
+    "tokenizer_loads": 1,
+    "optimizer_constructions": 0,
+    "optimizer_step_attempts": 0
+  }
+}

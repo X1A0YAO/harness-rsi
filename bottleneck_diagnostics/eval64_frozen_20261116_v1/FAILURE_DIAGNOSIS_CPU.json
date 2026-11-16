@@ -1,0 +1,14 @@
+{
+  "status": "PASS_INSTALLED_PEFT_FLAG_SIDE_EFFECT_CPU",
+  "source_path": "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/peft/tuners/tuners_utils.py",
+  "source_sha256": "d5b6a92d8f0b5325951519e81d2ed9debcba6ace1028e887958dd5e5188be66a",
+  "requires_grad_before_disable_after_disable_after_enable": [
+    false,
+    false,
+    true
+  ],
+  "language_model_loads": 0,
+  "GPU_operations": 0,
+  "parameter_updates": 0,
+  "limitation": "Failed worker recorded combined requires_grad/grad guard, not per-parameter flag census. CPU shows a sufficient source-level explanation, not a live-state replay."
+}

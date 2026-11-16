@@ -1,0 +1,15 @@
+{
+  "status": "STOP_WORKER_EXIT",
+  "worker_started": true,
+  "start_monotonic": 277.691092913,
+  "deadline_monotonic": 11061.412743890562,
+  "pid": 439,
+  "worker_returncode": 1,
+  "cleanup": {
+    "confirmed_no_live_owned": true,
+    "zombie_entries": [],
+    "root_returncode": 1,
+    "elapsed_seconds": 0.0028797139999596766
+  },
+  "elapsed_seconds": 377.553562765
+}

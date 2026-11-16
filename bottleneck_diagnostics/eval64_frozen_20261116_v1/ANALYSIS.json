@@ -1,0 +1,85 @@
+{
+  "configuration_frequency_by_episode": {
+    "initial_full": {},
+    "initial_masked": {},
+    "terminal_full": {},
+    "terminal_masked": {}
+  },
+  "initial_terminal_same_configuration_fraction": {
+    "full": null,
+    "masked": null
+  },
+  "status": "STOP_NO_RETRY",
+  "evaluation": null,
+  "paired": {},
+  "choices": [],
+  "policy_changes": [],
+  "same_config_duplicate_executions_verified": 0,
+  "query_count": 0,
+  "counter": {
+    "Executor_requests": 32,
+    "Proposer_teacher_forwards": 0,
+    "parameter_backwards": 0,
+    "updates": 0,
+    "Executor_output_tokens": 2148,
+    "root_forwards": 2148,
+    "root_fed_tokens": 9732
+  },
+  "owned_cleanup": {
+    "confirmed_no_live_owned": true,
+    "zombie_entries": [],
+    "root_returncode": 1,
+    "elapsed_seconds": 0.0028797139999596766
+  },
+  "wall": {
+    "status": "STOP_NO_RETRY",
+    "global_elapsed_seconds": 378.84658885002136,
+    "cleanup_cap_seconds": 10,
+    "maximum_authorized_cleanup_seconds": 30,
+    "retries": 0
+  },
+  "exact_policy_expected_reward": null,
+  "missing_reason": "No full nine-configuration counterfactual grid",
+  "source_adapter_hashes_after": {
+    "initial": "1a8ad24fe052f6977a5d41948629c0865a5405a1ed636700997dda16dd957929",
+    "terminal": "184b885070a06493bd09f592bf9b035f9d8346b8d67422b67d271604f986894c"
+  },
+  "failure": {
+    "status": "STOP_NO_RETRY",
+    "error": "RuntimeError('Evaluation acquired gradient state')",
+    "traceback": "Traceback (most recent call last):\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v1/fm_worker.py\", line 31, in run\n    result = execute(ctx, out, deadline)\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v1/fm_engine.py\", line 43, in execute\n    ctx.restore(checkpoint)\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v1/fm_runtime.py\", line 258, in restore\n    raise RuntimeError('Evaluation acquired gradient state')\nRuntimeError: Evaluation acquired gradient state\n",
+    "mode": "REAL",
+    "failure_checkpoint": {
+      "saved": false,
+      "reason": "Frozen source weights preserved; zero updates"
+    },
+    "phase_ledger": {
+      "used": {
+        "eval_parent": 32,
+        "eval_query": 0
+      },
+      "reserved": {
+        "eval_parent": 0,
+        "eval_query": 0
+      },
+      "ticket": null
+    },
+    "counters": {
+      "Executor_requests": 32,
+      "Proposer_teacher_forwards": 0,
+      "parameter_backwards": 0,
+      "updates": 0,
+      "Executor_output_tokens": 2148,
+      "root_forwards": 2148,
+      "root_fed_tokens": 9732
+    },
+    "runtime_attempts": {
+      "model_load_attempts": 1,
+      "model_loads": 1,
+      "tokenizer_loads": 1,
+      "optimizer_constructions": 0,
+      "optimizer_step_attempts": 0
+    }
+  },
+  "missing_evaluation_reason": "Stopped after support feedback before first policy score; zero query executed; no paired estimates or uncertainty intervals available."
+}

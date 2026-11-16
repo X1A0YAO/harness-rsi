@@ -1,0 +1,9 @@
+{
+  "approved": true,
+  "kind": "USER_FROZEN_EVAL64_V1",
+  "scope_sha256": "2afe25cf6e403c180b8c30c97af1972c448a717624ea194974de54055a7ddace",
+  "human_message_reference": {
+    "source_thread_id": "01a1d340-7fed-7a21-84ca-544dd438c3f7",
+    "instruction": "User approved64 new independent queries, five frozen controls,640 query Executor requests plus necessary support, no training, zero paid APIs; reasonable frozen whole-run budget; failure stops."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "configuration_frequency_by_episode": {
+    "initial_full": {},
+    "initial_masked": {},
+    "terminal_full": {},
+    "terminal_masked": {}
+  },
+  "initial_terminal_same_configuration_fraction": {
+    "full": 0.0,
+    "masked": 0.0
+  },
+  "status": "STOP_NO_RETRY",
+  "evaluation": null,
+  "paired": {},
+  "choices": [],
+  "policy_changes": [],
+  "same_config_duplicate_executions_verified": 0,
+  "query_count": 0,
+  "counter": null,
+  "owned_cleanup": {
+    "confirmed_no_live_owned": true,
+    "zombie_entries": [],
+    "root_returncode": 1,
+    "elapsed_seconds": 0.0028797139999596766
+  },
+  "wall": {
+    "status": "STOP_NO_RETRY",
+    "global_elapsed_seconds": 378.84658885002136,
+    "cleanup_cap_seconds": 10,
+    "maximum_authorized_cleanup_seconds": 30,
+    "retries": 0
+  },
+  "exact_policy_expected_reward": null,
+  "missing_reason": "No full nine-configuration counterfactual grid",
+  "source_adapter_hashes_after": {
+    "initial": "1a8ad24fe052f6977a5d41948629c0865a5405a1ed636700997dda16dd957929",
+    "terminal": "184b885070a06493bd09f592bf9b035f9d8346b8d67422b67d271604f986894c"
+  }
+}

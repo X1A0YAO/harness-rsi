@@ -1,0 +1,17 @@
+{
+  "Executor_input_tokens": 7616,
+  "Executor_generated_tokens": 2148,
+  "Proposer_scoring_input_tokens": 0,
+  "Proposer_scored_completion_tokens_not_generated": 0,
+  "min_running_commit_headroom_gib": 29.236026763916016,
+  "max_observed_GPU_allocated": 1389979136,
+  "max_GPU_peak_after_loader_reset": 1511667200,
+  "memory_admission": {
+    "observed_utc": "2026-11-16T10:23:45.3475954Z",
+    "committed_bytes": 44389765120,
+    "commit_limit_bytes": 85241937920,
+    "available_physical_mib": 14164,
+    "headroom_gib": 38.04655075073242
+  },
+  "final_memory": null
+}
