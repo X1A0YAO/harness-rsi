@@ -1,0 +1,13 @@
+{
+  "status": "PASS_FRESH_CPU_SOURCE_MATH_MASK_AND_SCOPE_CHECK_NOT_REAL_NF4",
+  "source_pins": 269,
+  "existing_CPU_controls": 65,
+  "existing_tensor_cases": 9,
+  "fresh_loss_equivalence_cases": 486,
+  "scope_sha256": "9c44e76ab71162159b5a0494d327bea57d81a17740ab8cb7442ed4724025b438",
+  "worker_sources_unchanged": true,
+  "new_model_loads": 0,
+  "new_GPU_operations": 0,
+  "updates": 0,
+  "seconds": 5.48307458
+}

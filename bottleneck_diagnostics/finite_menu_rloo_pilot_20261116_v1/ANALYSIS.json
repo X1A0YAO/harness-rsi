@@ -1,0 +1,196 @@
+{
+  "status": "STOP_NO_RETRY",
+  "gate": null,
+  "failure": {
+    "status": "STOP_NO_RETRY",
+    "error": "RuntimeError('STOP_NO_LEARNING_SIGNAL_IN_FIRST_FOUR_GROUPS')",
+    "traceback": "Traceback (most recent call last):\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/finite_menu_training_worker_20261115_v2/fm_worker.py\", line 31, in run\n    result = execute(ctx, out, deadline)\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/finite_menu_training_worker_20261115_v2/fm_engine.py\", line 106, in execute\n    raise RuntimeError('STOP_NO_LEARNING_SIGNAL_IN_FIRST_FOUR_GROUPS')\nRuntimeError: STOP_NO_LEARNING_SIGNAL_IN_FIRST_FOUR_GROUPS\n",
+    "mode": "REAL",
+    "failure_checkpoint": {
+      "saved": true,
+      "path": "failure_adapter_optimizer.pt"
+    },
+    "phase_ledger": {
+      "used": {
+        "train_parent": 16,
+        "train_reward": 32,
+        "eval_parent": 8,
+        "eval_query": 0
+      },
+      "reserved": {
+        "train_parent": 0,
+        "train_reward": 0,
+        "eval_parent": 0,
+        "eval_query": 0
+      },
+      "ticket": null
+    },
+    "counters": {
+      "Executor_requests": 56,
+      "Proposer_teacher_forwards": 24,
+      "parameter_backwards": 0,
+      "updates": 0,
+      "Executor_output_tokens": 3117,
+      "root_forwards": 3141,
+      "root_fed_tokens": 24070
+    },
+    "runtime_attempts": {
+      "model_load_attempts": 1,
+      "model_loads": 1,
+      "tokenizer_loads": 1,
+      "optimizer_constructions": 1,
+      "optimizer_step_attempts": 0
+    }
+  },
+  "costs": {
+    "base_load_attempts": 1,
+    "base_loads_completed": 1,
+    "Executor_request_files": 56,
+    "Executor_response_files": 56,
+    "complete_pipelines": 28,
+    "Proposer_teacher_completed": 24,
+    "Proposer_grad_teacher_completed": 0,
+    "Executor_input_tokens_completed": 12309,
+    "Executor_new_tokens_including_EOS": 3117,
+    "root_forward_attempts": 3141,
+    "root_fed_token_attempts": 24070,
+    "Proposer_teacher_input_tokens_completed": 8700,
+    "Proposer_scored_completion_tokens_completed": 120,
+    "updates_recorded": 0,
+    "failure_counters": {
+      "Executor_requests": 56,
+      "Proposer_teacher_forwards": 24,
+      "parameter_backwards": 0,
+      "updates": 0,
+      "Executor_output_tokens": 3117,
+      "root_forwards": 3141,
+      "root_fed_tokens": 24070
+    },
+    "global_elapsed_seconds": {
+      "status": "STOP_NO_RETRY",
+      "global_elapsed_seconds": 580.6726455688477,
+      "cleanup_cap_seconds": 10,
+      "maximum_authorized_cleanup_seconds": 30,
+      "retries": 0
+    },
+    "paid_API_calls": 0,
+    "retries": 0,
+    "checkpoint_recomputation_note": "Root pre-hook counts root forwards; checkpoint submodule recomputation is included in backward wall time, not an extra root forward."
+  },
+  "resources": {
+    "admission": {
+      "observed_utc": "2026-11-16T05:45:41.1696133Z",
+      "committed_bytes": 32609603584,
+      "commit_limit_bytes": 85241937920,
+      "available_physical_mib": 14481,
+      "headroom_gib": 49.01768112182617
+    },
+    "final": null,
+    "min_running_commit_headroom_GiB": 41.0205078125,
+    "max_observed_allocated_GPU_bytes": 1389979648,
+    "max_observed_GPU_peak_allocated_bytes_after_loader_reset": 1475433472,
+    "owned_cleanup": {
+      "confirmed_no_live_owned": true,
+      "zombie_entries": [],
+      "root_returncode": 1,
+      "elapsed_seconds": 0.0017127550000850533
+    }
+  },
+  "evaluation": null,
+  "paired": {},
+  "policy_diagnostics": [],
+  "query_expected_reward": [],
+  "joint_confidence": [],
+  "exact_menu_KL": null,
+  "training_rows": [
+    {
+      "group": 0,
+      "reward0": 0.5,
+      "reward1": 0.5,
+      "mean_sample_reward": 0.5,
+      "advantage0": 0.0,
+      "same_joint_action": true,
+      "joint_action_collision_probability": 0.6541437782815757,
+      "distinct_action_reward_tie": false,
+      "draft_entropy": 0.5772108774501556,
+      "review_entropy": 0.06182954112232083,
+      "draft_BASE_probability": 0.17804840782104245,
+      "review_BASE_probability": 0.9888803328757731,
+      "scalar_loss": null,
+      "raw_gradient_norm": null,
+      "update_norm": null,
+      "AdamW_steps": null,
+      "step_recorded": true,
+      "skipped_before_gate": true
+    },
+    {
+      "group": 1,
+      "reward0": 1.0,
+      "reward1": 1.0,
+      "mean_sample_reward": 1.0,
+      "advantage0": 0.0,
+      "same_joint_action": true,
+      "joint_action_collision_probability": 0.8687523825525821,
+      "distinct_action_reward_tie": false,
+      "draft_entropy": 0.2213075035656215,
+      "review_entropy": 0.09045715041986147,
+      "draft_BASE_probability": 0.004975387931723061,
+      "review_BASE_probability": 0.9819861248124481,
+      "scalar_loss": null,
+      "raw_gradient_norm": null,
+      "update_norm": null,
+      "AdamW_steps": null,
+      "step_recorded": true,
+      "skipped_before_gate": true
+    },
+    {
+      "group": 2,
+      "reward0": 1.0,
+      "reward1": 1.0,
+      "mean_sample_reward": 1.0,
+      "advantage0": 0.0,
+      "same_joint_action": true,
+      "joint_action_collision_probability": 0.8626539805910507,
+      "distinct_action_reward_tie": false,
+      "draft_entropy": 0.22895676778245558,
+      "review_entropy": 0.11019109218072891,
+      "draft_BASE_probability": 0.036829469693646116,
+      "review_BASE_probability": 0.9769608899601919,
+      "scalar_loss": null,
+      "raw_gradient_norm": null,
+      "update_norm": null,
+      "AdamW_steps": null,
+      "step_recorded": true,
+      "skipped_before_gate": true
+    },
+    {
+      "group": 3,
+      "reward0": 0.5,
+      "reward1": 0.5,
+      "mean_sample_reward": 0.5,
+      "advantage0": 0.0,
+      "same_joint_action": true,
+      "joint_action_collision_probability": 0.9523369939724985,
+      "distinct_action_reward_tie": false,
+      "draft_entropy": 0.04272430678226004,
+      "review_entropy": 0.09113887438967817,
+      "draft_BASE_probability": 0.00316340244701183,
+      "review_BASE_probability": 0.9819165143404347,
+      "scalar_loss": null,
+      "raw_gradient_norm": null,
+      "update_norm": null,
+      "AdamW_steps": null,
+      "step_recorded": true,
+      "skipped_before_gate": true
+    }
+  ],
+  "zero_query_gold_access_on_early_failure": true,
+  "interpretation_limits": [
+    "Single seed and <=16 updates cannot establish broad transfer or RL impossibility.",
+    "Masked feedback is an evaluation intervention; no separately trained masked model.",
+    "Wrong joint reward does not identify which component is wrong.",
+    "Training sampled rewards are not held-out per-step learning curves.",
+    "No Full/Sparse/S-CLOO or critic training was run."
+  ],
+  "analysis_seconds": 0.6577938069999618
+}

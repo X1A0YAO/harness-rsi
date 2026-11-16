@@ -1,0 +1,12 @@
+{
+  "approved": true,
+  "kind": "USER_FINITE_MENU_RLOO_16_UPDATES_232_EXECUTOR",
+  "scope_sha256": "9c44e76ab71162159b5a0494d327bea57d81a17740ab8cb7442ed4724025b438",
+  "human_message_reference": {
+    "source_thread_id": "01a1d340-7fed-7a21-84ca-544dd438c3f7",
+    "forwarded_instruction": "\u5148\u901a\u8fc7\u771f\u5b9e\u6a21\u578b\u7684\u6570\u503c\u68c0\u67e5\uff0c\u518d\u505a\u5355 seed\u300116 \u6b65\u7684\u6574\u4f53\u5956\u52b1 RL \u5c0f\u8bd5\uff1b\u68c0\u67e5\u5931\u8d25\u5c31\u505c\u6b62\uff0c\u4e0d\u6269\u5927\u8bad\u7ec3\u3001\u4e0d\u8c03\u7528\u4ed8\u8d39 API",
+    "no_second_training_arm": true,
+    "no_retry": true
+  },
+  "existing_scope_unchanged": true
+}

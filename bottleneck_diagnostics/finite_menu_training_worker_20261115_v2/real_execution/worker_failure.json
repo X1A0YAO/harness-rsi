@@ -1,0 +1,41 @@
+{
+  "status": "STOP_NO_RETRY",
+  "error": "RuntimeError('STOP_NO_LEARNING_SIGNAL_IN_FIRST_FOUR_GROUPS')",
+  "traceback": "Traceback (most recent call last):\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/finite_menu_training_worker_20261115_v2/fm_worker.py\", line 31, in run\n    result = execute(ctx, out, deadline)\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/finite_menu_training_worker_20261115_v2/fm_engine.py\", line 106, in execute\n    raise RuntimeError('STOP_NO_LEARNING_SIGNAL_IN_FIRST_FOUR_GROUPS')\nRuntimeError: STOP_NO_LEARNING_SIGNAL_IN_FIRST_FOUR_GROUPS\n",
+  "mode": "REAL",
+  "failure_checkpoint": {
+    "saved": true,
+    "path": "failure_adapter_optimizer.pt"
+  },
+  "phase_ledger": {
+    "used": {
+      "train_parent": 16,
+      "train_reward": 32,
+      "eval_parent": 8,
+      "eval_query": 0
+    },
+    "reserved": {
+      "train_parent": 0,
+      "train_reward": 0,
+      "eval_parent": 0,
+      "eval_query": 0
+    },
+    "ticket": null
+  },
+  "counters": {
+    "Executor_requests": 56,
+    "Proposer_teacher_forwards": 24,
+    "parameter_backwards": 0,
+    "updates": 0,
+    "Executor_output_tokens": 3117,
+    "root_forwards": 3141,
+    "root_fed_tokens": 24070
+  },
+  "runtime_attempts": {
+    "model_load_attempts": 1,
+    "model_loads": 1,
+    "tokenizer_loads": 1,
+    "optimizer_constructions": 1,
+    "optimizer_step_attempts": 0
+  }
+}

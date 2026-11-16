@@ -1,0 +1,5 @@
+group,reward0,reward1,mean_sample_reward,advantage0,same_joint_action,joint_action_collision_probability,distinct_action_reward_tie,draft_entropy,review_entropy,draft_BASE_probability,review_BASE_probability,scalar_loss,raw_gradient_norm,update_norm,AdamW_steps,step_recorded,skipped_before_gate
+0,0.5,0.5,0.5,0.0,True,0.6541437782815757,False,0.5772108774501556,0.06182954112232083,0.17804840782104245,0.9888803328757731,,,,,True,True
+1,1.0,1.0,1.0,0.0,True,0.8687523825525821,False,0.2213075035656215,0.09045715041986147,0.004975387931723061,0.9819861248124481,,,,,True,True
+2,1.0,1.0,1.0,0.0,True,0.8626539805910507,False,0.22895676778245558,0.11019109218072891,0.036829469693646116,0.9769608899601919,,,,,True,True
+3,0.5,0.5,0.5,0.0,True,0.9523369939724985,False,0.04272430678226004,0.09113887438967817,0.00316340244701183,0.9819165143404347,,,,,True,True
