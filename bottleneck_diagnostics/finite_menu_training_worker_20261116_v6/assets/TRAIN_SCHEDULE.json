@@ -1,0 +1,98 @@
+[
+  {
+    "group": 0,
+    "support_ids": [
+      "gsm8k/train/03497",
+      "gsm8k/train/03478"
+    ],
+    "reward_ids": [
+      "gsm8k/train/03610",
+      "gsm8k/train/01330"
+    ],
+    "development_stratum": "rescue_plus_easy_control"
+  },
+  {
+    "group": 1,
+    "support_ids": [
+      "gsm8k/train/00683",
+      "gsm8k/train/03478"
+    ],
+    "reward_ids": [
+      "gsm8k/train/03497",
+      "gsm8k/train/01438"
+    ],
+    "development_stratum": "regression_plus_hard_control"
+  },
+  {
+    "group": 2,
+    "support_ids": [
+      "gsm8k/train/03478",
+      "gsm8k/train/01438"
+    ],
+    "reward_ids": [
+      "gsm8k/train/03610",
+      "gsm8k/train/01330"
+    ],
+    "development_stratum": "rescue_plus_easy_control"
+  },
+  {
+    "group": 3,
+    "support_ids": [
+      "gsm8k/train/00352",
+      "gsm8k/train/03478"
+    ],
+    "reward_ids": [
+      "gsm8k/train/03497",
+      "gsm8k/train/01438"
+    ],
+    "development_stratum": "regression_plus_hard_control"
+  },
+  {
+    "group": 4,
+    "support_ids": [
+      "gsm8k/train/00683",
+      "gsm8k/train/01438"
+    ],
+    "reward_ids": [
+      "gsm8k/train/03610",
+      "gsm8k/train/01330"
+    ],
+    "development_stratum": "rescue_plus_easy_control"
+  },
+  {
+    "group": 5,
+    "support_ids": [
+      "gsm8k/train/03478",
+      "gsm8k/train/01330"
+    ],
+    "reward_ids": [
+      "gsm8k/train/03497",
+      "gsm8k/train/01438"
+    ],
+    "development_stratum": "regression_plus_hard_control"
+  },
+  {
+    "group": 6,
+    "support_ids": [
+      "gsm8k/train/03497",
+      "gsm8k/train/00683"
+    ],
+    "reward_ids": [
+      "gsm8k/train/03610",
+      "gsm8k/train/01330"
+    ],
+    "development_stratum": "rescue_plus_easy_control"
+  },
+  {
+    "group": 7,
+    "support_ids": [
+      "gsm8k/train/03610",
+      "gsm8k/train/01330"
+    ],
+    "reward_ids": [
+      "gsm8k/train/03497",
+      "gsm8k/train/01438"
+    ],
+    "development_stratum": "regression_plus_hard_control"
+  }
+]

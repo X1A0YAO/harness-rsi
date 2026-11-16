@@ -1,0 +1,136 @@
+{
+  "status": "PASS_CPU_BINARY_COMPLETION_BOUND_CHECK",
+  "definition": "terminal minus initial exact policy expectation, conditional on these eight fixed query tasks",
+  "assumptions": "Same frozen deterministic Executor and unchanged binary reward table shared by policies",
+  "unknown_rewards_not_observed_or_imputed": true,
+  "records": [
+    {
+      "condition": "full",
+      "tasks": [
+        {
+          "task_id": "gsm8k/train/03616",
+          "known_cells": 2,
+          "unknown_cells": 7,
+          "lower": -0.0030844880645948436,
+          "upper": 4.075755660231943e-06
+        },
+        {
+          "task_id": "gsm8k/train/06397",
+          "known_cells": 2,
+          "unknown_cells": 7,
+          "lower": -0.001474042632839696,
+          "upper": 0.0016145211874153795
+        },
+        {
+          "task_id": "gsm8k/train/07448",
+          "known_cells": 2,
+          "unknown_cells": 7,
+          "lower": -4.075755659874603e-06,
+          "upper": 0.003084488064595201
+        },
+        {
+          "task_id": "gsm8k/train/06740",
+          "known_cells": 2,
+          "unknown_cells": 7,
+          "lower": -4.075755659874603e-06,
+          "upper": 0.003084488064595201
+        },
+        {
+          "task_id": "gsm8k/train/02142",
+          "known_cells": 2,
+          "unknown_cells": 7,
+          "lower": -7.229793095198458e-05,
+          "upper": 0.020644490996592955
+        },
+        {
+          "task_id": "gsm8k/train/03753",
+          "known_cells": 2,
+          "unknown_cells": 7,
+          "lower": -7.229793095198458e-05,
+          "upper": 0.020644490996592955
+        },
+        {
+          "task_id": "gsm8k/train/01522",
+          "known_cells": 2,
+          "unknown_cells": 7,
+          "lower": -7.229793095198458e-05,
+          "upper": 0.020644490996592955
+        },
+        {
+          "task_id": "gsm8k/train/06439",
+          "known_cells": 2,
+          "unknown_cells": 7,
+          "lower": -7.229793095198458e-05,
+          "upper": 0.020644490996592955
+        }
+      ],
+      "average_lower": -0.0006069842415702784,
+      "average_upper": 0.01129569213232973
+    },
+    {
+      "condition": "masked",
+      "tasks": [
+        {
+          "task_id": "gsm8k/train/03616",
+          "known_cells": 2,
+          "unknown_cells": 7,
+          "lower": -0.005093726084567222,
+          "upper": 1.2263102581004492e-07
+        },
+        {
+          "task_id": "gsm8k/train/06397",
+          "known_cells": 2,
+          "unknown_cells": 7,
+          "lower": -0.003941391467972969,
+          "upper": 0.0011524572476200629
+        },
+        {
+          "task_id": "gsm8k/train/07448",
+          "known_cells": 2,
+          "unknown_cells": 7,
+          "lower": -1.22631025565971e-07,
+          "upper": 0.005093726084567466
+        },
+        {
+          "task_id": "gsm8k/train/06740",
+          "known_cells": 2,
+          "unknown_cells": 7,
+          "lower": -1.22631025565971e-07,
+          "upper": 0.005093726084567466
+        },
+        {
+          "task_id": "gsm8k/train/02142",
+          "known_cells": 2,
+          "unknown_cells": 7,
+          "lower": -0.0006815069089407474,
+          "upper": 0.007842569416204528
+        },
+        {
+          "task_id": "gsm8k/train/03753",
+          "known_cells": 2,
+          "unknown_cells": 7,
+          "lower": -0.0006815069089407474,
+          "upper": 0.007842569416204528
+        },
+        {
+          "task_id": "gsm8k/train/01522",
+          "known_cells": 2,
+          "unknown_cells": 7,
+          "lower": -0.0006815069089407474,
+          "upper": 0.007842569416204528
+        },
+        {
+          "task_id": "gsm8k/train/06439",
+          "known_cells": 2,
+          "unknown_cells": 7,
+          "lower": -0.0006815069089407474,
+          "upper": 0.007842569416204528
+        }
+      ],
+      "average_lower": -0.0014701738062942891,
+      "average_upper": 0.005338788714074865
+    }
+  ],
+  "CPU_bound_completions_checked": 2048,
+  "new_model_calls": 0
+}

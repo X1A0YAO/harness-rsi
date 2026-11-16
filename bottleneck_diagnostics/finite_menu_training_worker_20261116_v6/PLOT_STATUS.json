@@ -1,0 +1,9 @@
+{
+  "status": "CSV_AVAILABLE_PNG_NOT_GENERATED",
+  "reason": "matplotlib is absent from existing training and system Python; no dependency installation or training-environment change performed",
+  "files": [
+    "TRAINING_CURVE.csv",
+    "ANALYSIS.json"
+  ],
+  "plot_results_py": "optional offline renderer, not executed"
+}

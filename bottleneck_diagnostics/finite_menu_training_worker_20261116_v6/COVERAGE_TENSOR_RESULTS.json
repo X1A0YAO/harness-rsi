@@ -1,0 +1,9 @@
+{
+  "status": "PASS_CPU_ACTUAL_LOSS_AUTOGRAD",
+  "cases": 128,
+  "max_gradient_abs_difference": 1.6132928326584306e-16,
+  "noncancelling_normalizer_cases": 120,
+  "GPU_operations": 0,
+  "model_loads": 0,
+  "optimizer_steps": 0
+}

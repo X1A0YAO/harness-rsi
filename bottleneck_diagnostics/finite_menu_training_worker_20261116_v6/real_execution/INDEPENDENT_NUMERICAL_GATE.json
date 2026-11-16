@@ -1,0 +1,138 @@
+{
+  "purpose": "NUMERICAL_ONLY_ARTIFICIAL_COEFFICIENTS_NOT_TASK_REWARDS",
+  "actions": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "artificial_energy_numerators": {
+    "0:0": -8,
+    "0:1": 8
+  },
+  "denominator": 24,
+  "passed": true,
+  "optimizer_steps": 0,
+  "phase": "passed_before_cleanup",
+  "same_schedule_pair": {
+    "relative_l2": 0.0,
+    "cosine": 0.9999999999999611,
+    "loss_difference": 0.0,
+    "selected_energy_repeat_max_difference": 0.0,
+    "passed": true
+  },
+  "extra_menu_pair": {
+    "relative_l2": 0.0,
+    "cosine": 0.9999999999999611,
+    "loss_difference": 0.0,
+    "selected_energy_repeat_max_difference": 0.0,
+    "passed": true
+  },
+  "thresholds": {
+    "energy_abs": 1e-05,
+    "probability_abs": 1e-05,
+    "loss_abs": 1e-05,
+    "relative_gradient_l2": 0.001,
+    "gradient_cosine_min": 0.999999
+  },
+  "A1_A2_schedule": [
+    "zero_grad",
+    "restore_RNG",
+    "grad(0,0)",
+    "grad(0,1)",
+    "direct_scalar_backward"
+  ],
+  "A3_schedule": [
+    "zero_grad",
+    "restore_RNG",
+    "grad(0,0)",
+    "grad(0,1)",
+    "no_grad(0,2)",
+    "no_grad(1,0)",
+    "no_grad(1,1)",
+    "no_grad(1,2)",
+    "direct_scalar_backward"
+  ],
+  "behavior_cache": {
+    "energies": [
+      [
+        -2.833940267562866,
+        -0.08413515985012054,
+        -3.8339593410491943
+      ],
+      [
+        -0.018868032842874527,
+        -4.019224166870117,
+        -7.268877983093262
+      ]
+    ],
+    "log_probs": [
+      [
+        -2.8336518348129864,
+        -0.08384672710024091,
+        -3.8336709082993146
+      ],
+      [
+        -0.018840679037294458,
+        -4.0191968130645375,
+        -7.268850629287682
+      ]
+    ],
+    "probabilities": [
+      [
+        0.05879774149213243,
+        0.9195721907903344,
+        0.02163006771753321
+      ],
+      [
+        0.9813356971367676,
+        0.017967390318757666,
+        0.0006969125444746651
+      ]
+    ],
+    "context_sha256": "d0df5912c8244ee18686d65aafd83e0a77cf332979c18cbddbd926b98047252f",
+    "parameter_sha256": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+    "completion_sha256": "ebbb7671d21d0a93b4fcdd1037f76b16bce0cb35526662054c8142c2f6502d93",
+    "policy_kind": "CANONICAL_ID_PLUS_EOS_RAW_SEQUENCE_ENERGY_SOFTMAX"
+  },
+  "normalized_full_menu_scalar_loss": 0.9166017025709152,
+  "A1_cache_energy_max_difference": 0.0,
+  "A1_gradient_norm": 38.64278505821302,
+  "A1_scalar_loss": 0.9166017770767212,
+  "A2_cache_energy_max_difference": 0.0,
+  "A2_gradient_norm": 38.64278505821302,
+  "A2_scalar_loss": 0.9166017770767212,
+  "relative_l2": 0.0,
+  "cosine": 0.9999999999999611,
+  "recomputed_probabilities": [
+    [
+      0.05879774149213243,
+      0.9195721907903344,
+      0.02163006771753321
+    ],
+    [
+      0.9813356971367676,
+      0.017967390318757666,
+      0.0006969125444746651
+    ]
+  ],
+  "cache_probability_max_difference": 0.0,
+  "A3_cache_energy_max_difference": 0.0,
+  "A3_gradient_norm": 38.64278505821302,
+  "A3_scalar_loss": 0.9166017770767212,
+  "test_gradients_cleared": true,
+  "parameter_sha256_after": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+  "optimizer_state_entries_after": 0
+}

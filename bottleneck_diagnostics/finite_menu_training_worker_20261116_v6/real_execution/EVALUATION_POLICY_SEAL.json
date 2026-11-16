@@ -1,0 +1,490 @@
+[
+  {
+    "episode": 0,
+    "policy": "initial_full",
+    "operations": {
+      "draft_instruction": "DRAFT_QUANTITIES",
+      "review_instruction": "REVIEW_BASE"
+    },
+    "behavior": {
+      "energies": [
+        [
+          -5.25773811340332,
+          -0.00837632454931736,
+          -6.007753372192383
+        ],
+        [
+          -0.014200389385223389,
+          -4.265086650848389,
+          -10.63920783996582
+        ]
+      ],
+      "log_probs": [
+        [
+          -5.257063221835961,
+          -0.007701432981957865,
+          -6.007078480625023
+        ],
+        [
+          -0.01417495723119155,
+          -4.265061218694357,
+          -10.639182407811788
+        ]
+      ],
+      "probabilities": [
+        [
+          0.005210584601990455,
+          0.9923281470680625,
+          0.0024612683299468398
+        ],
+        [
+          0.9859250344581918,
+          0.014051006922417623,
+          2.3958619390427375e-05
+        ]
+      ],
+      "context_sha256": "221ccba2535f307bb9053996203683c5727419800d861fff86dff0f88aba4ea7",
+      "parameter_sha256": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+      "completion_sha256": "ebbb7671d21d0a93b4fcdd1037f76b16bce0cb35526662054c8142c2f6502d93",
+      "policy_kind": "CANONICAL_ID_PLUS_EOS_RAW_SEQUENCE_ENERGY_SOFTMAX"
+    },
+    "diagnostics": {
+      "entropy_by_slot": [
+        0.04981975341601145,
+        0.07415875002694937
+      ],
+      "argmax_actions": [
+        1,
+        0
+      ]
+    },
+    "chosen_before_query_pipelines": true
+  },
+  {
+    "episode": 0,
+    "policy": "initial_masked",
+    "operations": {
+      "draft_instruction": "DRAFT_QUANTITIES",
+      "review_instruction": "REVIEW_BASE"
+    },
+    "behavior": {
+      "energies": [
+        [
+          -4.278187274932861,
+          -0.028629669919610023,
+          -4.278196811676025
+        ],
+        [
+          -0.0053112399764359,
+          -5.255895137786865,
+          -9.630314826965332
+        ]
+      ],
+      "log_probs": [
+        [
+          -4.277698854814902,
+          -0.028141249801650847,
+          -4.2777083915580665
+        ],
+        [
+          -0.005296460507194338,
+          -5.255880358317624,
+          -9.63030004749609
+        ]
+      ],
+      "probabilities": [
+        [
+          0.013874552740128322,
+          0.9722510268371584,
+          0.013874420422713262
+        ],
+        [
+          0.994717541009358,
+          0.005216751659099731,
+          6.570733154206691e-05
+        ]
+      ],
+      "context_sha256": "69c2a649da5e36f1136dea929f5f62262d279bf0dc905bb569178ddfe1a67d8c",
+      "parameter_sha256": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+      "completion_sha256": "ebbb7671d21d0a93b4fcdd1037f76b16bce0cb35526662054c8142c2f6502d93",
+      "policy_kind": "CANONICAL_ID_PLUS_EOS_RAW_SEQUENCE_ENERGY_SOFTMAX"
+    },
+    "diagnostics": {
+      "entropy_by_slot": [
+        0.14606224205389703,
+        0.03331988606912309
+      ],
+      "argmax_actions": [
+        1,
+        0
+      ]
+    },
+    "chosen_before_query_pipelines": true
+  },
+  {
+    "episode": 1,
+    "policy": "initial_full",
+    "operations": {
+      "draft_instruction": "DRAFT_QUANTITIES",
+      "review_instruction": "REVIEW_BASE"
+    },
+    "behavior": {
+      "energies": [
+        [
+          -5.0683770179748535,
+          -0.0686260536313057,
+          -2.818389892578125
+        ],
+        [
+          -0.03991663455963135,
+          -3.2903289794921875,
+          -6.289919376373291
+        ]
+      ],
+      "log_probs": [
+        [
+          -5.068047339760572,
+          -0.06829637541702346,
+          -2.8180602143638427
+        ],
+        [
+          -0.039882678258722146,
+          -3.290295023191278,
+          -6.289885420072382
+        ]
+      ],
+      "probabilities": [
+        [
+          0.006294699557680333,
+          0.9339836227676621,
+          0.059721677674657504
+        ],
+        [
+          0.9609021672549253,
+          0.03724286026778312,
+          0.0018549724772915909
+        ]
+      ],
+      "context_sha256": "163dfa30961ebdbcee2344cf0646475613953cc2f065f67be468e8455aeade2e",
+      "parameter_sha256": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+      "completion_sha256": "ebbb7671d21d0a93b4fcdd1037f76b16bce0cb35526662054c8142c2f6502d93",
+      "policy_kind": "CANONICAL_ID_PLUS_EOS_RAW_SEQUENCE_ENERGY_SOFTMAX"
+    },
+    "diagnostics": {
+      "entropy_by_slot": [
+        0.2639888152717994,
+        0.17253091410278393
+      ],
+      "argmax_actions": [
+        1,
+        0
+      ]
+    },
+    "chosen_before_query_pipelines": true
+  },
+  {
+    "episode": 1,
+    "policy": "initial_masked",
+    "operations": {
+      "draft_instruction": "DRAFT_QUANTITIES",
+      "review_instruction": "REVIEW_BASE"
+    },
+    "behavior": {
+      "energies": [
+        [
+          -1.9780057668685913,
+          -0.22815056145191193,
+          -2.7280161380767822
+        ],
+        [
+          -0.06046789512038231,
+          -3.810865640640259,
+          -3.3104708194732666
+        ]
+      ],
+      "log_probs": [
+        [
+          -1.9777037829599444,
+          -0.22784857754326493,
+          -2.7277141541681353
+        ],
+        [
+          -0.06041988375823207,
+          -3.8108176292781084,
+          -3.310422808111116
+        ]
+      ],
+      "probabilities": [
+        [
+          0.13838663851788244,
+          0.7962448200542763,
+          0.06536854142784118
+        ],
+        [
+          0.9413691849585595,
+          0.022130077358672097,
+          0.036500737682768354
+        ]
+      ],
+      "context_sha256": "a535b9695604f151fe13b158f714bd07d3d6fc8a8d73384704d4fed64d43a733",
+      "parameter_sha256": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+      "completion_sha256": "ebbb7671d21d0a93b4fcdd1037f76b16bce0cb35526662054c8142c2f6502d93",
+      "policy_kind": "CANONICAL_ID_PLUS_EOS_RAW_SEQUENCE_ENERGY_SOFTMAX"
+    },
+    "diagnostics": {
+      "entropy_by_slot": [
+        0.6334177238235348,
+        0.26204398020241104
+      ],
+      "argmax_actions": [
+        1,
+        0
+      ]
+    },
+    "chosen_before_query_pipelines": true
+  },
+  {
+    "episode": 0,
+    "policy": "terminal_full",
+    "operations": {
+      "draft_instruction": "DRAFT_QUANTITIES",
+      "review_instruction": "REVIEW_BASE"
+    },
+    "behavior": {
+      "energies": [
+        [
+          -5.009215354919434,
+          -0.009853637777268887,
+          -6.009238243103027
+        ],
+        [
+          -0.011076507158577442,
+          -4.512246131896973,
+          -11.01108455657959
+        ]
+      ],
+      "log_probs": [
+        [
+          -5.008541976462381,
+          -0.009180259320216787,
+          -6.008564864645975
+        ],
+        [
+          -0.011051419821402056,
+          -4.512221044559797,
+          -11.011059469242415
+        ]
+      ],
+      "probabilities": [
+        [
+          0.006680636734352301,
+          0.9908617506080781,
+          0.002457612657569487
+        ],
+        [
+          0.9890094227799925,
+          0.010974059213510447,
+          1.6518006497081285e-05
+        ]
+      ],
+      "context_sha256": "221ccba2535f307bb9053996203683c5727419800d861fff86dff0f88aba4ea7",
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614",
+      "completion_sha256": "ebbb7671d21d0a93b4fcdd1037f76b16bce0cb35526662054c8142c2f6502d93",
+      "policy_kind": "CANONICAL_ID_PLUS_EOS_RAW_SEQUENCE_ENERGY_SOFTMAX"
+    },
+    "diagnostics": {
+      "entropy_by_slot": [
+        0.057323342399747436,
+        0.060629220017764086
+      ],
+      "argmax_actions": [
+        1,
+        0
+      ]
+    },
+    "chosen_before_query_pipelines": true
+  },
+  {
+    "episode": 0,
+    "policy": "terminal_masked",
+    "operations": {
+      "draft_instruction": "DRAFT_QUANTITIES",
+      "review_instruction": "REVIEW_BASE"
+    },
+    "behavior": {
+      "energies": [
+        [
+          -4.029059410095215,
+          -0.02951560541987419,
+          -4.529068946838379
+        ],
+        [
+          -0.0032472596503794193,
+          -5.753849983215332,
+          -9.753251075744629
+        ]
+      ],
+      "log_probs": [
+        [
+          -4.028556784078729,
+          -0.02901297940338878,
+          -4.528566320821893
+        ],
+        [
+          -0.00323392270932173,
+          -5.753836646274275,
+          -9.753237738803572
+        ]
+      ],
+      "probabilities": [
+        [
+          0.017800000669375572,
+          0.9714038561422784,
+          0.010796143188345979
+        ],
+        [
+          0.9967713007864123,
+          0.0031705929875310876,
+          5.810622605666636e-05
+        ]
+      ],
+      "context_sha256": "69c2a649da5e36f1136dea929f5f62262d279bf0dc905bb569178ddfe1a67d8c",
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614",
+      "completion_sha256": "ebbb7671d21d0a93b4fcdd1037f76b16bce0cb35526662054c8142c2f6502d93",
+      "policy_kind": "CANONICAL_ID_PLUS_EOS_RAW_SEQUENCE_ENERGY_SOFTMAX"
+    },
+    "diagnostics": {
+      "entropy_by_slot": [
+        0.14878268396136152,
+        0.022033279304525276
+      ],
+      "argmax_actions": [
+        1,
+        0
+      ]
+    },
+    "chosen_before_query_pipelines": true
+  },
+  {
+    "episode": 1,
+    "policy": "terminal_full",
+    "operations": {
+      "draft_instruction": "DRAFT_QUANTITIES",
+      "review_instruction": "REVIEW_BASE"
+    },
+    "behavior": {
+      "energies": [
+        [
+          -4.559205532073975,
+          -0.0594048835337162,
+          -3.0592174530029297
+        ],
+        [
+          -0.030904017388820648,
+          -3.5313427448272705,
+          -6.780906677246094
+        ]
+      ],
+      "log_probs": [
+        [
+          -4.558925428238211,
+          -0.05912477969795254,
+          -3.058937349167166
+        ],
+        [
+          -0.030873485641108183,
+          -3.5313122130795582,
+          -6.7808761454983815
+        ]
+      ],
+      "probabilities": [
+        [
+          0.01047330721899486,
+          0.9425891458298408,
+          0.04693754695116434
+        ],
+        [
+          0.9695982334155985,
+          0.029266486792226234,
+          0.00113527979217522
+        ]
+      ],
+      "context_sha256": "163dfa30961ebdbcee2344cf0646475613953cc2f065f67be468e8455aeade2e",
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614",
+      "completion_sha256": "ebbb7671d21d0a93b4fcdd1037f76b16bce0cb35526662054c8142c2f6502d93",
+      "policy_kind": "CANONICAL_ID_PLUS_EOS_RAW_SEQUENCE_ENERGY_SOFTMAX"
+    },
+    "diagnostics": {
+      "entropy_by_slot": [
+        0.2470564176385011,
+        0.14098217104154775
+      ],
+      "argmax_actions": [
+        1,
+        0
+      ]
+    },
+    "chosen_before_query_pipelines": true
+  },
+  {
+    "episode": 1,
+    "policy": "terminal_masked",
+    "operations": {
+      "draft_instruction": "DRAFT_QUANTITIES",
+      "review_instruction": "REVIEW_BASE"
+    },
+    "behavior": {
+      "energies": [
+        [
+          -1.9779891967773438,
+          -0.22811216115951538,
+          -2.728001117706299
+        ],
+        [
+          -0.052358318120241165,
+          -3.8026745319366455,
+          -3.5523600578308105
+        ]
+      ],
+      "log_probs": [
+        [
+          -1.977721063882036,
+          -0.22784402826420766,
+          -2.727732984810991
+        ],
+        [
+          -0.05231503145541168,
+          -3.802631245271816,
+          -3.552316771165981
+        ]
+      ],
+      "probabilities": [
+        [
+          0.1383842470898268,
+          0.7962484424024001,
+          0.0653673105077731
+        ],
+        [
+          0.9490298454913426,
+          0.022311986242093334,
+          0.028658168266564154
+        ]
+      ],
+      "context_sha256": "a535b9695604f151fe13b158f714bd07d3d6fc8a8d73384704d4fed64d43a733",
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614",
+      "completion_sha256": "ebbb7671d21d0a93b4fcdd1037f76b16bce0cb35526662054c8142c2f6502d93",
+      "policy_kind": "CANONICAL_ID_PLUS_EOS_RAW_SEQUENCE_ENERGY_SOFTMAX"
+    },
+    "diagnostics": {
+      "entropy_by_slot": [
+        0.6334104619955053,
+        0.23629567401147564
+      ],
+      "argmax_actions": [
+        1,
+        0
+      ]
+    },
+    "chosen_before_query_pipelines": true
+  }
+]

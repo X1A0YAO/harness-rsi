@@ -1,0 +1,96 @@
+{
+  "status": "COMPLETE_STRICT_DETERMINISTIC_COVERAGE_PILOT",
+  "source_scope_sha256": "baa853dc95f2100cc08e8f966987e2cea7ff6a0de93ad6b7b1d5f5530d18effd",
+  "mode": "REAL",
+  "experiment": {
+    "status": "COMPLETE_STRICT_DETERMINISTIC_COVERAGE_PILOT",
+    "mode": "REAL",
+    "pipeline_count": 116,
+    "phase_requests": {
+      "train_parent": 16,
+      "train_reward": 128,
+      "eval_parent": 8,
+      "eval_query": 80
+    },
+    "sample_groups": 8,
+    "updates": 6,
+    "gradient_gate_passed": true,
+    "initial_adapter_sha256": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+    "terminal_adapter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614",
+    "evaluation": {
+      "H0": {
+        "correct": 6,
+        "strict": 8
+      },
+      "initial_full": {
+        "correct": 7,
+        "strict": 8,
+        "rescues_vs_H0": 1,
+        "regressions_vs_H0": 0
+      },
+      "initial_masked": {
+        "correct": 7,
+        "strict": 8
+      },
+      "terminal_full": {
+        "correct": 7,
+        "strict": 8,
+        "rescues_vs_H0": 1,
+        "regressions_vs_H0": 0
+      },
+      "terminal_masked": {
+        "correct": 7,
+        "strict": 8
+      }
+    },
+    "exact_finite_menu_KL": [
+      {
+        "episode": 0,
+        "condition": "full",
+        "KL_terminal_initial": 0.0005620334492757736
+      },
+      {
+        "episode": 0,
+        "condition": "masked",
+        "KL_terminal_initial": 0.0013495477286999188
+      },
+      {
+        "episode": 1,
+        "condition": "full",
+        "KL_terminal_initial": 0.003795213934991291
+      },
+      {
+        "episode": 1,
+        "condition": "masked",
+        "KL_terminal_initial": 0.000942163360596447
+      }
+    ],
+    "counter": {
+      "Executor_requests": 232,
+      "Proposer_teacher_forwards": 148,
+      "parameter_backwards": 9,
+      "updates": 6,
+      "Executor_output_tokens": 14178,
+      "root_forwards": 14326,
+      "root_fed_tokens": 121390
+    },
+    "isolation": {
+      "base_tensor_and_quant_state_sha256_before": "90427292e8d8c1c7b8d0cebfe362bfa105a319be0d6c86185bf709a8f8cc83cf",
+      "base_tensor_and_quant_state_sha256_after": "90427292e8d8c1c7b8d0cebfe362bfa105a319be0d6c86185bf709a8f8cc83cf",
+      "all_Executor_root_calls_adapter_disabled": true,
+      "base_dtype_preserved": true,
+      "scope_has_no_extra_unbudgeted_parity_model_calls": true
+    },
+    "query_used_for_training_or_checkpoint_selection": false,
+    "paid_API_calls": 0
+  },
+  "runtime_attempts": {
+    "model_load_attempts": 1,
+    "model_loads": 1,
+    "tokenizer_loads": 1,
+    "optimizer_constructions": 1,
+    "optimizer_step_attempts": 6
+  },
+  "actual_model_updates": 6,
+  "CPU_virtual_optimizer_callbacks": 0
+}

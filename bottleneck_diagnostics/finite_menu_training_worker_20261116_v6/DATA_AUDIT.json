@@ -1,0 +1,32 @@
+{
+  "status": "PASS_MINIMAL_DEVELOPMENT_CURRICULUM_CPU",
+  "source_revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+  "source_sha256": {
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/assets/DATA.json": "cd0b9bcb64596a4dff8d7859ba618d654f1c4590a50ca89a5d7b5d2c0e386010",
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/assets/EXCLUSION_AUDIT.json": "8da4613a2b5c7c0821a922608185a3b57cf11edac1b52b85b54e3965a5980ac7",
+    "bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/assets/SOURCE_MANIFEST.json": "24132e14e1d4c1f3d0f09ef51df83dadb7c6c3c29f5498c1533a47a10fd46219",
+    "bottleneck_diagnostics/config_coverage_20261115_v1/REPORT.md": "8e512400798365be496f99f525b4427e3179f980cc586fa8581e636fa7efe5bf",
+    "bottleneck_diagnostics/config_coverage_20261115_v1/DATA.json": "e7ae98e02aa220db6908190d63db8069a58fdc795ab58012d124263f2b688a06",
+    "bottleneck_diagnostics/newtask_utility_20261115_v2/GOLD.json": "aa2221c03e018707e59c9992acb01106768434289b146d838dd26b7fd664b9a1",
+    "overnight_exploration_20261113/gsm8k_candidate_v1/sources/grade_school_math/data/train.jsonl": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465"
+  },
+  "removed_train_id": "gsm8k/train/03233",
+  "added_train_id": "gsm8k/train/03610",
+  "added_previously_seen_historical_query_now_development": true,
+  "selection_uses_development_scores": true,
+  "independent_query_used_for_selection": false,
+  "evaluation_byte_identical": {
+    "EVALUATION_EPISODES.json": "2b7a77cfd4d0171825ad747c01fefff5906c8aa99ea6632136217fa844000d4b",
+    "EVALUATION_SUPPORT_GOLD.json": "b3f868c04d4982f323d3de9b340e865eca41cd33996b890db0470e7de463b5cd",
+    "EVALUATION_QUERY_GOLD.json": "89549a1706739d9a2338d501cff6eec14e72e36c5870569cf2c17f95ac11e444",
+    "COMPLETIONS.json": "1b73de311398c53311fc42a745877e0724dc3de65ac4d5c66cb253058b8af9f7"
+  },
+  "evaluation_question_metadata_same": true,
+  "unique_ids_and_normalized_questions": 20,
+  "original_eval_exclusion_audit_preserved": "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/finite_menu_training_preparation_20261115_v1/assets/EXCLUSION_AUDIT.json",
+  "new_model_calls_for_selection": 0,
+  "historical_grid_requests": 72,
+  "no_rewards_imputed_into_new_cells": true,
+  "model_loads": 0,
+  "interpretation": "Four development grid tasks: two flat, two varying; v5 alone cannot diagnose flatness. Independent query remains never-model-evaluated in previous terminal attempts; no pretraining-unseen claim."
+}

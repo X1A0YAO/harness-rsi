@@ -1,0 +1,7 @@
+{
+  "status": "COMPLETE",
+  "global_elapsed_seconds": 2640.529606103897,
+  "cleanup_cap_seconds": 10,
+  "maximum_authorized_cleanup_seconds": 30,
+  "retries": 0
+}

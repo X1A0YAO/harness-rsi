@@ -1,0 +1,133 @@
+{
+  "source_revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+  "train_development": [
+    {
+      "id": "gsm8k/train/01330",
+      "question": "Sara is 6 inches taller than her brother Joe. Joe is 3 inches taller than his friend Roy. If Roy is 36 inches tall, how tall is Sara?",
+      "normalized_question_sha256": "735eaac5a89252fafa27f8abbdafae477f1615cf583e77c4c143167bcad9c49b",
+      "record_sha256": "ad63319057245dc592e3ea517a414aab4be8e16fff6d2d8c9085c6ffd4afbfb1"
+    },
+    {
+      "id": "gsm8k/train/00352",
+      "question": "Punger collects baseball cards.  He buys 60 packs of baseball cards. Each pack has 7 cards inside. He wants to put these cards in special pages to protect the cards. Each page can hold 10 cards. How many pages does he need to buy?",
+      "normalized_question_sha256": "bc61505f9ed6bbd7155369a5ba80422768270dd161eaaab4da89279101a24d42",
+      "record_sha256": "bb286d78e1fa89cc6524de3fa6cbc46a84742de096db0233ec3619cdfd91003f"
+    },
+    {
+      "id": "gsm8k/train/04714",
+      "question": "Francine wants to know if a local chemical plant is releasing toxic waste that makes the frogs mutate. In one local pond, she catches 5 frogs with extra legs, 2 frogs with 2 heads, two frogs that are bright red, and 18 normal frogs. What percentage of the frogs have mutated, rounded to the nearest integer?",
+      "normalized_question_sha256": "176e029aadd76d77024d9a6f0051ccdf4adf2baeffe53ba150c181517bc53ebb",
+      "record_sha256": "6b0758a14220bafe7ac8098cd75cb8599a635658259809938af60f27d02ddd62"
+    },
+    {
+      "id": "gsm8k/train/03478",
+      "question": "Pat is buying supplies for S'mores. He and his friends will each eat 3 S'mores. There are 8 of them in total. It costs $3 in supplies to make 4 S'mores. How much will it cost to buy all the supplies?",
+      "normalized_question_sha256": "27cb1f6a3baea0b23264ca0197c5d59fcf695b34ba7e0b41aee45db4a87f3382",
+      "record_sha256": "c892eaaac8078d11584b83b48a6848db6e24abeb3c797668dfc21d9f4c209076"
+    },
+    {
+      "id": "gsm8k/train/00683",
+      "question": "Julia has $40. She spends half of her money to buy a new game for her phone. She spends a quarter of what she has left on in-game purchases. How much money does she have left?",
+      "normalized_question_sha256": "84f726168e4064a65f7b31df28b5aa3a96b10f2616931189d979487a4a0da974",
+      "record_sha256": "361d70e0ac6baed6de9b7c9d441f7e93b58095e4a2e989f0b0ba39bf12c5c3c8"
+    },
+    {
+      "id": "gsm8k/train/01438",
+      "question": "Bobby made a big batch of soup weighing 80 kg. Each day the batch gets reduced by half. How many kg will it reach on the fourth day after he made the soup?",
+      "normalized_question_sha256": "a48fe3a614ed815420cf81c6f7f79b8e1dbcf2cbe48ae39349e319c59aa5ab31",
+      "record_sha256": "4c1eb186a0d25f137c1765a01bfe29231fe94f5d1473fdb6b0bcb5615a39fb6f"
+    },
+    {
+      "id": "gsm8k/train/03497",
+      "question": "Emma can run all-around two arenas in 20 hours. If it takes Fernando twice as long to run his course, what's the total time it takes both of them to run all around the two arenas?",
+      "normalized_question_sha256": "9faab1ccedeb72eae32cd4996c356dfae196eb794dac16dbad19648e678c9ed9",
+      "record_sha256": "f64c575e41eda2bef26d7f729fed447eb7a9b963c47bd72b6b83e91b1e814b40"
+    },
+    {
+      "id": "gsm8k/train/03610",
+      "question": "Four people in a law firm are planning a party. Mary will buy a platter of pasta for $20 and a loaf of bread for $2. Elle and Andrea will split the cost for buying 4 cans of soda which cost $1.50 each, and chicken wings for $10. Joe will buy a cake that costs $5. How much more will Mary spend than the rest of the firm put together?",
+      "normalized_question_sha256": "bfea523b92b2260cdfa6cc5442885d181369853f15fb10213da1dccdf2fe5f2f",
+      "record_sha256": "9b45d78ea85f5f75112455546163c386c977fee0563a6e239917f26483c3aed7",
+      "previous_partition": "query"
+    }
+  ],
+  "evaluation_support": [
+    {
+      "id": "gsm8k/train/02939",
+      "question": "Candy throws 4 pebbles into the lake.  Lance throws in 3 times as many pebbles as Candy. How many more pebbles did Lance throw compared to Candy?",
+      "normalized_question_sha256": "301274b300d99321525e7547d238e6a258dfc6b5d2a538061525d66733594c8c",
+      "record_sha256": "b675361db0253b0bbc54049cd2926996b6e62fc2c6f99b4cc7b5bc8b690131bb"
+    },
+    {
+      "id": "gsm8k/train/05502",
+      "question": "Edith has 80 novels stuffed on her schoolbook shelf, half as many as the number of writing books she has stuffed in her suitcase. How many novels and writing books does Edith have altogether?",
+      "normalized_question_sha256": "dbcbdf71ec8f011233c7a99ccd2955216388aa7dd20e3bc0f70dd662ff83a72b",
+      "record_sha256": "d2d40725bd55bf2265b9912a7cf4cf7124c32695d073227d304c0f4525659768"
+    },
+    {
+      "id": "gsm8k/train/05718",
+      "question": "Tony made a sandwich with two slices of bread for lunch every day this week. On Saturday, he was extra hungry from doing yard work and made two sandwiches. How many slices of bread are left from the 22-slice loaf Tony started with?",
+      "normalized_question_sha256": "ace690c0670f7e7b01b9dd70e0c4c6f5515634da84b7adebb372e70678708f60",
+      "record_sha256": "a2498d65614f04b1eb49ed4f210469e0a2213fa3f41d2bb5864396f8a23c9ee2"
+    },
+    {
+      "id": "gsm8k/train/00422",
+      "question": "Bryan works as a social media account manager. He does marketing posts, advertisement posts, and customer outreach posts. His client has him spend four hours on customer outreach posts and half that time on advertisement posts each day. Bryan works eight hours a day. How much time in hours each day does he spend on marketing posts?",
+      "normalized_question_sha256": "5d73b553ac3d291b302015c626305ec061a565fc981dcfe27ea8fb4e5421ad86",
+      "record_sha256": "aae1a075df7684ac99f09de5f236ab34c25e9646a44588c8873ab849891f5493"
+    }
+  ],
+  "evaluation_query": [
+    {
+      "id": "gsm8k/train/03616",
+      "question": "Cornelia likes to travel. She visited already 42 different countries. 20 of them were in Europe and 10 in South America. From the rest of the countries, only half of them were in Asia. How many Asian countries has Cornelia visited?",
+      "normalized_question_sha256": "7c6b79e8d635474671b718a8447dcd6b2088a0773ef7879bf8469751e99a5c07",
+      "record_sha256": "df13878f907a77ee48cc19f65be5a85dbe408afc5dca051f427e368dd61273d0"
+    },
+    {
+      "id": "gsm8k/train/06397",
+      "question": "Casey is trying to decide which employee she wants to hire. One employee works for $20 an hour. The other employee works for $22 an hour, but Casey would also get a $6/hour subsidy from the government for hiring a disabled worker. How much money per week would Casey save by hiring the cheaper employee, if they both work 40 hours per week?",
+      "normalized_question_sha256": "c1629ef4b95e45643e1fa4f8830569655acda40cf32b2ecfc5a1d8d555b3e284",
+      "record_sha256": "5b7c9276acffcc806a316e2f0e0fb3506ef4e8038c16bebb4516fa3d86f279bc"
+    },
+    {
+      "id": "gsm8k/train/07448",
+      "question": "A department store displays a 20% discount on all fixtures. What will be the new price of a 25 cm high bedside lamp that was worth $120?",
+      "normalized_question_sha256": "291828d41e4808cb886ceb11008e2c644f56a00b29c12447815c7cc6688d2823",
+      "record_sha256": "6c765296fbc5daa9b8a8854a6c8f883e79fba8e40d9bfd91c427d53210cd7b3c"
+    },
+    {
+      "id": "gsm8k/train/06740",
+      "question": "If Sally had $20 less, she would have $80. If Jolly has $20 more, she would have $70. How much money do Sally and Jolly have altogether?",
+      "normalized_question_sha256": "a74ab4ddfd6a1e6bdd2ea0e7b8c03c6c9b7527643ca15dc5f14ffb20818d286f",
+      "record_sha256": "f5ead58a9d335d9ccc62e8ddb9546df1aac04ab4ea26aa4cf44db2bf89a6a0f0"
+    },
+    {
+      "id": "gsm8k/train/02142",
+      "question": "Carson is sorting seaweed for various uses. 50% of the seaweed is only good for starting fires. 25% of what's left can be eaten by humans, and the rest is fed to livestock. If Carson harvests 400 pounds of seaweed, how many pounds are fed to livestock?",
+      "normalized_question_sha256": "f406317f85e7f870333c59d27afd71ea64b07ecf62a1c3961e53ed1031bbd6cd",
+      "record_sha256": "b1117e5e6d8a7edde51b7e44fa1334e2ce805f2310a29287aaac234f16d1746d"
+    },
+    {
+      "id": "gsm8k/train/03753",
+      "question": "Out of 804 senior high school students, 75% passed their exams and so got their degree. The rest failed. How many didn't pass their exams?",
+      "normalized_question_sha256": "0c7a09d6f08b5e2e15d99bb71597b86019c6f6b243507390b215b11761c17d98",
+      "record_sha256": "1ff7589ecab84d7e3e2c3d60f830771f2ea51fbdd78482f7220cee3bac42224e"
+    },
+    {
+      "id": "gsm8k/train/01522",
+      "question": "A baker is making bread according to a recipe that requires him to use 3 eggs for every 2 cups of flour.  If the baker wants to use up the 6 cups of flour he has remaining in his pantry, how many eggs will he need to use?",
+      "normalized_question_sha256": "cb75797b713a080f829db9e88c0004be16b1e79730273d4e3a78a795c43adb67",
+      "record_sha256": "63659bc64717e08595456ba2453d4fa9161dc80a442ebad2b5d02ff4cea9f332"
+    },
+    {
+      "id": "gsm8k/train/06439",
+      "question": "Geli is committed to her 3 times a week workout. On her first day, she started doing 10 push-ups. Her fitness trainer encouraged her to add 5 more push-ups each day. How many push-ups will she do in total throughout her first week?",
+      "normalized_question_sha256": "1f16b5bc36ddce51cadf4a69b87a87a74474b9fbf1f3330afe00268b766708df",
+      "record_sha256": "3152df25bc6512029487b5a9f169673880a31da59bf08de7d699386ca6798145"
+    }
+  ],
+  "project_record_new_at_selection": true,
+  "pretraining_unseen_claimed": false,
+  "training_selection": "Selected development curriculum from previously observed nine-grid evidence; NOT natural-distribution performance"
+}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS_CPU_SAVED_LORA_TENSOR_AUDIT",
+  "language_model_loads": 0,
+  "GPU_operations": 0,
+  "new_optimizer_steps": 0,
+  "saved_optimizer_steps": [
+    6
+  ],
+  "adapter_parameters": 1605632,
+  "changed_elements": 1605629,
+  "total_initial_to_final_delta_L2": 0.031959884842984676,
+  "max_abs_change": 6.002012378303334e-05,
+  "initial_L2": 12.22310461136323,
+  "last_L2": 12.222423415567578,
+  "last_snapshot": "terminal_adapter_optimizer.pt",
+  "file_sha256": {
+    "initial_adapter.pt": "1a8ad24fe052f6977a5d41948629c0865a5405a1ed636700997dda16dd957929",
+    "terminal_adapter_optimizer.pt": "184b885070a06493bd09f592bf9b035f9d8346b8d67422b67d271604f986894c"
+  }
+}

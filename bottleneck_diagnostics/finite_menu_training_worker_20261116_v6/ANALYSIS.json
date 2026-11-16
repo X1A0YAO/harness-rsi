@@ -1,0 +1,1639 @@
+{
+  "status": "COMPLETE",
+  "gate": {
+    "purpose": "NUMERICAL_ONLY_ARTIFICIAL_COEFFICIENTS_NOT_TASK_REWARDS",
+    "actions": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "artificial_energy_numerators": {
+      "0:0": -8,
+      "0:1": 8
+    },
+    "denominator": 24,
+    "passed": true,
+    "optimizer_steps": 0,
+    "phase": "passed_before_cleanup",
+    "same_schedule_pair": {
+      "relative_l2": 0.0,
+      "cosine": 0.9999999999999611,
+      "loss_difference": 0.0,
+      "selected_energy_repeat_max_difference": 0.0,
+      "passed": true
+    },
+    "extra_menu_pair": {
+      "relative_l2": 0.0,
+      "cosine": 0.9999999999999611,
+      "loss_difference": 0.0,
+      "selected_energy_repeat_max_difference": 0.0,
+      "passed": true
+    },
+    "thresholds": {
+      "energy_abs": 1e-05,
+      "probability_abs": 1e-05,
+      "loss_abs": 1e-05,
+      "relative_gradient_l2": 0.001,
+      "gradient_cosine_min": 0.999999
+    },
+    "A1_A2_schedule": [
+      "zero_grad",
+      "restore_RNG",
+      "grad(0,0)",
+      "grad(0,1)",
+      "direct_scalar_backward"
+    ],
+    "A3_schedule": [
+      "zero_grad",
+      "restore_RNG",
+      "grad(0,0)",
+      "grad(0,1)",
+      "no_grad(0,2)",
+      "no_grad(1,0)",
+      "no_grad(1,1)",
+      "no_grad(1,2)",
+      "direct_scalar_backward"
+    ],
+    "behavior_cache": {
+      "energies": [
+        [
+          -2.833940267562866,
+          -0.08413515985012054,
+          -3.8339593410491943
+        ],
+        [
+          -0.018868032842874527,
+          -4.019224166870117,
+          -7.268877983093262
+        ]
+      ],
+      "log_probs": [
+        [
+          -2.8336518348129864,
+          -0.08384672710024091,
+          -3.8336709082993146
+        ],
+        [
+          -0.018840679037294458,
+          -4.0191968130645375,
+          -7.268850629287682
+        ]
+      ],
+      "probabilities": [
+        [
+          0.05879774149213243,
+          0.9195721907903344,
+          0.02163006771753321
+        ],
+        [
+          0.9813356971367676,
+          0.017967390318757666,
+          0.0006969125444746651
+        ]
+      ],
+      "context_sha256": "d0df5912c8244ee18686d65aafd83e0a77cf332979c18cbddbd926b98047252f",
+      "parameter_sha256": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+      "completion_sha256": "ebbb7671d21d0a93b4fcdd1037f76b16bce0cb35526662054c8142c2f6502d93",
+      "policy_kind": "CANONICAL_ID_PLUS_EOS_RAW_SEQUENCE_ENERGY_SOFTMAX"
+    },
+    "normalized_full_menu_scalar_loss": 0.9166017025709152,
+    "A1_cache_energy_max_difference": 0.0,
+    "A1_gradient_norm": 38.64278505821302,
+    "A1_scalar_loss": 0.9166017770767212,
+    "A2_cache_energy_max_difference": 0.0,
+    "A2_gradient_norm": 38.64278505821302,
+    "A2_scalar_loss": 0.9166017770767212,
+    "relative_l2": 0.0,
+    "cosine": 0.9999999999999611,
+    "recomputed_probabilities": [
+      [
+        0.05879774149213243,
+        0.9195721907903344,
+        0.02163006771753321
+      ],
+      [
+        0.9813356971367676,
+        0.017967390318757666,
+        0.0006969125444746651
+      ]
+    ],
+    "cache_probability_max_difference": 0.0,
+    "A3_cache_energy_max_difference": 0.0,
+    "A3_gradient_norm": 38.64278505821302,
+    "A3_scalar_loss": 0.9166017770767212,
+    "test_gradients_cleared": true,
+    "parameter_sha256_after": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+    "optimizer_state_entries_after": 0
+  },
+  "failure": null,
+  "costs": {
+    "base_load_attempts": 1,
+    "base_loads_completed": 1,
+    "Executor_request_files": 232,
+    "Executor_response_files": 232,
+    "complete_pipelines": 116,
+    "Proposer_teacher_completed": 148,
+    "Proposer_grad_teacher_completed": 42,
+    "Executor_input_tokens_completed": 52860,
+    "Executor_new_tokens_including_EOS": 14178,
+    "root_forward_attempts": 14326,
+    "root_fed_token_attempts": 121390,
+    "Proposer_teacher_input_tokens_completed": 54584,
+    "Proposer_scored_completion_tokens_completed": 740,
+    "updates_recorded": 6,
+    "failure_counters": null,
+    "global_elapsed_seconds": {
+      "status": "COMPLETE",
+      "global_elapsed_seconds": 2640.529606103897,
+      "cleanup_cap_seconds": 10,
+      "maximum_authorized_cleanup_seconds": 30,
+      "retries": 0
+    },
+    "paid_API_calls": 0,
+    "retries": 0,
+    "checkpoint_recomputation_note": "Root pre-hook counts root forwards; checkpoint submodule recomputation is included in backward wall time, not an extra root forward."
+  },
+  "resources": {
+    "admission": {
+      "observed_utc": "2026-11-16T08:43:42.5873361Z",
+      "committed_bytes": 42912890880,
+      "commit_limit_bytes": 85241937920,
+      "available_physical_mib": 11163,
+      "headroom_gib": 39.4219970703125
+    },
+    "final": {
+      "observed_utc": "2026-11-16T09:27:36.8128005Z",
+      "committed_bytes": 50016628736,
+      "commit_limit_bytes": 85241937920,
+      "available_physical_mib": 13073,
+      "headroom_gib": 32.80612564086914
+    },
+    "min_running_commit_headroom_GiB": 27.158885955810547,
+    "max_observed_allocated_GPU_bytes": 1741536768,
+    "max_observed_GPU_peak_allocated_bytes_after_loader_reset": 1806830592,
+    "owned_cleanup": {
+      "confirmed_no_live_owned": true,
+      "zombie_entries": [],
+      "root_returncode": 0,
+      "elapsed_seconds": 0.0036633649997384055
+    }
+  },
+  "evaluation": {
+    "H0": {
+      "correct": 6,
+      "strict": 8
+    },
+    "initial_full": {
+      "correct": 7,
+      "strict": 8,
+      "rescues_vs_H0": 1,
+      "regressions_vs_H0": 0
+    },
+    "initial_masked": {
+      "correct": 7,
+      "strict": 8
+    },
+    "terminal_full": {
+      "correct": 7,
+      "strict": 8,
+      "rescues_vs_H0": 1,
+      "regressions_vs_H0": 0
+    },
+    "terminal_masked": {
+      "correct": 7,
+      "strict": 8
+    }
+  },
+  "paired": {
+    "terminal_full_minus_initial_full": {
+      "tasks": [
+        "gsm8k/train/01522",
+        "gsm8k/train/02142",
+        "gsm8k/train/03616",
+        "gsm8k/train/03753",
+        "gsm8k/train/06397",
+        "gsm8k/train/06439",
+        "gsm8k/train/06740",
+        "gsm8k/train/07448"
+      ],
+      "left_correct": 7,
+      "right_correct": 7,
+      "rescues": [],
+      "regressions": [],
+      "net": 0
+    },
+    "terminal_full_minus_H0": {
+      "tasks": [
+        "gsm8k/train/01522",
+        "gsm8k/train/02142",
+        "gsm8k/train/03616",
+        "gsm8k/train/03753",
+        "gsm8k/train/06397",
+        "gsm8k/train/06439",
+        "gsm8k/train/06740",
+        "gsm8k/train/07448"
+      ],
+      "left_correct": 7,
+      "right_correct": 6,
+      "rescues": [
+        "gsm8k/train/06397"
+      ],
+      "regressions": [],
+      "net": 1
+    },
+    "terminal_full_minus_terminal_masked": {
+      "tasks": [
+        "gsm8k/train/01522",
+        "gsm8k/train/02142",
+        "gsm8k/train/03616",
+        "gsm8k/train/03753",
+        "gsm8k/train/06397",
+        "gsm8k/train/06439",
+        "gsm8k/train/06740",
+        "gsm8k/train/07448"
+      ],
+      "left_correct": 7,
+      "right_correct": 7,
+      "rescues": [],
+      "regressions": [],
+      "net": 0
+    },
+    "initial_full_minus_initial_masked": {
+      "tasks": [
+        "gsm8k/train/01522",
+        "gsm8k/train/02142",
+        "gsm8k/train/03616",
+        "gsm8k/train/03753",
+        "gsm8k/train/06397",
+        "gsm8k/train/06439",
+        "gsm8k/train/06740",
+        "gsm8k/train/07448"
+      ],
+      "left_correct": 7,
+      "right_correct": 7,
+      "rescues": [],
+      "regressions": [],
+      "net": 0
+    }
+  },
+  "policy_diagnostics": [
+    {
+      "episode": 0,
+      "policy": "initial_full",
+      "probabilities": [
+        [
+          0.005210584601990455,
+          0.9923281470680625,
+          0.0024612683299468398
+        ],
+        [
+          0.9859250344581918,
+          0.014051006922417623,
+          2.3958619390427375e-05
+        ]
+      ],
+      "entropy": [
+        0.04981975341601145,
+        0.07415875002694937
+      ],
+      "chosen_actions": [
+        1,
+        0
+      ],
+      "BASE_joint_probability": 0.005137245803264762
+    },
+    {
+      "episode": 0,
+      "policy": "initial_masked",
+      "probabilities": [
+        [
+          0.013874552740128322,
+          0.9722510268371584,
+          0.013874420422713262
+        ],
+        [
+          0.994717541009358,
+          0.005216751659099731,
+          6.570733154206691e-05
+        ]
+      ],
+      "entropy": [
+        0.14606224205389703,
+        0.03331988606912309
+      ],
+      "chosen_actions": [
+        1,
+        0
+      ],
+      "BASE_joint_probability": 0.013801260984265094
+    },
+    {
+      "episode": 1,
+      "policy": "initial_full",
+      "probabilities": [
+        [
+          0.006294699557680333,
+          0.9339836227676621,
+          0.059721677674657504
+        ],
+        [
+          0.9609021672549253,
+          0.03724286026778312,
+          0.0018549724772915909
+        ]
+      ],
+      "entropy": [
+        0.2639888152717994,
+        0.17253091410278393
+      ],
+      "chosen_actions": [
+        1,
+        0
+      ],
+      "BASE_joint_probability": 0.006048590447193651
+    },
+    {
+      "episode": 1,
+      "policy": "initial_masked",
+      "probabilities": [
+        [
+          0.13838663851788244,
+          0.7962448200542763,
+          0.06536854142784118
+        ],
+        [
+          0.9413691849585595,
+          0.022130077358672097,
+          0.036500737682768354
+        ]
+      ],
+      "entropy": [
+        0.6334177238235348,
+        0.26204398020241104
+      ],
+      "chosen_actions": [
+        1,
+        0
+      ],
+      "BASE_joint_probability": 0.13027291711073377
+    },
+    {
+      "episode": 0,
+      "policy": "terminal_full",
+      "probabilities": [
+        [
+          0.006680636734352301,
+          0.9908617506080781,
+          0.002457612657569487
+        ],
+        [
+          0.9890094227799925,
+          0.010974059213510447,
+          1.6518006497081285e-05
+        ]
+      ],
+      "entropy": [
+        0.057323342399747436,
+        0.060629220017764086
+      ],
+      "chosen_actions": [
+        1,
+        0
+      ],
+      "BASE_joint_probability": 0.006607212680444584
+    },
+    {
+      "episode": 0,
+      "policy": "terminal_masked",
+      "probabilities": [
+        [
+          0.017800000669375572,
+          0.9714038561422784,
+          0.010796143188345979
+        ],
+        [
+          0.9967713007864123,
+          0.0031705929875310876,
+          5.810622605666636e-05
+        ]
+      ],
+      "entropy": [
+        0.14878268396136152,
+        0.022033279304525276
+      ],
+      "chosen_actions": [
+        1,
+        0
+      ],
+      "BASE_joint_probability": 0.017742529821212497
+    },
+    {
+      "episode": 1,
+      "policy": "terminal_full",
+      "probabilities": [
+        [
+          0.01047330721899486,
+          0.9425891458298408,
+          0.04693754695116434
+        ],
+        [
+          0.9695982334155985,
+          0.029266486792226234,
+          0.00113527979217522
+        ]
+      ],
+      "entropy": [
+        0.2470564176385011,
+        0.14098217104154775
+      ],
+      "chosen_actions": [
+        1,
+        0
+      ],
+      "BASE_joint_probability": 0.01015490017755625
+    },
+    {
+      "episode": 1,
+      "policy": "terminal_masked",
+      "probabilities": [
+        [
+          0.1383842470898268,
+          0.7962484424024001,
+          0.0653673105077731
+        ],
+        [
+          0.9490298454913426,
+          0.022311986242093334,
+          0.028658168266564154
+        ]
+      ],
+      "entropy": [
+        0.6334104619955053,
+        0.23629567401147564
+      ],
+      "chosen_actions": [
+        1,
+        0
+      ],
+      "BASE_joint_probability": 0.13133078063409412
+    }
+  ],
+  "query_expected_reward": [
+    {
+      "task_id": "gsm8k/train/03616",
+      "episode": 0,
+      "policy": "initial_full",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9834984083951779,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.0,
+      "reward_upper_bound": 0.01650159160482212,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/06397",
+      "episode": 0,
+      "policy": "initial_full",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9834984083951779,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9783611625919131,
+      "reward_upper_bound": 0.9948627541967352,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/07448",
+      "episode": 0,
+      "policy": "initial_full",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9834984083951779,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9834984083951779,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/06740",
+      "episode": 0,
+      "policy": "initial_full",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9834984083951779,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9834984083951779,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/03616",
+      "episode": 0,
+      "policy": "initial_masked",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9809164116435466,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.0,
+      "reward_upper_bound": 0.019083588356453407,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/06397",
+      "episode": 0,
+      "policy": "initial_masked",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9809164116435466,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9671151506592816,
+      "reward_upper_bound": 0.986198739015735,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/07448",
+      "episode": 0,
+      "policy": "initial_masked",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9809164116435466,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9809164116435466,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/06740",
+      "episode": 0,
+      "policy": "initial_masked",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9809164116435466,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9809164116435466,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/02142",
+      "episode": 1,
+      "policy": "initial_full",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9035154777452468,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9035154777452468,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/03753",
+      "episode": 1,
+      "policy": "initial_full",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9035154777452468,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9035154777452468,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/01522",
+      "episode": 1,
+      "policy": "initial_full",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9035154777452468,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9035154777452468,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/06439",
+      "episode": 1,
+      "policy": "initial_full",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9035154777452468,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9035154777452468,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/02142",
+      "episode": 1,
+      "policy": "initial_masked",
+      "observed_cells": 2,
+      "known_probability_mass": 0.8798332543927027,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.8798332543927027,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/03753",
+      "episode": 1,
+      "policy": "initial_masked",
+      "observed_cells": 2,
+      "known_probability_mass": 0.8798332543927027,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.8798332543927027,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/01522",
+      "episode": 1,
+      "policy": "initial_masked",
+      "observed_cells": 2,
+      "known_probability_mass": 0.8798332543927027,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.8798332543927027,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/06439",
+      "episode": 1,
+      "policy": "initial_masked",
+      "observed_cells": 2,
+      "known_probability_mass": 0.8798332543927027,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.8798332543927027,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/03616",
+      "episode": 0,
+      "policy": "terminal_full",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9865788207041128,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.0,
+      "reward_upper_bound": 0.013421179295887153,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/06397",
+      "episode": 0,
+      "policy": "terminal_full",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9865788207041128,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9799716080236682,
+      "reward_upper_bound": 0.9933927873195554,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/07448",
+      "episode": 0,
+      "policy": "terminal_full",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9865788207041128,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9865788207041128,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/06740",
+      "episode": 0,
+      "policy": "terminal_full",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9865788207041128,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9865788207041128,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/03616",
+      "episode": 0,
+      "policy": "terminal_masked",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9860100150970883,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.0,
+      "reward_upper_bound": 0.0139899849029117,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/06397",
+      "episode": 0,
+      "policy": "terminal_masked",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9860100150970883,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9682674852758758,
+      "reward_upper_bound": 0.9822574701787875,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/07448",
+      "episode": 0,
+      "policy": "terminal_masked",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9860100150970883,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9860100150970883,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/06740",
+      "episode": 0,
+      "policy": "terminal_masked",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9860100150970883,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9860100150970883,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/02142",
+      "episode": 1,
+      "policy": "terminal_full",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9240876708108878,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9240876708108878,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/03753",
+      "episode": 1,
+      "policy": "terminal_full",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9240876708108878,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9240876708108878,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/01522",
+      "episode": 1,
+      "policy": "terminal_full",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9240876708108878,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9240876708108878,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/06439",
+      "episode": 1,
+      "policy": "terminal_full",
+      "observed_cells": 2,
+      "known_probability_mass": 0.9240876708108878,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.9240876708108878,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/02142",
+      "episode": 1,
+      "policy": "terminal_masked",
+      "observed_cells": 2,
+      "known_probability_mass": 0.8869943168999661,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.8869943168999661,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/03753",
+      "episode": 1,
+      "policy": "terminal_masked",
+      "observed_cells": 2,
+      "known_probability_mass": 0.8869943168999661,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.8869943168999661,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/01522",
+      "episode": 1,
+      "policy": "terminal_masked",
+      "observed_cells": 2,
+      "known_probability_mass": 0.8869943168999661,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.8869943168999661,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    },
+    {
+      "task_id": "gsm8k/train/06439",
+      "episode": 1,
+      "policy": "terminal_masked",
+      "observed_cells": 2,
+      "known_probability_mass": 0.8869943168999661,
+      "exact_expectation": null,
+      "reward_lower_bound": 0.8869943168999661,
+      "reward_upper_bound": 1.0,
+      "missing_reason": "Not all nine joint-action rewards collected; no extra evaluation authorized."
+    }
+  ],
+  "joint_confidence": [
+    {
+      "task_id": "gsm8k/train/03616",
+      "policy": "initial_full",
+      "episode": 0,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9783611625919131,
+      "chosen_joint_correct": 0,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/06397",
+      "policy": "initial_full",
+      "episode": 0,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9783611625919131,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/07448",
+      "policy": "initial_full",
+      "episode": 0,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9783611625919131,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/06740",
+      "policy": "initial_full",
+      "episode": 0,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9783611625919131,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/03616",
+      "policy": "initial_masked",
+      "episode": 0,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9671151506592816,
+      "chosen_joint_correct": 0,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/06397",
+      "policy": "initial_masked",
+      "episode": 0,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9671151506592816,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/07448",
+      "policy": "initial_masked",
+      "episode": 0,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9671151506592816,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/06740",
+      "policy": "initial_masked",
+      "episode": 0,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9671151506592816,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/02142",
+      "policy": "initial_full",
+      "episode": 1,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.8974668872980531,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/03753",
+      "policy": "initial_full",
+      "episode": 1,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.8974668872980531,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/01522",
+      "policy": "initial_full",
+      "episode": 1,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.8974668872980531,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/06439",
+      "policy": "initial_full",
+      "episode": 1,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.8974668872980531,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/02142",
+      "policy": "initial_masked",
+      "episode": 1,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.7495603372819689,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/03753",
+      "policy": "initial_masked",
+      "episode": 1,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.7495603372819689,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/01522",
+      "policy": "initial_masked",
+      "episode": 1,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.7495603372819689,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/06439",
+      "policy": "initial_masked",
+      "episode": 1,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.7495603372819689,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/03616",
+      "policy": "terminal_full",
+      "episode": 0,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9799716080236682,
+      "chosen_joint_correct": 0,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/06397",
+      "policy": "terminal_full",
+      "episode": 0,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9799716080236682,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/07448",
+      "policy": "terminal_full",
+      "episode": 0,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9799716080236682,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/06740",
+      "policy": "terminal_full",
+      "episode": 0,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9799716080236682,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/03616",
+      "policy": "terminal_masked",
+      "episode": 0,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9682674852758758,
+      "chosen_joint_correct": 0,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/06397",
+      "policy": "terminal_masked",
+      "episode": 0,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9682674852758758,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/07448",
+      "policy": "terminal_masked",
+      "episode": 0,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9682674852758758,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/06740",
+      "policy": "terminal_masked",
+      "episode": 0,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9682674852758758,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/02142",
+      "policy": "terminal_full",
+      "episode": 1,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9139327706333316,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/03753",
+      "policy": "terminal_full",
+      "episode": 1,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9139327706333316,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/01522",
+      "policy": "terminal_full",
+      "episode": 1,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9139327706333316,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/06439",
+      "policy": "terminal_full",
+      "episode": 1,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.9139327706333316,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/02142",
+      "policy": "terminal_masked",
+      "episode": 1,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.755663536265872,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/03753",
+      "policy": "terminal_masked",
+      "episode": 1,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.755663536265872,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/01522",
+      "policy": "terminal_masked",
+      "episode": 1,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.755663536265872,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    },
+    {
+      "task_id": "gsm8k/train/06439",
+      "policy": "terminal_masked",
+      "episode": 1,
+      "joint_action": [
+        1,
+        0
+      ],
+      "chosen_joint_probability": 0.755663536265872,
+      "chosen_joint_correct": 1,
+      "component_wrong_action_labels_available": false
+    }
+  ],
+  "exact_menu_KL": [
+    {
+      "episode": 0,
+      "condition": "full",
+      "KL_terminal_initial": 0.0005620334492757736
+    },
+    {
+      "episode": 0,
+      "condition": "masked",
+      "KL_terminal_initial": 0.0013495477286999188
+    },
+    {
+      "episode": 1,
+      "condition": "full",
+      "KL_terminal_initial": 0.003795213934991291
+    },
+    {
+      "episode": 1,
+      "condition": "masked",
+      "KL_terminal_initial": 0.000942163360596447
+    }
+  ],
+  "training_rows": [
+    {
+      "group": 0,
+      "reward0": 0.5,
+      "reward1": 1.0,
+      "reward2": 0.5,
+      "reward3": 0.5,
+      "mean_sample_reward": 0.625,
+      "advantage0": -0.125,
+      "same_joint_action": false,
+      "unique_joint_actions": 4,
+      "duplicate_fraction": 0,
+      "zero_advantage_items": 0,
+      "all_zero_advantages": false,
+      "counterfactual_IID_four_identical_probability_NOT_actual_sampler": 0.7300837294351894,
+      "distinct_action_reward_tie": false,
+      "draft_entropy": 0.21636528486560186,
+      "review_entropy": 0.1343640778876732,
+      "draft_BASE_probability": 0.010583984184367587,
+      "review_BASE_probability": 0.9704859742501677,
+      "sampled_actions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "coefficient_l2": 0.04255796755176581,
+      "scalar_loss": 0.05311039462685585,
+      "raw_gradient_norm": 2.0620213192248853,
+      "update_norm": 0.008291180245578289,
+      "AdamW_steps": [
+        1
+      ],
+      "step_recorded": true,
+      "skipped_zero_task_credit": false
+    },
+    {
+      "group": 1,
+      "reward0": 0.5,
+      "reward1": 0.5,
+      "reward2": 0.0,
+      "reward3": 0.5,
+      "mean_sample_reward": 0.375,
+      "advantage0": 0.125,
+      "same_joint_action": false,
+      "unique_joint_actions": 4,
+      "duplicate_fraction": 0,
+      "zero_advantage_items": 0,
+      "all_zero_advantages": false,
+      "counterfactual_IID_four_identical_probability_NOT_actual_sampler": 0.8965528951496076,
+      "distinct_action_reward_tie": false,
+      "draft_entropy": 0.09255698754627126,
+      "review_entropy": 0.060763530248727035,
+      "draft_BASE_probability": 0.005165903608023561,
+      "review_BASE_probability": 0.9889944097494837,
+      "sampled_actions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "coefficient_l2": 0.015325616514085436,
+      "scalar_loss": -0.03834545612335205,
+      "raw_gradient_norm": 0.8342366940755612,
+      "update_norm": 0.007800133898854256,
+      "AdamW_steps": [
+        2
+      ],
+      "step_recorded": true,
+      "skipped_zero_task_credit": false
+    },
+    {
+      "group": 2,
+      "reward0": 0.5,
+      "reward1": 0.5,
+      "reward2": 0.5,
+      "reward3": 0.5,
+      "mean_sample_reward": 0.5,
+      "advantage0": 0.0,
+      "same_joint_action": false,
+      "unique_joint_actions": 4,
+      "duplicate_fraction": 0,
+      "zero_advantage_items": 4,
+      "all_zero_advantages": true,
+      "counterfactual_IID_four_identical_probability_NOT_actual_sampler": 0.8110318326149428,
+      "distinct_action_reward_tie": true,
+      "draft_entropy": 0.17943977893630642,
+      "review_entropy": 0.07482599854732613,
+      "draft_BASE_probability": 0.02907429070606652,
+      "review_BASE_probability": 0.9858602264652305,
+      "sampled_actions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "coefficient_l2": 0.0,
+      "scalar_loss": null,
+      "raw_gradient_norm": null,
+      "update_norm": null,
+      "AdamW_steps": null,
+      "step_recorded": true,
+      "skipped_zero_task_credit": true
+    },
+    {
+      "group": 3,
+      "reward0": 0.5,
+      "reward1": 0.5,
+      "reward2": 0.0,
+      "reward3": 0.5,
+      "mean_sample_reward": 0.375,
+      "advantage0": 0.125,
+      "same_joint_action": false,
+      "unique_joint_actions": 4,
+      "duplicate_fraction": 0,
+      "zero_advantage_items": 0,
+      "all_zero_advantages": false,
+      "counterfactual_IID_four_identical_probability_NOT_actual_sampler": 0.9167385413485314,
+      "distinct_action_reward_tie": false,
+      "draft_entropy": 0.04649474599804186,
+      "review_entropy": 0.07758553072126978,
+      "draft_BASE_probability": 0.005211461427946214,
+      "review_BASE_probability": 0.9855266570696358,
+      "sampled_actions": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "coefficient_l2": 0.026175466261795906,
+      "scalar_loss": -0.09123213589191437,
+      "raw_gradient_norm": 1.1258377357270415,
+      "update_norm": 0.008569560945034027,
+      "AdamW_steps": [
+        3
+      ],
+      "step_recorded": true,
+      "skipped_zero_task_credit": false
+    },
+    {
+      "group": 4,
+      "reward0": 0.5,
+      "reward1": 0.5,
+      "reward2": 0.5,
+      "reward3": 0.5,
+      "mean_sample_reward": 0.5,
+      "advantage0": 0.0,
+      "same_joint_action": false,
+      "unique_joint_actions": 4,
+      "duplicate_fraction": 0,
+      "zero_advantage_items": 4,
+      "all_zero_advantages": true,
+      "counterfactual_IID_four_identical_probability_NOT_actual_sampler": 0.8248281829668843,
+      "distinct_action_reward_tie": true,
+      "draft_entropy": 0.18053507777845693,
+      "review_entropy": 0.06055092665167704,
+      "draft_BASE_probability": 0.022670049623898035,
+      "review_BASE_probability": 0.9890152555567061,
+      "sampled_actions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "coefficient_l2": 0.0,
+      "scalar_loss": null,
+      "raw_gradient_norm": null,
+      "update_norm": null,
+      "AdamW_steps": null,
+      "step_recorded": true,
+      "skipped_zero_task_credit": true
+    },
+    {
+      "group": 5,
+      "reward0": 0.5,
+      "reward1": 0.5,
+      "reward2": 0.0,
+      "reward3": 0.5,
+      "mean_sample_reward": 0.375,
+      "advantage0": 0.125,
+      "same_joint_action": false,
+      "unique_joint_actions": 4,
+      "duplicate_fraction": 0,
+      "zero_advantage_items": 0,
+      "all_zero_advantages": false,
+      "counterfactual_IID_four_identical_probability_NOT_actual_sampler": 0.6878728400336074,
+      "distinct_action_reward_tie": false,
+      "draft_entropy": 0.29460588059831727,
+      "review_entropy": 0.09110945477338071,
+      "draft_BASE_probability": 0.059303180564687495,
+      "review_BASE_probability": 0.9819238692114592,
+      "sampled_actions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "coefficient_l2": 0.02570679307346813,
+      "scalar_loss": 0.04748254641890526,
+      "raw_gradient_norm": 2.261105524150585,
+      "update_norm": 0.007478148210793734,
+      "AdamW_steps": [
+        4
+      ],
+      "step_recorded": true,
+      "skipped_zero_task_credit": false
+    },
+    {
+      "group": 6,
+      "reward0": 0.5,
+      "reward1": 0.5,
+      "reward2": 1.0,
+      "reward3": 0.5,
+      "mean_sample_reward": 0.625,
+      "advantage0": -0.125,
+      "same_joint_action": false,
+      "unique_joint_actions": 4,
+      "duplicate_fraction": 0,
+      "zero_advantage_items": 0,
+      "all_zero_advantages": false,
+      "counterfactual_IID_four_identical_probability_NOT_actual_sampler": 0.7259173696619594,
+      "distinct_action_reward_tie": false,
+      "draft_entropy": 0.27438657119162957,
+      "review_entropy": 0.07411811469528276,
+      "draft_BASE_probability": 0.0171539988793205,
+      "review_BASE_probability": 0.9859264975897041,
+      "sampled_actions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "coefficient_l2": 0.020076738171509692,
+      "scalar_loss": 0.029837744310498238,
+      "raw_gradient_norm": 1.1629769967958816,
+      "update_norm": 0.005217773839831352,
+      "AdamW_steps": [
+        5
+      ],
+      "step_recorded": true,
+      "skipped_zero_task_credit": false
+    },
+    {
+      "group": 7,
+      "reward0": 0.5,
+      "reward1": 0.5,
+      "reward2": 0.0,
+      "reward3": 0.5,
+      "mean_sample_reward": 0.375,
+      "advantage0": 0.125,
+      "same_joint_action": false,
+      "unique_joint_actions": 4,
+      "duplicate_fraction": 0,
+      "zero_advantage_items": 0,
+      "all_zero_advantages": false,
+      "counterfactual_IID_four_identical_probability_NOT_actual_sampler": 0.8355681438999627,
+      "distinct_action_reward_tie": false,
+      "draft_entropy": 0.1707157605480456,
+      "review_entropy": 0.04959422243802521,
+      "draft_BASE_probability": 0.029128388031669023,
+      "review_BASE_probability": 0.9914040184888633,
+      "sampled_actions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "coefficient_l2": 0.013287604450810982,
+      "scalar_loss": 0.03245650604367256,
+      "raw_gradient_norm": 1.0115411743039813,
+      "update_norm": 0.004867257084697485,
+      "AdamW_steps": [
+        6
+      ],
+      "step_recorded": true,
+      "skipped_zero_task_credit": false
+    }
+  ],
+  "zero_query_gold_access_on_early_failure": false,
+  "interpretation_limits": [
+    "Single seed and <=16 updates cannot establish broad transfer or RL impossibility.",
+    "Masked feedback is an evaluation intervention; no separately trained masked model.",
+    "Wrong joint reward does not identify which component is wrong.",
+    "Training sampled rewards are not held-out per-step learning curves.",
+    "No Full/Sparse/S-CLOO or critic training was run."
+  ],
+  "analysis_seconds": 2.0179499330001818
+}

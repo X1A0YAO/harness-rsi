@@ -1,0 +1,57 @@
+{
+  "status": "PASS_READ_ONLY_FINAL_AUDIT",
+  "frozen_sources": 365,
+  "previous_v5_manifest_files_unchanged": 403,
+  "sampling_replayed": true,
+  "coefficients_recomputed": true,
+  "actual_successful_optimizer_steps": 6,
+  "all_observed_joint_actions": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "zero_centered_reward_items": 8,
+  "owned_cleanup_confirmed": true,
+  "weight_and_test_gradient_sha256": {
+    "independent_A1_gradient.pt": "97b5d5ef52e16445bdc9ff487bd91a72faf26c0357a8431937fde98cdcb353b1",
+    "independent_A2_gradient.pt": "6e74912ad7c28629ba2df5c0c2796dedfbeb852ace6f101b7e57ad7cc7b575b7",
+    "independent_A3_gradient.pt": "5d29416442da1b0ea40f4b006bd6cb4fb220cc62f8709b292af0a107c5dcd029",
+    "initial_adapter.pt": "1a8ad24fe052f6977a5d41948629c0865a5405a1ed636700997dda16dd957929",
+    "terminal_adapter_optimizer.pt": "184b885070a06493bd09f592bf9b035f9d8346b8d67422b67d271604f986894c"
+  },
+  "independent_evaluation_complete": true,
+  "new_model_operations": 0
+}

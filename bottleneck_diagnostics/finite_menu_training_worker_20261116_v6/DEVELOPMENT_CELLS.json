@@ -1,0 +1,549 @@
+{
+  "cells": [
+    {
+      "task_id": "gsm8k/train/00352",
+      "draft": "DRAFT_BASE",
+      "review": "REVIEW_BASE",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 1,
+      "pipelines": [
+        1
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/00683",
+      "draft": "DRAFT_BASE",
+      "review": "REVIEW_BASE",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 1,
+      "pipelines": [
+        4
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "draft": "DRAFT_BASE",
+      "review": "REVIEW_BASE",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 4,
+      "pipelines": [
+        0,
+        29,
+        45,
+        61
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "draft": "DRAFT_BASE",
+      "review": "REVIEW_RECOMPUTE",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 2,
+      "pipelines": [
+        13,
+        31
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "draft": "DRAFT_BASE",
+      "review": "REVIEW_UNITS",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 3,
+      "pipelines": [
+        33,
+        47,
+        63
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "draft": "DRAFT_EQUATION",
+      "review": "REVIEW_BASE",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 2,
+      "pipelines": [
+        19,
+        35
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "draft": "DRAFT_EQUATION",
+      "review": "REVIEW_RECOMPUTE",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 2,
+      "pipelines": [
+        49,
+        67
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "draft": "DRAFT_EQUATION",
+      "review": "REVIEW_UNITS",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 1,
+      "pipelines": [
+        51
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "draft": "DRAFT_QUANTITIES",
+      "review": "REVIEW_RECOMPUTE",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 2,
+      "pipelines": [
+        15,
+        65
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "draft": "DRAFT_QUANTITIES",
+      "review": "REVIEW_UNITS",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 1,
+      "pipelines": [
+        17
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "draft": "DRAFT_BASE",
+      "review": "REVIEW_BASE",
+      "correct": 0,
+      "strict": true,
+      "fresh_executions": 4,
+      "pipelines": [
+        5,
+        21,
+        53,
+        69
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "draft": "DRAFT_BASE",
+      "review": "REVIEW_RECOMPUTE",
+      "correct": 0,
+      "strict": true,
+      "fresh_executions": 2,
+      "pipelines": [
+        23,
+        71
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "draft": "DRAFT_BASE",
+      "review": "REVIEW_UNITS",
+      "correct": 0,
+      "strict": true,
+      "fresh_executions": 2,
+      "pipelines": [
+        37,
+        55
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "draft": "DRAFT_EQUATION",
+      "review": "REVIEW_RECOMPUTE",
+      "correct": 0,
+      "strict": true,
+      "fresh_executions": 1,
+      "pipelines": [
+        59
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "draft": "DRAFT_EQUATION",
+      "review": "REVIEW_UNITS",
+      "correct": 0,
+      "strict": false,
+      "fresh_executions": 3,
+      "pipelines": [
+        27,
+        43,
+        75
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "draft": "DRAFT_QUANTITIES",
+      "review": "REVIEW_BASE",
+      "correct": 0,
+      "strict": true,
+      "fresh_executions": 1,
+      "pipelines": [
+        39
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "draft": "DRAFT_QUANTITIES",
+      "review": "REVIEW_RECOMPUTE",
+      "correct": 0,
+      "strict": true,
+      "fresh_executions": 2,
+      "pipelines": [
+        25,
+        41
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "draft": "DRAFT_QUANTITIES",
+      "review": "REVIEW_UNITS",
+      "correct": 0,
+      "strict": true,
+      "fresh_executions": 2,
+      "pipelines": [
+        57,
+        73
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/03478",
+      "draft": "DRAFT_BASE",
+      "review": "REVIEW_BASE",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 1,
+      "pipelines": [
+        3
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "draft": "DRAFT_BASE",
+      "review": "REVIEW_BASE",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 4,
+      "pipelines": [
+        6,
+        20,
+        52,
+        68
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "draft": "DRAFT_BASE",
+      "review": "REVIEW_RECOMPUTE",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 2,
+      "pipelines": [
+        22,
+        70
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "draft": "DRAFT_BASE",
+      "review": "REVIEW_UNITS",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 2,
+      "pipelines": [
+        36,
+        54
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "draft": "DRAFT_EQUATION",
+      "review": "REVIEW_RECOMPUTE",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 1,
+      "pipelines": [
+        58
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "draft": "DRAFT_EQUATION",
+      "review": "REVIEW_UNITS",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 3,
+      "pipelines": [
+        26,
+        42,
+        74
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "draft": "DRAFT_QUANTITIES",
+      "review": "REVIEW_BASE",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 1,
+      "pipelines": [
+        38
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "draft": "DRAFT_QUANTITIES",
+      "review": "REVIEW_RECOMPUTE",
+      "correct": 0,
+      "strict": true,
+      "fresh_executions": 2,
+      "pipelines": [
+        24,
+        40
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "draft": "DRAFT_QUANTITIES",
+      "review": "REVIEW_UNITS",
+      "correct": 0,
+      "strict": true,
+      "fresh_executions": 2,
+      "pipelines": [
+        56,
+        72
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "draft": "DRAFT_BASE",
+      "review": "REVIEW_BASE",
+      "correct": 0,
+      "strict": true,
+      "fresh_executions": 4,
+      "pipelines": [
+        7,
+        28,
+        44,
+        60
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "draft": "DRAFT_BASE",
+      "review": "REVIEW_RECOMPUTE",
+      "correct": 0,
+      "strict": true,
+      "fresh_executions": 2,
+      "pipelines": [
+        12,
+        30
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "draft": "DRAFT_BASE",
+      "review": "REVIEW_UNITS",
+      "correct": 0,
+      "strict": true,
+      "fresh_executions": 3,
+      "pipelines": [
+        32,
+        46,
+        62
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "draft": "DRAFT_EQUATION",
+      "review": "REVIEW_BASE",
+      "correct": 0,
+      "strict": true,
+      "fresh_executions": 2,
+      "pipelines": [
+        18,
+        34
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "draft": "DRAFT_EQUATION",
+      "review": "REVIEW_RECOMPUTE",
+      "correct": 0,
+      "strict": true,
+      "fresh_executions": 2,
+      "pipelines": [
+        48,
+        66
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "draft": "DRAFT_EQUATION",
+      "review": "REVIEW_UNITS",
+      "correct": 0,
+      "strict": true,
+      "fresh_executions": 1,
+      "pipelines": [
+        50
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "draft": "DRAFT_QUANTITIES",
+      "review": "REVIEW_RECOMPUTE",
+      "correct": 1,
+      "strict": true,
+      "fresh_executions": 2,
+      "pipelines": [
+        14,
+        64
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "draft": "DRAFT_QUANTITIES",
+      "review": "REVIEW_UNITS",
+      "correct": 0,
+      "strict": true,
+      "fresh_executions": 1,
+      "pipelines": [
+        16
+      ]
+    },
+    {
+      "task_id": "gsm8k/train/04714",
+      "draft": "DRAFT_BASE",
+      "review": "REVIEW_BASE",
+      "correct": 0,
+      "strict": true,
+      "fresh_executions": 1,
+      "pipelines": [
+        2
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "gsm8k/train/00352",
+      "observed_cells": 1,
+      "missing_cells": 8,
+      "observed_reward_values": [
+        1
+      ],
+      "observed_strict_values": [
+        true
+      ],
+      "variation_observed": false,
+      "flatness_proven_over_all_nine": false
+    },
+    {
+      "task_id": "gsm8k/train/00683",
+      "observed_cells": 1,
+      "missing_cells": 8,
+      "observed_reward_values": [
+        1
+      ],
+      "observed_strict_values": [
+        true
+      ],
+      "variation_observed": false,
+      "flatness_proven_over_all_nine": false
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "observed_cells": 8,
+      "missing_cells": 1,
+      "observed_reward_values": [
+        1
+      ],
+      "observed_strict_values": [
+        true
+      ],
+      "variation_observed": false,
+      "flatness_proven_over_all_nine": false
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "observed_cells": 8,
+      "missing_cells": 1,
+      "observed_reward_values": [
+        0
+      ],
+      "observed_strict_values": [
+        false,
+        true
+      ],
+      "variation_observed": false,
+      "flatness_proven_over_all_nine": false
+    },
+    {
+      "task_id": "gsm8k/train/03478",
+      "observed_cells": 1,
+      "missing_cells": 8,
+      "observed_reward_values": [
+        1
+      ],
+      "observed_strict_values": [
+        true
+      ],
+      "variation_observed": false,
+      "flatness_proven_over_all_nine": false
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "observed_cells": 8,
+      "missing_cells": 1,
+      "observed_reward_values": [
+        0,
+        1
+      ],
+      "observed_strict_values": [
+        true
+      ],
+      "variation_observed": true,
+      "flatness_proven_over_all_nine": false
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "observed_cells": 8,
+      "missing_cells": 1,
+      "observed_reward_values": [
+        0,
+        1
+      ],
+      "observed_strict_values": [
+        true
+      ],
+      "variation_observed": true,
+      "flatness_proven_over_all_nine": false
+    },
+    {
+      "task_id": "gsm8k/train/04714",
+      "observed_cells": 1,
+      "missing_cells": 8,
+      "observed_reward_values": [
+        0
+      ],
+      "observed_strict_values": [
+        true
+      ],
+      "variation_observed": false,
+      "flatness_proven_over_all_nine": false
+    }
+  ],
+  "same_action_repeated_output_ids_identical": true,
+  "missing_cells_not_imputed": true,
+  "no_new_model_calls": true,
+  "training_distribution_selected_from_old_development_evidence": true
+}
