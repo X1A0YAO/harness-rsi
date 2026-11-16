@@ -1,0 +1,97 @@
+        def independent_gate(self, prompts):
+            from g4_policy import energy_linear_form
+            if self.access.training_sealed or self.counter.values['updates'] or optimizer.state:
+                raise PermissionError('Gate requires fresh parameters and empty optimizer')
+            binding = self.parameter_hash()
+            state = (torch.get_rng_state(), torch.cuda.get_rng_state_all())
+            record = {'purpose': 'NUMERICAL_ONLY_ARTIFICIAL_COEFFICIENTS_NOT_TASK_REWARDS',
+                      'actions': [[0, 0], [1, 0], [0, 0], [1, 0]],
+                      'artificial_energy_numerators': {'0:0': -8, '0:1': 8}, 'denominator': 24,
+                      'passed': False, 'optimizer_steps': 0, 'phase': 'cache',
+                      'same_schedule_pair': None, 'extra_menu_pair': None,
+                      'thresholds': {'energy_abs': 1e-5, 'probability_abs': 1e-5, 'loss_abs': 1e-5,
+                                     'relative_gradient_l2': 1e-3, 'gradient_cosine_min': .999999},
+                      'A1_A2_schedule': ['zero_grad', 'restore_RNG', 'grad(0,0)', 'grad(0,1)', 'direct_scalar_backward'],
+                      'A3_schedule': ['zero_grad', 'restore_RNG', 'grad(0,0)', 'grad(0,1)',
+                                      'no_grad(0,2)', 'no_grad(1,0)', 'no_grad(1,1)', 'no_grad(1,2)', 'direct_scalar_backward']}
+            try:
+                cached = cache(self.energies(prompts), context_sha256=digest(prompts),
+                               parameter_sha256=binding, completion_sha256=digest(completions))
+                record['behavior_cache'] = cached
+                record['normalized_full_menu_scalar_loss'] = (-8*cached['log_probs'][0][0]+8*cached['log_probs'][0][1])/24
+                save(out/'INDEPENDENT_GATE_CACHE.json', record)
+                keys = ((0, 0), (0, 1))
+                def backward(label, extra):
+                    self.guard()
+                    optimizer.zero_grad(set_to_none=True)
+                    torch.set_rng_state(state[0]); torch.cuda.set_rng_state_all(state[1])
+                    values = {key: self.one_energy(prompts, *key, grad=True) for key in keys}
+                    if extra:
+                        for key in ((0, 2), (1, 0), (1, 1), (1, 2)):
+                            values[key] = self.one_energy(prompts, *key, grad=False)
+                        rebuilt = cache([[float(values[s, a].detach()) for a in range(3)] for s in range(2)],
+                          context_sha256=digest(prompts), parameter_sha256=binding, completion_sha256=digest(completions))
+                        record['recomputed_probabilities'] = rebuilt['probabilities']
+                        record['cache_probability_max_difference'] = max(abs(x-y) for s in range(2)
+                          for x, y in zip(cached['probabilities'][s], rebuilt['probabilities'][s]))
+                        if record['cache_probability_max_difference'] > 1e-5:
+                            raise RuntimeError('Gate full probability cache mismatch')
+                    maximum = max(abs(float(v.detach())-cached['energies'][s][a]) for (s, a), v in values.items())
+                    record[label+'_cache_energy_max_difference'] = maximum
+                    if maximum > 1e-5:
+                        raise RuntimeError('Gate recomputed energy mismatch')
+                    loss = energy_linear_form({key: values[key] for key in keys}, {(0, 0): -8, (0, 1): 8})
+                    if not bool(torch.isfinite(loss)) or abs(float(loss.detach())-record['normalized_full_menu_scalar_loss']) > 1e-5:
+                        raise RuntimeError('Gate direct/normalized scalar mismatch')
+                    counter.add('parameter_backwards')
+                    with roles.use('Proposer'):
+                        loss.backward()
+                    torch.cuda.synchronize()
+                    gradient = self.grad_vector()
+                    norm = float(gradient.double().norm())
+                    if not bool(torch.isfinite(gradient).all()) or not norm > 0:
+                        raise RuntimeError('Gate gradient zero or nonfinite')
+                    torch.save(gradient, out/('independent_'+label+'_gradient.pt'))
+                    record[label+'_gradient_norm'] = norm
+                    record[label+'_scalar_loss'] = float(loss.detach())
+                    return gradient, float(loss.detach()), {str(k): float(values[k].detach()) for k in keys}
+                def compare(left, right):
+                    a, b = left[0].double(), right[0].double()
+                    metrics = {'relative_l2': float((a-b).norm())/float(a.norm()),
+                               'cosine': float(torch.dot(a, b))/(float(a.norm())*float(b.norm())),
+                               'loss_difference': abs(left[1]-right[1]),
+                               'selected_energy_repeat_max_difference': max(abs(left[2][k]-right[2][k]) for k in left[2])}
+                    metrics['passed'] = metrics['relative_l2'] <= 1e-3 and metrics['cosine'] >= .999999 and metrics['loss_difference'] <= 1e-5 and metrics['selected_energy_repeat_max_difference'] <= 1e-5
+                    return metrics
+                record['phase'] = 'A1_selected_only'
+                a1 = backward('A1', False)
+                record['phase'] = 'A2_identical_selected_only_schedule'
+                a2 = backward('A2', False)
+                record['same_schedule_pair'] = compare(a1, a2)
+                record.update(relative_l2=record['same_schedule_pair']['relative_l2'], cosine=record['same_schedule_pair']['cosine'])
+                if not record['same_schedule_pair']['passed']:
+                    raise RuntimeError('Gate identical-call-schedule repeatability failed')
+                record['phase'] = 'A3_extra_unused_menu_forwards'
+                a3 = backward('A3', True)
+                record['extra_menu_pair'] = compare(a2, a3)
+                record.update(relative_l2=record['extra_menu_pair']['relative_l2'], cosine=record['extra_menu_pair']['cosine'])
+                if not record['extra_menu_pair']['passed']:
+                    raise RuntimeError('Gate extra-menu-forward comparison failed')
+                if self.parameter_hash() != binding or optimizer.state or self.attempts['optimizer_step_attempts']:
+                    raise RuntimeError('Gate changed parameters or optimizer state')
+                record['phase'] = 'passed_before_cleanup'
+                record['passed'] = True
+            except BaseException as exc:
+                record['error'] = repr(exc)
+                raise
+            finally:
+                optimizer.zero_grad(set_to_none=True)
+                torch.set_rng_state(state[0]); torch.cuda.set_rng_state_all(state[1])
+                record['test_gradients_cleared'] = all(p.grad is None for p in params)
+                record['parameter_sha256_after'] = self.parameter_hash()
+                record['optimizer_state_entries_after'] = len(optimizer.state)
+                save(out/'INDEPENDENT_NUMERICAL_GATE.json', record)
+            if not record['test_gradients_cleared']:
+                raise RuntimeError('Gate gradients not cleared')
+            self.gate_passed = True
+            return record

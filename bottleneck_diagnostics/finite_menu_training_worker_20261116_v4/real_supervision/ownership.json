@@ -1,0 +1,24 @@
+{
+  "pid": 466,
+  "pgid": 466,
+  "sid": 466,
+  "start_ticks": 10720,
+  "root_start_exact": true,
+  "nonce_sha256": "55cce6295d4ba955c2c4db8b8b792c88ac2c760623a95bde546892dba82f2855",
+  "command": [
+    "/usr/bin/env",
+    "CUDA_VISIBLE_DEVICES=0",
+    "/mnt/d/Proj/harness-rsi/.venv-round1/bin/python",
+    "-B",
+    "-u",
+    "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/finite_menu_training_worker_20261116_v4/fm_worker.py",
+    "--scope",
+    "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/finite_menu_training_worker_20261116_v4/DRAFT_SCOPE.json",
+    "--authorization",
+    "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/finite_menu_training_worker_20261116_v4/USER_AUTHORIZATION.json",
+    "--deadline",
+    "3687.7753517133942"
+  ],
+  "state": "R",
+  "ppid": 458
+}

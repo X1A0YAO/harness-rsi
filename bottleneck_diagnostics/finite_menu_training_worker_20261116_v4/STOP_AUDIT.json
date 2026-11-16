@@ -1,0 +1,47 @@
+{
+  "status": "PASS_READ_ONLY_G4_PREPARATION_AND_IDENTICAL_SCHEDULE_FAILURE_AUDIT",
+  "source_pins_unchanged": 309,
+  "previous_v3_published_files_preserved": 132,
+  "previous_v3_raw_tensor_states_preserved": 4,
+  "previous_v2_adapter_states_preserved": 2,
+  "gate_status": "FAIL_SAME_SCHEDULE_REPEATABILITY",
+  "extra_menu_comparison": "NOT_RUN_STOP_ON_FIRST_FAILURE",
+  "full_menu_probability_recompute": "NOT_RUN_SCHEDULED_IN_A3",
+  "actual_counters": {
+    "Executor_requests": 0,
+    "Proposer_teacher_forwards": 10,
+    "parameter_backwards": 2,
+    "updates": 0,
+    "Executor_output_tokens": 0,
+    "root_forwards": 10,
+    "root_fed_tokens": 4075
+  },
+  "actual_training_groups": 0,
+  "query_gold_reads": 0,
+  "duplicate_fraction": null,
+  "zero_advantage_fraction": null,
+  "effective_training_updates": null,
+  "missing_ratios_reason": "No task sampling or training group, denominator zero; not 0 percent.",
+  "direct_normalized_scalar_difference": 4.967053726656623e-09,
+  "raw_tensors_preserved": {
+    "initial_adapter.pt": {
+      "bytes": 6470991,
+      "sha256": "1a8ad24fe052f6977a5d41948629c0865a5405a1ed636700997dda16dd957929"
+    },
+    "failure_adapter_optimizer.pt": {
+      "bytes": 6472939,
+      "sha256": "980f6349507e4e0a176464577f9339b2a7235e6acbcdff8a8809cfef9f44dd98"
+    },
+    "independent_A1_gradient.pt": {
+      "bytes": 6424281,
+      "sha256": "d0045f3c7da34e15f7a63309cad117b4bfb66735319a5f6dcfa8605e549fcc66"
+    },
+    "independent_A2_gradient.pt": {
+      "bytes": 6424281,
+      "sha256": "f7a8c71fc6fe2af8296dee22c3a154032528a2c9359f8e8b09652a4cf3541c89"
+    }
+  },
+  "owned_cleanup_confirmed": true,
+  "new_model_operations_for_this_audit": 0,
+  "final_base_quant_hash_and_fresh_host_snapshot_missing": true
+}

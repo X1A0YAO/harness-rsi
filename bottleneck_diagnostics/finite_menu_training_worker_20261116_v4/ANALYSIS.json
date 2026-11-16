@@ -1,0 +1,231 @@
+{
+  "status": "STOP_NO_RETRY",
+  "gate": {
+    "purpose": "NUMERICAL_ONLY_ARTIFICIAL_COEFFICIENTS_NOT_TASK_REWARDS",
+    "actions": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "artificial_energy_numerators": {
+      "0:0": -8,
+      "0:1": 8
+    },
+    "denominator": 24,
+    "passed": false,
+    "optimizer_steps": 0,
+    "phase": "A2_identical_selected_only_schedule",
+    "same_schedule_pair": {
+      "relative_l2": 0.008515871802046852,
+      "cosine": 0.9999639426575199,
+      "loss_difference": 0.0,
+      "selected_energy_repeat_max_difference": 0.0,
+      "passed": false
+    },
+    "extra_menu_pair": null,
+    "thresholds": {
+      "energy_abs": 1e-05,
+      "probability_abs": 1e-05,
+      "loss_abs": 1e-05,
+      "relative_gradient_l2": 0.001,
+      "gradient_cosine_min": 0.999999
+    },
+    "A1_A2_schedule": [
+      "zero_grad",
+      "restore_RNG",
+      "grad(0,0)",
+      "grad(0,1)",
+      "direct_scalar_backward"
+    ],
+    "A3_schedule": [
+      "zero_grad",
+      "restore_RNG",
+      "grad(0,0)",
+      "grad(0,1)",
+      "no_grad(0,2)",
+      "no_grad(1,0)",
+      "no_grad(1,1)",
+      "no_grad(1,2)",
+      "direct_scalar_backward"
+    ],
+    "behavior_cache": {
+      "energies": [
+        [
+          -0.8362698554992676,
+          -0.5863944292068481,
+          -4.586282730102539
+        ],
+        [
+          -0.0013099848292768002,
+          -6.752026557922363,
+          -9.001317024230957
+        ]
+      ],
+      "log_probs": [
+        [
+          -0.8361139445776802,
+          -0.5862385182852607,
+          -4.586126819180952
+        ],
+        [
+          -0.0012926140502376113,
+          -6.752009187143324,
+          -9.001299653451918
+        ]
+      ],
+      "probabilities": [
+        [
+          0.4333914383985389,
+          0.556416303119163,
+          0.01019225848229795
+        ],
+        [
+          0.9987082210154592,
+          0.001168529466251442,
+          0.00012324951828935422
+        ]
+      ],
+      "context_sha256": "a7f9745201aefe71dcc6bc25f0ec4c55ad4ef5e6c000462017a69efb77900a5e",
+      "parameter_sha256": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+      "completion_sha256": "ebbb7671d21d0a93b4fcdd1037f76b16bce0cb35526662054c8142c2f6502d93",
+      "policy_kind": "CANONICAL_ID_PLUS_EOS_RAW_SEQUENCE_ENERGY_SOFTMAX"
+    },
+    "normalized_full_menu_scalar_loss": 0.08329180876413982,
+    "A1_cache_energy_max_difference": 0.0,
+    "A1_gradient_norm": 41.188430363318155,
+    "A1_scalar_loss": 0.08329181373119354,
+    "A2_cache_energy_max_difference": 0.0,
+    "A2_gradient_norm": 41.21321193774676,
+    "A2_scalar_loss": 0.08329181373119354,
+    "relative_l2": 0.008515871802046852,
+    "cosine": 0.9999639426575199,
+    "error": "RuntimeError('Gate identical-call-schedule repeatability failed')",
+    "test_gradients_cleared": true,
+    "parameter_sha256_after": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+    "optimizer_state_entries_after": 0
+  },
+  "failure": {
+    "status": "STOP_NO_RETRY",
+    "error": "RuntimeError('Gate identical-call-schedule repeatability failed')",
+    "traceback": "Traceback (most recent call last):\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/finite_menu_training_worker_20261116_v4/fm_worker.py\", line 31, in run\n    result = execute(ctx, out, deadline)\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/finite_menu_training_worker_20261116_v4/fm_engine.py\", line 62, in execute\n    ctx.independent_gate(ctx.prompts(test_rows, gate_ids, False))\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/finite_menu_training_worker_20261116_v4/fm_runtime.py\", line 316, in independent_gate\n    raise RuntimeError('Gate identical-call-schedule repeatability failed')\nRuntimeError: Gate identical-call-schedule repeatability failed\n",
+    "mode": "REAL",
+    "failure_checkpoint": {
+      "saved": true,
+      "path": "failure_adapter_optimizer.pt"
+    },
+    "phase_ledger": {
+      "used": {
+        "train_parent": 0,
+        "train_reward": 0,
+        "eval_parent": 0,
+        "eval_query": 0
+      },
+      "reserved": {
+        "train_parent": 0,
+        "train_reward": 0,
+        "eval_parent": 0,
+        "eval_query": 0
+      },
+      "ticket": null
+    },
+    "counters": {
+      "Executor_requests": 0,
+      "Proposer_teacher_forwards": 10,
+      "parameter_backwards": 2,
+      "updates": 0,
+      "Executor_output_tokens": 0,
+      "root_forwards": 10,
+      "root_fed_tokens": 4075
+    },
+    "runtime_attempts": {
+      "model_load_attempts": 1,
+      "model_loads": 1,
+      "tokenizer_loads": 1,
+      "optimizer_constructions": 1,
+      "optimizer_step_attempts": 0
+    }
+  },
+  "costs": {
+    "base_load_attempts": 1,
+    "base_loads_completed": 1,
+    "Executor_request_files": 0,
+    "Executor_response_files": 0,
+    "complete_pipelines": 0,
+    "Proposer_teacher_completed": 10,
+    "Proposer_grad_teacher_completed": 4,
+    "Executor_input_tokens_completed": 0,
+    "Executor_new_tokens_including_EOS": 0,
+    "root_forward_attempts": 10,
+    "root_fed_token_attempts": 4075,
+    "Proposer_teacher_input_tokens_completed": 4075,
+    "Proposer_scored_completion_tokens_completed": 50,
+    "updates_recorded": 0,
+    "failure_counters": {
+      "Executor_requests": 0,
+      "Proposer_teacher_forwards": 10,
+      "parameter_backwards": 2,
+      "updates": 0,
+      "Executor_output_tokens": 0,
+      "root_forwards": 10,
+      "root_fed_tokens": 4075
+    },
+    "global_elapsed_seconds": {
+      "status": "STOP_NO_RETRY",
+      "global_elapsed_seconds": 167.57787013053894,
+      "cleanup_cap_seconds": 10,
+      "maximum_authorized_cleanup_seconds": 30,
+      "retries": 0
+    },
+    "paid_API_calls": 0,
+    "retries": 0,
+    "checkpoint_recomputation_note": "Root pre-hook counts root forwards; checkpoint submodule recomputation is included in backward wall time, not an extra root forward."
+  },
+  "resources": {
+    "admission": {
+      "observed_utc": "2026-11-16T07:36:25.7238116Z",
+      "committed_bytes": 38753472512,
+      "commit_limit_bytes": 85241937920,
+      "available_physical_mib": 12326,
+      "headroom_gib": 43.29575729370117
+    },
+    "final": null,
+    "min_running_commit_headroom_GiB": 35.3508186340332,
+    "max_observed_allocated_GPU_bytes": 1530558976,
+    "max_observed_GPU_peak_allocated_bytes_after_loader_reset": 1597518336,
+    "owned_cleanup": {
+      "confirmed_no_live_owned": true,
+      "zombie_entries": [],
+      "root_returncode": 1,
+      "elapsed_seconds": 0.0018662740000081612
+    }
+  },
+  "evaluation": null,
+  "paired": {},
+  "policy_diagnostics": [],
+  "query_expected_reward": [],
+  "joint_confidence": [],
+  "exact_menu_KL": null,
+  "training_rows": [],
+  "zero_query_gold_access_on_early_failure": true,
+  "interpretation_limits": [
+    "Single seed and <=16 updates cannot establish broad transfer or RL impossibility.",
+    "Masked feedback is an evaluation intervention; no separately trained masked model.",
+    "Wrong joint reward does not identify which component is wrong.",
+    "Training sampled rewards are not held-out per-step learning curves.",
+    "No Full/Sparse/S-CLOO or critic training was run."
+  ],
+  "analysis_seconds": 0.042715081000039845
+}

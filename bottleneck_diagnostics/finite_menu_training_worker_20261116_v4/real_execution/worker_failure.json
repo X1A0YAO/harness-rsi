@@ -1,0 +1,41 @@
+{
+  "status": "STOP_NO_RETRY",
+  "error": "RuntimeError('Gate identical-call-schedule repeatability failed')",
+  "traceback": "Traceback (most recent call last):\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/finite_menu_training_worker_20261116_v4/fm_worker.py\", line 31, in run\n    result = execute(ctx, out, deadline)\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/finite_menu_training_worker_20261116_v4/fm_engine.py\", line 62, in execute\n    ctx.independent_gate(ctx.prompts(test_rows, gate_ids, False))\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/finite_menu_training_worker_20261116_v4/fm_runtime.py\", line 316, in independent_gate\n    raise RuntimeError('Gate identical-call-schedule repeatability failed')\nRuntimeError: Gate identical-call-schedule repeatability failed\n",
+  "mode": "REAL",
+  "failure_checkpoint": {
+    "saved": true,
+    "path": "failure_adapter_optimizer.pt"
+  },
+  "phase_ledger": {
+    "used": {
+      "train_parent": 0,
+      "train_reward": 0,
+      "eval_parent": 0,
+      "eval_query": 0
+    },
+    "reserved": {
+      "train_parent": 0,
+      "train_reward": 0,
+      "eval_parent": 0,
+      "eval_query": 0
+    },
+    "ticket": null
+  },
+  "counters": {
+    "Executor_requests": 0,
+    "Proposer_teacher_forwards": 10,
+    "parameter_backwards": 2,
+    "updates": 0,
+    "Executor_output_tokens": 0,
+    "root_forwards": 10,
+    "root_fed_tokens": 4075
+  },
+  "runtime_attempts": {
+    "model_load_attempts": 1,
+    "model_loads": 1,
+    "tokenizer_loads": 1,
+    "optimizer_constructions": 1,
+    "optimizer_step_attempts": 0
+  }
+}

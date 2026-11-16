@@ -1,0 +1,117 @@
+{
+  "purpose": "NUMERICAL_ONLY_ARTIFICIAL_COEFFICIENTS_NOT_TASK_REWARDS",
+  "actions": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "artificial_energy_numerators": {
+    "0:0": -8,
+    "0:1": 8
+  },
+  "denominator": 24,
+  "passed": false,
+  "optimizer_steps": 0,
+  "phase": "A2_identical_selected_only_schedule",
+  "same_schedule_pair": {
+    "relative_l2": 0.008515871802046852,
+    "cosine": 0.9999639426575199,
+    "loss_difference": 0.0,
+    "selected_energy_repeat_max_difference": 0.0,
+    "passed": false
+  },
+  "extra_menu_pair": null,
+  "thresholds": {
+    "energy_abs": 1e-05,
+    "probability_abs": 1e-05,
+    "loss_abs": 1e-05,
+    "relative_gradient_l2": 0.001,
+    "gradient_cosine_min": 0.999999
+  },
+  "A1_A2_schedule": [
+    "zero_grad",
+    "restore_RNG",
+    "grad(0,0)",
+    "grad(0,1)",
+    "direct_scalar_backward"
+  ],
+  "A3_schedule": [
+    "zero_grad",
+    "restore_RNG",
+    "grad(0,0)",
+    "grad(0,1)",
+    "no_grad(0,2)",
+    "no_grad(1,0)",
+    "no_grad(1,1)",
+    "no_grad(1,2)",
+    "direct_scalar_backward"
+  ],
+  "behavior_cache": {
+    "energies": [
+      [
+        -0.8362698554992676,
+        -0.5863944292068481,
+        -4.586282730102539
+      ],
+      [
+        -0.0013099848292768002,
+        -6.752026557922363,
+        -9.001317024230957
+      ]
+    ],
+    "log_probs": [
+      [
+        -0.8361139445776802,
+        -0.5862385182852607,
+        -4.586126819180952
+      ],
+      [
+        -0.0012926140502376113,
+        -6.752009187143324,
+        -9.001299653451918
+      ]
+    ],
+    "probabilities": [
+      [
+        0.4333914383985389,
+        0.556416303119163,
+        0.01019225848229795
+      ],
+      [
+        0.9987082210154592,
+        0.001168529466251442,
+        0.00012324951828935422
+      ]
+    ],
+    "context_sha256": "a7f9745201aefe71dcc6bc25f0ec4c55ad4ef5e6c000462017a69efb77900a5e",
+    "parameter_sha256": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+    "completion_sha256": "ebbb7671d21d0a93b4fcdd1037f76b16bce0cb35526662054c8142c2f6502d93",
+    "policy_kind": "CANONICAL_ID_PLUS_EOS_RAW_SEQUENCE_ENERGY_SOFTMAX"
+  },
+  "normalized_full_menu_scalar_loss": 0.08329180876413982,
+  "A1_cache_energy_max_difference": 0.0,
+  "A1_gradient_norm": 41.188430363318155,
+  "A1_scalar_loss": 0.08329181373119354,
+  "A2_cache_energy_max_difference": 0.0,
+  "A2_gradient_norm": 41.21321193774676,
+  "A2_scalar_loss": 0.08329181373119354,
+  "relative_l2": 0.008515871802046852,
+  "cosine": 0.9999639426575199,
+  "error": "RuntimeError('Gate identical-call-schedule repeatability failed')",
+  "test_gradients_cleared": true,
+  "parameter_sha256_after": "f90f22ea8d5c3fc51a7268d67fa56086a52ef8392ecb32523fdc8d2fb132f4df",
+  "optimizer_state_entries_after": 0
+}
