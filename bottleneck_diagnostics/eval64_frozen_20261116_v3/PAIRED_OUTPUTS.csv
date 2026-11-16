@@ -1,0 +1,3492 @@
+task_id,episode,policy,draft_operation,review_operation,strict,correct,raw_draft,raw_final
+gsm8k/train/00581,0,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let the present ages of the person and their brother be $ x $ and $ y $, respectively.
+
+We are given two conditions:
+
+1. In ten years, the person will be twice their brother's age:
+   $$
+   x + 10 = 2(y + 10)
+   $$
+
+2. The sum of their ages in ten years will be 45:
+   $$
+   x + 10 + y + 10 = 45
+   $$
+   $$
+   x + y + 20 = 45
+   $$
+   $$
+   x + y = 25
+   $$
+
+Now, we have the system of equations:
+1. $ x + 10 = 2(y + 10) $
+2. $ x + y = 25 $
+
+From the second equation, $ x = 25 - y $.
+
+Substitute into the first equation:
+$$
+(25 - y) + 10 = 2(y + 10)
+$$
+$$
+35 - y = 2y + 20
+$$
+$$
+35 - 20 = 2y + y
+$$
+$$
+15 = 3y
+$$
+$$
+y = 5
+$$
+
+Then $ x = 25 - y = 25 - 5 = 20 $
+
+So, the person is currently $ \boxed{20} $ years old.",20
+gsm8k/train/01772,0,H0,DRAFT_BASE,REVIEW_BASE,True,False,"The total distance driven is 55 miles north and 95 miles west. The total distance is 55 + 95 = 150 miles. 
+
+Tod drives at a constant speed of 25 miles per hour. 
+
+Time = Distance / Speed = 150 miles / 25 mph = 6 hours.
+
+#### <number>.",5.4
+gsm8k/train/00620,0,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let the number of rabbits Jasper saw in the park today be $ x $.
+
+The number of rabbits in the cage is $ 13 + 7 = 20 $.
+
+According to the problem, the number of rabbits in the cage will be $ \frac{1}{3} $ the number Jasper saw in the park today:
+
+$$
+20 = \frac{1}{3}x
+$$
+
+Multiply both sides by 3:
+
+$$
+x = 60
+$$
+
+#### <number>.",60
+gsm8k/train/01770,0,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let the length of each body section be $ x $ words. The conclusion is triple the length of the introduction, which is 450 words, so the conclusion is $ 3 \times 450 = 1350 $ words. The total word count is 5000 words, so we can set up the equation:
+
+$$
+4x + 450 + 1350 = 5000
+$$
+
+$$
+4x + 1800 = 5000
+$$
+
+$$
+4x = 3200
+$$
+
+$$
+x = 800
+$$
+
+Each body section is $ \boxed{800} $ words.",800
+gsm8k/train/02932,0,H0,DRAFT_BASE,REVIEW_BASE,True,False,"Let's break down the tools in each multitool:
+
+- **Walmart's multitool**: 1 screwdriver, 3 knives, and 2 other tools.  
+  Total tools = 1 + 3 + 2 = **6 tools**.
+
+- **Target's multitool**: 1 screwdriver, 2 times as many knives as Walmart (so 3 knives), 3 files, 1 pair of scissors.  
+  Total tools = 1 + 3 + 3 + 1 = **8 tools**.
+
+Difference = 8 - 6 = **2 tools**.
+
+#### <number>.",8
+gsm8k/train/07210,0,H0,DRAFT_BASE,REVIEW_BASE,True,True,"First, find out how many calories are in one chip: 10 calories per chip.  
+Peter wants to eat 480 calories.  
+So, the number of chips he needs is $ \frac{480}{10} = 48 $ chips.  
+
+A bag has 24 chips and costs $2.  
+So, the number of bags he needs is $ \lceil \frac{48}{24} \rceil = 2 $ bags.  
+
+The total cost is $ 2 \times 2 = 4 $.  
+
+#### <number>.",4
+gsm8k/train/01100,0,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Mary had 89 stickers. She used 3 large stickers on the front page, and 7 stickers each to 6 other pages. 
+
+Total stickers used:  
+3 (front page) + 7 × 6 (other pages) = 3 + 42 = 45
+
+Stickers remaining:  
+89 - 45 = 44
+
+#### <number>.",44
+gsm8k/train/01347,0,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let's break down the problem step by step:
+
+1. Jeff currently has 3 cabinets over one counter.
+2. He installs twice as many cabinets over 3 different counters each. This means he installs $ 2 \times 3 = 6 $ cabinets over each of the 3 counters.
+3. So, he installs $ 6 \times 3 = 18 $ cabinets over the 3 counters.
+4. He then installs 5 more cabinets.
+
+Total cabinets = 3 (original) + 18 (over counters) + 5 (additional) = 26.
+
+#### <number>.",26
+gsm8k/train/00581,0,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the current ages of the person and their brother be $ x $ and $ y $, respectively.
+
+In ten years, the person's age will be $ x + 10 $ and their brother's age will be $ y + 10 $.
+
+We are given two conditions:
+
+1. In ten years, the person will be twice their brother's age:
+   $$
+   x + 10 = 2(y + 10)
+   $$
+
+2. The sum of their ages in ten years will be 45:
+   $$
+   (x + 10) + (y + 10) = 45
+   $$
+
+Simplify the equations:
+
+From the first equation:
+$$
+x + 10 = 2y + 20 \quad \text{(1)}
+$$
+
+From the second equation:
+$$
+x + y + 20 = 45 \quad \text{(2)}
+$$
+
+Simplify equation (2):
+$$
+x + y = 25 \quad \text{(3)}
+$$
+
+From equation (1):
+$$
+x = 2y + 10
+$$
+
+Substitute into equation (3):
+$$
+2y + 10 + y = 25
+$$
+$$
+3y + 10 = 25
+$$
+$$
+3y = 15
+$$
+$$
+y = 5
+$$
+
+Now find $ x $ using equation (1):
+$$
+x + 10 = 2(5 + 10) = 2(15) = 30
+$$
+$$
+x = 20
+$$
+
+So, the person is currently $ \boxed{20} $ years old.",20
+gsm8k/train/01772,0,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Tod drives 55 miles north and 95 miles west. The total distance driven is 55 + 95 = 150 miles. He drives at a constant speed of 25 miles per hour. 
+
+Time = Distance / Speed = 150 / 25 = 6 hours.
+
+#### <number>.",6
+gsm8k/train/00620,0,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the number of rabbits Jasper saw in the park today be $ x $.
+
+- Number of rabbits in the cage: $ 13 + 7 = 20 $
+- This is $ \frac{1}{3} $ of the number Jasper saw in the park: $ \frac{1}{3}x $
+
+So, we have:
+$$
+\frac{1}{3}x = 20
+$$
+
+Multiply both sides by 3:
+$$
+x = 60
+$$
+
+#### <number>.",42
+gsm8k/train/01770,0,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the length of each body section be $ x $ words. The conclusion is triple the length of the introduction, which is 450 words, so the conclusion is $ 3 \times 450 = 1350 $ words. The total number of body sections is 4, so the total length of the body sections is $ 4x $. The total word count of the essay is 5000 words, so we can set up the equation:
+
+$$
+450 + 1350 + 4x = 5000
+$$
+
+$$
+1800 + 4x = 5000
+$$
+
+$$
+4x = 3200
+$$
+
+$$
+x = 800
+$$
+
+#### <number>.",800
+gsm8k/train/02932,0,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let's break down the information:
+
+- Walmart's multitool has:  
+  - 1 screwdriver  
+  - 3 knives  
+  - 2 other tools  
+
+- Target's multitool has:  
+  - 1 screwdriver  
+  - Twice as many knives as Walmart → 3 × 2 = 6 knives  
+  - 3 files  
+  - 1 pair of scissors  
+  - 1 other tool  
+
+Now, count the total number of tools in each multitool:
+
+- Walmart: 1 screwdriver + 3 knives + 2 other tools = 6 tools  
+- Target: 1 screwdriver + 6 knives + 3 files + 1 pair of scissors + 1 other tool = 12 tools  
+
+Difference: 12 - 6 = 6  
+
+#### <number>.",12
+gsm8k/train/07210,0,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Peter wants to eat 480 calories. Each chip is 10 calories, and a bag has 24 chips. First, find how many bags he needs: $ \frac{480}{10} = 48 $ chips. Then, $ \frac{48}{24} = 2 $ bags. The cost of 2 bags is $ 2 \times 2 = 4 $. 
+
+#### <number>.",4
+gsm8k/train/01100,0,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Mary had 89 stickers. She used 3 large stickers on the front page and 7 stickers each to 6 other pages.  
+Total stickers used: $3 + (7 \times 6) = 3 + 42 = 45$  
+Stickers remaining: $89 - 45 = 44$  
+
+#### <number>.",44
+gsm8k/train/01347,0,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"List the given quantities:  
+- Jeff currently has 3 cabinets over one counter.  
+- He installs twice as many cabinets over 3 different counters each.  
+- He then installs 5 more cabinets.  
+
+Calculate the number of cabinets installed over the 3 counters:  
+- Twice as many cabinets = 2 × 3 = 6 cabinets.  
+
+Total cabinets:  
+- Initial cabinets: 3  
+- Cabinets installed over counters: 6  
+- Additional cabinets: 5  
+
+Total cabinets = 3 + 6 + 5 = 14  
+
+#### <number>.",14
+gsm8k/train/00581,0,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the current ages of the person and their brother be $ x $ and $ y $, respectively.
+
+In ten years, the person's age will be $ x + 10 $ and their brother's age will be $ y + 10 $.
+
+We are given two conditions:
+
+1. In ten years, the person will be twice their brother's age:
+   $$
+   x + 10 = 2(y + 10)
+   $$
+
+2. The sum of their ages in ten years will be 45:
+   $$
+   (x + 10) + (y + 10) = 45
+   $$
+
+Simplify the equations:
+
+From the first equation:
+$$
+x + 10 = 2y + 20 \quad \text{(1)}
+$$
+
+From the second equation:
+$$
+x + y + 20 = 45 \quad \text{(2)}
+$$
+
+Simplify equation (2):
+$$
+x + y = 25 \quad \text{(3)}
+$$
+
+From equation (1):
+$$
+x = 2y + 10
+$$
+
+Substitute into equation (3):
+$$
+2y + 10 + y = 25
+$$
+$$
+3y + 10 = 25
+$$
+$$
+3y = 15
+$$
+$$
+y = 5
+$$
+
+Now find $ x $ using equation (1):
+$$
+x + 10 = 2(5 + 10) = 2(15) = 30
+$$
+$$
+x = 20
+$$
+
+So, the person is currently $ \boxed{20} $ years old.",20
+gsm8k/train/01772,0,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Tod drives 55 miles north and 95 miles west. The total distance driven is 55 + 95 = 150 miles. He drives at a constant speed of 25 miles per hour. 
+
+Time = Distance / Speed = 150 / 25 = 6 hours.
+
+#### <number>.",6
+gsm8k/train/00620,0,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the number of rabbits Jasper saw in the park today be $ x $.
+
+- Number of rabbits in the cage: $ 13 + 7 = 20 $
+- This is $ \frac{1}{3} $ of the number Jasper saw in the park: $ \frac{1}{3}x $
+
+So, we have:
+$$
+\frac{1}{3}x = 20
+$$
+
+Multiply both sides by 3:
+$$
+x = 60
+$$
+
+#### <number>.",42
+gsm8k/train/01770,0,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the length of each body section be $ x $ words. The conclusion is triple the length of the introduction, which is 450 words, so the conclusion is $ 3 \times 450 = 1350 $ words. The total number of body sections is 4, so the total length of the body sections is $ 4x $. The total word count of the essay is 5000 words, so we can set up the equation:
+
+$$
+450 + 1350 + 4x = 5000
+$$
+
+$$
+1800 + 4x = 5000
+$$
+
+$$
+4x = 3200
+$$
+
+$$
+x = 800
+$$
+
+#### <number>.",800
+gsm8k/train/02932,0,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let's break down the information:
+
+- Walmart's multitool has:  
+  - 1 screwdriver  
+  - 3 knives  
+  - 2 other tools  
+
+- Target's multitool has:  
+  - 1 screwdriver  
+  - Twice as many knives as Walmart → 3 × 2 = 6 knives  
+  - 3 files  
+  - 1 pair of scissors  
+  - 1 other tool  
+
+Now, count the total number of tools in each multitool:
+
+- Walmart: 1 screwdriver + 3 knives + 2 other tools = 6 tools  
+- Target: 1 screwdriver + 6 knives + 3 files + 1 pair of scissors + 1 other tool = 12 tools  
+
+Difference: 12 - 6 = 6  
+
+#### <number>.",12
+gsm8k/train/07210,0,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Peter wants to eat 480 calories. Each chip is 10 calories, and a bag has 24 chips. First, find how many bags he needs: $ \frac{480}{10} = 48 $ chips. Then, $ \frac{48}{24} = 2 $ bags. The cost of 2 bags is $ 2 \times 2 = 4 $. 
+
+#### <number>.",4
+gsm8k/train/01100,0,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Mary had 89 stickers. She used 3 large stickers on the front page and 7 stickers each to 6 other pages.  
+Total stickers used: $3 + (7 \times 6) = 3 + 42 = 45$  
+Stickers remaining: $89 - 45 = 44$  
+
+#### <number>.",44
+gsm8k/train/01347,0,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"List the given quantities:  
+- Jeff currently has 3 cabinets over one counter.  
+- He installs twice as many cabinets over 3 different counters each.  
+- He then installs 5 more cabinets.  
+
+Calculate the number of cabinets installed over the 3 counters:  
+- Twice as many cabinets = 2 × 3 = 6 cabinets.  
+
+Total cabinets:  
+- Initial cabinets: 3  
+- Cabinets installed over counters: 6  
+- Additional cabinets: 5  
+
+Total cabinets = 3 + 6 + 5 = 14  
+
+#### <number>.",14
+gsm8k/train/00581,0,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the current ages of the person and their brother be $ x $ and $ y $, respectively.
+
+In ten years, the person's age will be $ x + 10 $ and their brother's age will be $ y + 10 $.
+
+We are given two conditions:
+
+1. In ten years, the person will be twice their brother's age:
+   $$
+   x + 10 = 2(y + 10)
+   $$
+
+2. The sum of their ages in ten years will be 45:
+   $$
+   (x + 10) + (y + 10) = 45
+   $$
+
+Simplify the equations:
+
+From the first equation:
+$$
+x + 10 = 2y + 20 \quad \text{(1)}
+$$
+
+From the second equation:
+$$
+x + y + 20 = 45 \quad \text{(2)}
+$$
+
+Simplify equation (2):
+$$
+x + y = 25 \quad \text{(3)}
+$$
+
+From equation (1):
+$$
+x = 2y + 10
+$$
+
+Substitute into equation (3):
+$$
+2y + 10 + y = 25
+$$
+$$
+3y + 10 = 25
+$$
+$$
+3y = 15
+$$
+$$
+y = 5
+$$
+
+Now find $ x $ using equation (1):
+$$
+x + 10 = 2(5 + 10) = 2(15) = 30
+$$
+$$
+x = 20
+$$
+
+So, the person is currently $ \boxed{20} $ years old.",20
+gsm8k/train/01772,0,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Tod drives 55 miles north and 95 miles west. The total distance driven is 55 + 95 = 150 miles. He drives at a constant speed of 25 miles per hour. 
+
+Time = Distance / Speed = 150 / 25 = 6 hours.
+
+#### <number>.",6
+gsm8k/train/00620,0,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the number of rabbits Jasper saw in the park today be $ x $.
+
+- Number of rabbits in the cage: $ 13 + 7 = 20 $
+- This is $ \frac{1}{3} $ of the number Jasper saw in the park: $ \frac{1}{3}x $
+
+So, we have:
+$$
+\frac{1}{3}x = 20
+$$
+
+Multiply both sides by 3:
+$$
+x = 60
+$$
+
+#### <number>.",42
+gsm8k/train/01770,0,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the length of each body section be $ x $ words. The conclusion is triple the length of the introduction, which is 450 words, so the conclusion is $ 3 \times 450 = 1350 $ words. The total number of body sections is 4, so the total length of the body sections is $ 4x $. The total word count of the essay is 5000 words, so we can set up the equation:
+
+$$
+450 + 1350 + 4x = 5000
+$$
+
+$$
+1800 + 4x = 5000
+$$
+
+$$
+4x = 3200
+$$
+
+$$
+x = 800
+$$
+
+#### <number>.",800
+gsm8k/train/02932,0,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let's break down the information:
+
+- Walmart's multitool has:  
+  - 1 screwdriver  
+  - 3 knives  
+  - 2 other tools  
+
+- Target's multitool has:  
+  - 1 screwdriver  
+  - Twice as many knives as Walmart → 3 × 2 = 6 knives  
+  - 3 files  
+  - 1 pair of scissors  
+  - 1 other tool  
+
+Now, count the total number of tools in each multitool:
+
+- Walmart: 1 screwdriver + 3 knives + 2 other tools = 6 tools  
+- Target: 1 screwdriver + 6 knives + 3 files + 1 pair of scissors + 1 other tool = 12 tools  
+
+Difference: 12 - 6 = 6  
+
+#### <number>.",12
+gsm8k/train/07210,0,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Peter wants to eat 480 calories. Each chip is 10 calories, and a bag has 24 chips. First, find how many bags he needs: $ \frac{480}{10} = 48 $ chips. Then, $ \frac{48}{24} = 2 $ bags. The cost of 2 bags is $ 2 \times 2 = 4 $. 
+
+#### <number>.",4
+gsm8k/train/01100,0,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Mary had 89 stickers. She used 3 large stickers on the front page and 7 stickers each to 6 other pages.  
+Total stickers used: $3 + (7 \times 6) = 3 + 42 = 45$  
+Stickers remaining: $89 - 45 = 44$  
+
+#### <number>.",44
+gsm8k/train/01347,0,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"List the given quantities:  
+- Jeff currently has 3 cabinets over one counter.  
+- He installs twice as many cabinets over 3 different counters each.  
+- He then installs 5 more cabinets.  
+
+Calculate the number of cabinets installed over the 3 counters:  
+- Twice as many cabinets = 2 × 3 = 6 cabinets.  
+
+Total cabinets:  
+- Initial cabinets: 3  
+- Cabinets installed over counters: 6  
+- Additional cabinets: 5  
+
+Total cabinets = 3 + 6 + 5 = 14  
+
+#### <number>.",14
+gsm8k/train/00581,0,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the current ages of the person and their brother be $ x $ and $ y $, respectively.
+
+In ten years, the person's age will be $ x + 10 $ and their brother's age will be $ y + 10 $.
+
+We are given two conditions:
+
+1. In ten years, the person will be twice their brother's age:
+   $$
+   x + 10 = 2(y + 10)
+   $$
+
+2. The sum of their ages in ten years will be 45:
+   $$
+   (x + 10) + (y + 10) = 45
+   $$
+
+Simplify the equations:
+
+From the first equation:
+$$
+x + 10 = 2y + 20 \quad \text{(1)}
+$$
+
+From the second equation:
+$$
+x + y + 20 = 45 \quad \text{(2)}
+$$
+
+Simplify equation (2):
+$$
+x + y = 25 \quad \text{(3)}
+$$
+
+From equation (1):
+$$
+x = 2y + 10
+$$
+
+Substitute into equation (3):
+$$
+2y + 10 + y = 25
+$$
+$$
+3y + 10 = 25
+$$
+$$
+3y = 15
+$$
+$$
+y = 5
+$$
+
+Now find $ x $ using equation (1):
+$$
+x + 10 = 2(5 + 10) = 2(15) = 30
+$$
+$$
+x = 20
+$$
+
+So, the person is currently $ \boxed{20} $ years old.",20
+gsm8k/train/01772,0,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Tod drives 55 miles north and 95 miles west. The total distance driven is 55 + 95 = 150 miles. He drives at a constant speed of 25 miles per hour. 
+
+Time = Distance / Speed = 150 / 25 = 6 hours.
+
+#### <number>.",6
+gsm8k/train/00620,0,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the number of rabbits Jasper saw in the park today be $ x $.
+
+- Number of rabbits in the cage: $ 13 + 7 = 20 $
+- This is $ \frac{1}{3} $ of the number Jasper saw in the park: $ \frac{1}{3}x $
+
+So, we have:
+$$
+\frac{1}{3}x = 20
+$$
+
+Multiply both sides by 3:
+$$
+x = 60
+$$
+
+#### <number>.",42
+gsm8k/train/01770,0,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the length of each body section be $ x $ words. The conclusion is triple the length of the introduction, which is 450 words, so the conclusion is $ 3 \times 450 = 1350 $ words. The total number of body sections is 4, so the total length of the body sections is $ 4x $. The total word count of the essay is 5000 words, so we can set up the equation:
+
+$$
+450 + 1350 + 4x = 5000
+$$
+
+$$
+1800 + 4x = 5000
+$$
+
+$$
+4x = 3200
+$$
+
+$$
+x = 800
+$$
+
+#### <number>.",800
+gsm8k/train/02932,0,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let's break down the information:
+
+- Walmart's multitool has:  
+  - 1 screwdriver  
+  - 3 knives  
+  - 2 other tools  
+
+- Target's multitool has:  
+  - 1 screwdriver  
+  - Twice as many knives as Walmart → 3 × 2 = 6 knives  
+  - 3 files  
+  - 1 pair of scissors  
+  - 1 other tool  
+
+Now, count the total number of tools in each multitool:
+
+- Walmart: 1 screwdriver + 3 knives + 2 other tools = 6 tools  
+- Target: 1 screwdriver + 6 knives + 3 files + 1 pair of scissors + 1 other tool = 12 tools  
+
+Difference: 12 - 6 = 6  
+
+#### <number>.",12
+gsm8k/train/07210,0,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Peter wants to eat 480 calories. Each chip is 10 calories, and a bag has 24 chips. First, find how many bags he needs: $ \frac{480}{10} = 48 $ chips. Then, $ \frac{48}{24} = 2 $ bags. The cost of 2 bags is $ 2 \times 2 = 4 $. 
+
+#### <number>.",4
+gsm8k/train/01100,0,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Mary had 89 stickers. She used 3 large stickers on the front page and 7 stickers each to 6 other pages.  
+Total stickers used: $3 + (7 \times 6) = 3 + 42 = 45$  
+Stickers remaining: $89 - 45 = 44$  
+
+#### <number>.",44
+gsm8k/train/01347,0,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"List the given quantities:  
+- Jeff currently has 3 cabinets over one counter.  
+- He installs twice as many cabinets over 3 different counters each.  
+- He then installs 5 more cabinets.  
+
+Calculate the number of cabinets installed over the 3 counters:  
+- Twice as many cabinets = 2 × 3 = 6 cabinets.  
+
+Total cabinets:  
+- Initial cabinets: 3  
+- Cabinets installed over counters: 6  
+- Additional cabinets: 5  
+
+Total cabinets = 3 + 6 + 5 = 14  
+
+#### <number>.",14
+gsm8k/train/04997,1,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let's break it down step by step:
+
+- In 2004, there were 60 kids.
+- In 2005, half the number of kids came as in 2004:  
+  $ \frac{60}{2} = 30 $ kids.
+- In 2006, $ \frac{2}{3} $ as many kids came as in 2005:  
+  $ \frac{2}{3} \times 30 = 20 $ kids.
+
+#### <number>.",20
+gsm8k/train/04975,1,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Angela started with 24 action figures. She sold a quarter of them, which is $ \frac{1}{4} \times 24 = 6 $, so she sold 6 figures. The remainder is $ 24 - 6 = 18 $. She gave one-third of the remainder to her daughter, which is $ \frac{1}{3} \times 18 = 6 $. The number of figures she has left is $ 18 - 6 = 12 $.
+
+#### <number>.",12
+gsm8k/train/02594,1,H0,DRAFT_BASE,REVIEW_BASE,True,False,"John spends 3 boxes of paintballs per game, and he plays 3 times a month. The cost per box is $25.
+
+Total cost per month = 3 boxes/game * 3 games/month * $25/box = $225.
+
+#### <number>.",45
+gsm8k/train/05106,1,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let the height of Clyde’s tower be $ x $ inches. Then the height of Grace’s tower is $ 8x $ inches. We are given that Grace’s tower is 40 inches tall, so:
+
+$$
+8x = 40
+$$
+
+Solving for $ x $:
+
+$$
+x = \frac{40}{8} = 5
+$$
+
+So, Clyde’s tower is 5 inches tall. Grace’s tower is 40 inches tall. The difference in height is:
+
+$$
+40 - 5 = 35
+$$
+
+#### <number>.",35
+gsm8k/train/05012,1,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Carlton has 3 button-up shirts. He has twice as many sweater vests as button-up shirts, so he has 3 × 2 = 6 sweater vests. 
+
+Each unique combination of vest and shirt is an outfit. So the number of outfits is the number of sweater vests multiplied by the number of button-up shirts.
+
+$$
+6 \times 3 = 18
+$$
+
+#### <number>.",18
+gsm8k/train/02968,1,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let the salary of Karen be $ x $ dollars per month. Then Jon's salary is $ \frac{3}{4}x $.
+
+We are given that Jon's salary is $ 3000 $ per month, so:
+
+$$
+\frac{3}{4}x = 3000
+$$
+
+Solving for $ x $:
+
+$$
+x = 3000 \times \frac{4}{3} = 4000
+$$
+
+So, Karen's salary is $ 4000 $ per month.
+
+Now, we want to find how long it will take Jon to make the same amount of money that Karen does in 3 months.
+
+Karen's salary in 3 months: $ 4000 \times 3 = 12000 $
+
+Jon's salary per month: $ 3000 $
+
+Time required for Jon to make $ 12000 $: 
+
+$$
+\frac{12000}{3000} = 4 \text{ months}
+$$
+
+#### <number>.",4
+gsm8k/train/02650,1,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Jack has $45 and 36 euros. If each euro is worth two dollars, then the total in dollars is:
+
+$45 + (36 \times 2) = 45 + 72 = 117$
+
+#### <number>.",117
+gsm8k/train/00147,1,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Mary starts with 5 green crayons and 8 blue crayons. She gives out 3 green and 1 blue crayon. 
+
+Total crayons left = 5 green - 3 green + 8 blue - 1 blue = 2 green + 7 blue = 9 crayons.
+
+#### <number>.",9
+gsm8k/train/04997,1,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the number of kids in 2004 be 60.
+
+In 2005, half the number of kids came, so:  
+$ \frac{60}{2} = 30 $ kids.
+
+In 2006, $ \frac{2}{3} $ as many kids came as in 2005:  
+$ \frac{2}{3} \times 30 = 20 $ kids.
+
+#### <number>.",20
+gsm8k/train/04975,1,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Angela has 24 action figures. She sold a quarter of them, so she sold $ \frac{1}{4} \times 24 = 6 $ figures. The remainder is $ 24 - 6 = 18 $. She gave one-third of the remainder to her daughter, so she gave $ \frac{1}{3} \times 18 = 6 $ figures. The number of figures she has left is $ 18 - 6 = 12 $.
+
+#### <number>.",12
+gsm8k/train/02594,1,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"John plays paintball 3 times a month. Each time he buys 3 boxes of paintballs, which cost $25 per box. 
+
+First, calculate the total cost per game: $3 boxes × $25 = $75.
+
+Then, multiply by the number of games: $75 × 3 = $225.
+
+#### <number>.",45
+gsm8k/train/05106,1,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Grace’s tower is 8 times the size of Clyde’s, and Grace’s tower is 40 inches tall. So, Clyde’s tower is $ \frac{40}{8} = 5 $ inches tall. 
+
+Grace’s tower is 40 inches tall, and Clyde’s tower is 5 inches tall. 
+
+The difference in height is $ 40 - 5 = 35 $.
+
+#### <number>.",35
+gsm8k/train/05012,1,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Carlton has 3 button-up shirts. He has twice as many sweater vests as button-up shirts, so he has 3 × 2 = 6 sweater vests. 
+
+The number of outfits is the number of sweater vests multiplied by the number of button-up shirts: 6 × 3 = 18.
+
+#### <number>.",18
+gsm8k/train/02968,1,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the salary of Karen be $ x $. Then Jon's salary is $ \frac{3}{4}x $. We are given that Jon's salary is $ 3000 per month. So:
+
+$$
+\frac{3}{4}x = 3000
+$$
+
+Solving for $ x $:
+
+$$
+x = 3000 \times \frac{4}{3} = 4000
+$$
+
+Karen's salary is $ 4000 per month. We are asked to find how long it will take Jon to make the same amount of money that Karen does in 3 months.
+
+Karen's total salary in 3 months: $ 4000 \times 3 = 12000 $
+
+Jon's monthly salary is $ 3000. To find how long it will take him to make $ 12000:
+
+$$
+\frac{12000}{3000} = 4
+$$
+
+#### <number>.",4
+gsm8k/train/02650,1,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Jack has $45 and 36 euros. Each euro is worth two dollars.  
+Total in dollars = $45 + (36 × 2) = 45 + 72 = 117  
+
+#### <number>.",117
+gsm8k/train/00147,1,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Mary has 5 green crayons and 8 blue crayons. She gives out 3 green and 1 blue crayon. 
+
+Total crayons left = 5 green - 3 green + 8 blue - 1 blue = 2 + 7 = 9.
+
+#### <number>.",10
+gsm8k/train/04997,1,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the number of kids in 2004 be 60.
+
+In 2005, half the number of kids came, so:  
+$ \frac{60}{2} = 30 $ kids.
+
+In 2006, $ \frac{2}{3} $ as many kids came as in 2005:  
+$ \frac{2}{3} \times 30 = 20 $ kids.
+
+#### <number>.",20
+gsm8k/train/04975,1,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Angela has 24 action figures. She sold a quarter of them, so she sold $ \frac{1}{4} \times 24 = 6 $ figures. The remainder is $ 24 - 6 = 18 $. She gave one-third of the remainder to her daughter, so she gave $ \frac{1}{3} \times 18 = 6 $ figures. The number of figures she has left is $ 18 - 6 = 12 $.
+
+#### <number>.",12
+gsm8k/train/02594,1,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"John plays paintball 3 times a month. Each time he buys 3 boxes of paintballs, which cost $25 per box. 
+
+First, calculate the total cost per game: $3 boxes × $25 = $75.
+
+Then, multiply by the number of games: $75 × 3 = $225.
+
+#### <number>.",45
+gsm8k/train/05106,1,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Grace’s tower is 8 times the size of Clyde’s, and Grace’s tower is 40 inches tall. So, Clyde’s tower is $ \frac{40}{8} = 5 $ inches tall. 
+
+Grace’s tower is 40 inches tall, and Clyde’s tower is 5 inches tall. 
+
+The difference in height is $ 40 - 5 = 35 $.
+
+#### <number>.",35
+gsm8k/train/05012,1,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Carlton has 3 button-up shirts. He has twice as many sweater vests as button-up shirts, so he has 3 × 2 = 6 sweater vests. 
+
+The number of outfits is the number of sweater vests multiplied by the number of button-up shirts: 6 × 3 = 18.
+
+#### <number>.",18
+gsm8k/train/02968,1,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the salary of Karen be $ x $. Then Jon's salary is $ \frac{3}{4}x $. We are given that Jon's salary is $ 3000 per month. So:
+
+$$
+\frac{3}{4}x = 3000
+$$
+
+Solving for $ x $:
+
+$$
+x = 3000 \times \frac{4}{3} = 4000
+$$
+
+Karen's salary is $ 4000 per month. We are asked to find how long it will take Jon to make the same amount of money that Karen does in 3 months.
+
+Karen's total salary in 3 months: $ 4000 \times 3 = 12000 $
+
+Jon's monthly salary is $ 3000. To find how long it will take him to make $ 12000:
+
+$$
+\frac{12000}{3000} = 4
+$$
+
+#### <number>.",4
+gsm8k/train/02650,1,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Jack has $45 and 36 euros. Each euro is worth two dollars.  
+Total in dollars = $45 + (36 × 2) = 45 + 72 = 117  
+
+#### <number>.",117
+gsm8k/train/00147,1,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Mary has 5 green crayons and 8 blue crayons. She gives out 3 green and 1 blue crayon. 
+
+Total crayons left = 5 green - 3 green + 8 blue - 1 blue = 2 + 7 = 9.
+
+#### <number>.",10
+gsm8k/train/04997,1,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the number of kids in 2004 be 60.
+
+In 2005, half the number of kids came, so:  
+$ \frac{60}{2} = 30 $ kids.
+
+In 2006, $ \frac{2}{3} $ as many kids came as in 2005:  
+$ \frac{2}{3} \times 30 = 20 $ kids.
+
+#### <number>.",20
+gsm8k/train/04975,1,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Angela has 24 action figures. She sold a quarter of them, so she sold $ \frac{1}{4} \times 24 = 6 $ figures. The remainder is $ 24 - 6 = 18 $. She gave one-third of the remainder to her daughter, so she gave $ \frac{1}{3} \times 18 = 6 $ figures. The number of figures she has left is $ 18 - 6 = 12 $.
+
+#### <number>.",12
+gsm8k/train/02594,1,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"John plays paintball 3 times a month. Each time he buys 3 boxes of paintballs, which cost $25 per box. 
+
+First, calculate the total cost per game: $3 boxes × $25 = $75.
+
+Then, multiply by the number of games: $75 × 3 = $225.
+
+#### <number>.",45
+gsm8k/train/05106,1,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Grace’s tower is 8 times the size of Clyde’s, and Grace’s tower is 40 inches tall. So, Clyde’s tower is $ \frac{40}{8} = 5 $ inches tall. 
+
+Grace’s tower is 40 inches tall, and Clyde’s tower is 5 inches tall. 
+
+The difference in height is $ 40 - 5 = 35 $.
+
+#### <number>.",35
+gsm8k/train/05012,1,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Carlton has 3 button-up shirts. He has twice as many sweater vests as button-up shirts, so he has 3 × 2 = 6 sweater vests. 
+
+The number of outfits is the number of sweater vests multiplied by the number of button-up shirts: 6 × 3 = 18.
+
+#### <number>.",18
+gsm8k/train/02968,1,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the salary of Karen be $ x $. Then Jon's salary is $ \frac{3}{4}x $. We are given that Jon's salary is $ 3000 per month. So:
+
+$$
+\frac{3}{4}x = 3000
+$$
+
+Solving for $ x $:
+
+$$
+x = 3000 \times \frac{4}{3} = 4000
+$$
+
+Karen's salary is $ 4000 per month. We are asked to find how long it will take Jon to make the same amount of money that Karen does in 3 months.
+
+Karen's total salary in 3 months: $ 4000 \times 3 = 12000 $
+
+Jon's monthly salary is $ 3000. To find how long it will take him to make $ 12000:
+
+$$
+\frac{12000}{3000} = 4
+$$
+
+#### <number>.",4
+gsm8k/train/02650,1,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Jack has $45 and 36 euros. Each euro is worth two dollars.  
+Total in dollars = $45 + (36 × 2) = 45 + 72 = 117  
+
+#### <number>.",117
+gsm8k/train/00147,1,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Mary has 5 green crayons and 8 blue crayons. She gives out 3 green and 1 blue crayon. 
+
+Total crayons left = 5 green - 3 green + 8 blue - 1 blue = 2 + 7 = 9.
+
+#### <number>.",10
+gsm8k/train/04997,1,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the number of kids in 2004 be 60.
+
+In 2005, half the number of kids came, so:  
+$ \frac{60}{2} = 30 $ kids.
+
+In 2006, $ \frac{2}{3} $ as many kids came as in 2005:  
+$ \frac{2}{3} \times 30 = 20 $ kids.
+
+#### <number>.",20
+gsm8k/train/04975,1,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Angela has 24 action figures. She sold a quarter of them, so she sold $ \frac{1}{4} \times 24 = 6 $ figures. The remainder is $ 24 - 6 = 18 $. She gave one-third of the remainder to her daughter, so she gave $ \frac{1}{3} \times 18 = 6 $ figures. The number of figures she has left is $ 18 - 6 = 12 $.
+
+#### <number>.",12
+gsm8k/train/02594,1,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"John plays paintball 3 times a month. Each time he buys 3 boxes of paintballs, which cost $25 per box. 
+
+First, calculate the total cost per game: $3 boxes × $25 = $75.
+
+Then, multiply by the number of games: $75 × 3 = $225.
+
+#### <number>.",45
+gsm8k/train/05106,1,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Grace’s tower is 8 times the size of Clyde’s, and Grace’s tower is 40 inches tall. So, Clyde’s tower is $ \frac{40}{8} = 5 $ inches tall. 
+
+Grace’s tower is 40 inches tall, and Clyde’s tower is 5 inches tall. 
+
+The difference in height is $ 40 - 5 = 35 $.
+
+#### <number>.",35
+gsm8k/train/05012,1,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Carlton has 3 button-up shirts. He has twice as many sweater vests as button-up shirts, so he has 3 × 2 = 6 sweater vests. 
+
+The number of outfits is the number of sweater vests multiplied by the number of button-up shirts: 6 × 3 = 18.
+
+#### <number>.",18
+gsm8k/train/02968,1,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the salary of Karen be $ x $. Then Jon's salary is $ \frac{3}{4}x $. We are given that Jon's salary is $ 3000 per month. So:
+
+$$
+\frac{3}{4}x = 3000
+$$
+
+Solving for $ x $:
+
+$$
+x = 3000 \times \frac{4}{3} = 4000
+$$
+
+Karen's salary is $ 4000 per month. We are asked to find how long it will take Jon to make the same amount of money that Karen does in 3 months.
+
+Karen's total salary in 3 months: $ 4000 \times 3 = 12000 $
+
+Jon's monthly salary is $ 3000. To find how long it will take him to make $ 12000:
+
+$$
+\frac{12000}{3000} = 4
+$$
+
+#### <number>.",4
+gsm8k/train/02650,1,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Jack has $45 and 36 euros. Each euro is worth two dollars.  
+Total in dollars = $45 + (36 × 2) = 45 + 72 = 117  
+
+#### <number>.",117
+gsm8k/train/00147,1,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Mary has 5 green crayons and 8 blue crayons. She gives out 3 green and 1 blue crayon. 
+
+Total crayons left = 5 green - 3 green + 8 blue - 1 blue = 2 + 7 = 9.
+
+#### <number>.",10
+gsm8k/train/00226,2,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let's break down the problem:
+
+- Total tables = 32  
+- Half the tables have 2 chairs each: $ \frac{32}{2} = 16 $ tables  
+- 5 tables have 3 chairs each  
+- The remaining tables: $ 32 - 16 - 5 = 11 $ tables  
+
+Now calculate the total number of chairs:
+
+- Chairs from 2-chair tables: $ 16 \times 2 = 32 $  
+- Chairs from 3-chair tables: $ 5 \times 3 = 15 $  
+- Chairs from 4-chair tables: $ 11 \times 4 = 44 $  
+
+Total chairs = $ 32 + 15 + 44 = 91 $
+
+#### <number>.",91
+gsm8k/train/07254,2,H0,DRAFT_BASE,REVIEW_BASE,True,False,"Let the number of rock CDs be $ R $, the number of country CDs be $ C $, and the number of classical CDs be $ C_l $.
+
+From the problem:
+
+1. $ C = R + 3 $ (He has 3 more country CDs than rock CDs)
+2. $ C = 2C_l $ (He has twice as many rock CDs as classical CDs)
+3. $ C = 23 $ (He has 23 country CDs)
+
+From the first equation:  
+$ R = C - 3 = 23 - 3 = 20 $
+
+From the second equation:  
+$ 23 = 2C_l \Rightarrow C_l = \frac{23}{2} = 11.5 $
+
+Since the number of classical CDs must be a whole number, this suggests a possible error in the problem setup or a need to recheck the given information.
+
+However, assuming the problem is correct and we proceed with the given values, the number of classical CDs is:
+
+#### <number>.",11.5
+gsm8k/train/05970,2,H0,DRAFT_BASE,REVIEW_BASE,True,True,"First, calculate the total number of popcorn pieces that Jared and his friends will eat:
+
+- Jared eats 90 pieces.
+- Each of his three friends eats 60 pieces, so 3 friends × 60 = 180 pieces.
+
+Total popcorn pieces = 90 + 180 = 270 pieces.
+
+Since each serving has 30 pieces, divide the total by 30:
+
+270 ÷ 30 = 9.
+
+#### <number>.",9
+gsm8k/train/02342,2,H0,DRAFT_BASE,REVIEW_BASE,True,True,"The customer pays $50 per month and gets a 5% discount. The discount amount is 5% of $50, which is $2.50. The customer pays $50 - $2.50 = $47.50 per month.
+
+For 4 months, the total amount paid is $47.50 × 4 = $190.
+
+#### <number>.",190
+gsm8k/train/03672,2,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Each stanza has 10 lines, and each line has 8 words. So, the total number of words in one stanza is $10 \times 8 = 80$ words. For 20 stanzas, the total number of words is $20 \times 80 = 1600$.
+
+#### <number>.",1600
+gsm8k/train/05891,2,H0,DRAFT_BASE,REVIEW_BASE,True,False,"Let the number of goals scored by The Kickers in the first period be $ x $.  
+Then, the number of goals scored by The Kickers in the second period is $ 2x $.  
+
+The other team, The Spiders, scored half the amount that The Kickers scored in the first period: $ \frac{x}{2} $.  
+The other team, The Spiders, scored twice the amount that The Kickers scored in their second period: $ 2(2x) = 4x $.  
+
+Total goals scored by both teams:  
+$ x + 2x + \frac{x}{2} + 4x = 7.5x $.  
+
+We are not given the value of $ x $, so we cannot determine the exact total. However, the problem asks for the total amount of goals both teams scored, and the answer is expressed in terms of $ x $.  
+
+But since the problem does not provide the value of $ x $, we cannot compute a numerical answer.  
+
+#### <number>.",52.5
+gsm8k/train/04357,2,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Each table can seat 10 people, and there are 15 tables. So, the total number of seats is $15 \times 10 = 150$. 
+
+Since 1/10 of the seats are left unseated, the number of seats usually taken is $150 - 15 = 135$.
+
+#### <number>.",135
+gsm8k/train/04446,2,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let the number of adults be $ x $. Since there are 12 people in total and 2 are children, the number of adults is $ 12 - 2 = 10 $.
+
+The deposit is $20 plus $3 per adult plus $1 per child.
+
+So, the total deposit is:
+
+$$
+20 + (3 \times 10) + (1 \times 2) = 20 + 30 + 2 = 52
+$$
+
+#### <number>.",52
+gsm8k/train/00226,2,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the number of tables with 2 chairs each be $ x $, the number with 3 chairs each be $ y $, and the number with 4 chairs each be $ z $.
+
+Given:
+- Total tables = 32
+- Half the tables have 2 chairs each: $ \frac{32}{2} = 16 $ tables with 2 chairs each
+- 5 tables have 3 chairs each
+- The rest have 4 chairs each
+
+So:
+- $ x = 16 $
+- $ y = 5 $
+- $ z = 32 - 16 - 5 = 11 $
+
+Total chairs = $ 16 \times 2 + 5 \times 3 + 11 \times 4 $
+
+Compute:
+- $ 16 \times 2 = 32 $
+- $ 5 \times 3 = 15 $
+- $ 11 \times 4 = 44 $
+
+Total chairs = $ 32 + 15 + 44 = 91 $
+
+#### <number>.",42
+gsm8k/train/07254,2,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the number of classical CDs be $ x $.  
+Then the number of rock CDs is $ 2x $ (since he has twice as many rock CDs as classical).  
+The number of country CDs is given as 23, and it is 3 more than the number of rock CDs.  
+So, we can write the equation:  
+$ 23 = 2x + 3 $  
+
+Solving for $ x $:  
+$ 2x = 23 - 3 $  
+$ 2x = 20 $  
+$ x = 10 $  
+
+#### <number>.",10
+gsm8k/train/05970,2,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"List the given quantities:  
+- 30 pieces of popcorn per serving  
+- Jared can eat 90 pieces  
+- Each of his three friends can eat 60 pieces  
+
+Total pieces of popcorn to be eaten:  
+90 (Jared) + 3 × 60 (friends) = 90 + 180 = 270 pieces  
+
+Number of servings needed:  
+270 ÷ 30 = 9  
+
+#### <number>.",9
+gsm8k/train/02342,2,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"The customer pays $50 per month, and gets a 5% discount. The discount amount is 5% of $50, which is $2.50. The customer pays $50 - $2.50 = $47.50 per month. For 4 months, the total amount paid is $47.50 × 4 = $190. 
+
+#### <number>.",190
+gsm8k/train/03672,2,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Given:  
+- 20 stanzas  
+- Each stanza has 10 lines  
+- Each line has 8 words  
+
+Total number of words = (Number of stanzas) × (Number of lines per stanza) × (Number of words per line)  
+
+Total number of words = 20 × 10 × 8  
+
+#### <number>.",560
+gsm8k/train/05891,2,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the number of goals scored by The Kickers in the first period be $ 2 $.
+
+- First period: The Kickers scored 2 goals.
+- Second period: The Kickers scored twice that amount, so $ 2 \times 2 = 4 $ goals.
+
+For The Spiders:
+- They scored half the amount that The Kickers scored in the first period: $ \frac{2}{2} = 1 $ goal.
+- They scored twice the amount that The Kickers scored in their second period: $ 2 \times 4 = 8 $ goals.
+
+Total goals scored by both teams:
+- The Kickers: $ 2 + 4 = 6 $ goals.
+- The Spiders: $ 1 + 8 = 9 $ goals.
+
+Total goals: $ 6 + 9 = 15 $.
+
+#### <number>.",15
+gsm8k/train/04357,2,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Given:  
+- 15 tables  
+- Each table can seat 10 people  
+- 1/10 of the seats are left unseated  
+
+Step 1: Calculate the total number of seats  
+Total seats = 15 tables × 10 seats per table = 150 seats  
+
+Step 2: Calculate the number of unseated seats  
+Unseated seats = 1/10 of total seats = 150 × (1/10) = 15  
+
+Final answer: #### 15",15
+gsm8k/train/04446,2,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the number of adults be $ x $. Since there are 12 people in total and 2 are children, the number of adults is $ 12 - 2 = 10 $.
+
+The deposit is $ 20 + (3 \times \text{number of adults}) + (1 \times \text{number of children}) $.
+
+Substitute the values:
+
+Deposit = $ 20 + (3 \times 10) + (1 \times 2) $
+
+Compute:
+
+Deposit = $ 20 + 30 + 2 = 52 $
+
+#### <number>.",52
+gsm8k/train/00226,2,initial_masked,DRAFT_BASE,REVIEW_BASE,True,True,"Let's break down the problem:
+
+- Total tables = 32  
+- Half the tables have 2 chairs each: $ \frac{32}{2} = 16 $ tables  
+- 5 tables have 3 chairs each  
+- The remaining tables: $ 32 - 16 - 5 = 11 $ tables  
+
+Now calculate the total number of chairs:
+
+- Chairs from 2-chair tables: $ 16 \times 2 = 32 $  
+- Chairs from 3-chair tables: $ 5 \times 3 = 15 $  
+- Chairs from 4-chair tables: $ 11 \times 4 = 44 $  
+
+Total chairs = $ 32 + 15 + 44 = 91 $
+
+#### <number>.",91
+gsm8k/train/07254,2,initial_masked,DRAFT_BASE,REVIEW_BASE,True,False,"Let the number of rock CDs be $ R $, the number of country CDs be $ C $, and the number of classical CDs be $ C_l $.
+
+From the problem:
+
+1. $ C = R + 3 $ (He has 3 more country CDs than rock CDs)
+2. $ C = 2C_l $ (He has twice as many rock CDs as classical CDs)
+3. $ C = 23 $ (He has 23 country CDs)
+
+From the first equation:  
+$ R = C - 3 = 23 - 3 = 20 $
+
+From the second equation:  
+$ 23 = 2C_l \Rightarrow C_l = \frac{23}{2} = 11.5 $
+
+Since the number of classical CDs must be a whole number, this suggests a possible error in the problem setup or a need to recheck the given information.
+
+However, assuming the problem is correct and we proceed with the given values, the number of classical CDs is:
+
+#### <number>.",11.5
+gsm8k/train/05970,2,initial_masked,DRAFT_BASE,REVIEW_BASE,True,True,"First, calculate the total number of popcorn pieces that Jared and his friends will eat:
+
+- Jared eats 90 pieces.
+- Each of his three friends eats 60 pieces, so 3 friends × 60 = 180 pieces.
+
+Total popcorn pieces = 90 + 180 = 270 pieces.
+
+Since each serving has 30 pieces, divide the total by 30:
+
+270 ÷ 30 = 9.
+
+#### <number>.",9
+gsm8k/train/02342,2,initial_masked,DRAFT_BASE,REVIEW_BASE,True,True,"The customer pays $50 per month and gets a 5% discount. The discount amount is 5% of $50, which is $2.50. The customer pays $50 - $2.50 = $47.50 per month.
+
+For 4 months, the total amount paid is $47.50 × 4 = $190.
+
+#### <number>.",190
+gsm8k/train/03672,2,initial_masked,DRAFT_BASE,REVIEW_BASE,True,True,"Each stanza has 10 lines, and each line has 8 words. So, the total number of words in one stanza is $10 \times 8 = 80$ words. For 20 stanzas, the total number of words is $20 \times 80 = 1600$.
+
+#### <number>.",1600
+gsm8k/train/05891,2,initial_masked,DRAFT_BASE,REVIEW_BASE,True,False,"Let the number of goals scored by The Kickers in the first period be $ x $.  
+Then, the number of goals scored by The Kickers in the second period is $ 2x $.  
+
+The other team, The Spiders, scored half the amount that The Kickers scored in the first period: $ \frac{x}{2} $.  
+The other team, The Spiders, scored twice the amount that The Kickers scored in their second period: $ 2(2x) = 4x $.  
+
+Total goals scored by both teams:  
+$ x + 2x + \frac{x}{2} + 4x = 7.5x $.  
+
+We are not given the value of $ x $, so we cannot determine the exact total. However, the problem asks for the total amount of goals both teams scored, and the answer is expressed in terms of $ x $.  
+
+But since the problem does not provide the value of $ x $, we cannot compute a numerical answer.  
+
+#### <number>.",52.5
+gsm8k/train/04357,2,initial_masked,DRAFT_BASE,REVIEW_BASE,True,True,"Each table can seat 10 people, and there are 15 tables. So, the total number of seats is $15 \times 10 = 150$. 
+
+Since 1/10 of the seats are left unseated, the number of seats usually taken is $150 - 15 = 135$.
+
+#### <number>.",135
+gsm8k/train/04446,2,initial_masked,DRAFT_BASE,REVIEW_BASE,True,True,"Let the number of adults be $ x $. Since there are 12 people in total and 2 are children, the number of adults is $ 12 - 2 = 10 $.
+
+The deposit is $20 plus $3 per adult plus $1 per child.
+
+So, the total deposit is:
+
+$$
+20 + (3 \times 10) + (1 \times 2) = 20 + 30 + 2 = 52
+$$
+
+#### <number>.",52
+gsm8k/train/00226,2,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the number of tables with 2 chairs each be $ x $, the number with 3 chairs each be $ y $, and the number with 4 chairs each be $ z $.
+
+Given:
+- Total tables = 32
+- Half the tables have 2 chairs each: $ \frac{32}{2} = 16 $ tables with 2 chairs each
+- 5 tables have 3 chairs each
+- The rest have 4 chairs each
+
+So:
+- $ x = 16 $
+- $ y = 5 $
+- $ z = 32 - 16 - 5 = 11 $
+
+Total chairs = $ 16 \times 2 + 5 \times 3 + 11 \times 4 $
+
+Compute:
+- $ 16 \times 2 = 32 $
+- $ 5 \times 3 = 15 $
+- $ 11 \times 4 = 44 $
+
+Total chairs = $ 32 + 15 + 44 = 91 $
+
+#### <number>.",42
+gsm8k/train/07254,2,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the number of classical CDs be $ x $.  
+Then the number of rock CDs is $ 2x $ (since he has twice as many rock CDs as classical).  
+The number of country CDs is given as 23, and it is 3 more than the number of rock CDs.  
+So, we can write the equation:  
+$ 23 = 2x + 3 $  
+
+Solving for $ x $:  
+$ 2x = 23 - 3 $  
+$ 2x = 20 $  
+$ x = 10 $  
+
+#### <number>.",10
+gsm8k/train/05970,2,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"List the given quantities:  
+- 30 pieces of popcorn per serving  
+- Jared can eat 90 pieces  
+- Each of his three friends can eat 60 pieces  
+
+Total pieces of popcorn to be eaten:  
+90 (Jared) + 3 × 60 (friends) = 90 + 180 = 270 pieces  
+
+Number of servings needed:  
+270 ÷ 30 = 9  
+
+#### <number>.",9
+gsm8k/train/02342,2,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"The customer pays $50 per month, and gets a 5% discount. The discount amount is 5% of $50, which is $2.50. The customer pays $50 - $2.50 = $47.50 per month. For 4 months, the total amount paid is $47.50 × 4 = $190. 
+
+#### <number>.",190
+gsm8k/train/03672,2,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Given:  
+- 20 stanzas  
+- Each stanza has 10 lines  
+- Each line has 8 words  
+
+Total number of words = (Number of stanzas) × (Number of lines per stanza) × (Number of words per line)  
+
+Total number of words = 20 × 10 × 8  
+
+#### <number>.",560
+gsm8k/train/05891,2,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the number of goals scored by The Kickers in the first period be $ 2 $.
+
+- First period: The Kickers scored 2 goals.
+- Second period: The Kickers scored twice that amount, so $ 2 \times 2 = 4 $ goals.
+
+For The Spiders:
+- They scored half the amount that The Kickers scored in the first period: $ \frac{2}{2} = 1 $ goal.
+- They scored twice the amount that The Kickers scored in their second period: $ 2 \times 4 = 8 $ goals.
+
+Total goals scored by both teams:
+- The Kickers: $ 2 + 4 = 6 $ goals.
+- The Spiders: $ 1 + 8 = 9 $ goals.
+
+Total goals: $ 6 + 9 = 15 $.
+
+#### <number>.",15
+gsm8k/train/04357,2,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Given:  
+- 15 tables  
+- Each table can seat 10 people  
+- 1/10 of the seats are left unseated  
+
+Step 1: Calculate the total number of seats  
+Total seats = 15 tables × 10 seats per table = 150 seats  
+
+Step 2: Calculate the number of unseated seats  
+Unseated seats = 1/10 of total seats = 150 × (1/10) = 15  
+
+Final answer: #### 15",15
+gsm8k/train/04446,2,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the number of adults be $ x $. Since there are 12 people in total and 2 are children, the number of adults is $ 12 - 2 = 10 $.
+
+The deposit is $ 20 + (3 \times \text{number of adults}) + (1 \times \text{number of children}) $.
+
+Substitute the values:
+
+Deposit = $ 20 + (3 \times 10) + (1 \times 2) $
+
+Compute:
+
+Deposit = $ 20 + 30 + 2 = 52 $
+
+#### <number>.",52
+gsm8k/train/00226,2,terminal_masked,DRAFT_BASE,REVIEW_BASE,True,True,"Let's break down the problem:
+
+- Total tables = 32  
+- Half the tables have 2 chairs each: $ \frac{32}{2} = 16 $ tables  
+- 5 tables have 3 chairs each  
+- The remaining tables: $ 32 - 16 - 5 = 11 $ tables  
+
+Now calculate the total number of chairs:
+
+- Chairs from 2-chair tables: $ 16 \times 2 = 32 $  
+- Chairs from 3-chair tables: $ 5 \times 3 = 15 $  
+- Chairs from 4-chair tables: $ 11 \times 4 = 44 $  
+
+Total chairs = $ 32 + 15 + 44 = 91 $
+
+#### <number>.",91
+gsm8k/train/07254,2,terminal_masked,DRAFT_BASE,REVIEW_BASE,True,False,"Let the number of rock CDs be $ R $, the number of country CDs be $ C $, and the number of classical CDs be $ C_l $.
+
+From the problem:
+
+1. $ C = R + 3 $ (He has 3 more country CDs than rock CDs)
+2. $ C = 2C_l $ (He has twice as many rock CDs as classical CDs)
+3. $ C = 23 $ (He has 23 country CDs)
+
+From the first equation:  
+$ R = C - 3 = 23 - 3 = 20 $
+
+From the second equation:  
+$ 23 = 2C_l \Rightarrow C_l = \frac{23}{2} = 11.5 $
+
+Since the number of classical CDs must be a whole number, this suggests a possible error in the problem setup or a need to recheck the given information.
+
+However, assuming the problem is correct and we proceed with the given values, the number of classical CDs is:
+
+#### <number>.",11.5
+gsm8k/train/05970,2,terminal_masked,DRAFT_BASE,REVIEW_BASE,True,True,"First, calculate the total number of popcorn pieces that Jared and his friends will eat:
+
+- Jared eats 90 pieces.
+- Each of his three friends eats 60 pieces, so 3 friends × 60 = 180 pieces.
+
+Total popcorn pieces = 90 + 180 = 270 pieces.
+
+Since each serving has 30 pieces, divide the total by 30:
+
+270 ÷ 30 = 9.
+
+#### <number>.",9
+gsm8k/train/02342,2,terminal_masked,DRAFT_BASE,REVIEW_BASE,True,True,"The customer pays $50 per month and gets a 5% discount. The discount amount is 5% of $50, which is $2.50. The customer pays $50 - $2.50 = $47.50 per month.
+
+For 4 months, the total amount paid is $47.50 × 4 = $190.
+
+#### <number>.",190
+gsm8k/train/03672,2,terminal_masked,DRAFT_BASE,REVIEW_BASE,True,True,"Each stanza has 10 lines, and each line has 8 words. So, the total number of words in one stanza is $10 \times 8 = 80$ words. For 20 stanzas, the total number of words is $20 \times 80 = 1600$.
+
+#### <number>.",1600
+gsm8k/train/05891,2,terminal_masked,DRAFT_BASE,REVIEW_BASE,True,False,"Let the number of goals scored by The Kickers in the first period be $ x $.  
+Then, the number of goals scored by The Kickers in the second period is $ 2x $.  
+
+The other team, The Spiders, scored half the amount that The Kickers scored in the first period: $ \frac{x}{2} $.  
+The other team, The Spiders, scored twice the amount that The Kickers scored in their second period: $ 2(2x) = 4x $.  
+
+Total goals scored by both teams:  
+$ x + 2x + \frac{x}{2} + 4x = 7.5x $.  
+
+We are not given the value of $ x $, so we cannot determine the exact total. However, the problem asks for the total amount of goals both teams scored, and the answer is expressed in terms of $ x $.  
+
+But since the problem does not provide the value of $ x $, we cannot compute a numerical answer.  
+
+#### <number>.",52.5
+gsm8k/train/04357,2,terminal_masked,DRAFT_BASE,REVIEW_BASE,True,True,"Each table can seat 10 people, and there are 15 tables. So, the total number of seats is $15 \times 10 = 150$. 
+
+Since 1/10 of the seats are left unseated, the number of seats usually taken is $150 - 15 = 135$.
+
+#### <number>.",135
+gsm8k/train/04446,2,terminal_masked,DRAFT_BASE,REVIEW_BASE,True,True,"Let the number of adults be $ x $. Since there are 12 people in total and 2 are children, the number of adults is $ 12 - 2 = 10 $.
+
+The deposit is $20 plus $3 per adult plus $1 per child.
+
+So, the total deposit is:
+
+$$
+20 + (3 \times 10) + (1 \times 2) = 20 + 30 + 2 = 52
+$$
+
+#### <number>.",52
+gsm8k/train/03232,3,H0,DRAFT_BASE,REVIEW_BASE,True,True,"First, calculate the selling price to Mr. Brown:  
+$100,000 × 10% profit = $10,000  
+Selling price to Mr. Brown: $100,000 + $10,000 = $110,000  
+
+Then, calculate the selling price to Mr. Brown's friend with a 10% loss:  
+$110,000 × 10% loss = $11,000  
+Selling price to Mr. Brown's friend: $110,000 - $11,000 = $99,000  
+
+#### <number>.",99000
+gsm8k/train/07154,3,H0,DRAFT_BASE,REVIEW_BASE,True,False,"Let the number of pants Isabella bought be $ x $. Then Alexis bought $ 3x $ pants. We are told Alexis bought 21 pairs of pants, so:
+
+$ 3x = 21 $
+
+Solving for $ x $:
+
+$ x = \frac{21}{3} = 7 $
+
+So Isabella bought 7 pants. Now, let’s find the total number of pants and dresses Isabella bought. We are told Alexis bought 18 dresses, but we don't know how many dresses Isabella bought. However, the question asks for the total number of pants and dresses Isabella bought, and it doesn't specify that the number of dresses is the same as Alexis. Therefore, we cannot determine the exact number of dresses Isabella bought, but we can find the total number of pants she bought.
+
+Isabella bought 7 pants. The problem does not provide the number of dresses she bought, so we cannot determine the total number of pants and dresses she bought.
+
+#### <number>.",7
+gsm8k/train/01361,3,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let's calculate the total cost of the hamburgers and milkshakes:
+
+- Cost of hamburgers: $4 × 8 = $32
+- Cost of milkshakes: $5 × 6 = $30
+
+Total cost: $32 + $30 = $62
+
+Annie had $70 left, so her initial amount of money was:
+
+$70 + $62 = $132
+
+#### <number>.",132
+gsm8k/train/02034,3,H0,DRAFT_BASE,REVIEW_BASE,True,False,"Let’s break down the problem step by step:
+
+- Walking: 15 minutes
+- Waiting for the train: 2 times the walking time = 2 × 15 = 30 minutes
+- Train ride: 6 hours = 360 minutes
+- Total trip time: 8 hours = 480 minutes
+
+Total time spent on walking, waiting, and train: 15 + 30 + 360 = 395 minutes
+
+Total trip time is 480 minutes, so the time spent on the bus is:
+
+480 - 395 = 85 minutes
+
+#### <number>.",85
+gsm8k/train/04749,3,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let's break the problem down:
+
+1. Lassie eats half of her bones on Saturday.
+2. On Sunday, she receives 10 more bones.
+3. After eating half, she has a total of 35 bones.
+
+Let’s denote the number of bones she started with as $ x $.
+
+After eating half of her bones on Saturday, she has $ \frac{x}{2} $ bones left.
+
+Then, she receives 10 more bones on Sunday, so she now has $ \frac{x}{2} + 10 $ bones.
+
+We are told this equals 35:
+
+$$
+\frac{x}{2} + 10 = 35
+$$
+
+Subtract 10 from both sides:
+
+$$
+\frac{x}{2} = 25
+$$
+
+Multiply both sides by 2:
+
+$$
+x = 50
+$$
+
+So, Lassie started with **50 bones**.
+
+#### <number>.",50
+gsm8k/train/06887,3,H0,DRAFT_BASE,REVIEW_BASE,True,False,"Amber initially bought 7 guppies. Then she saw 3 dozen baby guppies, which is 3 × 12 = 36 baby guppies. Then she saw 9 more baby guppies. So, the total number of guppies she has now is 7 + 36 + 9 = 52.
+
+#### <number>.",42
+gsm8k/train/03316,3,H0,DRAFT_BASE,REVIEW_BASE,True,False,"Let's break down the problem step by step:
+
+1. Shelly originally had some candies, and after eating 20, there were 50 left. So, she originally had $50 + 20 = 70$ candies.
+
+2. Her friend brings twice as much candy as she originally had, so the friend brought $2 \times 70 = 140$ candies.
+
+3. Shelly adds the friend's candies to the bowl: $50 + 140 = 190$ candies in total.
+
+4. They divide the candies equally, so each gets $190 \div 2 = 95$ candies.
+
+5. The question asks how much candy the friend had after eating 10 of her candies. Since the friend originally had 140 candies, and ate 10, the friend had $140 - 10 = 130$ candies left.
+
+#### <number>.",130
+gsm8k/train/02310,3,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let the number of pages in Selena's book be $ S = 400 $.
+
+Harry's book has 20 fewer than half the number of pages in Selena's book:
+
+$$
+H = \frac{S}{2} - 20
+$$
+
+Substitute $ S = 400 $:
+
+$$
+H = \frac{400}{2} - 20 = 200 - 20 = 180
+$$
+
+#### <number>.",180
+gsm8k/train/03232,3,initial_full,DRAFT_BASE,REVIEW_BASE,True,True,"First, calculate the selling price to Mr. Brown:  
+$100,000 × 10% profit = $10,000  
+Selling price to Mr. Brown: $100,000 + $10,000 = $110,000  
+
+Then, calculate the selling price to Mr. Brown's friend with a 10% loss:  
+$110,000 × 10% loss = $11,000  
+Selling price to Mr. Brown's friend: $110,000 - $11,000 = $99,000  
+
+#### <number>.",99000
+gsm8k/train/07154,3,initial_full,DRAFT_BASE,REVIEW_BASE,True,False,"Let the number of pants Isabella bought be $ x $. Then Alexis bought $ 3x $ pants. We are told Alexis bought 21 pairs of pants, so:
+
+$ 3x = 21 $
+
+Solving for $ x $:
+
+$ x = \frac{21}{3} = 7 $
+
+So Isabella bought 7 pants. Now, let’s find the total number of pants and dresses Isabella bought. We are told Alexis bought 18 dresses, but we don't know how many dresses Isabella bought. However, the question asks for the total number of pants and dresses Isabella bought, and it doesn't specify that the number of dresses is the same as Alexis. Therefore, we cannot determine the exact number of dresses Isabella bought, but we can find the total number of pants she bought.
+
+Isabella bought 7 pants. The problem does not provide the number of dresses she bought, so we cannot determine the total number of pants and dresses she bought.
+
+#### <number>.",7
+gsm8k/train/01361,3,initial_full,DRAFT_BASE,REVIEW_BASE,True,True,"Let's calculate the total cost of the hamburgers and milkshakes:
+
+- Cost of hamburgers: $4 × 8 = $32
+- Cost of milkshakes: $5 × 6 = $30
+
+Total cost: $32 + $30 = $62
+
+Annie had $70 left, so her initial amount of money was:
+
+$70 + $62 = $132
+
+#### <number>.",132
+gsm8k/train/02034,3,initial_full,DRAFT_BASE,REVIEW_BASE,True,False,"Let’s break down the problem step by step:
+
+- Walking: 15 minutes
+- Waiting for the train: 2 times the walking time = 2 × 15 = 30 minutes
+- Train ride: 6 hours = 360 minutes
+- Total trip time: 8 hours = 480 minutes
+
+Total time spent on walking, waiting, and train: 15 + 30 + 360 = 395 minutes
+
+Total trip time is 480 minutes, so the time spent on the bus is:
+
+480 - 395 = 85 minutes
+
+#### <number>.",85
+gsm8k/train/04749,3,initial_full,DRAFT_BASE,REVIEW_BASE,True,True,"Let's break the problem down:
+
+1. Lassie eats half of her bones on Saturday.
+2. On Sunday, she receives 10 more bones.
+3. After eating half, she has a total of 35 bones.
+
+Let’s denote the number of bones she started with as $ x $.
+
+After eating half of her bones on Saturday, she has $ \frac{x}{2} $ bones left.
+
+Then, she receives 10 more bones on Sunday, so she now has $ \frac{x}{2} + 10 $ bones.
+
+We are told this equals 35:
+
+$$
+\frac{x}{2} + 10 = 35
+$$
+
+Subtract 10 from both sides:
+
+$$
+\frac{x}{2} = 25
+$$
+
+Multiply both sides by 2:
+
+$$
+x = 50
+$$
+
+So, Lassie started with **50 bones**.
+
+#### <number>.",50
+gsm8k/train/06887,3,initial_full,DRAFT_BASE,REVIEW_BASE,True,False,"Amber initially bought 7 guppies. Then she saw 3 dozen baby guppies, which is 3 × 12 = 36 baby guppies. Then she saw 9 more baby guppies. So, the total number of guppies she has now is 7 + 36 + 9 = 52.
+
+#### <number>.",42
+gsm8k/train/03316,3,initial_full,DRAFT_BASE,REVIEW_BASE,True,False,"Let's break down the problem step by step:
+
+1. Shelly originally had some candies, and after eating 20, there were 50 left. So, she originally had $50 + 20 = 70$ candies.
+
+2. Her friend brings twice as much candy as she originally had, so the friend brought $2 \times 70 = 140$ candies.
+
+3. Shelly adds the friend's candies to the bowl: $50 + 140 = 190$ candies in total.
+
+4. They divide the candies equally, so each gets $190 \div 2 = 95$ candies.
+
+5. The question asks how much candy the friend had after eating 10 of her candies. Since the friend originally had 140 candies, and ate 10, the friend had $140 - 10 = 130$ candies left.
+
+#### <number>.",130
+gsm8k/train/02310,3,initial_full,DRAFT_BASE,REVIEW_BASE,True,True,"Let the number of pages in Selena's book be $ S = 400 $.
+
+Harry's book has 20 fewer than half the number of pages in Selena's book:
+
+$$
+H = \frac{S}{2} - 20
+$$
+
+Substitute $ S = 400 $:
+
+$$
+H = \frac{400}{2} - 20 = 200 - 20 = 180
+$$
+
+#### <number>.",180
+gsm8k/train/03232,3,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let's break it down step by step:
+
+1. Mr. Grey's house was worth $100,000.
+2. Mr. Grey sold the house to Mr. Brown at a 10% profit:  
+   - Profit = 10% of $100,000 = $10,000  
+   - Selling price to Mr. Brown = $100,000 + $10,000 = $110,000
+
+3. After one year, Mr. Brown sold the house to his friend at a 10% loss:  
+   - Loss = 10% of $110,000 = $11,000  
+   - Selling price to the friend = $110,000 - $11,000 = $99,000
+
+#### <number>.",99000
+gsm8k/train/07154,3,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the number of pants Isabella bought be $ x $. Then Alexis bought $ 3x $ pants. We are given that Alexis bought 21 pairs of pants, so:
+
+$ 3x = 21 $
+
+Solving for $ x $:
+
+$ x = \frac{21}{3} = 7 $
+
+So Isabella bought 7 pants. Now, let's find the total number of pants and dresses Isabella bought. We are told Alexis bought 18 dresses, but the problem does not specify how many dresses Isabella bought. Since the problem does not provide this information, we cannot compute the total number of dresses Isabella bought.
+
+Therefore, the total number of pants and dresses Isabella bought is unknown. 
+
+#### <number>.",7
+gsm8k/train/01361,3,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the amount of money Annie had at first be $ x $.
+
+Annie buys 8 hamburgers at $4 each: $ 8 \times 4 = 32 $ dollars.
+
+Annie buys 6 milkshakes at $5 each: $ 6 \times 5 = 30 $ dollars.
+
+Total spent: $ 32 + 30 = 62 $ dollars.
+
+She has $70 left: $ x - 62 = 70 $.
+
+Solving for $ x $: $ x = 70 + 62 = 132 $.
+
+#### <number>.",132
+gsm8k/train/02034,3,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the time taken by the bus ride be $ x $ minutes.
+
+- Bus ride: $ x $ minutes
+- Walking: 15 minutes
+- Waiting for the train: $ 2 \times 15 = 30 $ minutes
+- Train ride: 6 hours = $ 6 \times 60 = 360 $ minutes
+
+Total time: $ x + 15 + 30 + 360 = 8 \times 60 = 480 $ minutes
+
+Solve for $ x $:
+
+$ x + 15 + 30 + 360 = 480 $
+
+$ x + 405 = 480 $
+
+$ x = 480 - 405 = 75 $
+
+#### <number>.",75
+gsm8k/train/04749,3,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the number of bones Lassie started with be $ x $.
+
+- Lassie eats half of her bones on Saturday: $ \frac{x}{2} $ bones are eaten.
+- She receives 10 more bones on Sunday.
+- She now has a total of 35 bones.
+
+So, the equation is:
+
+$$
+\frac{x}{2} + 10 = 35
+$$
+
+Subtract 10 from both sides:
+
+$$
+\frac{x}{2} = 25
+$$
+
+Multiply both sides by 2:
+
+$$
+x = 50
+$$
+
+#### <number>.",50
+gsm8k/train/06887,3,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Amber initially has 7 guppies. Then she sees 3 dozen baby guppies, which is 3 × 12 = 36 baby guppies. Then she sees 9 more baby guppies. So the total number of guppies is 7 + 36 + 9 = 52.
+
+#### <number>.",52
+gsm8k/train/03316,3,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the original number of candies Shelly had be $ x $. She ate 20 candies, leaving $ x - 20 = 50 $ candies in the bowl. Solving for $ x $:  
+$ x = 50 + 20 = 70 $.  
+
+Her friend brought twice as much candy as she originally had, so the friend brought $ 2 \times 70 = 140 $ candies.  
+
+They divide the total candies equally:  
+Total candies = 50 (original) + 140 (friend) = 190.  
+Divide equally: $ 190 \div 2 = 95 $.  
+
+The friend had 140 candies, and after eating 10, she had $ 140 - 10 = 130 $ candies.  
+
+#### <number>.",130
+gsm8k/train/02310,3,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Given:  
+- Selena's book has 400 pages.  
+- Harry's book has 20 fewer than half the number of pages in Selena's book.
+
+Step 1: Find half the number of pages in Selena's book.  
+Half of 400 = $ \frac{400}{2} = 200 $.
+
+Step 2: Subtract 20 from the result.  
+Harry's book has $ 200 - 20 = 180 $ pages.
+
+#### <number>.",180
+gsm8k/train/03232,3,terminal_full,DRAFT_BASE,REVIEW_BASE,True,True,"First, calculate the selling price to Mr. Brown:  
+$100,000 × 10% profit = $10,000  
+Selling price to Mr. Brown: $100,000 + $10,000 = $110,000  
+
+Then, calculate the selling price to Mr. Brown's friend with a 10% loss:  
+$110,000 × 10% loss = $11,000  
+Selling price to Mr. Brown's friend: $110,000 - $11,000 = $99,000  
+
+#### <number>.",99000
+gsm8k/train/07154,3,terminal_full,DRAFT_BASE,REVIEW_BASE,True,False,"Let the number of pants Isabella bought be $ x $. Then Alexis bought $ 3x $ pants. We are told Alexis bought 21 pairs of pants, so:
+
+$ 3x = 21 $
+
+Solving for $ x $:
+
+$ x = \frac{21}{3} = 7 $
+
+So Isabella bought 7 pants. Now, let’s find the total number of pants and dresses Isabella bought. We are told Alexis bought 18 dresses, but we don't know how many dresses Isabella bought. However, the question asks for the total number of pants and dresses Isabella bought, and it doesn't specify that the number of dresses is the same as Alexis. Therefore, we cannot determine the exact number of dresses Isabella bought, but we can find the total number of pants she bought.
+
+Isabella bought 7 pants. The problem does not provide the number of dresses she bought, so we cannot determine the total number of pants and dresses she bought.
+
+#### <number>.",7
+gsm8k/train/01361,3,terminal_full,DRAFT_BASE,REVIEW_BASE,True,True,"Let's calculate the total cost of the hamburgers and milkshakes:
+
+- Cost of hamburgers: $4 × 8 = $32
+- Cost of milkshakes: $5 × 6 = $30
+
+Total cost: $32 + $30 = $62
+
+Annie had $70 left, so her initial amount of money was:
+
+$70 + $62 = $132
+
+#### <number>.",132
+gsm8k/train/02034,3,terminal_full,DRAFT_BASE,REVIEW_BASE,True,False,"Let’s break down the problem step by step:
+
+- Walking: 15 minutes
+- Waiting for the train: 2 times the walking time = 2 × 15 = 30 minutes
+- Train ride: 6 hours = 360 minutes
+- Total trip time: 8 hours = 480 minutes
+
+Total time spent on walking, waiting, and train: 15 + 30 + 360 = 395 minutes
+
+Total trip time is 480 minutes, so the time spent on the bus is:
+
+480 - 395 = 85 minutes
+
+#### <number>.",85
+gsm8k/train/04749,3,terminal_full,DRAFT_BASE,REVIEW_BASE,True,True,"Let's break the problem down:
+
+1. Lassie eats half of her bones on Saturday.
+2. On Sunday, she receives 10 more bones.
+3. After eating half, she has a total of 35 bones.
+
+Let’s denote the number of bones she started with as $ x $.
+
+After eating half of her bones on Saturday, she has $ \frac{x}{2} $ bones left.
+
+Then, she receives 10 more bones on Sunday, so she now has $ \frac{x}{2} + 10 $ bones.
+
+We are told this equals 35:
+
+$$
+\frac{x}{2} + 10 = 35
+$$
+
+Subtract 10 from both sides:
+
+$$
+\frac{x}{2} = 25
+$$
+
+Multiply both sides by 2:
+
+$$
+x = 50
+$$
+
+So, Lassie started with **50 bones**.
+
+#### <number>.",50
+gsm8k/train/06887,3,terminal_full,DRAFT_BASE,REVIEW_BASE,True,False,"Amber initially bought 7 guppies. Then she saw 3 dozen baby guppies, which is 3 × 12 = 36 baby guppies. Then she saw 9 more baby guppies. So, the total number of guppies she has now is 7 + 36 + 9 = 52.
+
+#### <number>.",42
+gsm8k/train/03316,3,terminal_full,DRAFT_BASE,REVIEW_BASE,True,False,"Let's break down the problem step by step:
+
+1. Shelly originally had some candies, and after eating 20, there were 50 left. So, she originally had $50 + 20 = 70$ candies.
+
+2. Her friend brings twice as much candy as she originally had, so the friend brought $2 \times 70 = 140$ candies.
+
+3. Shelly adds the friend's candies to the bowl: $50 + 140 = 190$ candies in total.
+
+4. They divide the candies equally, so each gets $190 \div 2 = 95$ candies.
+
+5. The question asks how much candy the friend had after eating 10 of her candies. Since the friend originally had 140 candies, and ate 10, the friend had $140 - 10 = 130$ candies left.
+
+#### <number>.",130
+gsm8k/train/02310,3,terminal_full,DRAFT_BASE,REVIEW_BASE,True,True,"Let the number of pages in Selena's book be $ S = 400 $.
+
+Harry's book has 20 fewer than half the number of pages in Selena's book:
+
+$$
+H = \frac{S}{2} - 20
+$$
+
+Substitute $ S = 400 $:
+
+$$
+H = \frac{400}{2} - 20 = 200 - 20 = 180
+$$
+
+#### <number>.",180
+gsm8k/train/03232,3,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let's break it down step by step:
+
+1. Mr. Grey's house was worth $100,000.
+2. Mr. Grey sold the house to Mr. Brown at a 10% profit:  
+   - Profit = 10% of $100,000 = $10,000  
+   - Selling price to Mr. Brown = $100,000 + $10,000 = $110,000
+
+3. After one year, Mr. Brown sold the house to his friend at a 10% loss:  
+   - Loss = 10% of $110,000 = $11,000  
+   - Selling price to the friend = $110,000 - $11,000 = $99,000
+
+#### <number>.",99000
+gsm8k/train/07154,3,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the number of pants Isabella bought be $ x $. Then Alexis bought $ 3x $ pants. We are given that Alexis bought 21 pairs of pants, so:
+
+$ 3x = 21 $
+
+Solving for $ x $:
+
+$ x = \frac{21}{3} = 7 $
+
+So Isabella bought 7 pants. Now, let's find the total number of pants and dresses Isabella bought. We are told Alexis bought 18 dresses, but the problem does not specify how many dresses Isabella bought. Since the problem does not provide this information, we cannot compute the total number of dresses Isabella bought.
+
+Therefore, the total number of pants and dresses Isabella bought is unknown. 
+
+#### <number>.",7
+gsm8k/train/01361,3,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the amount of money Annie had at first be $ x $.
+
+Annie buys 8 hamburgers at $4 each: $ 8 \times 4 = 32 $ dollars.
+
+Annie buys 6 milkshakes at $5 each: $ 6 \times 5 = 30 $ dollars.
+
+Total spent: $ 32 + 30 = 62 $ dollars.
+
+She has $70 left: $ x - 62 = 70 $.
+
+Solving for $ x $: $ x = 70 + 62 = 132 $.
+
+#### <number>.",132
+gsm8k/train/02034,3,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the time taken by the bus ride be $ x $ minutes.
+
+- Bus ride: $ x $ minutes
+- Walking: 15 minutes
+- Waiting for the train: $ 2 \times 15 = 30 $ minutes
+- Train ride: 6 hours = $ 6 \times 60 = 360 $ minutes
+
+Total time: $ x + 15 + 30 + 360 = 8 \times 60 = 480 $ minutes
+
+Solve for $ x $:
+
+$ x + 15 + 30 + 360 = 480 $
+
+$ x + 405 = 480 $
+
+$ x = 480 - 405 = 75 $
+
+#### <number>.",75
+gsm8k/train/04749,3,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the number of bones Lassie started with be $ x $.
+
+- Lassie eats half of her bones on Saturday: $ \frac{x}{2} $ bones are eaten.
+- She receives 10 more bones on Sunday.
+- She now has a total of 35 bones.
+
+So, the equation is:
+
+$$
+\frac{x}{2} + 10 = 35
+$$
+
+Subtract 10 from both sides:
+
+$$
+\frac{x}{2} = 25
+$$
+
+Multiply both sides by 2:
+
+$$
+x = 50
+$$
+
+#### <number>.",50
+gsm8k/train/06887,3,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Amber initially has 7 guppies. Then she sees 3 dozen baby guppies, which is 3 × 12 = 36 baby guppies. Then she sees 9 more baby guppies. So the total number of guppies is 7 + 36 + 9 = 52.
+
+#### <number>.",52
+gsm8k/train/03316,3,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the original number of candies Shelly had be $ x $. She ate 20 candies, leaving $ x - 20 = 50 $ candies in the bowl. Solving for $ x $:  
+$ x = 50 + 20 = 70 $.  
+
+Her friend brought twice as much candy as she originally had, so the friend brought $ 2 \times 70 = 140 $ candies.  
+
+They divide the total candies equally:  
+Total candies = 50 (original) + 140 (friend) = 190.  
+Divide equally: $ 190 \div 2 = 95 $.  
+
+The friend had 140 candies, and after eating 10, she had $ 140 - 10 = 130 $ candies.  
+
+#### <number>.",130
+gsm8k/train/02310,3,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Given:  
+- Selena's book has 400 pages.  
+- Harry's book has 20 fewer than half the number of pages in Selena's book.
+
+Step 1: Find half the number of pages in Selena's book.  
+Half of 400 = $ \frac{400}{2} = 200 $.
+
+Step 2: Subtract 20 from the result.  
+Harry's book has $ 200 - 20 = 180 $ pages.
+
+#### <number>.",180
+gsm8k/train/06909,4,H0,DRAFT_BASE,REVIEW_BASE,True,False,"Let's solve the problem step by step.
+
+First, determine the number of chairs one carpenter can make in one day:
+
+$$
+\frac{50 \text{ chairs}}{8 \text{ carpenters}} = 6.25 \text{ chairs per carpenter per day}
+$$
+
+Now, we want to find how many carpenters are needed to make 75 chairs in 10 days. Let’s denote the number of carpenters needed as $ x $.
+
+The total work required is:
+
+$$
+75 \text{ chairs}
+$$
+
+The work done by $ x $ carpenters in 10 days is:
+
+$$
+x \times 6.25 \text{ chairs per carpenter per day} \times 10 \text{ days} = 62.5x \text{ chairs}
+$$
+
+Set this equal to the required number of chairs:
+
+$$
+62.5x = 75
+$$
+
+$$
+x = \frac{75}{62.5} = 1.2
+$$
+
+Since you can't have a fraction of a carpenter, round up to the next whole number:
+
+$$
+\boxed{2}
+$$
+
+#### <number>.",42
+gsm8k/train/00004,4,H0,DRAFT_BASE,REVIEW_BASE,True,True,"First, James writes 3 pages per letter, and he writes to 2 friends twice a week. So, the total pages per week are:  
+3 pages/letter × 2 friends × 2 weeks/week = 12 pages/week.
+
+Then, multiply by the number of weeks in a year:  
+12 pages/week × 52 weeks/year = 624 pages/year.
+
+#### <number>.",624
+gsm8k/train/03499,4,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let $ A $ be Antonio's current age in years, and $ 2A $ be Isabella's current age. 
+
+We are told that in 18 months, Isabella will be 10 years old. Since 18 months is 1.5 years, we can write the equation:
+
+$$
+2A + 1.5 = 10
+$$
+
+Subtract 1.5 from both sides:
+
+$$
+2A = 8.5
+$$
+
+Divide both sides by 2:
+
+$$
+A = 4.25
+$$
+
+So Antonio is currently $ 4.25 $ years old, which is $ 4.25 \times 12 = 51 $ months old.
+
+#### <51>",51
+gsm8k/train/03678,4,H0,DRAFT_BASE,REVIEW_BASE,True,False,"Let's calculate how many years it takes for the tree to grow from 5 feet to 23 feet. The tree grows 3 feet per year. 
+
+The difference in height is $ 23 - 5 = 18 $ feet.
+
+Divide this by the growth rate: $ 18 \div 3 = 6 $ years.
+
+So, the tree is $ 6 $ years old when it is 23 feet tall.
+
+#### <6>.",6
+gsm8k/train/03965,4,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let's break down the problem step by step:
+
+- Dallas picked 14 bags of apples and 9 bags of pears.
+- Austin picked 6 bags of apples more than Dallas, so he picked $14 + 6 = 20$ bags of apples.
+- Austin picked 5 fewer bags of pears than Dallas, so he picked $9 - 5 = 4$ bags of pears.
+
+Total bags of fruit Austin picked: $20 + 4 = 24$.
+
+#### <number>.",24
+gsm8k/train/04135,4,H0,DRAFT_BASE,REVIEW_BASE,True,False,"Let the total number of teeth in all four people be $ T $. Then the total number of teeth removed is the sum of the teeth removed by each person.
+
+Let the number of teeth removed by the first person be $ \frac{1}{4}T $, by the second $ \frac{3}{8}T $, by the third $ \frac{1}{2}T $, and by the fourth $ 4 $.
+
+So the total number of teeth removed is:
+
+$$
+\frac{1}{4}T + \frac{3}{8}T + \frac{1}{2}T + 4
+$$
+
+Convert to common denominator:
+
+$$
+\frac{2}{8}T + \frac{3}{8}T + \frac{4}{8}T + 4 = \frac{9}{8}T + 4
+$$
+
+We are given that the total number of teeth in all four people is $ T $, and the total number of teeth removed is the same as the total number of teeth in all four people, which is $ T $. So:
+
+$$
+\frac{9}{8}T + 4 = T
+$$
+
+Subtract $ \frac{9}{8}T $ from both sides:
+
+$$
+4 = T - \frac{9}{8}T = \frac{8}{8}T - \frac{9}{8}T = -\frac{1}{8}T
+$$
+
+$$
+-\frac{1}{8}T = 4 \Rightarrow T = -32
+$$
+
+This is not possible since the number of teeth cannot be negative. Let's recheck the problem.
+
+Let the total number of teeth in all four people be $ T $. Then the total number of teeth removed is:
+
+$$
+\frac{1}{4}T + \frac{3}{8}T + \frac{1}{2}T + 4
+$$
+
+Convert to common denominator:
+
+$$
+\frac{2}{8}T + \frac{3}{8}T + \frac{4}{8}T + 4 = \frac{9}{8}T + 4
+$$
+
+So the total number of teeth removed is $ \frac{9}{8}T + 4 $. We are told that the total number of teeth in all four people is $ T $, so the total number of teeth removed is also $ T $",42
+gsm8k/train/07395,4,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Matilda has half as many jellybeans as Matt. Matt has ten times as many jellybeans as Steve. Steve has 84 jellybeans.
+
+First, find how many jellybeans Matt has:  
+Matt = 10 × Steve = 10 × 84 = 840
+
+Then, Matilda has half as many as Matt:  
+Matilda = 840 ÷ 2 = 420
+
+#### <number>.",420
+gsm8k/train/03698,4,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let the number of rats Hunter has be $ h $.  
+Elodie has 30 rats.  
+It is given that Elodie has 10 rats more than Hunter:  
+$ 30 = h + 10 $  
+So, $ h = 30 - 10 = 20 $.  
+
+Hunter has 20 rats.  
+Elodie has 30 rats.  
+Kenia has 3 times as many rats as Hunter and Elodie together:  
+Kenia has $ 3 \times (20 + 30) = 3 \times 50 = 150 $ rats.  
+
+Total number of pets the three have together:  
+$ 20 + 30 + 150 = 200 $.  
+
+#### <number>.",200
+gsm8k/train/06909,4,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let's solve the problem step by step.
+
+Given:
+- 8 carpenters can make 50 chairs in 10 days.
+
+First, find the rate at which one carpenter works.
+
+$$
+\text{Rate} = \frac{50 \text{ chairs}}{8 \text{ carpenters} \times 10 \text{ days}} = \frac{50}{80} = 0.625 \text{ chairs per carpenter per day}
+$$
+
+Now, we need to find how many carpenters are needed to make 75 chairs in 10 days.
+
+$$
+\text{Number of carpenters} = \frac{75 \text{ chairs}}{0.625 \text{ chairs per carpenter per day} \times 10 \text{ days}} = \frac{75}{6.25} = 12
+$$
+
+#### <number>.",12
+gsm8k/train/00004,4,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Given: James writes a 3-page letter to 2 different friends twice a week.
+
+Step 1: Calculate the total number of pages written per week.
+- 3 pages per letter
+- 2 friends
+- 2 times a week
+
+Total pages per week = 3 pages/letter × 2 friends × 2 times/week = 12 pages/week
+
+Step 2: Calculate the total number of pages written in a year.
+- 52 weeks in a year
+- 12 pages/week
+
+Total pages in a year = 12 pages/week × 52 weeks = 624 pages
+
+#### <number>.",624
+gsm8k/train/03499,4,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the age of Antonio be $ x $ months. Then Isabella's age is $ 2x $ months.
+
+In 18 months, Isabella will be 10 years old. Convert 10 years to months: $ 10 \times 12 = 120 $ months.
+
+So, $ 2x + 18 = 120 $.
+
+Solving for $ x $:
+
+$ 2x = 120 - 18 = 102 $
+
+$ x = \frac{102}{2} = 51 $
+
+Antonio is $ 51 $ months old.
+
+#### <number>.",51
+gsm8k/train/03678,4,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the age of the tree be $ x $ years. The tree starts at 1 year old and 5 feet tall. It gains 3 feet per year. We want to find $ x $ when the tree is 23 feet tall.
+
+The height of the tree after $ x $ years is:  
+$ 5 + 3x = 23 $
+
+Solving for $ x $:  
+$ 3x = 23 - 5 $  
+$ 3x = 18 $  
+$ x = 6 $
+
+#### <number>.",6
+gsm8k/train/03965,4,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Dallas picked 14 bags of apples and 9 bags of pears.  
+Austin picked 6 bags of apples more than Dallas, so he picked 14 + 6 = 20 bags of apples.  
+Austin picked 5 fewer bags of pears than Dallas, so he picked 9 - 5 = 4 bags of pears.  
+Total bags of fruit Austin picked: 20 + 4 = 24.  
+
+#### <number>.",24
+gsm8k/train/04135,4,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the total number of teeth in all four people be $ T $. Then the total number of teeth removed is the sum of the teeth removed by each person.
+
+- First person: $ \frac{1}{4}T $
+- Second person: $ \frac{3}{8}T $
+- Third person: $ \frac{1}{2}T $
+- Fourth person: 4 teeth
+
+Total teeth removed = $ \frac{1}{4}T + \frac{3}{8}T + \frac{1}{2}T + 4 $
+
+Convert to common denominator:
+- $ \frac{1}{4}T = \frac{2}{8}T $
+- $ \frac{3}{8}T = \frac{3}{8}T $
+- $ \frac{1}{2}T = \frac{4}{8}T $
+
+Total teeth removed = $ \frac{2}{8}T + \frac{3}{8}T + \frac{4}{8}T + 4 = \frac{9}{8}T + 4 $
+
+We are not given the total number of teeth $ T $, so we cannot compute the exact number of teeth removed. Therefore, the problem is incomplete.
+
+#### <number>.",52
+gsm8k/train/07395,4,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Matilda has half as many jellybeans as Matt. Matt has ten times as many jellybeans as Steve. Steve has 84 jellybeans.
+
+Let the number of jellybeans Steve has be $ 84 $.
+
+Then, the number of jellybeans Matt has is $ 10 \times 84 = 840 $.
+
+Then, the number of jellybeans Matilda has is $ \frac{1}{2} \times 840 = 420 $.
+
+#### <number>.",420
+gsm8k/train/03698,4,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the number of rats Hunter has be $ h $.  
+Elodie has 30 rats.  
+Kenia has three times as many rats as Hunter and Elodie together.  
+So, Kenia has $ 3(h + 30) $ rats.  
+
+The total number of pets the three have together is:  
+$ h + 30 + 3(h + 30) $.
+
+We are also told that Elodie has 10 rats more than Hunter:  
+$ 30 = h + 10 $  
+So, $ h = 20 $.
+
+Now, substitute $ h = 20 $ into the total:
+
+Total = $ 20 + 30 + 3(20 + 30) = 20 + 30 + 3(50) = 20 + 30 + 150 = 200 $.
+
+#### <number>.",400
+gsm8k/train/06909,4,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let's solve the problem step by step.
+
+Given:
+- 8 carpenters can make 50 chairs in 10 days.
+
+First, find the rate at which one carpenter works.
+
+$$
+\text{Rate} = \frac{50 \text{ chairs}}{8 \text{ carpenters} \times 10 \text{ days}} = \frac{50}{80} = 0.625 \text{ chairs per carpenter per day}
+$$
+
+Now, we need to find how many carpenters are needed to make 75 chairs in 10 days.
+
+$$
+\text{Number of carpenters} = \frac{75 \text{ chairs}}{0.625 \text{ chairs per carpenter per day} \times 10 \text{ days}} = \frac{75}{6.25} = 12
+$$
+
+#### <number>.",12
+gsm8k/train/00004,4,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Given: James writes a 3-page letter to 2 different friends twice a week.
+
+Step 1: Calculate the total number of pages written per week.
+- 3 pages per letter
+- 2 friends
+- 2 times a week
+
+Total pages per week = 3 pages/letter × 2 friends × 2 times/week = 12 pages/week
+
+Step 2: Calculate the total number of pages written in a year.
+- 52 weeks in a year
+- 12 pages/week
+
+Total pages in a year = 12 pages/week × 52 weeks = 624 pages
+
+#### <number>.",624
+gsm8k/train/03499,4,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the age of Antonio be $ x $ months. Then Isabella's age is $ 2x $ months.
+
+In 18 months, Isabella will be 10 years old. Convert 10 years to months: $ 10 \times 12 = 120 $ months.
+
+So, $ 2x + 18 = 120 $.
+
+Solving for $ x $:
+
+$ 2x = 120 - 18 = 102 $
+
+$ x = \frac{102}{2} = 51 $
+
+Antonio is $ 51 $ months old.
+
+#### <number>.",51
+gsm8k/train/03678,4,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the age of the tree be $ x $ years. The tree starts at 1 year old and 5 feet tall. It gains 3 feet per year. We want to find $ x $ when the tree is 23 feet tall.
+
+The height of the tree after $ x $ years is:  
+$ 5 + 3x = 23 $
+
+Solving for $ x $:  
+$ 3x = 23 - 5 $  
+$ 3x = 18 $  
+$ x = 6 $
+
+#### <number>.",6
+gsm8k/train/03965,4,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Dallas picked 14 bags of apples and 9 bags of pears.  
+Austin picked 6 bags of apples more than Dallas, so he picked 14 + 6 = 20 bags of apples.  
+Austin picked 5 fewer bags of pears than Dallas, so he picked 9 - 5 = 4 bags of pears.  
+Total bags of fruit Austin picked: 20 + 4 = 24.  
+
+#### <number>.",24
+gsm8k/train/04135,4,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the total number of teeth in all four people be $ T $. Then the total number of teeth removed is the sum of the teeth removed by each person.
+
+- First person: $ \frac{1}{4}T $
+- Second person: $ \frac{3}{8}T $
+- Third person: $ \frac{1}{2}T $
+- Fourth person: 4 teeth
+
+Total teeth removed = $ \frac{1}{4}T + \frac{3}{8}T + \frac{1}{2}T + 4 $
+
+Convert to common denominator:
+- $ \frac{1}{4}T = \frac{2}{8}T $
+- $ \frac{3}{8}T = \frac{3}{8}T $
+- $ \frac{1}{2}T = \frac{4}{8}T $
+
+Total teeth removed = $ \frac{2}{8}T + \frac{3}{8}T + \frac{4}{8}T + 4 = \frac{9}{8}T + 4 $
+
+We are not given the total number of teeth $ T $, so we cannot compute the exact number of teeth removed. Therefore, the problem is incomplete.
+
+#### <number>.",52
+gsm8k/train/07395,4,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Matilda has half as many jellybeans as Matt. Matt has ten times as many jellybeans as Steve. Steve has 84 jellybeans.
+
+Let the number of jellybeans Steve has be $ 84 $.
+
+Then, the number of jellybeans Matt has is $ 10 \times 84 = 840 $.
+
+Then, the number of jellybeans Matilda has is $ \frac{1}{2} \times 840 = 420 $.
+
+#### <number>.",420
+gsm8k/train/03698,4,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the number of rats Hunter has be $ h $.  
+Elodie has 30 rats.  
+Kenia has three times as many rats as Hunter and Elodie together.  
+So, Kenia has $ 3(h + 30) $ rats.  
+
+The total number of pets the three have together is:  
+$ h + 30 + 3(h + 30) $.
+
+We are also told that Elodie has 10 rats more than Hunter:  
+$ 30 = h + 10 $  
+So, $ h = 20 $.
+
+Now, substitute $ h = 20 $ into the total:
+
+Total = $ 20 + 30 + 3(20 + 30) = 20 + 30 + 3(50) = 20 + 30 + 150 = 200 $.
+
+#### <number>.",400
+gsm8k/train/06909,4,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let's solve the problem step by step.
+
+Given:
+- 8 carpenters can make 50 chairs in 10 days.
+
+First, find the rate at which one carpenter works.
+
+$$
+\text{Rate} = \frac{50 \text{ chairs}}{8 \text{ carpenters} \times 10 \text{ days}} = \frac{50}{80} = 0.625 \text{ chairs per carpenter per day}
+$$
+
+Now, we need to find how many carpenters are needed to make 75 chairs in 10 days.
+
+$$
+\text{Number of carpenters} = \frac{75 \text{ chairs}}{0.625 \text{ chairs per carpenter per day} \times 10 \text{ days}} = \frac{75}{6.25} = 12
+$$
+
+#### <number>.",12
+gsm8k/train/00004,4,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Given: James writes a 3-page letter to 2 different friends twice a week.
+
+Step 1: Calculate the total number of pages written per week.
+- 3 pages per letter
+- 2 friends
+- 2 times a week
+
+Total pages per week = 3 pages/letter × 2 friends × 2 times/week = 12 pages/week
+
+Step 2: Calculate the total number of pages written in a year.
+- 52 weeks in a year
+- 12 pages/week
+
+Total pages in a year = 12 pages/week × 52 weeks = 624 pages
+
+#### <number>.",624
+gsm8k/train/03499,4,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the age of Antonio be $ x $ months. Then Isabella's age is $ 2x $ months.
+
+In 18 months, Isabella will be 10 years old. Convert 10 years to months: $ 10 \times 12 = 120 $ months.
+
+So, $ 2x + 18 = 120 $.
+
+Solving for $ x $:
+
+$ 2x = 120 - 18 = 102 $
+
+$ x = \frac{102}{2} = 51 $
+
+Antonio is $ 51 $ months old.
+
+#### <number>.",51
+gsm8k/train/03678,4,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the age of the tree be $ x $ years. The tree starts at 1 year old and 5 feet tall. It gains 3 feet per year. We want to find $ x $ when the tree is 23 feet tall.
+
+The height of the tree after $ x $ years is:  
+$ 5 + 3x = 23 $
+
+Solving for $ x $:  
+$ 3x = 23 - 5 $  
+$ 3x = 18 $  
+$ x = 6 $
+
+#### <number>.",6
+gsm8k/train/03965,4,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Dallas picked 14 bags of apples and 9 bags of pears.  
+Austin picked 6 bags of apples more than Dallas, so he picked 14 + 6 = 20 bags of apples.  
+Austin picked 5 fewer bags of pears than Dallas, so he picked 9 - 5 = 4 bags of pears.  
+Total bags of fruit Austin picked: 20 + 4 = 24.  
+
+#### <number>.",24
+gsm8k/train/04135,4,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the total number of teeth in all four people be $ T $. Then the total number of teeth removed is the sum of the teeth removed by each person.
+
+- First person: $ \frac{1}{4}T $
+- Second person: $ \frac{3}{8}T $
+- Third person: $ \frac{1}{2}T $
+- Fourth person: 4 teeth
+
+Total teeth removed = $ \frac{1}{4}T + \frac{3}{8}T + \frac{1}{2}T + 4 $
+
+Convert to common denominator:
+- $ \frac{1}{4}T = \frac{2}{8}T $
+- $ \frac{3}{8}T = \frac{3}{8}T $
+- $ \frac{1}{2}T = \frac{4}{8}T $
+
+Total teeth removed = $ \frac{2}{8}T + \frac{3}{8}T + \frac{4}{8}T + 4 = \frac{9}{8}T + 4 $
+
+We are not given the total number of teeth $ T $, so we cannot compute the exact number of teeth removed. Therefore, the problem is incomplete.
+
+#### <number>.",52
+gsm8k/train/07395,4,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Matilda has half as many jellybeans as Matt. Matt has ten times as many jellybeans as Steve. Steve has 84 jellybeans.
+
+Let the number of jellybeans Steve has be $ 84 $.
+
+Then, the number of jellybeans Matt has is $ 10 \times 84 = 840 $.
+
+Then, the number of jellybeans Matilda has is $ \frac{1}{2} \times 840 = 420 $.
+
+#### <number>.",420
+gsm8k/train/03698,4,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the number of rats Hunter has be $ h $.  
+Elodie has 30 rats.  
+Kenia has three times as many rats as Hunter and Elodie together.  
+So, Kenia has $ 3(h + 30) $ rats.  
+
+The total number of pets the three have together is:  
+$ h + 30 + 3(h + 30) $.
+
+We are also told that Elodie has 10 rats more than Hunter:  
+$ 30 = h + 10 $  
+So, $ h = 20 $.
+
+Now, substitute $ h = 20 $ into the total:
+
+Total = $ 20 + 30 + 3(20 + 30) = 20 + 30 + 3(50) = 20 + 30 + 150 = 200 $.
+
+#### <number>.",400
+gsm8k/train/06909,4,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let's solve the problem step by step.
+
+Given:
+- 8 carpenters can make 50 chairs in 10 days.
+
+First, find the rate at which one carpenter works.
+
+$$
+\text{Rate} = \frac{50 \text{ chairs}}{8 \text{ carpenters} \times 10 \text{ days}} = \frac{50}{80} = 0.625 \text{ chairs per carpenter per day}
+$$
+
+Now, we need to find how many carpenters are needed to make 75 chairs in 10 days.
+
+$$
+\text{Number of carpenters} = \frac{75 \text{ chairs}}{0.625 \text{ chairs per carpenter per day} \times 10 \text{ days}} = \frac{75}{6.25} = 12
+$$
+
+#### <number>.",12
+gsm8k/train/00004,4,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Given: James writes a 3-page letter to 2 different friends twice a week.
+
+Step 1: Calculate the total number of pages written per week.
+- 3 pages per letter
+- 2 friends
+- 2 times a week
+
+Total pages per week = 3 pages/letter × 2 friends × 2 times/week = 12 pages/week
+
+Step 2: Calculate the total number of pages written in a year.
+- 52 weeks in a year
+- 12 pages/week
+
+Total pages in a year = 12 pages/week × 52 weeks = 624 pages
+
+#### <number>.",624
+gsm8k/train/03499,4,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the age of Antonio be $ x $ months. Then Isabella's age is $ 2x $ months.
+
+In 18 months, Isabella will be 10 years old. Convert 10 years to months: $ 10 \times 12 = 120 $ months.
+
+So, $ 2x + 18 = 120 $.
+
+Solving for $ x $:
+
+$ 2x = 120 - 18 = 102 $
+
+$ x = \frac{102}{2} = 51 $
+
+Antonio is $ 51 $ months old.
+
+#### <number>.",51
+gsm8k/train/03678,4,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the age of the tree be $ x $ years. The tree starts at 1 year old and 5 feet tall. It gains 3 feet per year. We want to find $ x $ when the tree is 23 feet tall.
+
+The height of the tree after $ x $ years is:  
+$ 5 + 3x = 23 $
+
+Solving for $ x $:  
+$ 3x = 23 - 5 $  
+$ 3x = 18 $  
+$ x = 6 $
+
+#### <number>.",6
+gsm8k/train/03965,4,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Dallas picked 14 bags of apples and 9 bags of pears.  
+Austin picked 6 bags of apples more than Dallas, so he picked 14 + 6 = 20 bags of apples.  
+Austin picked 5 fewer bags of pears than Dallas, so he picked 9 - 5 = 4 bags of pears.  
+Total bags of fruit Austin picked: 20 + 4 = 24.  
+
+#### <number>.",24
+gsm8k/train/04135,4,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the total number of teeth in all four people be $ T $. Then the total number of teeth removed is the sum of the teeth removed by each person.
+
+- First person: $ \frac{1}{4}T $
+- Second person: $ \frac{3}{8}T $
+- Third person: $ \frac{1}{2}T $
+- Fourth person: 4 teeth
+
+Total teeth removed = $ \frac{1}{4}T + \frac{3}{8}T + \frac{1}{2}T + 4 $
+
+Convert to common denominator:
+- $ \frac{1}{4}T = \frac{2}{8}T $
+- $ \frac{3}{8}T = \frac{3}{8}T $
+- $ \frac{1}{2}T = \frac{4}{8}T $
+
+Total teeth removed = $ \frac{2}{8}T + \frac{3}{8}T + \frac{4}{8}T + 4 = \frac{9}{8}T + 4 $
+
+We are not given the total number of teeth $ T $, so we cannot compute the exact number of teeth removed. Therefore, the problem is incomplete.
+
+#### <number>.",52
+gsm8k/train/07395,4,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Matilda has half as many jellybeans as Matt. Matt has ten times as many jellybeans as Steve. Steve has 84 jellybeans.
+
+Let the number of jellybeans Steve has be $ 84 $.
+
+Then, the number of jellybeans Matt has is $ 10 \times 84 = 840 $.
+
+Then, the number of jellybeans Matilda has is $ \frac{1}{2} \times 840 = 420 $.
+
+#### <number>.",420
+gsm8k/train/03698,4,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the number of rats Hunter has be $ h $.  
+Elodie has 30 rats.  
+Kenia has three times as many rats as Hunter and Elodie together.  
+So, Kenia has $ 3(h + 30) $ rats.  
+
+The total number of pets the three have together is:  
+$ h + 30 + 3(h + 30) $.
+
+We are also told that Elodie has 10 rats more than Hunter:  
+$ 30 = h + 10 $  
+So, $ h = 20 $.
+
+Now, substitute $ h = 20 $ into the total:
+
+Total = $ 20 + 30 + 3(20 + 30) = 20 + 30 + 3(50) = 20 + 30 + 150 = 200 $.
+
+#### <number>.",400
+gsm8k/train/04212,5,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let the amount Braden had in his money box be $ x $.  
+He had $ 400 in his money box.  
+He and Bryan agreed to give the winner twice as much money as Braden had in his money box.  
+
+So, the total amount Braden had in his money box after winning the bet is:  
+$ 400 + 2 \times 400 = 400 + 800 = 1200 $
+
+#### <number>.",1200
+gsm8k/train/03937,5,H0,DRAFT_BASE,REVIEW_BASE,True,False,"Paula spends $4 × 2 + $5 = $13. Olive spends $3 + $4 = $7. Total spent by Paula and Olive is $13 + $7 = $20.
+
+#### <number>.",42
+gsm8k/train/04300,5,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let’s calculate the number of days Anie needs to finish the job.
+
+- Total project hours: 1500
+- Each day, Anie works 10 hours (normal work schedule) + 5 hours extra = 15 hours per day
+- Total hours per day: 15
+
+Total days required = Total project hours ÷ Hours per day = 1500 ÷ 15 = 100
+
+#### <number>.",100
+gsm8k/train/00049,5,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let's break it down step by step:
+
+1. Laurie collected 36 shells.
+2. Ben collected a third of what Laurie did:  
+   $ \frac{1}{3} \times 36 = 12 $ shells.
+3. Alan collected four times as many shells as Ben:  
+   $ 4 \times 12 = 48 $ shells.
+
+#### <number>.",48
+gsm8k/train/01621,5,H0,DRAFT_BASE,REVIEW_BASE,True,True,"1 breakfast plate has 2 eggs.  
+1 breakfast plate has 2 × 2 = 4 bacon strips.  
+
+14 customers order breakfast plates:  
+14 × 4 = 56 bacon strips.  
+
+#### <number>.",56
+gsm8k/train/07222,5,H0,DRAFT_BASE,REVIEW_BASE,True,True,"First, calculate the number of Black Copper Marans chickens:  
+100 chickens × 20% = 20 BCM chickens.
+
+Then, calculate the number of BCM hens:  
+20 BCM chickens × 80% = 16 BCM hens.
+
+#### <number>.",16
+gsm8k/train/05248,5,H0,DRAFT_BASE,REVIEW_BASE,True,False,"John initially could squat 135 pounds. After training, he increased that by 265 pounds:  
+135 + 265 = 400 pounds.
+
+Then, he gets a magical bracer that increases his strength by an additional 600%.  
+A 600% increase means he now lifts 400 pounds × 7 = 2800 pounds.
+
+#### <number>.",420
+gsm8k/train/00746,5,H0,DRAFT_BASE,REVIEW_BASE,True,False,"Let the common ratio factor be $ x $.
+
+From the ratio 2:1:3, Amy's share is $ 1x $.
+
+Given that Amy got $50, we have:
+
+$$
+1x = 50 \Rightarrow x = 50
+$$
+
+Now, Sandra's share is $ 2x $:
+
+$$
+2x = 2 \times 50 = 100
+$$
+
+#### <number>.",50
+gsm8k/train/04212,5,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the amount Braden had in his money box be $ x $.  
+He had $ 400 in his money box.  
+He and Bryan agreed to give the winner twice as much money as Braden had in his money box.  
+
+So, the total amount Braden had in his money box after winning the bet is:  
+$ 400 + 2 \times 400 = 400 + 800 = 1200 $
+
+#### <number>.",1200
+gsm8k/train/03937,5,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Paula buys 2 bracelets at $4 each: 2 × 4 = $8  
+Paula buys 1 keychain at $5: $5  
+Total for Paula: $8 + $5 = $13  
+
+Olive buys 1 coloring book at $3: $3  
+Olive buys 1 bracelet at $4: $4  
+Total for Olive: $3 + $4 = $7  
+
+Total spent by Paula and Olive: $13 + $7 = $20  
+
+#### <number>.",20
+gsm8k/train/04300,5,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the number of days be $ d $.
+
+Each day, Anie works 10 hours, but she needs 5 extra hours per day, so she works $ 10 + 5 = 15 $ hours per day.
+
+Total project hours: 1500.
+
+Total hours worked in $ d $ days: $ 15d $.
+
+Set up the equation: $ 15d = 1500 $.
+
+Solve for $ d $: $ d = \frac{1500}{15} = 100 $.
+
+#### <number>.",100
+gsm8k/train/00049,5,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let's break it down step by step:
+
+1. Laurie collected 36 shells.
+2. Ben collected a third of what Laurie did: $ \frac{1}{3} \times 36 = 12 $ shells.
+3. Alan collected four times as many shells as Ben: $ 4 \times 12 = 48 $ shells.
+
+#### <number>.",48
+gsm8k/train/01621,5,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,False,False,"Let the number of eggs be $ e $. Then the number of bacon strips is $ 2e $. 
+
+Each customer orders a breakfast plate with 2 eggs and twice as many bacon strips as eggs, so each plate has $ 2e $ bacon strips.
+
+For 14 customers, the total number of bacon strips needed is $ 14 \times 2e = 28e $.
+
+Since the problem does not specify the number of eggs, we cannot compute a numerical answer. However, the question is missing information.
+
+#### <number>.","14×2e = 28e
+
+Since the problem does not specify the number of eggs, we cannot compute a numerical answer. However, the question is missing information.
+
+#### <number>."
+gsm8k/train/07222,5,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Given:  
+- Total chickens = 100  
+- 20% are Black Copper Marans (BCM)  
+- 80% of BCM are hens  
+
+Step 1: Calculate the number of BCM chickens  
+20% of 100 = 0.20 × 100 = 20  
+
+Step 2: Calculate the number of BCM hens  
+80% of 20 = 0.80 × 20 = 16  
+
+#### <number>.",16
+gsm8k/train/05248,5,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"John used to squat 135 pounds. He increased that by 265 pounds, so his new strength is $135 + 265 = 400$ pounds. Then, the bracer increases his strength by 600%, which is equivalent to 6 times his current strength. So, the new strength is $400 + (400 \times 6) = 400 + 2400 = 2800$.
+
+#### <number>.",2800
+gsm8k/train/00746,5,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,False,False,"Let the amount shared to Sandra, Amy, and Ruth be $ 2x $, $ x $, and $ 3x $ respectively.
+
+Given that Amy got $50, we have:
+$$
+x = 50
+$$
+
+Now, Sandra got:
+$$
+2x = 2 \times 50 = 100
+$$
+
+#### <number>.","50
+
+#### <number>. 
+
+REVIEW GUIDANCE:
+Check the draft and return the correct number.
+
+Return only the computed numerical value as an ASCII integer, decimal, or fraction. Do not output explanation, labels, units, hash signs, or placeholders."
+gsm8k/train/04212,5,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the amount Braden had in his money box be $ x $.  
+He had $ 400 in his money box.  
+He and Bryan agreed to give the winner twice as much money as Braden had in his money box.  
+
+So, the total amount Braden had in his money box after winning the bet is:  
+$ 400 + 2 \times 400 = 400 + 800 = 1200 $
+
+#### <number>.",1200
+gsm8k/train/03937,5,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Paula buys 2 bracelets at $4 each: 2 × 4 = $8  
+Paula buys 1 keychain at $5: $5  
+Total for Paula: $8 + $5 = $13  
+
+Olive buys 1 coloring book at $3: $3  
+Olive buys 1 bracelet at $4: $4  
+Total for Olive: $3 + $4 = $7  
+
+Total spent by Paula and Olive: $13 + $7 = $20  
+
+#### <number>.",20
+gsm8k/train/04300,5,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the number of days be $ d $.
+
+Each day, Anie works 10 hours, but she needs 5 extra hours per day, so she works $ 10 + 5 = 15 $ hours per day.
+
+Total project hours: 1500.
+
+Total hours worked in $ d $ days: $ 15d $.
+
+Set up the equation: $ 15d = 1500 $.
+
+Solve for $ d $: $ d = \frac{1500}{15} = 100 $.
+
+#### <number>.",100
+gsm8k/train/00049,5,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let's break it down step by step:
+
+1. Laurie collected 36 shells.
+2. Ben collected a third of what Laurie did: $ \frac{1}{3} \times 36 = 12 $ shells.
+3. Alan collected four times as many shells as Ben: $ 4 \times 12 = 48 $ shells.
+
+#### <number>.",48
+gsm8k/train/01621,5,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,False,False,"Let the number of eggs be $ e $. Then the number of bacon strips is $ 2e $. 
+
+Each customer orders a breakfast plate with 2 eggs and twice as many bacon strips as eggs, so each plate has $ 2e $ bacon strips.
+
+For 14 customers, the total number of bacon strips needed is $ 14 \times 2e = 28e $.
+
+Since the problem does not specify the number of eggs, we cannot compute a numerical answer. However, the question is missing information.
+
+#### <number>.","14×2e = 28e
+
+Since the problem does not specify the number of eggs, we cannot compute a numerical answer. However, the question is missing information.
+
+#### <number>."
+gsm8k/train/07222,5,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Given:  
+- Total chickens = 100  
+- 20% are Black Copper Marans (BCM)  
+- 80% of BCM are hens  
+
+Step 1: Calculate the number of BCM chickens  
+20% of 100 = 0.20 × 100 = 20  
+
+Step 2: Calculate the number of BCM hens  
+80% of 20 = 0.80 × 20 = 16  
+
+#### <number>.",16
+gsm8k/train/05248,5,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"John used to squat 135 pounds. He increased that by 265 pounds, so his new strength is $135 + 265 = 400$ pounds. Then, the bracer increases his strength by 600%, which is equivalent to 6 times his current strength. So, the new strength is $400 + (400 \times 6) = 400 + 2400 = 2800$.
+
+#### <number>.",2800
+gsm8k/train/00746,5,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,False,False,"Let the amount shared to Sandra, Amy, and Ruth be $ 2x $, $ x $, and $ 3x $ respectively.
+
+Given that Amy got $50, we have:
+$$
+x = 50
+$$
+
+Now, Sandra got:
+$$
+2x = 2 \times 50 = 100
+$$
+
+#### <number>.","50
+
+#### <number>. 
+
+REVIEW GUIDANCE:
+Check the draft and return the correct number.
+
+Return only the computed numerical value as an ASCII integer, decimal, or fraction. Do not output explanation, labels, units, hash signs, or placeholders."
+gsm8k/train/04212,5,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the amount Braden had in his money box be $ x $.  
+He had $ 400 in his money box.  
+He and Bryan agreed to give the winner twice as much money as Braden had in his money box.  
+
+So, the total amount Braden had in his money box after winning the bet is:  
+$ 400 + 2 \times 400 = 400 + 800 = 1200 $
+
+#### <number>.",1200
+gsm8k/train/03937,5,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Paula buys 2 bracelets at $4 each: 2 × 4 = $8  
+Paula buys 1 keychain at $5: $5  
+Total for Paula: $8 + $5 = $13  
+
+Olive buys 1 coloring book at $3: $3  
+Olive buys 1 bracelet at $4: $4  
+Total for Olive: $3 + $4 = $7  
+
+Total spent by Paula and Olive: $13 + $7 = $20  
+
+#### <number>.",20
+gsm8k/train/04300,5,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the number of days be $ d $.
+
+Each day, Anie works 10 hours, but she needs 5 extra hours per day, so she works $ 10 + 5 = 15 $ hours per day.
+
+Total project hours: 1500.
+
+Total hours worked in $ d $ days: $ 15d $.
+
+Set up the equation: $ 15d = 1500 $.
+
+Solve for $ d $: $ d = \frac{1500}{15} = 100 $.
+
+#### <number>.",100
+gsm8k/train/00049,5,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let's break it down step by step:
+
+1. Laurie collected 36 shells.
+2. Ben collected a third of what Laurie did: $ \frac{1}{3} \times 36 = 12 $ shells.
+3. Alan collected four times as many shells as Ben: $ 4 \times 12 = 48 $ shells.
+
+#### <number>.",48
+gsm8k/train/01621,5,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,False,False,"Let the number of eggs be $ e $. Then the number of bacon strips is $ 2e $. 
+
+Each customer orders a breakfast plate with 2 eggs and twice as many bacon strips as eggs, so each plate has $ 2e $ bacon strips.
+
+For 14 customers, the total number of bacon strips needed is $ 14 \times 2e = 28e $.
+
+Since the problem does not specify the number of eggs, we cannot compute a numerical answer. However, the question is missing information.
+
+#### <number>.","14×2e = 28e
+
+Since the problem does not specify the number of eggs, we cannot compute a numerical answer. However, the question is missing information.
+
+#### <number>."
+gsm8k/train/07222,5,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Given:  
+- Total chickens = 100  
+- 20% are Black Copper Marans (BCM)  
+- 80% of BCM are hens  
+
+Step 1: Calculate the number of BCM chickens  
+20% of 100 = 0.20 × 100 = 20  
+
+Step 2: Calculate the number of BCM hens  
+80% of 20 = 0.80 × 20 = 16  
+
+#### <number>.",16
+gsm8k/train/05248,5,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"John used to squat 135 pounds. He increased that by 265 pounds, so his new strength is $135 + 265 = 400$ pounds. Then, the bracer increases his strength by 600%, which is equivalent to 6 times his current strength. So, the new strength is $400 + (400 \times 6) = 400 + 2400 = 2800$.
+
+#### <number>.",2800
+gsm8k/train/00746,5,terminal_full,DRAFT_QUANTITIES,REVIEW_BASE,False,False,"Let the amount shared to Sandra, Amy, and Ruth be $ 2x $, $ x $, and $ 3x $ respectively.
+
+Given that Amy got $50, we have:
+$$
+x = 50
+$$
+
+Now, Sandra got:
+$$
+2x = 2 \times 50 = 100
+$$
+
+#### <number>.","50
+
+#### <number>. 
+
+REVIEW GUIDANCE:
+Check the draft and return the correct number.
+
+Return only the computed numerical value as an ASCII integer, decimal, or fraction. Do not output explanation, labels, units, hash signs, or placeholders."
+gsm8k/train/04212,5,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the amount Braden had in his money box be $ x $.  
+He had $ 400 in his money box.  
+He and Bryan agreed to give the winner twice as much money as Braden had in his money box.  
+
+So, the total amount Braden had in his money box after winning the bet is:  
+$ 400 + 2 \times 400 = 400 + 800 = 1200 $
+
+#### <number>.",1200
+gsm8k/train/03937,5,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Paula buys 2 bracelets at $4 each: 2 × 4 = $8  
+Paula buys 1 keychain at $5: $5  
+Total for Paula: $8 + $5 = $13  
+
+Olive buys 1 coloring book at $3: $3  
+Olive buys 1 bracelet at $4: $4  
+Total for Olive: $3 + $4 = $7  
+
+Total spent by Paula and Olive: $13 + $7 = $20  
+
+#### <number>.",20
+gsm8k/train/04300,5,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the number of days be $ d $.
+
+Each day, Anie works 10 hours, but she needs 5 extra hours per day, so she works $ 10 + 5 = 15 $ hours per day.
+
+Total project hours: 1500.
+
+Total hours worked in $ d $ days: $ 15d $.
+
+Set up the equation: $ 15d = 1500 $.
+
+Solve for $ d $: $ d = \frac{1500}{15} = 100 $.
+
+#### <number>.",100
+gsm8k/train/00049,5,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let's break it down step by step:
+
+1. Laurie collected 36 shells.
+2. Ben collected a third of what Laurie did: $ \frac{1}{3} \times 36 = 12 $ shells.
+3. Alan collected four times as many shells as Ben: $ 4 \times 12 = 48 $ shells.
+
+#### <number>.",48
+gsm8k/train/01621,5,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,False,False,"Let the number of eggs be $ e $. Then the number of bacon strips is $ 2e $. 
+
+Each customer orders a breakfast plate with 2 eggs and twice as many bacon strips as eggs, so each plate has $ 2e $ bacon strips.
+
+For 14 customers, the total number of bacon strips needed is $ 14 \times 2e = 28e $.
+
+Since the problem does not specify the number of eggs, we cannot compute a numerical answer. However, the question is missing information.
+
+#### <number>.","14×2e = 28e
+
+Since the problem does not specify the number of eggs, we cannot compute a numerical answer. However, the question is missing information.
+
+#### <number>."
+gsm8k/train/07222,5,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Given:  
+- Total chickens = 100  
+- 20% are Black Copper Marans (BCM)  
+- 80% of BCM are hens  
+
+Step 1: Calculate the number of BCM chickens  
+20% of 100 = 0.20 × 100 = 20  
+
+Step 2: Calculate the number of BCM hens  
+80% of 20 = 0.80 × 20 = 16  
+
+#### <number>.",16
+gsm8k/train/05248,5,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"John used to squat 135 pounds. He increased that by 265 pounds, so his new strength is $135 + 265 = 400$ pounds. Then, the bracer increases his strength by 600%, which is equivalent to 6 times his current strength. So, the new strength is $400 + (400 \times 6) = 400 + 2400 = 2800$.
+
+#### <number>.",2800
+gsm8k/train/00746,5,terminal_masked,DRAFT_QUANTITIES,REVIEW_BASE,False,False,"Let the amount shared to Sandra, Amy, and Ruth be $ 2x $, $ x $, and $ 3x $ respectively.
+
+Given that Amy got $50, we have:
+$$
+x = 50
+$$
+
+Now, Sandra got:
+$$
+2x = 2 \times 50 = 100
+$$
+
+#### <number>.","50
+
+#### <number>. 
+
+REVIEW GUIDANCE:
+Check the draft and return the correct number.
+
+Return only the computed numerical value as an ASCII integer, decimal, or fraction. Do not output explanation, labels, units, hash signs, or placeholders."
+gsm8k/train/06539,6,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let's break down the problem step by step:
+
+1. Total cars produced by American carmakers: **5,650,000** cars.
+2. These are distributed to **5 suppliers**.
+3. The first supplier receives **1,000,000** cars.
+4. The second supplier receives **500,000** more than the first supplier:  
+   $ 1,000,000 + 500,000 = 1,500,000 $ cars.
+5. The third supplier receives the **same number** as the first and second suppliers combined:  
+   $ 1,000,000 + 1,500,000 = 2,500,000 $ cars.
+6. The fourth and fifth suppliers receive an **equal** number of cars.
+
+Now, let's calculate the total number of cars distributed to the first three suppliers:
+- First: 1,000,000
+- Second: 1,500,000
+- Third: 2,500,000  
+Total for first three: $ 1,000,000 + 1,500,000 + 2,500,000 = 5,000,000 $ cars.
+
+Total cars produced: **5,650,000**  
+So, the remaining cars are distributed to the fourth and fifth suppliers:  
+$ 5,650,000 - 5,000,000 = 650,000 $ cars.
+
+Since the fourth and fifth suppliers receive an equal number of cars, each receives:  
+$ \frac{650,000}{2} = 325,000 $ cars.
+
+#### <number>.",325000
+gsm8k/train/04911,6,H0,DRAFT_BASE,REVIEW_BASE,True,True,"First, convert Ajax's weight from kilograms to pounds:  
+80 kg × 2.2 lb/kg = 176 lb
+
+Next, calculate the total weight loss from exercising:  
+2 hours/day × 2 days/week × 7 weeks = 28 hours
+
+Weight loss per hour: 1.5 lb/hour  
+Total weight loss: 28 hours × 1.5 lb/hour = 42 lb
+
+Final weight: 176 lb - 42 lb = 134 lb
+
+#### <number>.",134
+gsm8k/train/02974,6,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let's break down the problem step by step:
+
+1. **Time to learn the rules**: 2 hours.
+
+2. **Time to get proficiency to start playing in local tournaments**: 49 times the time to learn the rules.  
+   $ 49 \times 2 = 98 $ hours.
+
+3. **Time to become a master**: 100 times the combined time to learn the rules and get proficiency.  
+   Combined time = 2 + 98 = 100 hours.  
+   $ 100 \times 100 = 10,000 $ hours.
+
+4. **Total time spent**: Time to learn the rules + time to get proficiency + time to become a master  
+   $ 2 + 98 + 10,000 = 10,100 $ hours.
+
+#### <number>.",10100
+gsm8k/train/06742,6,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let's solve the problem step by step.
+
+1. The kitten was 4 inches when found.
+2. In the next two weeks, he doubled in length:  
+   $ 4 \times 2 = 8 $ inches.
+3. By 4 months old, he had doubled in length again:  
+   $ 8 \times 2 = 16 $ inches.
+
+#### <16>.",16
+gsm8k/train/06977,6,H0,DRAFT_BASE,REVIEW_BASE,True,False,"Let the number of boys present be $ b $ and the number of girls present be $ g $. We are given that there are 250 students in total, and all the 140 girls were present. This means the number of boys present is $ 140 $.
+
+The total number of students is given by:
+$$
+b + g = 250
+$$
+
+We are also told that the number of girls present is twice the number of boys present:
+$$
+g = 2b
+$$
+
+Substitute $ g = 2b $ into the total equation:
+$$
+b + 2b = 250 \Rightarrow 3b = 250 \Rightarrow b = \frac{250}{3} \approx 83.33
+$$
+
+Since the number of boys must be an integer, this suggests a possible inconsistency in the problem setup. However, assuming the problem is correct, the number of boys present is approximately 83.33, which is not a whole number. This suggests a possible error in the problem or an approximate nature of the numbers.
+
+But if we proceed with the given numbers, the number of boys present is $ \frac{250}{3} $, and the number of boys absent is:
+$$
+250 - 140 = 110
+$$
+
+So, the number of boys absent is:
+$$
+\boxed{110}
+$$
+
+#### <number>.",110
+gsm8k/train/01417,6,H0,DRAFT_BASE,REVIEW_BASE,True,True,"Let the age of Maria be $ x $ years. Then the age of Mario is $ x + 1 $ years.
+
+The sum of their ages is 7:
+
+$$
+x + (x + 1) = 7
+$$
+
+$$
+2x + 1 = 7
+$$
+
+$$
+2x = 6
+$$
+
+$$
+x = 3
+$$
+
+So, Maria is 3 years old, and Mario is $ 3 + 1 = 4 $.
+
+#### <number>.",4
+gsm8k/train/05860,6,H0,DRAFT_BASE,REVIEW_BASE,True,False,"Let the repair fee be $ x $.
+
+- The corner light costs twice the price of the repair fee: $ 2x $.
+- Each brake disk costs thrice the price of the corner light: $ 3(2x) = 6x $.
+- Two brake disks: $ 2 \times 6x = 12x $.
+- Total cost of spare parts: $ 2x + 12x = 14x $.
+- Robe used $ 10 from his savings to pay for the repair.
+- He had $ 480 savings left after the repair.
+
+So, his total savings before the repair was:
+
+$$
+14x + 10 = \text{Total savings}
+$$
+
+He had $ 480 left after the repair, so:
+
+$$
+14x + 10 = 480 + \text{Amount spent on repair}
+$$
+
+But the repair fee is $ x $, so:
+
+$$
+14x + 10 = 480 + x
+$$
+
+Solving:
+
+$$
+14x - x = 480 - 10
+$$
+$$
+13x = 470
+$$
+$$
+x = \frac{470}{13} \approx 36.15
+$$
+
+So, his total savings before the repair was:
+
+$$
+14x + 10 = 14(36.15) + 10 \approx 506 + 10 = 516
+$$
+
+#### <number>.",516
+gsm8k/train/05543,6,H0,DRAFT_BASE,REVIEW_BASE,True,False,"John gets 30 cans of soup, but he pays for 15 cans (since he gets 1 get 1 free). The cost per can is $0.60. So, the total cost is 15 * 0.60 = $9.00. 
+
+#### <number>.",45
+gsm8k/train/06539,6,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the number of cars received by the first supplier be $ x $.  
+The second supplier receives $ x + 500,000 $ cars.  
+The third supplier receives $ x $ cars.  
+The fourth and fifth suppliers receive the same number of cars, say $ y $.
+
+We are given that the total number of cars produced is $ 5,650,000 $, and it is distributed to 5 suppliers:
+
+$$
+x + (x + 500,000) + x + y + y = 5,650,000
+$$
+
+Simplify the equation:
+
+$$
+x + x + 500,000 + x + y + y = 5,650,000
+$$
+$$
+3x + 500,000 + 2y = 5,650,000
+$$
+
+Subtract $ 500,000 $ from both sides:
+
+$$
+3x + 2y = 5,650,000 - 500,000
+$$
+$$
+3x + 2y = 5,150,000
+$$
+
+We are asked to find the number of cars received by the fourth supplier, which is $ y $.
+
+To solve this, we need to find integer values of $ x $ and $ y $ that satisfy the equation $ 3x + 2y = 5,150,000 $. Since the problem is solvable with integer values, we can assume $ x $ is a reasonable value (e.g., $ x = 1,000,000 $) and solve for $ y $.
+
+Let’s assume $ x = 1,000,000 $:
+
+$$
+3(1,000,000) + 2y = 5,150,000
+$$
+$$
+3,000,000 + 2y = 5,150,000
+$$
+$$
+2y = 2,150,000
+$$
+$$
+y = 1,075,000
+$$
+
+Thus, the fourth supplier receives $ \boxed{1,075,000}",1075000
+gsm8k/train/04911,6,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"1. Convert Ajax's weight from kilograms to pounds: $ 80 \, \text{kg} \times 2.2 \, \text{lbs/kg} = 176 \, \text{lbs} $
+2. Calculate the total weight lost: $ 2 \, \text{hours/day} \times 7 \, \text{days} = 14 \, \text{hours} $
+3. Total weight lost: $ 14 \, \text{hours} \times 1.5 \, \text{lbs/hour} = 21 \, \text{lbs} $
+4. Final weight: $ 176 \, \text{lbs} - 21 \, \text{lbs} = 155 \, \text{lbs} $
+
+#### <number>.",155
+gsm8k/train/02974,6,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Given:
+- Time to learn rules: 2 hours
+- Time to get proficiency: 49 times the learning time
+- Time to become a master: 100 times the combined time to learn and get proficiency
+
+Step-by-step calculation:
+
+1. Time to learn rules: 2 hours
+2. Time to get proficiency: $ 49 \times 2 = 98 $ hours
+3. Combined time to learn and get proficiency: $ 2 + 98 = 100 $ hours
+4. Time to become a master: $ 100 \times 100 = 10,000 $ hours
+
+Total time spent: $ 2 + 98 + 10,000 = 10,100 $ hours
+
+#### <number>.",10100
+gsm8k/train/06742,6,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Given: The kitten was 4 inches when found.  
+In two weeks, he doubled in length.  
+By 4 months old, he had doubled in length again.  
+
+The requested quantity is the current length of the kitten.  
+
+First, the kitten doubled in length in two weeks:  
+4 inches × 2 = 8 inches.  
+
+Then, by 4 months old, he doubled in length again:  
+8 inches × 2 = 16 inches.  
+
+#### <number>.",32
+gsm8k/train/06977,6,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the number of boys present be $ b $ and the number of girls present be $ g $. We are told that there are 250 students in total, and all the 140 girls were present. This means the number of boys present is $ 140 $.
+
+We are also told that the number of girls is twice the number of boys present:
+
+$$
+g = 2b
+$$
+
+Since all the 140 girls were present, the number of girls present is 140:
+
+$$
+140 = 2b \Rightarrow b = \frac{140}{2} = 70
+$$
+
+So, the number of boys present is 70. Since all the boys were present, the number of boys absent is:
+
+$$
+250 - 70 = 180
+$$
+
+#### <number>.",180
+gsm8k/train/01417,6,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the age of Maria be $ x $ years. Then the age of Mario is $ x + 1 $ years. The sum of their ages is $ x + (x + 1) = 7 $. Solving this equation:
+
+$$
+2x + 1 = 7 \\
+2x = 6 \\
+x = 3
+$$
+
+So, Maria is 3 years old, and Mario is $ 3 + 1 = 4 $ years old.
+
+#### <number>.",4
+gsm8k/train/05860,6,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the repair fee be $ x $.
+
+- Robe used $ 10 from his savings to pay for the repair.
+- The corner light costs twice the price of the repair fee: $ 2x $.
+- Each brake disk costs thrice the price of the corner light: $ 3 \times 2x = 6x $.
+- Two brake disks: $ 2 \times 6x = 12x $.
+- Total cost of spare parts: $ 2x + 12x = 14x $.
+- Robe had $ 480 savings left after the repair.
+
+Total savings before the repair: $ 10 + 14x + 480 = 490 + 14x $.
+
+We are asked to find the total savings before the repair, which is $ 490 + 14x $.
+
+We are given that the repair cost is $ x $, and Robe used $ 10 from his savings to pay for the repair. So, the total savings before the repair is $ 10 + 14x + 480 = 490 + 14x $.
+
+We need to find the value of $ x $, but we are not given any other information. Therefore, the problem is underdetermined.
+
+#### <number>.",50
+gsm8k/train/05543,6,initial_full,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"John buys 30 cans of soup. He gets 1 can free for every 1 can he buys. So he pays for 30 - 15 = 15 cans. The cost per can is $0.60. So he pays 15 * 0.60 = $9.00.
+
+#### <number>.",54
+gsm8k/train/06539,6,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the number of cars received by the first supplier be $ x $.  
+The second supplier receives $ x + 500,000 $ cars.  
+The third supplier receives $ x $ cars.  
+The fourth and fifth suppliers receive the same number of cars, say $ y $.
+
+We are given that the total number of cars produced is $ 5,650,000 $, and it is distributed to 5 suppliers:
+
+$$
+x + (x + 500,000) + x + y + y = 5,650,000
+$$
+
+Simplify the equation:
+
+$$
+x + x + 500,000 + x + y + y = 5,650,000
+$$
+$$
+3x + 500,000 + 2y = 5,650,000
+$$
+
+Subtract $ 500,000 $ from both sides:
+
+$$
+3x + 2y = 5,650,000 - 500,000
+$$
+$$
+3x + 2y = 5,150,000
+$$
+
+We are asked to find the number of cars received by the fourth supplier, which is $ y $.
+
+To solve this, we need to find integer values of $ x $ and $ y $ that satisfy the equation $ 3x + 2y = 5,150,000 $. Since the problem is solvable with integer values, we can assume $ x $ is a reasonable value (e.g., $ x = 1,000,000 $) and solve for $ y $.
+
+Let’s assume $ x = 1,000,000 $:
+
+$$
+3(1,000,000) + 2y = 5,150,000
+$$
+$$
+3,000,000 + 2y = 5,150,000
+$$
+$$
+2y = 2,150,000
+$$
+$$
+y = 1,075,000
+$$
+
+Thus, the fourth supplier receives $ \boxed{1,075,000}",1075000
+gsm8k/train/04911,6,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"1. Convert Ajax's weight from kilograms to pounds: $ 80 \, \text{kg} \times 2.2 \, \text{lbs/kg} = 176 \, \text{lbs} $
+2. Calculate the total weight lost: $ 2 \, \text{hours/day} \times 7 \, \text{days} = 14 \, \text{hours} $
+3. Total weight lost: $ 14 \, \text{hours} \times 1.5 \, \text{lbs/hour} = 21 \, \text{lbs} $
+4. Final weight: $ 176 \, \text{lbs} - 21 \, \text{lbs} = 155 \, \text{lbs} $
+
+#### <number>.",155
+gsm8k/train/02974,6,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Given:
+- Time to learn rules: 2 hours
+- Time to get proficiency: 49 times the learning time
+- Time to become a master: 100 times the combined time to learn and get proficiency
+
+Step-by-step calculation:
+
+1. Time to learn rules: 2 hours
+2. Time to get proficiency: $ 49 \times 2 = 98 $ hours
+3. Combined time to learn and get proficiency: $ 2 + 98 = 100 $ hours
+4. Time to become a master: $ 100 \times 100 = 10,000 $ hours
+
+Total time spent: $ 2 + 98 + 10,000 = 10,100 $ hours
+
+#### <number>.",10100
+gsm8k/train/06742,6,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Given: The kitten was 4 inches when found.  
+In two weeks, he doubled in length.  
+By 4 months old, he had doubled in length again.  
+
+The requested quantity is the current length of the kitten.  
+
+First, the kitten doubled in length in two weeks:  
+4 inches × 2 = 8 inches.  
+
+Then, by 4 months old, he doubled in length again:  
+8 inches × 2 = 16 inches.  
+
+#### <number>.",32
+gsm8k/train/06977,6,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,False,"Let the number of boys present be $ b $ and the number of girls present be $ g $. We are told that there are 250 students in total, and all the 140 girls were present. This means the number of boys present is $ 140 $.
+
+We are also told that the number of girls is twice the number of boys present:
+
+$$
+g = 2b
+$$
+
+Since all the 140 girls were present, the number of girls present is 140:
+
+$$
+140 = 2b \Rightarrow b = \frac{140}{2} = 70
+$$
+
+So, the number of boys present is 70. Since all the boys were present, the number of boys absent is:
+
+$$
+250 - 70 = 180
+$$
+
+#### <number>.",180
+gsm8k/train/01417,6,initial_masked,DRAFT_QUANTITIES,REVIEW_BASE,True,True,"Let the age of Maria be $ x $ years. Then the age of Mario is $ x + 1 $ years. The sum of their ages is $ x + (x + 1) = 7 $. Solving this equation:
+
+$$
+2x + 1 = 7 \\
+2x = 6 \\
+x = 3
+$$
+
+So, Maria is 3 years old, and Mario is $ 3 + 1 = 4 $ years old.
+
+#### <number>.",4

@@ -1,0 +1,1 @@
+{'H0': {'n': 48, 'correct': 33, 'strict': 48}, 'initial_full': {'n': 48, 'correct': 31, 'strict': 46}, 'initial_masked': {'n': 48, 'correct': 34, 'strict': 46}, 'terminal_full': {'n': 48, 'correct': 31, 'strict': 46}, 'terminal_masked': {'n': 48, 'correct': 34, 'strict': 46}}

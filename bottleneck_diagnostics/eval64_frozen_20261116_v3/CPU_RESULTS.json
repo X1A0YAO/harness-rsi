@@ -1,0 +1,24 @@
+{
+  "status": "PASS_EVAL64_CPU",
+  "checks": [
+    "updates",
+    "parameter_backwards",
+    "query_before_seal",
+    "step",
+    "training",
+    "request_failure_propagates_no_retry",
+    "complete_336_pipeline_flow",
+    "672_requests",
+    "192_scores",
+    "all32_selections_sealed_before_gold",
+    "five_by64_results",
+    "zero_backward_and_updates",
+    "runtime_no_backward_step_optimizer_or_checkpoint_calls",
+    "all_syntax",
+    "source_pins_unchanged"
+  ],
+  "implementation_sha256": "70e9cb1a870579e2912a4d094b876e24ffa2cab77d478b3e85582d215b2683af",
+  "model_loads": 0,
+  "GPU_operations": 0,
+  "updates": 0
+}

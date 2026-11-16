@@ -1,0 +1,9 @@
+{
+  "status": "STOP_CLEANUP_UNCONFIRMED",
+  "worker_started": true,
+  "start_monotonic": 27.425020385,
+  "deadline_monotonic": 10811.765149334027,
+  "pid": 431,
+  "cleanup_error": "RuntimeError('Unconfirmed members during cleanup')",
+  "elapsed_seconds": 10787.505580562
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS_READ_ONLY_EVALUATION_AUDIT",
+  "source_pins_unchanged": 68,
+  "teacher_forwards_no_grad": true,
+  "Executor_adapter_disable_trace_verified": true,
+  "source_adapters_unchanged": true,
+  "completed_request_records": 556,
+  "completed_score_records": 192,
+  "owned_cleanup": null,
+  "new_model_operations": 0
+}

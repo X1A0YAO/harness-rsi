@@ -1,0 +1,14 @@
+{
+  "status": "PASS_READ_ONLY_PARTIAL_REPORT_AUDIT_NOT_COMPLETE_EVALUATION",
+  "frozen_sources_verified": 68,
+  "prior_failure_archive_members_preserved": 497,
+  "source_adapters_unchanged": true,
+  "primary_common_n": 48,
+  "primary_net": 0,
+  "query_evaluation_complete": false,
+  "original_cleanup_unconfirmed_preserved": true,
+  "postflight_no_matching_process_observed": true,
+  "new_GPU_operations": 0,
+  "new_model_loads": 0,
+  "new_parameter_updates": 0
+}

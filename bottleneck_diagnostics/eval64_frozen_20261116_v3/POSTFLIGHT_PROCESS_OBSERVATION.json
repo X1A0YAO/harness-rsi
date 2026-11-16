@@ -1,0 +1,10 @@
+{
+  "observed_unix": 1794837193.8226795,
+  "matching_old_group_or_worker_commands": [],
+  "no_matching_process_observed": true,
+  "system_uptime_seconds": 10932.18,
+  "boot_id": "9c85b666-ee9f-4602-8f72-d8c62d37a683",
+  "original_supervisor_cleanup_status": "STOP_CLEANUP_UNCONFIRMED",
+  "original_cleanup_grace_not_retroactively_confirmed": true,
+  "new_GPU_operations": 0
+}

@@ -1,0 +1,18 @@
+{
+  "model_loads": 1,
+  "tokenizer_loads": 1,
+  "LoRA": {
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0
+  },
+  "optimizer": null,
+  "all_parameters_frozen": true,
+  "base_dtypes_preserved": true,
+  "prepare_model_for_kbit_training_called": false,
+  "gradient_checkpointing": "disabled_no_backward",
+  "adapter_dtype": "float32",
+  "base_sha256": "90427292e8d8c1c7b8d0cebfe362bfa105a319be0d6c86185bf709a8f8cc83cf",
+  "frozen_executor_precision_matches_original_loader": true,
+  "teacher_policy": "full unmasked vocabulary sequence energy + EOS, slot menu softmax; distinct from old free generation"
+}

@@ -1,0 +1,81 @@
+{
+  "tasks": [
+    "gsm8k/train/00004",
+    "gsm8k/train/00049",
+    "gsm8k/train/00147",
+    "gsm8k/train/00226",
+    "gsm8k/train/00581",
+    "gsm8k/train/00620",
+    "gsm8k/train/00746",
+    "gsm8k/train/01100",
+    "gsm8k/train/01347",
+    "gsm8k/train/01361",
+    "gsm8k/train/01621",
+    "gsm8k/train/01770",
+    "gsm8k/train/01772",
+    "gsm8k/train/02034",
+    "gsm8k/train/02310",
+    "gsm8k/train/02342",
+    "gsm8k/train/02594",
+    "gsm8k/train/02650",
+    "gsm8k/train/02932",
+    "gsm8k/train/02968",
+    "gsm8k/train/03232",
+    "gsm8k/train/03316",
+    "gsm8k/train/03499",
+    "gsm8k/train/03672",
+    "gsm8k/train/03678",
+    "gsm8k/train/03698",
+    "gsm8k/train/03937",
+    "gsm8k/train/03965",
+    "gsm8k/train/04135",
+    "gsm8k/train/04212",
+    "gsm8k/train/04300",
+    "gsm8k/train/04357",
+    "gsm8k/train/04446",
+    "gsm8k/train/04749",
+    "gsm8k/train/04975",
+    "gsm8k/train/04997",
+    "gsm8k/train/05012",
+    "gsm8k/train/05106",
+    "gsm8k/train/05248",
+    "gsm8k/train/05891",
+    "gsm8k/train/05970",
+    "gsm8k/train/06887",
+    "gsm8k/train/06909",
+    "gsm8k/train/07154",
+    "gsm8k/train/07210",
+    "gsm8k/train/07222",
+    "gsm8k/train/07254",
+    "gsm8k/train/07395"
+  ],
+  "evaluation": {
+    "H0": {
+      "n": 48,
+      "correct": 33,
+      "strict": 48
+    },
+    "initial_full": {
+      "n": 48,
+      "correct": 31,
+      "strict": 46
+    },
+    "initial_masked": {
+      "n": 48,
+      "correct": 34,
+      "strict": 46
+    },
+    "terminal_full": {
+      "n": 48,
+      "correct": 31,
+      "strict": 46
+    },
+    "terminal_masked": {
+      "n": 48,
+      "correct": 34,
+      "strict": 46
+    }
+  },
+  "not_full64": true,
+  "time_censoring_may_be_informative": true
+}

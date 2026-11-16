@@ -1,0 +1,41 @@
+{
+  "status": "STOP_NO_RETRY",
+  "error": "RuntimeError('External worker termination')",
+  "traceback": "Traceback (most recent call last):\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v3/fm_worker.py\", line 31, in run\n    result = execute(ctx, out, deadline)\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v3/fm_engine.py\", line 63, in execute\n    for key in ep['query_ids']:pipeline(key,ops,'eval_query',gold,name)\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v3/fm_engine.py\", line 29, in pipeline\n    ledger.request();value=ctx.generate(key,ops,stage,purpose,idx,draft);parts.append(value);draft=value\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v3/fm_runtime.py\", line 214, in generate\n    raw = backend.generate(json_bytes(q))\n  File \"/mnt/d/Proj/harness-rsi/overnight_exploration_20261113/generation_backend_cpu_v1/decoder.py\", line 110, in generate\n    try:logits,past=self.provider.step(ids,past,processed)\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v3/fm_runtime.py\", line 123, in step\n    output = model(input_ids=input_ids, attention_mask=torch.ones((1, processed+n), dtype=torch.long, device=self.device),\n  File \"/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1775, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n  File \"/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1881, in _call_impl\n    return inner()\n  File \"/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1808, in inner\n    args_kwargs_result = hook(self, args, kwargs)  # type: ignore[misc]\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v3/fm_runtime.py\", line 281, in pre_hook\n    ctx.guard(); roles.check()\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v3/fm_runtime.py\", line 153, in guard\n    if sum(p.stat().st_size for p in out.rglob('*') if p.is_file()) > CAPS['artifact_bytes']-4096:\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v3/fm_runtime.py\", line 153, in <genexpr>\n    if sum(p.stat().st_size for p in out.rglob('*') if p.is_file()) > CAPS['artifact_bytes']-4096:\n  File \"/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/pathlib.py\", line 1097, in stat\n    return self._accessor.stat(self, follow_symlinks=follow_symlinks)\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v3/fm_worker.py\", line 68, in interrupted\n    raise RuntimeError('External worker termination')\nRuntimeError: External worker termination\n",
+  "mode": "REAL",
+  "failure_checkpoint": {
+    "saved": false,
+    "reason": "Frozen source weights preserved; zero updates"
+  },
+  "phase_ledger": {
+    "used": {
+      "eval_parent": 32,
+      "eval_query": 525
+    },
+    "reserved": {
+      "eval_parent": 0,
+      "eval_query": 3
+    },
+    "ticket": {
+      "phase": "eval_query",
+      "remaining": 3,
+      "original": 16
+    }
+  },
+  "counters": {
+    "Executor_requests": 557,
+    "Proposer_teacher_forwards": 192,
+    "parameter_backwards": 0,
+    "updates": 0,
+    "Executor_output_tokens": 39649,
+    "root_forwards": 39889,
+    "root_fed_tokens": 247178
+  },
+  "runtime_attempts": {
+    "model_load_attempts": 1,
+    "model_loads": 1,
+    "tokenizer_loads": 1,
+    "optimizer_constructions": 0,
+    "optimizer_step_attempts": 0
+  }
+}

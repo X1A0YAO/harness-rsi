@@ -1,0 +1,9 @@
+{
+  "approved": true,
+  "kind": "USER_FROZEN_EVAL64_FIXED_V3",
+  "scope_sha256": "ad004bcbdd8e5775665f7aea4d5499f286ac1d379b338ca9e2f7dd0c4974bc7f",
+  "human_message_reference": {
+    "source_thread_id": "01a1d340-7fed-7a21-84ca-544dd438c3f7",
+    "instruction": "Latest user direction via source thread: first complete64-query evaluation under approved protocol, then design fair RLOO/search comparison only; no expanded training. New attempt uses reviewed actual-dependency CPU freeze repair; failure stops."
+  }
+}

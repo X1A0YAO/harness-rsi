@@ -1,0 +1,24 @@
+{
+  "pid": 431,
+  "pgid": 431,
+  "sid": 431,
+  "start_ticks": 2981,
+  "root_start_exact": true,
+  "nonce_sha256": "5c22104c74400330c56db2ec81cd404ba1177eac32594b0b4d2ec9187324327e",
+  "command": [
+    "/usr/bin/env",
+    "CUDA_VISIBLE_DEVICES=0",
+    "/mnt/d/Proj/harness-rsi/.venv-round1/bin/python",
+    "-B",
+    "-u",
+    "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v3/fm_worker.py",
+    "--scope",
+    "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v3/DRAFT_SCOPE.json",
+    "--authorization",
+    "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/eval64_frozen_20261116_v3/USER_AUTHORIZATION.json",
+    "--deadline",
+    "10811.763796375026"
+  ],
+  "state": "R",
+  "ppid": 429
+}

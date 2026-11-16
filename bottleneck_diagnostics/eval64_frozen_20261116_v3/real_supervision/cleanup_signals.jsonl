@@ -1,0 +1,2 @@
+{"pid": 431, "start_ticks": 2981, "signal": "SIGTERM", "pidfd": true}
+{"pid": 431, "start_ticks": 2981, "signal": "SIGKILL", "pidfd": true}
