@@ -1,0 +1,20 @@
+{
+  "status": "PASS_READ_ONLY_FINAL_AUDIT",
+  "source_pins": 331,
+  "previous_files_preserved": 127,
+  "gate_passed": true,
+  "task_groups": 4,
+  "zero_advantage_items": 16,
+  "actual_updates": 0,
+  "query_gold_reads": 0,
+  "sampler_replay_matches": true,
+  "owned_cleanup_confirmed": true,
+  "raw_tensor_hashes": {
+    "failure_adapter_optimizer.pt": "980f6349507e4e0a176464577f9339b2a7235e6acbcdff8a8809cfef9f44dd98",
+    "independent_A1_gradient.pt": "ec524ef00e22dcd9fb63ac4b4ce9d6a56aa4db59877332cc2b52da03f903117f",
+    "independent_A2_gradient.pt": "7a463d2c748ea6342d907448eecb9f7973e302bb5e710c98d87bab86de580bb8",
+    "independent_A3_gradient.pt": "8a0cda7428a72055a32f102bf5f749555be87e691d9e322080a423d094f82dc4",
+    "initial_adapter.pt": "1a8ad24fe052f6977a5d41948629c0865a5405a1ed636700997dda16dd957929"
+  },
+  "new_model_calls": 0
+}

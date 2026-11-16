@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "kind": "USER_FINITE_MENU_IID_G4_RLOO_MATCHED_SCHEDULE_GATE_V5",
+  "scope_sha256": "301f844b1a64279568e05436852d34b349224a75caa848970e6c0fe11d759aa3",
+  "human_message_reference": {
+    "source_thread_id": "01a1d340-7fed-7a21-84ca-544dd438c3f7",
+    "instruction": "Astra\u8d1f\u8d23\u6700\u5c0f\u6570\u503c\u4fee\u590d\u5e76\u5728\u539fG4\u5355seed\u9884\u7b97\u5185\u9a8c\u8bc1Proposer\u6539\u8fdb\u80fd\u529b\uff1b\u5931\u8d25\u505c\u6b62\u4e0d\u91cd\u8bd5",
+    "new_attempt_after_previous_terminal": true
+  }
+}

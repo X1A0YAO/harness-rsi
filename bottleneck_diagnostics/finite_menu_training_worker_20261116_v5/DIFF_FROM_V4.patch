@@ -1,0 +1,47 @@
+--- v4/fm_runtime.py
++++ v5/fm_runtime.py
+@@ -53,8 +53,9 @@
+         raise RuntimeError('Frozen base dtype/shape/gradient mutation')
+     if any(isinstance(m, torch.nn.Dropout) and m.p != 0 for m in model.modules()):
+         raise RuntimeError('Nonzero dropout is outside repeatability protocol')
+-    from fm_roles import Roles
+-    roles = Roles(model, [m for m in model.modules() if isinstance(m, BaseTunerLayer)])
++    from fm_roles import Roles as BaseRoles
++    from deterministic_role import StrictProposerRoles
++    roles = StrictProposerRoles(torch, model, [m for m in model.modules() if isinstance(m, BaseTunerLayer)])
+     from fm_contracts import Counters
+     counter = Counters()
+     from decoder import Backend
+--- v4/fm_common.py
++++ v5/fm_common.py
+@@ -12,8 +12,8 @@
+ sys.path.insert(0, str(PREP))
+ from menu_policy import CAPS, digest
+ 
+-KIND = 'USER_FINITE_MENU_IID_G4_RLOO_MATCHED_SCHEDULE_GATE_V4'
+-STATUS = 'COMPLETE_IID_G4_RLOO_SHORT_PILOT'
++KIND = 'USER_FINITE_MENU_IID_G4_RLOO_MATCHED_SCHEDULE_GATE_V5'
++STATUS = 'COMPLETE_STRICT_DETERMINISTIC_G4_PILOT'
+ 
+ 
+ def setup():
+--- v4/prepare.py
++++ v5/prepare.py
+@@ -8,7 +8,7 @@
+ 
+ 
+ def freeze():
+-    old = B.parent/'finite_menu_training_worker_20261116_v3'
++    old = B.parent/'finite_menu_training_worker_20261116_v4'
+     pins = dict(read(old/'IMPLEMENTATION.json')['source_sha256'])
+     for path, expected in pins.items():
+         if sha(ROOT/path) != expected:
+@@ -45,7 +45,7 @@
+     save(B/'DRAFT_SCOPE.json', scope)
+     save(B/'USER_AUTHORIZATION.json', {'approved': True, 'kind': KIND, 'scope_sha256': digest(scope),
+          'human_message_reference': {'source_thread_id': '01a1d340-7fed-7a21-84ca-544dd438c3f7',
+-             'instruction': '每组采样调为4；先相同调用顺序gate，再额外菜单前向比较；检查通过后原预算内单seed小试，失败停止不重试',
++             'instruction': 'Astra负责最小数值修复并在原G4单seed预算内验证Proposer改进能力；失败停止不重试',
+              'new_attempt_after_previous_terminal': True}})
+     from fm_common import authority
+     authority(B/'DRAFT_SCOPE.json', B/'USER_AUTHORIZATION.json')

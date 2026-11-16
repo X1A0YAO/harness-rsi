@@ -1,0 +1,19 @@
+{
+  "status": "PASS_EXACT_IID_G4_LOO_ORIGINAL_TARGET_GRADIENT_CPU",
+  "reward_policy_cases": 2048,
+  "energy_cases": 4,
+  "binary_reward_tables_per_policy": 512,
+  "ordered_groups_per_table": 6561,
+  "exact_multinomial_groups_per_table": 495,
+  "maximum_gradient_bias": 7.077671781985373e-16,
+  "normalized_direct_loss_cases": 1200,
+  "maximum_normalized_direct_loss_error": 2.220446049250313e-16,
+  "IID_with_replacement": true,
+  "forced_distinct": false,
+  "temperature_modified": false,
+  "GPU_operations": 0,
+  "model_loads": 0,
+  "actual_updates": 0,
+  "limitation": "Finite bandit/logit-gradient identities, not actual Qwen learning or gradient stability.",
+  "seconds": 1.0448979540000005
+}

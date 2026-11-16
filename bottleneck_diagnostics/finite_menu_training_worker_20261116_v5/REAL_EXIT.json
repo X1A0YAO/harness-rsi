@@ -1,0 +1,7 @@
+{
+  "status": "STOP_NO_RETRY",
+  "global_elapsed_seconds": 829.3928101062775,
+  "cleanup_cap_seconds": 10,
+  "maximum_authorized_cleanup_seconds": 30,
+  "retries": 0
+}
