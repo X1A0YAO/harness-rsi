@@ -1,0 +1,6 @@
+{
+  "approved": false,
+  "reason": "Overnight model deadline 2026-11-17 08:00 Asia/Shanghai expired before new run; CPU-only work remains",
+  "real_executor_tasks": 0,
+  "new_GPU_operations": 0
+}

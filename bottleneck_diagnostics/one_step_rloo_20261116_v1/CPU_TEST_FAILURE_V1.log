@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "test_rloo_cpu.py", line 50, in <module>
+    if __name__=='__main__':main()
+  File "test_rloo_cpu.py", line 35, in main
+    row=tr.step({},k=4)
+  File "rloo.py", line 61, in step
+    actions=sample(old.cpu().tolist(),k,self.rng)
+  File "rloo.py", line 35, in sample
+    if len(log_probs)!=len(PATCHES) or abs(sum(math.exp(x) for x in log_probs)-1)>1e-10:raise ValueError('Normalized local policy')
+ValueError: Normalized local policy
+
+Transcribed failed CPU test output; absolute WSL prefixes elided. Zero real model/Executor/GPU operations.

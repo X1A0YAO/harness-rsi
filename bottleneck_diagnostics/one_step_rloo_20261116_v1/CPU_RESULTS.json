@@ -1,0 +1,85 @@
+{
+  "status": "PASS_RLOO_CORE_CPU_NOT_QWEN_WORKER",
+  "checks": [
+    "local_NOOP",
+    "local_DRAFT_QUANTITIES",
+    "local_DRAFT_EQUATION",
+    "local_REVIEW_RECOMPUTE",
+    "local_REVIEW_UNITS",
+    "constant_rewards_zero",
+    "K2_K4_exact_on_policy_gradient",
+    "full_length_EOS_sum_padding_mask",
+    "padding_gradient_zero",
+    "synthetic_CPU_nonzero_update",
+    "zero_credit_no_optimizer_step",
+    "failed_attempt_no_budget_refund",
+    "second_step_hidden_gold_rejected",
+    "feedback_changes_fixed_second_rule",
+    "CUDA_not_initialized"
+  ],
+  "max_exact_gradient_error": 1.942890293094024e-16,
+  "synthetic_update": {
+    "version": 0,
+    "patches": [
+      "REVIEW_RECOMPUTE",
+      "NOOP",
+      "DRAFT_QUANTITIES",
+      "DRAFT_QUANTITIES"
+    ],
+    "rewards": [
+      3.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "advantages": [
+      2.3333333333333335,
+      -1.6666666666666667,
+      -0.3333333333333333,
+      -0.3333333333333333
+    ],
+    "old_log_probs": [
+      -1.6094379425048828,
+      -1.6094379425048828,
+      -1.6094379425048828,
+      -1.6094379425048828
+    ],
+    "zero_advantage_fraction": 0.0,
+    "updated": true,
+    "gradient_norm": 0.7359800338745117,
+    "parameter_delta_norm": 0.00735980024108096,
+    "loss": -0.0,
+    "new_log_probs_before_step": [
+      -1.6094379425048828,
+      -1.6094379425048828,
+      -1.6094379425048828,
+      -1.6094379425048828
+    ]
+  },
+  "zero_signal": {
+    "version": 0,
+    "patches": [
+      "REVIEW_RECOMPUTE",
+      "NOOP"
+    ],
+    "rewards": [
+      1.0,
+      1.0
+    ],
+    "advantages": [
+      0.0,
+      0.0
+    ],
+    "old_log_probs": [
+      -1.6036100387573242,
+      -1.613610029220581
+    ],
+    "zero_advantage_fraction": 1.0,
+    "updated": false
+  },
+  "real_Executor_calls": 0,
+  "Qwen_loads": 0,
+  "GPU_operations": 0,
+  "padding_and_EOS_verified": true,
+  "limitation": "CPU reward table and parameter update are synthetic; no real-task gradient evidence."
+}

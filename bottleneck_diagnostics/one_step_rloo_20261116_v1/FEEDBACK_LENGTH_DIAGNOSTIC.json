@@ -1,0 +1,7 @@
+{
+  "mask_minus_full_input_tokens_mean": 17.0,
+  "min": 15.0,
+  "max": 18.0,
+  "count": 16,
+  "interpretation": "Masking also changes input length/content; current full/masked results do not isolate information value from presentation."
+}
