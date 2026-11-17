@@ -1,0 +1,12 @@
+{
+  "status": "CPU_AND_ZERO_UPDATE_GATE_PASS_ROUND1_RUNNING",
+  "CPU_checks": 134,
+  "gradient_estimator_max_error": 1.5265566588595902e-16,
+  "real_numerical_gate_passed": true,
+  "gate_relative_l2": 0.0,
+  "gate_cosine": 0.9999999999999664,
+  "query_tasks": 64,
+  "P0_choices_sealed_before_query": true,
+  "updates_at_gate": 0,
+  "not_final_experiment_result": true
+}

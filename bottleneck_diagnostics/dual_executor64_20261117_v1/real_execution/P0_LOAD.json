@@ -1,0 +1,10 @@
+{
+  "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614",
+  "source": {
+    "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v6/real_execution/terminal_adapter_optimizer.pt",
+    "file_sha256": "184b885070a06493bd09f592bf9b035f9d8346b8d67422b67d271604f986894c",
+    "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614",
+    "origin": "v6 terminal after6 actual updates; not base; new optimizer history empty"
+  },
+  "optimizer_empty": true
+}

@@ -1,0 +1,186 @@
+[
+  {
+    "episode": 0,
+    "query_ids": [
+      "gsm8k/train/07268",
+      "gsm8k/train/01232",
+      "gsm8k/train/00211",
+      "gsm8k/train/01982",
+      "gsm8k/train/01707",
+      "gsm8k/train/01818",
+      "gsm8k/train/02903",
+      "gsm8k/train/02544"
+    ],
+    "support_ids": {
+      "qwen": [
+        "gsm8k/train/02775",
+        "gsm8k/train/00640"
+      ],
+      "glm": [
+        "gsm8k/train/00619",
+        "gsm8k/train/04813"
+      ]
+    }
+  },
+  {
+    "episode": 1,
+    "query_ids": [
+      "gsm8k/train/01831",
+      "gsm8k/train/02913",
+      "gsm8k/train/03939",
+      "gsm8k/train/00518",
+      "gsm8k/train/00090",
+      "gsm8k/train/06298",
+      "gsm8k/train/02990",
+      "gsm8k/train/02481"
+    ],
+    "support_ids": {
+      "qwen": [
+        "gsm8k/train/06924",
+        "gsm8k/train/07225"
+      ],
+      "glm": [
+        "gsm8k/train/01403",
+        "gsm8k/train/02959"
+      ]
+    }
+  },
+  {
+    "episode": 2,
+    "query_ids": [
+      "gsm8k/train/02408",
+      "gsm8k/train/04080",
+      "gsm8k/train/05979",
+      "gsm8k/train/01001",
+      "gsm8k/train/04318",
+      "gsm8k/train/06208",
+      "gsm8k/train/03373",
+      "gsm8k/train/03990"
+    ],
+    "support_ids": {
+      "qwen": [
+        "gsm8k/train/05367",
+        "gsm8k/train/02925"
+      ],
+      "glm": [
+        "gsm8k/train/01199",
+        "gsm8k/train/02139"
+      ]
+    }
+  },
+  {
+    "episode": 3,
+    "query_ids": [
+      "gsm8k/train/01457",
+      "gsm8k/train/01088",
+      "gsm8k/train/02552",
+      "gsm8k/train/05562",
+      "gsm8k/train/05625",
+      "gsm8k/train/04560",
+      "gsm8k/train/04962",
+      "gsm8k/train/04591"
+    ],
+    "support_ids": {
+      "qwen": [
+        "gsm8k/train/04122",
+        "gsm8k/train/03238"
+      ],
+      "glm": [
+        "gsm8k/train/00960",
+        "gsm8k/train/06162"
+      ]
+    }
+  },
+  {
+    "episode": 4,
+    "query_ids": [
+      "gsm8k/train/01142",
+      "gsm8k/train/05165",
+      "gsm8k/train/01989",
+      "gsm8k/train/07052",
+      "gsm8k/train/04729",
+      "gsm8k/train/01396",
+      "gsm8k/train/04936",
+      "gsm8k/train/05259"
+    ],
+    "support_ids": {
+      "qwen": [
+        "gsm8k/train/01408",
+        "gsm8k/train/03328"
+      ],
+      "glm": [
+        "gsm8k/train/05089",
+        "gsm8k/train/04344"
+      ]
+    }
+  },
+  {
+    "episode": 5,
+    "query_ids": [
+      "gsm8k/train/05829",
+      "gsm8k/train/05947",
+      "gsm8k/train/05572",
+      "gsm8k/train/01639",
+      "gsm8k/train/04530",
+      "gsm8k/train/00822",
+      "gsm8k/train/01066",
+      "gsm8k/train/00599"
+    ],
+    "support_ids": {
+      "qwen": [
+        "gsm8k/train/05831",
+        "gsm8k/train/02590"
+      ],
+      "glm": [
+        "gsm8k/train/04133",
+        "gsm8k/train/01730"
+      ]
+    }
+  },
+  {
+    "episode": 6,
+    "query_ids": [
+      "gsm8k/train/05211",
+      "gsm8k/train/00656",
+      "gsm8k/train/00743",
+      "gsm8k/train/01002",
+      "gsm8k/train/01124",
+      "gsm8k/train/04296",
+      "gsm8k/train/01484",
+      "gsm8k/train/01018"
+    ],
+    "support_ids": {
+      "qwen": [
+        "gsm8k/train/02894",
+        "gsm8k/train/04670"
+      ],
+      "glm": [
+        "gsm8k/train/04803",
+        "gsm8k/train/00123"
+      ]
+    }
+  },
+  {
+    "episode": 7,
+    "query_ids": [
+      "gsm8k/train/04774",
+      "gsm8k/train/02502",
+      "gsm8k/train/06057",
+      "gsm8k/train/06435",
+      "gsm8k/train/04689",
+      "gsm8k/train/05846",
+      "gsm8k/train/01394",
+      "gsm8k/train/02560"
+    ],
+    "support_ids": {
+      "qwen": [
+        "gsm8k/train/06980",
+        "gsm8k/train/03247"
+      ],
+      "glm": [
+        "gsm8k/train/03128",
+        "gsm8k/train/01589"
+      ]
+    }
+  }
+]

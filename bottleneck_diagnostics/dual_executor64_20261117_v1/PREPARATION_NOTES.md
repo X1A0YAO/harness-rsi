@@ -1,0 +1,9 @@
+# CPU准备中的修复记录
+
+prepare_data.py第一版把旧verifier虚拟环境的joblib压缩测试夹具误当实验gzip归档，BadGzipFile后停止，没有模型/API调用，失败文件和PREPARE_DATA.log保留，assets/为空。
+
+prepare_data_v2.py排除了依赖目录，但漏排全语料gold_audit.jsonl（已排的是其.gz副本），因此全部7473 train ID被误计为历史执行题，抽样人口不足而停止。没有根据任何新模型表现换题；失败代码、日志、空assets_v2/保留。
+
+prepare_data_v3.py明确排除同一语料来源的fixtures、gold_audit及sources，不排除真实执行、已选episode、配置或历史运行归档；排除.venv/site-packages/node_modules。新assets_v3/独立写入。旧实验ID含CPU准备题也保守排除；这是比只排真正执行题更严格的排除。完整扫描路径/hash和抽样结果见DATA_AUDIT.json。任何无法解析的真正实验归档仍必须停止。
+
+运行代码由旧v6已验证runtime派生，后续接线显式暴露codec给worker做既有反馈摘要；最终源码以IMPLEMENTATION.json为准，RUNTIME_DERIVATION.json记录初次派生时的hash，不伪称它等于后来接线的最终hash。没有修改旧目录文件。

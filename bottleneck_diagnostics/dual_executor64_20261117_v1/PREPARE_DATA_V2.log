@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/dual_executor64_20261117_v1/prepare_data_v2.py", line 63, in <module>
+    if __name__=='__main__':main()
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/dual_executor64_20261117_v1/prepare_data_v2.py", line 37, in main
+    chosen=random.Random(20261117).sample(eligible,112)
+  File "/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/random.py", line 482, in sample
+    raise ValueError("Sample larger than population or is negative")
+ValueError: Sample larger than population or is negative

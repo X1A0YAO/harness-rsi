@@ -1,0 +1,26 @@
+{
+  "source": "finite_menu_training_worker_20261116_v6",
+  "original_sha256": {
+    "fm_roles.py": "73385cf2acb19e62e2a0dc52103747145d15fae31610677873cab335dd74fc43",
+    "deterministic_role.py": "33314e2b6771b8f7402dd878e9764916ae719bacf6ad4d7e433564254fe4b7c7",
+    "fm_tensor.py": "afd9ab4cf9529463746f8273c3ab9d86ba42b8f03c43a66d8d989323226f9c8e",
+    "fm_contracts.py": "6586ff4e2e09632e2dbe60ae72fbf00703e596c1a4620d7f67ff5da503fc7e89",
+    "g4_policy.py": "253c62f3eeefd95ea3299184b99da38795d9bcf2bbfa3847782d9068ef5cb17e",
+    "fm_runtime.py": "50d7a6633c9ba1d34c3bee28b4ef1911b5058e2c723ea102fb7b08f594139402"
+  },
+  "new_sha256": {
+    "fm_roles.py": "73385cf2acb19e62e2a0dc52103747145d15fae31610677873cab335dd74fc43",
+    "deterministic_role.py": "33314e2b6771b8f7402dd878e9764916ae719bacf6ad4d7e433564254fe4b7c7",
+    "fm_tensor.py": "afd9ab4cf9529463746f8273c3ab9d86ba42b8f03c43a66d8d989323226f9c8e",
+    "fm_contracts.py": "6586ff4e2e09632e2dbe60ae72fbf00703e596c1a4620d7f67ff5da503fc7e89",
+    "g4_policy.py": "253c62f3eeefd95ea3299184b99da38795d9bcf2bbfa3847782d9068ef5cb17e",
+    "fm_runtime.py": "741509ec8b12b73d097404776868ecde244173114e09619fb1f71498def95bd4"
+  },
+  "changes": [
+    "K4 on-policy local5 loss replaces coverage importance estimator",
+    "load immutable v6 terminal weights as P0 and fresh Adam",
+    "freeze adapter flags after Executor role",
+    "caps16updates/736localrequests",
+    "old source untouched"
+  ]
+}

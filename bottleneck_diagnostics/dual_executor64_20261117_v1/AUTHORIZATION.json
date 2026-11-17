@@ -1,0 +1,9 @@
+{
+  "approved": true,
+  "source_thread_id": "01a1d340-7fed-7a21-84ca-544dd438c3f7",
+  "latest_user_instruction": "64 new tasks; Qwen3-1.7B and GLM5.3 Executors; Qwen3-1.7B Proposer; first round then independent-support weight update then second round",
+  "supersedes_old_no_training": true,
+  "implementation_sha256": "5659ea347b390d0d6cb5885ac0d295541e2ae36af93b2527115116811e6adc69",
+  "paid_API": "existing lab GLM only",
+  "network_retries": "30/60second backoff;max2perrequest,max10overall; no answer/format resampling"
+}
