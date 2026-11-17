@@ -1,0 +1,54 @@
+{
+  "status": "PASS_MCP_RESPONSE_AND_SESSION_CPU",
+  "records": [
+    {
+      "case": "success",
+      "status": "completed",
+      "answer": "45",
+      "metadata_preserved": true
+    },
+    {
+      "case": "multi_turn_final_only_history",
+      "status": "PASS"
+    },
+    {
+      "case": "incomplete",
+      "status": "failed",
+      "error": "GLM response contract failed (RESPONSE_INCOMPLETE).",
+      "response_state": "incomplete"
+    },
+    {
+      "case": "missing",
+      "status": "failed",
+      "error": "GLM response contract failed (MISSING_FINAL_MESSAGE).",
+      "response_state": "invalid"
+    },
+    {
+      "case": "refusal",
+      "status": "failed",
+      "error": "GLM response contract failed (RESPONSE_REFUSAL).",
+      "response_state": "refused"
+    },
+    {
+      "case": "request_error",
+      "status": "failed",
+      "error": "GLM connection failed (ECONNRESET); check network, CA and gateway."
+    },
+    {
+      "case": "http_error",
+      "status": "failed",
+      "error": "GLM HTTP 401; response body omitted to protect credentials."
+    },
+    {
+      "case": "abort",
+      "status": "failed",
+      "error": "GLM response aborted (ECONNRESET); no automatic retry."
+    },
+    {
+      "case": "response_error",
+      "status": "failed",
+      "error": "GLM connection failed (ECONNRESET); check network, CA and gateway."
+    }
+  ],
+  "real_API_calls": 0
+}

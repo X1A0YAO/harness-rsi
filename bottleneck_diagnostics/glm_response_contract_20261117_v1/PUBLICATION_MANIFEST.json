@@ -1,0 +1,161 @@
+{
+  "scope": "Offline response contract repair and test evidence; no credentials; old server backup retained locally",
+  "files": [
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/AUDIT.json",
+      "bytes": 869,
+      "sha": "a8bdf6403f60c0d5f1b69fcb26789c37f9e31541",
+      "sha256": "5e7c19ce5daddf43304c8e5f4f0f8ed8ea5399ff60a123b58a7232bf59df218d"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/check_strict.log",
+      "bytes": 100,
+      "sha": "6f08bb637b7d3519171879c8c3905b3795f9d34b",
+      "sha256": "42869d2dac9bc44c9b061790456df3a995ccdcd7592a51031679069a219805bc"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/check_strict.py",
+      "bytes": 2034,
+      "sha": "e2b291e05cd98ee62fd47a25a6415b768771ff0f",
+      "sha256": "405c1b0af785817aa8534d935b79126af87a028cec00d4737a68a9a5b9c0de57"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/client-contract.mjs",
+      "bytes": 439,
+      "sha": "d494e0981be789a31994a93268d7ef4e9825de4b",
+      "sha256": "a131b2ac466784fe9369a1f76ad4e0ba7b899439a9c57ae4d5901a1282a73103"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/CPU_CLIENT_RESULTS.json",
+      "bytes": 163,
+      "sha": "060560df5158e8709a852078d029b6c77ca32f8f",
+      "sha256": "90150c6f418683c116893496c48dbac9f0bca582211ae93ca9d4158819e75579"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/CPU_CONTRACT_RESULTS.json",
+      "bytes": 896,
+      "sha": "6ead3ec9f59404c9ec1fd55fb46095c9e351cded",
+      "sha256": "2a0bb8dd12f6ec4ee337afb9e0e87cff7128a3e95d046ff4ebe9b41f00c938e8"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/CPU_MCP_RESULTS.json",
+      "bytes": 1394,
+      "sha": "f4c7dc4d35daf26e7b5a02972a62fa4db6676a49",
+      "sha256": "3e5276cc6c82d634ea457ba431064658f5b19916cb9a8b9adee64e02a1232d3d"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/finalize_v2.log",
+      "bytes": 73,
+      "sha": "d0d444d1d7250e0daa7606b21d567e260dac0e64",
+      "sha256": "f1f886c44489554ecd025a000e7543a855d505b5f99048700b961807dc4bbc6c"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/finalize_v2.py",
+      "bytes": 6810,
+      "sha": "357d1d5f9d962ee07422e4064a16c066dcc2caff",
+      "sha256": "0f1d8c7dd23e9449a00af894eb02996c360b7ef20727f651cc0b766883aefd77"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/finalize_windows_path_failure.log",
+      "bytes": 985,
+      "sha": "7ac36c3ae4ad78204bb170485037cb3d359fa607",
+      "sha256": "c206c6b4330d63a0d60e22973317ac74d1f9bddf6798e5d12b62b314c25e661b"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/finalize.log",
+      "bytes": 985,
+      "sha": "7ac36c3ae4ad78204bb170485037cb3d359fa607",
+      "sha256": "c206c6b4330d63a0d60e22973317ac74d1f9bddf6798e5d12b62b314c25e661b"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/finalize.py",
+      "bytes": 6747,
+      "sha": "e18ebd1db79fc46f2865476473648b722d011a24",
+      "sha256": "2c706dd81b705b025cb37048f47b25b60f40b63c97d5cf431a865ee770bc240f"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/original_test.log",
+      "bytes": 98,
+      "sha": "e901537ed650454f5d550c834cdaa2eabab6b84d",
+      "sha256": "97eba233dbc2885e81406e320b957a3f6b786d8a0859b652a4adc529a3dd4f61"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/publication_inventory.ps1",
+      "bytes": 1210,
+      "sha": "01f81a2ef77a2d0142a38a5516e7dc091e0efbdc",
+      "sha256": "b2ba2e38e15ee5a0d2eb0211ca73f64f078d5e6facf0d8b32ad641745eb2f44d"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/REPORT.md",
+      "bytes": 4938,
+      "sha": "7375158b3e759f411c6e9e519162d4aee4dc77de",
+      "sha256": "a0c27830402a87f6aa48732bd4764e4d350a7a1dddee56d0fd86074aa72852e3"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/RESPONSE_CONTRACT.md",
+      "bytes": 3248,
+      "sha": "f845d6199087eec62a138eb6942148d142f871e9",
+      "sha256": "2b8a47bb3a090f48f2813337b1aee6a5c2719c0f3c9f205957c7cac3e2de6733"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/responses-contract.mjs",
+      "bytes": 3173,
+      "sha": "86e2655d71174c85fd443eb710059cacaf1d5f0c",
+      "sha256": "eb5cbfd2fef9ed70523c7c97776ae9995a698b752e474426b06df64df2636f5c"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/SAVED_RESPONSE_REPLAY.json",
+      "bytes": 55640,
+      "sha": "85fbef8260aad0e84f89883b3c7bfc2499b56fc7",
+      "sha256": "4b22d76be0b7a16a540bea6816ef4a5b0635f6fb2a09622611f8c90c0f2894f9"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/server.after.mjs",
+      "bytes": 6403,
+      "sha": "71554bb24c07d475e5981328ac6d64f436e52b6f",
+      "sha256": "61054b4d7eb8e1afb018d914f57254bceb94c96c3b20dc1f77710731b029a7ec"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/STRICT_REPLAY_RESULTS.json",
+      "bytes": 1757,
+      "sha": "e5f732ec2c4efda36263297f70a036afb8e732f6",
+      "sha256": "c54a5a1485a14c8f37487751bd6ddd7228cd6eab24e7aef088f6744571077644"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/test_client.log",
+      "bytes": 66,
+      "sha": "4b5f2f73a1b4fc905fd9ee2c55acc143ea252a2b",
+      "sha256": "2aa37ba2704ed76571605fc29ced0b2368f420c8965469f907ec23e48e02aab1"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/test_client.mjs",
+      "bytes": 950,
+      "sha": "c487698965a9ee2fc083bd07fc5a2776ff0b3e28",
+      "sha256": "e815ad78f674b52505ef55df0721b1bcdaaae7e1566af648fb93398e26cd439f"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/test_contract.log",
+      "bytes": 61,
+      "sha": "26d61ea0bcd3e67fe7f09e04ec5c379654b27690",
+      "sha256": "1c72948992e6114fb744e99adca35f3d4c431e2a07619f010e576c6c0e26255e"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/test_contract.mjs",
+      "bytes": 5075,
+      "sha": "d16982d0e9275b2a0be2937fb75f3ef3fd0e253f",
+      "sha256": "f4efe00d706956ac023b8ad8950750875ce7ec25f462333cad2701b3aec4f0c9"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/test_mcp.log",
+      "bytes": 89,
+      "sha": "0a71d3d104fccdd77a08572d7d30c3f981afe8eb",
+      "sha256": "80928505ccd5275a1d9a330e405b6ee9f9445a7ab5eab67373d9ebb69136b279"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_response_contract_20261117_v1/test_mcp.mjs",
+      "bytes": 4165,
+      "sha": "0ae6bdca21623a864a560e4a6af4bfefaf35d998",
+      "sha256": "db3e7383f200c4dd0317129c74d8102571a3364384dde617a71edda8d0a55a6f"
+    }
+  ]
+}

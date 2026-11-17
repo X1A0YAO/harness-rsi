@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/glm_response_contract_20261117_v1/finalize.py", line 68, in <module>
+    if __name__=='__main__':main()
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/glm_response_contract_20261117_v1/finalize.py", line 13, in main
+    assert sha(bridge/n)==sha(local)
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/glm_response_contract_20261117_v1/finalize.py", line 5, in sha
+    def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+  File "/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/pathlib.py", line 1126, in read_bytes
+    with self.open(mode='rb') as f:
+  File "/home/lxy/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'C:/Users/64313/codex-glm-bridge/server.mjs'

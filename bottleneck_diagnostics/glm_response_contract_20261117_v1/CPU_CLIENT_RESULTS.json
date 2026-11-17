@@ -1,0 +1,7 @@
+{
+  "status": "PASS_CLIENT_CONTRACT_CPU",
+  "cases": 6,
+  "legacy_resident_bridge_rejected": true,
+  "mixed_top_level_output_ignored": true,
+  "new_API_calls": 0
+}

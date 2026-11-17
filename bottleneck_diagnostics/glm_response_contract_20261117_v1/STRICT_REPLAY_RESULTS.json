@@ -1,0 +1,69 @@
+{
+  "status": "PASS_ORIGINAL_STRICT_PARSER_OFFLINE_REPLAY",
+  "note": "New protocol offline diagnostic only; historical primary scores remain3/4 and4/4. No new experiment/improvement claim.",
+  "reviews": [
+    {
+      "task_id": "gsm8k/train/01330",
+      "harness": "BASE_BASE",
+      "answer_new_contract": "45",
+      "strict": true,
+      "correct": true
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "harness": "QUANTITIES_BASE",
+      "answer_new_contract": "45",
+      "strict": true,
+      "correct": true
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "harness": "BASE_BASE",
+      "answer_new_contract": "5",
+      "strict": true,
+      "correct": true
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "harness": "QUANTITIES_BASE",
+      "answer_new_contract": "5",
+      "strict": true,
+      "correct": true
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "harness": "BASE_BASE",
+      "answer_new_contract": "60",
+      "strict": true,
+      "correct": true
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "harness": "QUANTITIES_BASE",
+      "answer_new_contract": "60",
+      "strict": true,
+      "correct": true
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "harness": "BASE_BASE",
+      "answer_new_contract": "1",
+      "strict": true,
+      "correct": true
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "harness": "QUANTITIES_BASE",
+      "answer_new_contract": "1",
+      "strict": true,
+      "correct": true
+    }
+  ],
+  "new_protocol_offline_counts": {
+    "BASE_BASE": "4/4",
+    "QUANTITIES_BASE": "4/4"
+  },
+  "invalid_numeric_text_cases_rejected": 5,
+  "new_API_calls": 0,
+  "parser_sha256": "e0ef3f95df9116aac3f8b93f2ded2678f6f76028ba32e60576fdb0912083b4c1"
+}

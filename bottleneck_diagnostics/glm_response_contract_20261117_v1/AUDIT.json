@@ -1,0 +1,21 @@
+{
+  "status": "PASS_OFFLINE_GLM_RESPONSE_FIX_AUDIT",
+  "contract_fixture_cases": 25,
+  "saved_response_replays": 16,
+  "MCP_integration_cases": 9,
+  "client_cases": 6,
+  "old_strict_rejections_verified": 5,
+  "prior_manifest_files_unchanged": 112,
+  "historical_primary_scores_unchanged": true,
+  "live_API_calls": 0,
+  "Qwen_loads": 0,
+  "updates": 0,
+  "resident_MCP_processes_restarted": false,
+  "new_process_contract_verified_with_injected_transport": true,
+  "deployed_file_sha256": {
+    "server.mjs": "61054b4d7eb8e1afb018d914f57254bceb94c96c3b20dc1f77710731b029a7ec",
+    "responses-contract.mjs": "eb5cbfd2fef9ed70523c7c97776ae9995a698b752e474426b06df64df2636f5c"
+  },
+  "original_server_backup_sha256": "bfc66ef877be864f608ae8d3155d68bacfa6d83b2b2b594621fc7d13d9ad3071",
+  "parser_sha256": "e0ef3f95df9116aac3f8b93f2ded2678f6f76028ba32e60576fdb0912083b4c1"
+}
