@@ -1,0 +1,317 @@
+{
+  "scope": "New final-message contract live acceptance;16API requests; CPU fixture traces included; no credentials or historical changes",
+  "files": [
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/ANALYZE.log",
+      "bytes": 605,
+      "sha": "44c33f62e277283c9f0004603cae4569d1a29f07",
+      "sha256": "904903a0d309a1ca3d8e632483bccee24061a4b081e270af3bef5df1260593f7"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/AUDIT.json",
+      "bytes": 22689,
+      "sha": "54e1c761e4819a369831ab9c4f0f8803b2c300cc",
+      "sha256": "8996d3b6e0d94bc80ab6d7a3dbe3a53923c161c349005253930fb35eba58d61f"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/AUDIT_LIVE.log",
+      "bytes": 97,
+      "sha": "e882fdb4d686ef9d19cbe4444a5c4e7b092e1488",
+      "sha256": "93a62e5997d6a572f5f8c923c919d26f402321e206c99c5c25defad13247f6dd"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/CPU.log",
+      "bytes": 163,
+      "sha": "9d271796602499084ee464d9ff5fd6a528def306",
+      "sha256": "81b170ab943991b311b13f890b604739de8b9785ae038799f8b4d99f4fb28aa2"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/CPU_RESULTS.json",
+      "bytes": 1444,
+      "sha": "17c635f60ec1dc406a8ea2fa752a630be8fdad63",
+      "sha256": "291ca9dedab372224aae89a28addcc4c251f7c3b0942553249b982a8e041ed8e"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/CPU_SCORE.log",
+      "bytes": 84,
+      "sha": "21a9c21b3152099c3b15f2ec9d25594bb9b93631",
+      "sha256": "18dca3ca0af72b0bd3f99f3683d6cb00997845c61a4890e240ece104187d3e26"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/CPU_SCORE_RESULTS.json",
+      "bytes": 194,
+      "sha": "3fdcd85482e7f5029ab130fb7e1252c276b233af",
+      "sha256": "61c79ea1bcce98f5f0e62b9fc48fd824b19fd38b1ad8fe74679ff7ef26607329"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/EVENTS.jsonl",
+      "bytes": 18181,
+      "sha": "97509372e4f4ae9632982f692e0cce9aa96052ed",
+      "sha256": "6ff3e2d0056c8c85bcaa3619ba89041af9f2435faf2cd67be05a7c315cf2e213"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/EXPERIMENT_RLOO_REPORT.md",
+      "bytes": 5851,
+      "sha": "20fa5710952c07e421186194112537209a4d5522",
+      "sha256": "d56d724f68bd8446f935672ddb6e7c8b5a0cc1783504c29538403734989391e0"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/FINALIZE.log",
+      "bytes": 107,
+      "sha": "65680fef893b4ac26f715294b6744f7531cb4246",
+      "sha256": "b034e963453b5a5743136c6f0cb99465d6c18e0c15cbfb72543cfc25a0a43991"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/INITIALIZE.json",
+      "bytes": 160,
+      "sha": "dc55ffc12e1e8448665c982c84e726008b1d8650",
+      "sha256": "de4ecc69fa16e57c7bd64c151a8abf6c44ce2516b80705186d8506ab72f13dc6"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/LIVE_INTERFACE_AUDIT.json",
+      "bytes": 264,
+      "sha": "961e830100fd744e7c57366498d4bb7ef3bb4e7f",
+      "sha256": "19a6fade24e072a96da7af1901707191151a05bab00261e79bdb5637da8da50b"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/NEXT_PILOT.md",
+      "bytes": 2266,
+      "sha": "903d0d0d10283d57f679bc7e39bc9613ea58e03a",
+      "sha256": "d3b5fdfc12a18917c352053e6680a01c47541e786936453ce2e02f1a8b8383b9"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/PLAN.md",
+      "bytes": 2156,
+      "sha": "5a6f03c7a490e718dfc78ea473165d334bc8d3fd",
+      "sha256": "e0f1dec83111ff9c024c718812b40693c3c5fc92e6444ba23f3e42793334eea6"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/RESPONSES.jsonl",
+      "bytes": 57521,
+      "sha": "73b45ef58da484bc95bdbc8c83a831d50d5a7604",
+      "sha256": "2727cddd7a61acce092149444c08f5c0274326e48281ec8e4a251de025324d10"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/RESULTS.json",
+      "bytes": 6425,
+      "sha": "8ff192b89fb05803c1997acdfbc512ed96a7e052",
+      "sha256": "5613b1713df6375197bd86f0907a50260db17b112c4a59a82b196b0f3cb8ecd3"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/RUN.log",
+      "bytes": 214,
+      "sha": "e5cad7babbe72c766d4083bbb748b1a338e29533",
+      "sha256": "5089ed5983af215691ceeeb78c09386f08642f4c2d789fdebc6e218080a89b55"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/RUN_PLAN.json",
+      "bytes": 2040,
+      "sha": "18e126726aaafad72d8f2542b6ae50dbdd9e712a",
+      "sha256": "a4c11e0fff4853e0144384ac0c385d5c7d02a7b3cbc228bd664ca32e90a5cee6"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/RUN_STATUS.json",
+      "bytes": 262,
+      "sha": "40750def5bb1072c8740980907c0e29196cb3d30",
+      "sha256": "180f3dba2c6be8d2a3160e616341cabb5ab99d5156094bd046838bfe2871f4c3"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/TRANSPORT.jsonl",
+      "bytes": 14490,
+      "sha": "024e48478b6ea383a2761a92153014ba09f4dad0",
+      "sha256": "22663e51efea74d6f1deb687b19a2769af817c417d48607a5cf4be06dee06038"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/analyze.py",
+      "bytes": 6718,
+      "sha": "589e0e1ad499a4312e705378f8d1e89726b715b6",
+      "sha256": "5561f06e08ca252635a8ce6c89fb92b9fbb5edf5bf316b9a64d48bbfb8d1f4c0"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/audit_live.mjs",
+      "bytes": 1953,
+      "sha": "1e86ee016a1fd6be78229738edadb24418603a4d",
+      "sha256": "2f3af763c457eb62a90b73bb9045c6cdee65eccc1f3b2b6fb3287158e32f76b4"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_incomplete/EVENTS.jsonl",
+      "bytes": 775,
+      "sha": "64c118c0272a0fc6b4ccdfd2595f5ee4c5fcf975",
+      "sha256": "82b7daac3cc9645d64bd54b68b2e83f46c35d79e325e8b054e54c3e6435b7942"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_incomplete/INITIALIZE.json",
+      "bytes": 160,
+      "sha": "dc55ffc12e1e8448665c982c84e726008b1d8650",
+      "sha256": "de4ecc69fa16e57c7bd64c151a8abf6c44ce2516b80705186d8506ab72f13dc6"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_incomplete/RESPONSES.jsonl",
+      "bytes": 1107,
+      "sha": "c986ef25931a396f02885410fb9d68c9ccaa96cd",
+      "sha256": "18a8570eb53f379cb988c95d3908e24e344db5f1000ee855fe2fff5c6dd388de"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_incomplete/RESULTS.json",
+      "bytes": 1845,
+      "sha": "2a5f05ac87cbc9400eafa51ca0534d3bcb568969",
+      "sha256": "338a3baa9ebc8c4ce9585a103a947b2698fa506dbc5b26a0cd7cf87611da4b11"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_incomplete/RUN_PLAN.json",
+      "bytes": 2003,
+      "sha": "bf2200d05c33c1ed298eef2ae190e034719835cb",
+      "sha256": "ad1d0e06de1059e6da1131649979f812a9c91d5267321e80ee4ecaef2339e27a"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_incomplete/RUN_STATUS.json",
+      "bytes": 278,
+      "sha": "205a4e88124a0fc373998fca347f3ec70bb64cc5",
+      "sha256": "fcfb48cff9ce4539260a5482d7799b48e37d0ea5361eb54a236bd6959e9ceb37"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_network/EVENTS.jsonl",
+      "bytes": 773,
+      "sha": "d23abdedd604ef8fc49c22eb804356573acc6f4b",
+      "sha256": "60278f38fddb5b2f722557015b302f23e48e9ac6e9b65c743c6e552dbbcb97b0"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_network/INITIALIZE.json",
+      "bytes": 160,
+      "sha": "dc55ffc12e1e8448665c982c84e726008b1d8650",
+      "sha256": "de4ecc69fa16e57c7bd64c151a8abf6c44ce2516b80705186d8506ab72f13dc6"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_network/RESPONSES.jsonl",
+      "bytes": 284,
+      "sha": "b63cdc37ad8d7dc3860c6d0dcab2fba6da90659c",
+      "sha256": "da168230976c634bd67cc8f72a6364022b05f705cb1ae1abc705a67db55b1bd5"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_network/RESULTS.json",
+      "bytes": 1841,
+      "sha": "e6ca9b224d91213240aff677b15e790ff4e115c1",
+      "sha256": "b292f94b0d75968cd7bf08cb7f16b47e94c51878cf1ca50fdbc598a1ad3ae238"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_network/RUN_PLAN.json",
+      "bytes": 2000,
+      "sha": "4781d37e61afe7a2d1ad058431b1bd3aa3041536",
+      "sha256": "a57e4c1d1bacd6b98d14804c26bf021b0bdaa91128b8c94a283b19a736f8effd"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_network/RUN_STATUS.json",
+      "bytes": 273,
+      "sha": "565860331c25791bfb32d890728cab5834c0ec5a",
+      "sha256": "8b24efe19d73bbc83dfd7632be399fcd1c5a9e9375a80b68795dda1e3449fe3f"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_success/EVENTS.jsonl",
+      "bytes": 16419,
+      "sha": "19c254bab26272168d7be434e4165b30734e81c7",
+      "sha256": "e05ab2bb7943b0efd46c51ba0df97602c7f2c8098b14eea5b79ac1d3289cc08b"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_success/INITIALIZE.json",
+      "bytes": 160,
+      "sha": "dc55ffc12e1e8448665c982c84e726008b1d8650",
+      "sha256": "de4ecc69fa16e57c7bd64c151a8abf6c44ce2516b80705186d8506ab72f13dc6"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_success/RESPONSES.jsonl",
+      "bytes": 17354,
+      "sha": "bfc33c96a44a0a210241fb7b93644f7c0acbf35c",
+      "sha256": "52687b0a4ebe6da25b32281c57f59e4e5103a5a793744caa23dc3727a021f934"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_success/RESULTS.json",
+      "bytes": 6460,
+      "sha": "17f213bce633c0ff17b53687975a0c5e0227c825",
+      "sha256": "c6eedea3fe471307dc3e31bc7315bff429ff536cdecc7e9ff310e95122be47e5"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_success/RUN_PLAN.json",
+      "bytes": 2000,
+      "sha": "248ca4d4178ef4d66b771eb6179953e8279b45ba",
+      "sha256": "d9ca28d3fc01474e5ec0f7aa0a73f4200e7cf8cf040411d6e7e2a99a5a94d3a4"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_success/RUN_STATUS.json",
+      "bytes": 263,
+      "sha": "c6ab0eedd410dde11de6c283daa78e82a864fb6b",
+      "sha256": "9ffc211caede1a82116a65573d8d14f182573c3839c15393c6e0a5d8cfb7b0c1"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_wrong_format/EVENTS.jsonl",
+      "bytes": 16483,
+      "sha": "b759ebacde24795938ef031cf84392f0bfc173f8",
+      "sha256": "cfc23b3481c469612bda0d62a3d2a52a0f9f9b535e11988707188063a6c800eb"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_wrong_format/INITIALIZE.json",
+      "bytes": 160,
+      "sha": "dc55ffc12e1e8448665c982c84e726008b1d8650",
+      "sha256": "de4ecc69fa16e57c7bd64c151a8abf6c44ce2516b80705186d8506ab72f13dc6"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_wrong_format/RESPONSES.jsonl",
+      "bytes": 17866,
+      "sha": "0c6f1ab1e5df55582efa0e36c5e34ca42797a80c",
+      "sha256": "f1d762da3e2f7a0e7e381412d164d1b6e7297107759a9752cff5c6e76d309726"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_wrong_format/RESULTS.json",
+      "bytes": 6676,
+      "sha": "5eba4364d8f932b38abdec42040c21fa549dc8dc",
+      "sha256": "9b85fa5fa6f598d15547f86747baf7bfd12ee02e327fa8163b899ac5e5e35ecc"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_wrong_format/RUN_PLAN.json",
+      "bytes": 2005,
+      "sha": "353e406d12bf27703ed7aec8242b753721b42021",
+      "sha256": "fd52e5e6a53a8ecfac06479eef47462679c83c9054d80f4175c869d37748e3bc"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/cpu_wrong_format/RUN_STATUS.json",
+      "bytes": 270,
+      "sha": "e8d4a86f3122e5c1071d049affc81f935c56aa6e",
+      "sha256": "a35b308fc5b97ad4adcfc57e58f62d9f9255c571c50832f851046765d157a417"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/finalize.py",
+      "bytes": 8730,
+      "sha": "f48793326f9e86fc84a1b306181b212fb86eb9e2",
+      "sha256": "d15075ead9f852e62c808a248d020a0e1c7c45c92e8f54f9fe18829a8f7a2d4f"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/protocol.mjs",
+      "bytes": 1142,
+      "sha": "b14fea652cace465212267dd8725b10df61a02b3",
+      "sha256": "ea736bc2e47239a747c727d4f27f6888ed99829b389521b9f7550880e6fa85f5"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/publication_inventory.py",
+      "bytes": 1049,
+      "sha": "c7a3e5a46366f2a874f508ab4ca6fd28b9ca5aa0",
+      "sha256": "61c8d210cea2aff9a3f2482ee0abf0ffa0effdc9541502fdd88af396ced43f79"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/run.mjs",
+      "bytes": 6365,
+      "sha": "145b6fb567f577605a859792e37bbd9ba3a0471c",
+      "sha256": "fe87c9c02eacdb7498705e7e49096dff0a915f959a1b2520b2d872cf70d9cb12"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/test_cpu.mjs",
+      "bytes": 2406,
+      "sha": "e21d258137da2437e20c2f3831f26415171991ee",
+      "sha256": "35c62b8f4cadf4395f4e501fa719cd8b37332868c6f4625742da1aecc5a04ed3"
+    },
+    {
+      "path": "bottleneck_diagnostics/glm_executor_contract_live_20261117_v1/worker.mjs",
+      "bytes": 2613,
+      "sha": "072a06e5dd7648264667553520a60d6da15a93f3",
+      "sha256": "9719a3203dfe592689fc147c0721ef6a86c7cd763a23996a3a526f56a2cdc942"
+    }
+  ]
+}

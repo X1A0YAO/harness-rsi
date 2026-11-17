@@ -1,0 +1,58 @@
+{
+  "status": "RESPONSE_INCOMPLETE",
+  "API_calls": 0,
+  "recorded_responses": 1,
+  "completed_responses": 0,
+  "completed_pipelines": 0,
+  "planned_pipelines": 8,
+  "updates": 0,
+  "local_model_loads": 0,
+  "retry_count": 0,
+  "conditions": {
+    "BASE_BASE": {
+      "correct": 0,
+      "strict_valid": 0,
+      "completed_reviews": 0,
+      "planned_tasks": 4,
+      "missing_reviews": 4,
+      "success_rate": null,
+      "Wilson_95_interval_descriptive": null
+    },
+    "QUANTITIES_BASE": {
+      "correct": 0,
+      "strict_valid": 0,
+      "completed_reviews": 0,
+      "planned_tasks": 4,
+      "missing_reviews": 4,
+      "success_rate": null,
+      "Wilson_95_interval_descriptive": null
+    }
+  },
+  "paired_tasks": 0,
+  "paired": [],
+  "rescues": 0,
+  "regressions": 0,
+  "paired_net_change": null,
+  "exact_McNemar_p_descriptive": null,
+  "reviews": [],
+  "usage": {
+    "input_tokens": 10,
+    "output_tokens": 5,
+    "total_tokens": 15
+  },
+  "responses_with_usage": 1,
+  "usage_missing_for_attempts": 0,
+  "responses_with_separate_reasoning": 1,
+  "seconds": 0.077,
+  "cleanup_confirmed": true,
+  "interface_acceptance": false,
+  "monetary_cost": null,
+  "limitations": [
+    "Four previously used development tasks; no independent generalization or population significance claim",
+    "One service realization per task and condition; Executor variance not estimable",
+    "No controlled service decoding seed or temperature; model alias not frozen weight revision",
+    "Research reviewer system and textual roles;4096 output budget; not cost-matched to Qwen",
+    "Final-only draft also changes review input compared with old mixed extraction; cannot attribute cross-run changes solely to final review extraction",
+    "No random patch, new Proposer sample, RLOO or GRPO training comparison in this interface validation"
+  ]
+}

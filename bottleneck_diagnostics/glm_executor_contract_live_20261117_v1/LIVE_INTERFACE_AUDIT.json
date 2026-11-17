@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "new_process_version": "1.1.0",
+  "response_contract_valid": 16,
+  "exact_raw_response_contract_replays": 16,
+  "exact_prompt_matches": 16,
+  "HTTP200_valid_TLS_model_matches": 16,
+  "additional_API_calls": 0,
+  "cleanup_confirmed": true
+}

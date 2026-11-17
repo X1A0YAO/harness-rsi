@@ -1,0 +1,44 @@
+{
+  "started": "2026-11-17T08:47:40.394Z",
+  "max_calls": 16,
+  "wall_seconds": 900,
+  "call_deadline_seconds": 195,
+  "retries": 0,
+  "updates": 0,
+  "local_model_loads": 0,
+  "fixture": null,
+  "tasks": [
+    {
+      "gold": "45",
+      "id": "gsm8k/train/01330",
+      "question": "Sara is 6 inches taller than her brother Joe. Joe is 3 inches taller than his friend Roy. If Roy is 36 inches tall, how tall is Sara?"
+    },
+    {
+      "gold": "5",
+      "id": "gsm8k/train/01438",
+      "question": "Bobby made a big batch of soup weighing 80 kg. Each day the batch gets reduced by half. How many kg will it reach on the fourth day after he made the soup?"
+    },
+    {
+      "gold": "60",
+      "id": "gsm8k/train/03497",
+      "question": "Emma can run all-around two arenas in 20 hours. If it takes Fernando twice as long to run his course, what's the total time it takes both of them to run all around the two arenas?"
+    },
+    {
+      "gold": "1",
+      "id": "gsm8k/train/03610",
+      "question": "Four people in a law firm are planning a party. Mary will buy a platter of pasta for $20 and a loaf of bread for $2. Elle and Andrea will split the cost for buying 4 cans of soda which cost $1.50 each, and chicken wings for $10. Joe will buy a cake that costs $5. How much more will Mary spend than the rest of the firm put together?"
+    }
+  ],
+  "conditions": [
+    "BASE_BASE",
+    "QUANTITIES_BASE"
+  ],
+  "source_sha256": {
+    "server.mjs": "61054b4d7eb8e1afb018d914f57254bceb94c96c3b20dc1f77710731b029a7ec",
+    "responses-contract.mjs": "eb5cbfd2fef9ed70523c7c97776ae9995a698b752e474426b06df64df2636f5c"
+  },
+  "parser_sha256": "e0ef3f95df9116aac3f8b93f2ded2678f6f76028ba32e60576fdb0912083b4c1",
+  "proposer": "Saved QUANTITIES_BASE selection; no new inference",
+  "protocol": "bridge1.1.0; final-message contract; unchanged strict parser and rendered prompts; max_output_tokens4096; no controllable decoding seed",
+  "API_authorization": "existing lab GLM authorization, current user continuation;16 requests maximum"
+}

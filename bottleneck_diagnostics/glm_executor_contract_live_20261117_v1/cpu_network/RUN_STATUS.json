@@ -1,0 +1,14 @@
+{
+  "status": "TRANSPORT_FAILURE",
+  "calls": 1,
+  "seconds": 0.081,
+  "API_calls": 0,
+  "fixture": "network",
+  "cleanup_confirmed": true,
+  "child_exit_code": null,
+  "cleanup_ms": 7,
+  "updates": 0,
+  "local_model_loads": 0,
+  "retries": 0,
+  "bridge_unchanged": true
+}

@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "all_fixtures_scored": true,
+  "transport_missing_not_zero": true,
+  "format_failure_not_correct": true,
+  "unchanged_strict_rejects_mixed_text": true,
+  "API_calls": 0
+}

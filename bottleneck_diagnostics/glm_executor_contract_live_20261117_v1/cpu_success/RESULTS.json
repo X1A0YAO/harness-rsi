@@ -1,0 +1,254 @@
+{
+  "status": "COMPLETE",
+  "API_calls": 0,
+  "recorded_responses": 16,
+  "completed_responses": 16,
+  "completed_pipelines": 8,
+  "planned_pipelines": 8,
+  "updates": 0,
+  "local_model_loads": 0,
+  "retry_count": 0,
+  "conditions": {
+    "BASE_BASE": {
+      "correct": 1,
+      "strict_valid": 4,
+      "completed_reviews": 4,
+      "planned_tasks": 4,
+      "missing_reviews": 0,
+      "success_rate": 0.25,
+      "Wilson_95_interval_descriptive": [
+        0.04558726080970055,
+        0.6993581574175981
+      ]
+    },
+    "QUANTITIES_BASE": {
+      "correct": 1,
+      "strict_valid": 4,
+      "completed_reviews": 4,
+      "planned_tasks": 4,
+      "missing_reviews": 0,
+      "success_rate": 0.25,
+      "Wilson_95_interval_descriptive": [
+        0.04558726080970055,
+        0.6993581574175981
+      ]
+    }
+  },
+  "paired_tasks": 4,
+  "paired": [
+    {
+      "task_id": "gsm8k/train/01330",
+      "BASE_correct": 1,
+      "QUANTITIES_correct": 1,
+      "BASE_final": "45",
+      "QUANTITIES_final": "45",
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "BASE_correct": 0,
+      "QUANTITIES_correct": 0,
+      "BASE_final": "45",
+      "QUANTITIES_final": "45",
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "BASE_correct": 0,
+      "QUANTITIES_correct": 0,
+      "BASE_final": "45",
+      "QUANTITIES_final": "45",
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "BASE_correct": 0,
+      "QUANTITIES_correct": 0,
+      "BASE_final": "45",
+      "QUANTITIES_final": "45",
+      "rescue": 0,
+      "regression": 0
+    }
+  ],
+  "rescues": 0,
+  "regressions": 0,
+  "paired_net_change": 0.0,
+  "exact_McNemar_p_descriptive": 1,
+  "reviews": [
+    {
+      "task_id": "gsm8k/train/01330",
+      "harness": "BASE_BASE",
+      "response_contract_valid": true,
+      "strict_valid": true,
+      "correct": true,
+      "final_answer": "45",
+      "packet": {
+        "accepted": true,
+        "reason": "STRICT_VALUE",
+        "value": "45",
+        "rendered": "#### 45"
+      },
+      "metric": {
+        "format_valid": true,
+        "numeric_correct": true,
+        "prediction": "45"
+      }
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "harness": "QUANTITIES_BASE",
+      "response_contract_valid": true,
+      "strict_valid": true,
+      "correct": true,
+      "final_answer": "45",
+      "packet": {
+        "accepted": true,
+        "reason": "STRICT_VALUE",
+        "value": "45",
+        "rendered": "#### 45"
+      },
+      "metric": {
+        "format_valid": true,
+        "numeric_correct": true,
+        "prediction": "45"
+      }
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "harness": "BASE_BASE",
+      "response_contract_valid": true,
+      "strict_valid": true,
+      "correct": false,
+      "final_answer": "45",
+      "packet": {
+        "accepted": true,
+        "reason": "STRICT_VALUE",
+        "value": "45",
+        "rendered": "#### 45"
+      },
+      "metric": {
+        "format_valid": true,
+        "numeric_correct": false,
+        "prediction": "45"
+      }
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "harness": "QUANTITIES_BASE",
+      "response_contract_valid": true,
+      "strict_valid": true,
+      "correct": false,
+      "final_answer": "45",
+      "packet": {
+        "accepted": true,
+        "reason": "STRICT_VALUE",
+        "value": "45",
+        "rendered": "#### 45"
+      },
+      "metric": {
+        "format_valid": true,
+        "numeric_correct": false,
+        "prediction": "45"
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "harness": "BASE_BASE",
+      "response_contract_valid": true,
+      "strict_valid": true,
+      "correct": false,
+      "final_answer": "45",
+      "packet": {
+        "accepted": true,
+        "reason": "STRICT_VALUE",
+        "value": "45",
+        "rendered": "#### 45"
+      },
+      "metric": {
+        "format_valid": true,
+        "numeric_correct": false,
+        "prediction": "45"
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "harness": "QUANTITIES_BASE",
+      "response_contract_valid": true,
+      "strict_valid": true,
+      "correct": false,
+      "final_answer": "45",
+      "packet": {
+        "accepted": true,
+        "reason": "STRICT_VALUE",
+        "value": "45",
+        "rendered": "#### 45"
+      },
+      "metric": {
+        "format_valid": true,
+        "numeric_correct": false,
+        "prediction": "45"
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "harness": "BASE_BASE",
+      "response_contract_valid": true,
+      "strict_valid": true,
+      "correct": false,
+      "final_answer": "45",
+      "packet": {
+        "accepted": true,
+        "reason": "STRICT_VALUE",
+        "value": "45",
+        "rendered": "#### 45"
+      },
+      "metric": {
+        "format_valid": true,
+        "numeric_correct": false,
+        "prediction": "45"
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "harness": "QUANTITIES_BASE",
+      "response_contract_valid": true,
+      "strict_valid": true,
+      "correct": false,
+      "final_answer": "45",
+      "packet": {
+        "accepted": true,
+        "reason": "STRICT_VALUE",
+        "value": "45",
+        "rendered": "#### 45"
+      },
+      "metric": {
+        "format_valid": true,
+        "numeric_correct": false,
+        "prediction": "45"
+      }
+    }
+  ],
+  "usage": {
+    "input_tokens": 160,
+    "output_tokens": 80,
+    "total_tokens": 240
+  },
+  "responses_with_usage": 16,
+  "usage_missing_for_attempts": 0,
+  "responses_with_separate_reasoning": 16,
+  "seconds": 0.1,
+  "cleanup_confirmed": true,
+  "interface_acceptance": true,
+  "monetary_cost": null,
+  "limitations": [
+    "Four previously used development tasks; no independent generalization or population significance claim",
+    "One service realization per task and condition; Executor variance not estimable",
+    "No controlled service decoding seed or temperature; model alias not frozen weight revision",
+    "Research reviewer system and textual roles;4096 output budget; not cost-matched to Qwen",
+    "Final-only draft also changes review input compared with old mixed extraction; cannot attribute cross-run changes solely to final review extraction",
+    "No random patch, new Proposer sample, RLOO or GRPO training comparison in this interface validation"
+  ]
+}
