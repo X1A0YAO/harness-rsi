@@ -1,0 +1,4 @@
+import https from 'node:https';import fs from 'node:fs';
+const configs=[{name:'default'},{name:'TLS12',minVersion:'TLSv1.2',maxVersion:'TLSv1.2'},{name:'TLS13',minVersion:'TLSv1.3',maxVersion:'TLSv1.3'},{name:'X25519',ecdhCurve:'X25519'},{name:'noSNI',servername:''}];
+for(const conf of configs){const {name,...opts}=conf;const row=await new Promise(resolve=>{let finished=false;const start=Date.now();const done=r=>{if(!finished){finished=true;resolve({name,at:new Date().toISOString(),ms:Date.now()-start,...r});}};const req=https.get('https://139.196.237.45.nip.io:9443/v1/models',{...opts,agent:false,timeout:10000},res=>{res.resume();res.on('end',()=>done({status:res.statusCode}));});req.on('error',e=>done({code:e.code||'UNKNOWN'}));req.on('timeout',()=>req.destroy(Object.assign(new Error('timeout'),{code:'LOCAL_TIMEOUT'})));});fs.appendFileSync(new URL('./tls_matrix.jsonl',import.meta.url),JSON.stringify(row)+'\n');console.log(JSON.stringify(row));}
+

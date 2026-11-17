@@ -1,0 +1,20 @@
+{
+  "task_calls": 1,
+  "completed_task_calls": 0,
+  "completed_pipelines": 0,
+  "gate_successes": 6,
+  "gate_usage_total_tokens": 420,
+  "task_accuracy": null,
+  "paired_harness_delta": null,
+  "updates": 0,
+  "proposer_loads": 0,
+  "rows": [
+    {
+      "task_id": "gsm8k/train/01330",
+      "harness": "BASE_BASE",
+      "stage": "draft",
+      "status": "failed",
+      "error": "GLM connection failed (ECONNRESET); check network, CA and gateway."
+    }
+  ]
+}

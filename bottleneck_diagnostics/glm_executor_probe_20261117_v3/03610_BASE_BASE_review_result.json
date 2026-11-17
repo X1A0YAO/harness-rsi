@@ -1,0 +1,21 @@
+{
+  "task_id": "gsm8k/train/03610",
+  "harness": "BASE_BASE",
+  "stage": "review",
+  "result": {
+    "id": "61b228de-9219-45df-94a1-bb19686d51a6",
+    "status": "completed",
+    "turn": 1,
+    "answer": "1",
+    "error": null
+  },
+  "raw": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"61b228de-9219-45df-94a1-bb19686d51a6\",\"status\":\"completed\",\"turn\":1,\"answer\":\"1\",\"error\":null}"
+      }
+    ]
+  },
+  "elapsed_ms": 5756
+}

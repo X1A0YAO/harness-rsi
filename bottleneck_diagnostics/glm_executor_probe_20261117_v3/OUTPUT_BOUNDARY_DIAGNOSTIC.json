@@ -1,0 +1,74 @@
+[
+  {
+    "task_id": "gsm8k/train/01330",
+    "harness": "BASE_BASE",
+    "primary_bridge_text": "Simple. 45.\n45",
+    "primary_strict": false,
+    "service_final_message_text": "45",
+    "reasoning_text_separately_present": true,
+    "not_used_to_replace_primary_score": true
+  },
+  {
+    "task_id": "gsm8k/train/01330",
+    "harness": "QUANTITIES_BASE",
+    "primary_bridge_text": "45",
+    "primary_strict": true,
+    "service_final_message_text": "45",
+    "reasoning_text_separately_present": false,
+    "not_used_to_replace_primary_score": true
+  },
+  {
+    "task_id": "gsm8k/train/01438",
+    "harness": "BASE_BASE",
+    "primary_bridge_text": "5",
+    "primary_strict": true,
+    "service_final_message_text": "5",
+    "reasoning_text_separately_present": false,
+    "not_used_to_replace_primary_score": true
+  },
+  {
+    "task_id": "gsm8k/train/01438",
+    "harness": "QUANTITIES_BASE",
+    "primary_bridge_text": "5",
+    "primary_strict": true,
+    "service_final_message_text": "5",
+    "reasoning_text_separately_present": false,
+    "not_used_to_replace_primary_score": true
+  },
+  {
+    "task_id": "gsm8k/train/03497",
+    "harness": "BASE_BASE",
+    "primary_bridge_text": "60",
+    "primary_strict": true,
+    "service_final_message_text": "60",
+    "reasoning_text_separately_present": false,
+    "not_used_to_replace_primary_score": true
+  },
+  {
+    "task_id": "gsm8k/train/03497",
+    "harness": "QUANTITIES_BASE",
+    "primary_bridge_text": "60",
+    "primary_strict": true,
+    "service_final_message_text": "60",
+    "reasoning_text_separately_present": false,
+    "not_used_to_replace_primary_score": true
+  },
+  {
+    "task_id": "gsm8k/train/03610",
+    "harness": "BASE_BASE",
+    "primary_bridge_text": "1",
+    "primary_strict": true,
+    "service_final_message_text": "1",
+    "reasoning_text_separately_present": false,
+    "not_used_to_replace_primary_score": true
+  },
+  {
+    "task_id": "gsm8k/train/03610",
+    "harness": "QUANTITIES_BASE",
+    "primary_bridge_text": "1",
+    "primary_strict": true,
+    "service_final_message_text": "1",
+    "reasoning_text_separately_present": false,
+    "not_used_to_replace_primary_score": true
+  }
+]

@@ -1,0 +1,477 @@
+{
+  "created": "2026-11-17T06:32:23.330Z",
+  "status": "PRE_REGISTERED_BEFORE_GLM_CALLS",
+  "requested_model": "glm-5.3",
+  "model_identity_limit": "bridge default; gateway-resolved model/version and usage not returned by MCP",
+  "authorization": "User explicitly allows existing lab GLM API quota; fees not constrained",
+  "max_calls": 16,
+  "max_retries": 0,
+  "updates": 0,
+  "local_model_loads": 0,
+  "design": "4 previously used development tasks x BASE_BASE and saved Qwen3-1.7B QUANTITIES_BASE x draft/review; fixed replay, not fresh proposer adaptation",
+  "limitations": [
+    "research-reviewer system wrapper remains",
+    "4096 output-token cap per call, greedy/seed unavailable",
+    "review examples serialized in user message instead of native chat roles",
+    "not matched inference cost against historical Qwen",
+    "no independent generalization estimate"
+  ],
+  "tasks": [
+    {
+      "gold": "45",
+      "id": "gsm8k/train/01330",
+      "question": "Sara is 6 inches taller than her brother Joe. Joe is 3 inches taller than his friend Roy. If Roy is 36 inches tall, how tall is Sara?"
+    },
+    {
+      "gold": "5",
+      "id": "gsm8k/train/01438",
+      "question": "Bobby made a big batch of soup weighing 80 kg. Each day the batch gets reduced by half. How many kg will it reach on the fourth day after he made the soup?"
+    },
+    {
+      "gold": "60",
+      "id": "gsm8k/train/03497",
+      "question": "Emma can run all-around two arenas in 20 hours. If it takes Fernando twice as long to run his course, what's the total time it takes both of them to run all around the two arenas?"
+    },
+    {
+      "gold": "1",
+      "id": "gsm8k/train/03610",
+      "question": "Four people in a law firm are planning a party. Mary will buy a platter of pasta for $20 and a loaf of bread for $2. Elle and Andrea will split the cost for buying 4 cans of soda which cost $1.50 each, and chicken wings for $10. Joe will buy a cake that costs $5. How much more will Mary spend than the rest of the firm put together?"
+    }
+  ],
+  "prior": [
+    {
+      "score": {
+        "strict": true,
+        "correct": true,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "45",
+          "rendered": "#### 45"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": true,
+          "prediction": "45"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_BASE",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/01330",
+      "answer": "45",
+      "file": "pipeline_000.json"
+    },
+    {
+      "score": {
+        "strict": true,
+        "correct": false,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "10",
+          "rendered": "#### 10"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": false,
+          "prediction": "10"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_BASE",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/01438",
+      "answer": "10",
+      "file": "pipeline_005.json"
+    },
+    {
+      "score": {
+        "strict": true,
+        "correct": true,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "60",
+          "rendered": "#### 60"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": true,
+          "prediction": "60"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_BASE",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/03497",
+      "answer": "60",
+      "file": "pipeline_006.json"
+    },
+    {
+      "score": {
+        "strict": true,
+        "correct": false,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "42",
+          "rendered": "#### 42"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": false,
+          "prediction": "42"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_BASE",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/03610",
+      "answer": "42",
+      "file": "pipeline_007.json"
+    },
+    {
+      "score": {
+        "strict": true,
+        "correct": true,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "60",
+          "rendered": "#### 60"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": true,
+          "prediction": "60"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_BASE",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/03497",
+      "answer": "60",
+      "file": "pipeline_020.json"
+    },
+    {
+      "score": {
+        "strict": true,
+        "correct": false,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "10",
+          "rendered": "#### 10"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": false,
+          "prediction": "10"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_BASE",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/01438",
+      "answer": "10",
+      "file": "pipeline_021.json"
+    },
+    {
+      "score": {
+        "strict": true,
+        "correct": false,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "42",
+          "rendered": "#### 42"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": false,
+          "prediction": "42"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_BASE",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/03610",
+      "answer": "42",
+      "file": "pipeline_028.json"
+    },
+    {
+      "score": {
+        "strict": true,
+        "correct": true,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "45",
+          "rendered": "#### 45"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": true,
+          "prediction": "45"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_BASE",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/01330",
+      "answer": "45",
+      "file": "pipeline_029.json"
+    },
+    {
+      "score": {
+        "strict": true,
+        "correct": true,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "60",
+          "rendered": "#### 60"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": true,
+          "prediction": "60"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_QUANTITIES",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/03497",
+      "answer": "60",
+      "file": "pipeline_038.json"
+    },
+    {
+      "score": {
+        "strict": true,
+        "correct": false,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "10",
+          "rendered": "#### 10"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": false,
+          "prediction": "10"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_QUANTITIES",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/01438",
+      "answer": "10",
+      "file": "pipeline_039.json"
+    },
+    {
+      "score": {
+        "strict": true,
+        "correct": false,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "42",
+          "rendered": "#### 42"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": false,
+          "prediction": "42"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_BASE",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/03610",
+      "answer": "42",
+      "file": "pipeline_044.json"
+    },
+    {
+      "score": {
+        "strict": true,
+        "correct": true,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "45",
+          "rendered": "#### 45"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": true,
+          "prediction": "45"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_BASE",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/01330",
+      "answer": "45",
+      "file": "pipeline_045.json"
+    },
+    {
+      "score": {
+        "strict": true,
+        "correct": true,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "60",
+          "rendered": "#### 60"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": true,
+          "prediction": "60"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_BASE",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/03497",
+      "answer": "60",
+      "file": "pipeline_052.json"
+    },
+    {
+      "score": {
+        "strict": true,
+        "correct": false,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "10",
+          "rendered": "#### 10"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": false,
+          "prediction": "10"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_BASE",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/01438",
+      "answer": "10",
+      "file": "pipeline_053.json"
+    },
+    {
+      "score": {
+        "strict": true,
+        "correct": false,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "42",
+          "rendered": "#### 42"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": false,
+          "prediction": "42"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_BASE",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/03610",
+      "answer": "42",
+      "file": "pipeline_060.json"
+    },
+    {
+      "score": {
+        "strict": true,
+        "correct": true,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "45",
+          "rendered": "#### 45"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": true,
+          "prediction": "45"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_BASE",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/01330",
+      "answer": "45",
+      "file": "pipeline_061.json"
+    },
+    {
+      "score": {
+        "strict": true,
+        "correct": true,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "60",
+          "rendered": "#### 60"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": true,
+          "prediction": "60"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_BASE",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/03497",
+      "answer": "60",
+      "file": "pipeline_068.json"
+    },
+    {
+      "score": {
+        "strict": true,
+        "correct": false,
+        "interface": {
+          "accepted": true,
+          "reason": "STRICT_VALUE",
+          "value": "10",
+          "rendered": "#### 10"
+        },
+        "metric": {
+          "format_valid": true,
+          "numeric_correct": false,
+          "prediction": "10"
+        }
+      },
+      "ops": {
+        "draft_instruction": "DRAFT_BASE",
+        "review_instruction": "REVIEW_BASE"
+      },
+      "id": "gsm8k/train/01438",
+      "answer": "10",
+      "file": "pipeline_069.json"
+    }
+  ],
+  "seal_sha256": "001CD28CD625FF4118B5A8BD6507C9E9C5B9D043AD87529CFF87F6DF35DC9E13",
+  "bridge_sha256": "6A5639613BEAB1291DB7322063972C2C84E205B7A0D1C2B690A3B6CBB1CEA134"
+}

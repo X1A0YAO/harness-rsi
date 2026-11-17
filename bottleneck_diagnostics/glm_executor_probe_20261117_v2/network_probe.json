@@ -1,0 +1,26 @@
+[
+  {
+    "attempt": 0,
+    "ms": 55,
+    "code": "ECONNRESET",
+    "tlsConnected": false
+  },
+  {
+    "attempt": 1,
+    "ms": 44,
+    "code": "ECONNRESET",
+    "tlsConnected": false
+  },
+  {
+    "attempt": 2,
+    "ms": 146,
+    "code": "ECONNRESET",
+    "tlsConnected": false
+  },
+  {
+    "attempt": 3,
+    "ms": 106,
+    "code": "ECONNRESET",
+    "tlsConnected": false
+  }
+]

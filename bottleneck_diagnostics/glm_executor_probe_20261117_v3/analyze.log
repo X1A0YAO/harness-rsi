@@ -1,0 +1,1 @@
+{"status": "COMPLETE", "conditions": {"BASE_BASE": {"correct": 3, "strict": 3, "N": 4}, "QUANTITIES_BASE": {"correct": 4, "strict": 4, "N": 4}}, "rescues": 1, "regressions": 0, "task_usage": {"input_tokens": 3922, "output_tokens": 823, "total_tokens": 4745}, "gate_total_tokens": 212, "all_observed_usage_tokens": 4957}

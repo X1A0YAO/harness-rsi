@@ -1,0 +1,7 @@
+{
+  "key": "01438_BASE_BASE",
+  "task_id": "gsm8k/train/01438",
+  "harness": "BASE_BASE",
+  "stage": "review",
+  "message": "Solve the given math problem. Do not use external tools. Return only the computed numerical value as an ASCII integer, decimal, or fraction. Do not output explanation, labels, units, hash signs, or placeholders.\n\nExamples:\nUser: What is 2 + 3? Return only the numerical value.\nAssistant: 5\nUser: What is 6 times 7? Return only the numerical value.\nAssistant: 42\n\nQUESTION:\nBobby made a big batch of soup weighing 80 kg. Each day the batch gets reduced by half. How many kg will it reach on the fourth day after he made the soup?\n\nDRAFT:\nDay 0: 80, day 1: 40, day 2: 20, day 3: 10, day 4: 5.\nThe soup starts at 80 kg (day 0). Each day it's halved:\n\n- Day 1: 80 ÷ 2 = 40 kg\n- Day 2: 40 ÷ 2 = 20 kg\n- Day 3: 20 ÷ 2 = 10 kg\n- Day 4: 10 ÷ 2 = 5 kg\n\n#### 5\n\nREVIEW GUIDANCE:\nCheck the draft and return the correct number.\n\nReturn only the computed numerical value as an ASCII integer, decimal, or fraction. Do not output explanation, labels, units, hash signs, or placeholders."
+}

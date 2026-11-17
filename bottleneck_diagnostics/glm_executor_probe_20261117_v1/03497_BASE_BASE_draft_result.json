@@ -1,0 +1,31 @@
+{
+  "key": "03497_BASE_BASE",
+  "task_id": "gsm8k/train/03497",
+  "harness": "BASE_BASE",
+  "stage": "draft",
+  "message": "Solve the given math problem. Do not use external tools.\n\nQUESTION:\nEmma can run all-around two arenas in 20 hours. If it takes Fernando twice as long to run his course, what's the total time it takes both of them to run all around the two arenas?\n\nGUIDANCE:\nSolve the problem and give the final number.\n\nEnd with one final line: #### <number>. No text after it.",
+  "start_raw": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"d5c2c520-5621-42fe-952e-a720b510c80e\",\"status\":\"running\",\"turn\":1}"
+      }
+    ]
+  },
+  "session": "d5c2c520-5621-42fe-952e-a720b510c80e",
+  "result": {
+    "id": "d5c2c520-5621-42fe-952e-a720b510c80e",
+    "status": "failed",
+    "turn": 1,
+    "answer": null,
+    "error": "GLM connection failed; check network, CA and gateway."
+  },
+  "raw": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"d5c2c520-5621-42fe-952e-a720b510c80e\",\"status\":\"failed\",\"turn\":1,\"answer\":null,\"error\":\"GLM connection failed; check network, CA and gateway.\"}"
+      }
+    ]
+  }
+}

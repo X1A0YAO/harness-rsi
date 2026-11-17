@@ -1,0 +1,21 @@
+{
+  "task_id": "gsm8k/train/03497",
+  "harness": "QUANTITIES_BASE",
+  "stage": "draft",
+  "result": {
+    "id": "a13fd3f8-4855-404e-9f86-00f8b8bb8bf1",
+    "status": "completed",
+    "turn": 1,
+    "answer": "Emma: 20 hours. Fernando takes twice as long: 40. Total: 60.\n**Given quantities:**\n- Emma's time to run around two arenas: 20 hours\n- Fernando takes twice as long as Emma: 2 × 20 = 40 hours\n\n**Requested quantity:** Total time for both of them combined: 20 + 40\n\n**Computation:** 20 + 40 = 60\n\n#### 60",
+    "error": null
+  },
+  "raw": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"a13fd3f8-4855-404e-9f86-00f8b8bb8bf1\",\"status\":\"completed\",\"turn\":1,\"answer\":\"Emma: 20 hours. Fernando takes twice as long: 40. Total: 60.\\n**Given quantities:**\\n- Emma's time to run around two arenas: 20 hours\\n- Fernando takes twice as long as Emma: 2 × 20 = 40 hours\\n\\n**Requested quantity:** Total time for both of them combined: 20 + 40\\n\\n**Computation:** 20 + 40 = 60\\n\\n#### 60\",\"error\":null}"
+      }
+    ]
+  },
+  "elapsed_ms": 3169
+}

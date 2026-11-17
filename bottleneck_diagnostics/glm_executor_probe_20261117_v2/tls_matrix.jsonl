@@ -1,0 +1,5 @@
+{"name":"default","at":"2026-11-17T06:41:48.393Z","ms":59,"code":"ECONNRESET"}
+{"name":"TLS12","at":"2026-11-17T06:41:48.429Z","ms":32,"code":"ECONNRESET"}
+{"name":"TLS13","at":"2026-11-17T06:41:48.472Z","ms":43,"code":"ECONNRESET"}
+{"name":"X25519","at":"2026-11-17T06:41:48.508Z","ms":36,"code":"ECONNRESET"}
+{"name":"noSNI","at":"2026-11-17T06:41:48.560Z","ms":51,"code":"ECONNRESET"}

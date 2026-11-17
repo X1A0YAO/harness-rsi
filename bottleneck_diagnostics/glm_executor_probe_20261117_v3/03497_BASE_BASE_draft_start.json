@@ -1,0 +1,15 @@
+{
+  "raw": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"985e74ce-89e9-4f65-b516-d0ab007bd0d5\",\"status\":\"running\",\"turn\":1}"
+      }
+    ]
+  },
+  "value": {
+    "id": "985e74ce-89e9-4f65-b516-d0ab007bd0d5",
+    "status": "running",
+    "turn": 1
+  }
+}

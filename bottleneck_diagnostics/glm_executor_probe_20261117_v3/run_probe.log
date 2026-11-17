@@ -1,0 +1,18 @@
+{"key":"01330_BASE_BASE_draft","status":"completed","answer":"Roy 36, Joe 39, Sara 45.\nRoy is 36 inches. Joe is 36 + 3 = 39 inches. Sara is 39 + 6 = 45 inches.\n\n#### 45","error":null}
+{"key":"01330_BASE_BASE_review","status":"completed","answer":"Simple. 45.\n45","error":null}
+{"key":"01330_QUANTITIES_BASE_draft","status":"completed","answer":"Roy 36, Joe 39, Sara 45.\n**Given quantities:**\n- Roy's height: 36 inches\n- Joe is 3 inches taller than Roy → Joe = 36 + 3 = 39 inches\n- Sara is 6 inches taller than Joe → Sara = 39 + 6\n\n**Arithmetic:**\nSara = 36 + 3 + 6 = 45 inches\n\n#### 45","error":null}
+{"key":"01330_QUANTITIES_BASE_review","status":"completed","answer":"45","error":null}
+{"key":"01438_BASE_BASE_draft","status":"completed","answer":"80 → 40 (day 1) → 20 (day 2) → 10 (day 3) → 5 (day 4).\nDay 0 (made): 80 kg\nDay 1: 40 kg\nDay 2: 20 kg\nDay 3: 10 kg\nDay 4: 5 kg\n\n#### 5","error":null}
+{"key":"01438_BASE_BASE_review","status":"completed","answer":"5","error":null}
+{"key":"01438_QUANTITIES_BASE_draft","status":"completed","answer":"Day 0: 80, day 1: 40, day 2: 20, day 3: 10, day 4: 5.\n**Given quantities:**\n- Initial soup weight: 80 kg\n- Each day the batch is reduced by half\n\n**Requested quantity:**\n- Weight of the soup on the fourth day after it was made\n\n**Arithmetic:**\n- Day 1: 80 ÷ 2 = 40 kg\n- Day 2: 40 ÷ 2 = 20 kg\n- Day 3: 20 ÷ 2 = 10 kg\n- Day 4: 10 ÷ 2 = 5 kg\n\nEquivalently: 80 × (1/2)⁴ = 80/16 = 5 kg\n\n#### 5","error":null}
+{"key":"01438_QUANTITIES_BASE_review","status":"completed","answer":"5","error":null}
+{"key":"03497_BASE_BASE_draft","status":"completed","answer":"Emma: 20 hours. Fernando: twice as long = 40 hours. Total: 60.\nEmma's time: 20 hours.\nFernando's time: 2 × 20 = 40 hours.\nTotal time: 20 + 40 = 60 hours.\n\n#### 60","error":null}
+{"key":"03497_BASE_BASE_review","status":"completed","answer":"60","error":null}
+(node:19508) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 secureConnect listeners added to [TLSSocket]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"key":"03497_QUANTITIES_BASE_draft","status":"completed","answer":"Emma: 20 hours. Fernando takes twice as long: 40. Total: 60.\n**Given quantities:**\n- Emma's time to run around two arenas: 20 hours\n- Fernando takes twice as long as Emma: 2 × 20 = 40 hours\n\n**Requested quantity:** Total time for both of them combined: 20 + 40\n\n**Computation:** 20 + 40 = 60\n\n#### 60","error":null}
+{"key":"03497_QUANTITIES_BASE_review","status":"completed","answer":"60","error":null}
+{"key":"03610_BASE_BASE_draft","status":"completed","answer":"Mary: 22. Rest: Elle/Andrea: 6+10=16; Joe: 5; total 21. Difference: 1.\nMary spends 20 + 2 = $22.\nElle and Andrea spend (4 × 1.50) + 10 = 6 + 10 = $16.\nJoe spends $5.\nRest of firm total: 16 + 5 = $21.\nDifference: 22 − 21 = $1.\n\n#### 1","error":null}
+{"key":"03610_BASE_BASE_review","status":"completed","answer":"1","error":null}
+{"key":"03610_QUANTITIES_BASE_draft","status":"completed","answer":"Mary: 22. Others: Elle+Andrea: 4×1.5+10 = 16; Joe: 5. Total 21. Difference 1.\n**Given quantities:**\n- Mary: pasta = $20, bread = $2 → Mary's total = $22\n- Elle & Andrea: soda = 4 × $1.50 = $6, wings = $10 → their total = $16\n- Joe: cake = $5\n\n**Rest of the firm combined:** $16 + $5 = $21\n\n**Requested:** Mary's spending − rest = $22 − $21 = $1\n\n#### 1","error":null}
+{"key":"03610_QUANTITIES_BASE_review","status":"completed","answer":"1","error":null}

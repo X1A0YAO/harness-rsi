@@ -1,0 +1,21 @@
+{
+  "task_id": "gsm8k/train/03610",
+  "harness": "BASE_BASE",
+  "stage": "draft",
+  "result": {
+    "id": "698a8ce9-e610-4861-a282-76bc4d3562c1",
+    "status": "completed",
+    "turn": 1,
+    "answer": "Mary: 22. Rest: Elle/Andrea: 6+10=16; Joe: 5; total 21. Difference: 1.\nMary spends 20 + 2 = $22.\nElle and Andrea spend (4 × 1.50) + 10 = 6 + 10 = $16.\nJoe spends $5.\nRest of firm total: 16 + 5 = $21.\nDifference: 22 − 21 = $1.\n\n#### 1",
+    "error": null
+  },
+  "raw": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"698a8ce9-e610-4861-a282-76bc4d3562c1\",\"status\":\"completed\",\"turn\":1,\"answer\":\"Mary: 22. Rest: Elle/Andrea: 6+10=16; Joe: 5; total 21. Difference: 1.\\nMary spends 20 + 2 = $22.\\nElle and Andrea spend (4 × 1.50) + 10 = 6 + 10 = $16.\\nJoe spends $5.\\nRest of firm total: 16 + 5 = $21.\\nDifference: 22 − 21 = $1.\\n\\n#### 1\",\"error\":null}"
+      }
+    ]
+  },
+  "elapsed_ms": 3194
+}

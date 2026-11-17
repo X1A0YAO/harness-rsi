@@ -1,0 +1,15 @@
+{
+  "raw": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"bc227a50-1610-43f5-be67-67ca20abaab7\",\"status\":\"running\",\"turn\":1}"
+      }
+    ]
+  },
+  "value": {
+    "id": "bc227a50-1610-43f5-be67-67ca20abaab7",
+    "status": "running",
+    "turn": 1
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "started": "2026-11-17T06:59:24.821Z",
+  "max_calls": 16,
+  "wall_seconds": 900,
+  "retries": 0,
+  "updates": 0,
+  "proposer_loads": 0,
+  "proposer": "Qwen3-1.7B saved QUANTITIES_BASE selection replay; no new proposal",
+  "tasks": [
+    {
+      "gold": "45",
+      "id": "gsm8k/train/01330",
+      "question": "Sara is 6 inches taller than her brother Joe. Joe is 3 inches taller than his friend Roy. If Roy is 36 inches tall, how tall is Sara?"
+    },
+    {
+      "gold": "5",
+      "id": "gsm8k/train/01438",
+      "question": "Bobby made a big batch of soup weighing 80 kg. Each day the batch gets reduced by half. How many kg will it reach on the fourth day after he made the soup?"
+    },
+    {
+      "gold": "60",
+      "id": "gsm8k/train/03497",
+      "question": "Emma can run all-around two arenas in 20 hours. If it takes Fernando twice as long to run his course, what's the total time it takes both of them to run all around the two arenas?"
+    },
+    {
+      "gold": "1",
+      "id": "gsm8k/train/03610",
+      "question": "Four people in a law firm are planning a party. Mary will buy a platter of pasta for $20 and a loaf of bread for $2. Elle and Andrea will split the cost for buying 4 cans of soda which cost $1.50 each, and chicken wings for $10. Joe will buy a cake that costs $5. How much more will Mary spend than the rest of the firm put together?"
+    }
+  ],
+  "conditions": [
+    "BASE_BASE",
+    "QUANTITIES_BASE"
+  ],
+  "bridge_sha256": "bfc66ef877be864f608ae8d3155d68bacfa6d83b2b2b594621fc7d13d9ad3071",
+  "gate": "3 spaced diagnostic requests, default/fresh/default,30second intervals; not proof of persistent recovery",
+  "protocol": "same bridge system prompt, 4096 cap and textual message serialization as v1; sequential rerun with all previous failures retained separately",
+  "analysis": "only final review is scored; strict parser unchanged; small used development set, not generalization"
+}

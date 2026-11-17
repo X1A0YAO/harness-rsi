@@ -1,0 +1,215 @@
+{
+  "status": "COMPLETE",
+  "completed_pipelines": 8,
+  "sample_tasks": 4,
+  "task_requests": 16,
+  "network_gate_requests": 3,
+  "retry_count": 0,
+  "updates": 0,
+  "Proposer_new_inference": 0,
+  "paired": [
+    {
+      "task_id": "gsm8k/train/01330",
+      "BASE_correct": 0,
+      "QUANTITIES_correct": 1,
+      "rescue": true,
+      "regression": false
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "BASE_correct": 1,
+      "QUANTITIES_correct": 1,
+      "rescue": false,
+      "regression": false
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "BASE_correct": 1,
+      "QUANTITIES_correct": 1,
+      "rescue": false,
+      "regression": false
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "BASE_correct": 1,
+      "QUANTITIES_correct": 1,
+      "rescue": false,
+      "regression": false
+    }
+  ],
+  "rescues": 1,
+  "regressions": 0,
+  "conditions": {
+    "BASE_BASE": {
+      "correct": 3,
+      "strict": 3,
+      "N": 4
+    },
+    "QUANTITIES_BASE": {
+      "correct": 4,
+      "strict": 4,
+      "N": 4
+    }
+  },
+  "reviews": [
+    {
+      "task_id": "gsm8k/train/01330",
+      "harness": "BASE_BASE",
+      "review_raw": "Simple. 45.\n45",
+      "strict": false,
+      "correct": false,
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "harness": "QUANTITIES_BASE",
+      "review_raw": "45",
+      "strict": true,
+      "correct": true,
+      "packet": {
+        "accepted": true,
+        "reason": "STRICT_VALUE",
+        "value": "45",
+        "rendered": "#### 45"
+      },
+      "metric": {
+        "format_valid": true,
+        "numeric_correct": true,
+        "prediction": "45"
+      }
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "harness": "BASE_BASE",
+      "review_raw": "5",
+      "strict": true,
+      "correct": true,
+      "packet": {
+        "accepted": true,
+        "reason": "STRICT_VALUE",
+        "value": "5",
+        "rendered": "#### 5"
+      },
+      "metric": {
+        "format_valid": true,
+        "numeric_correct": true,
+        "prediction": "5"
+      }
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "harness": "QUANTITIES_BASE",
+      "review_raw": "5",
+      "strict": true,
+      "correct": true,
+      "packet": {
+        "accepted": true,
+        "reason": "STRICT_VALUE",
+        "value": "5",
+        "rendered": "#### 5"
+      },
+      "metric": {
+        "format_valid": true,
+        "numeric_correct": true,
+        "prediction": "5"
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "harness": "BASE_BASE",
+      "review_raw": "60",
+      "strict": true,
+      "correct": true,
+      "packet": {
+        "accepted": true,
+        "reason": "STRICT_VALUE",
+        "value": "60",
+        "rendered": "#### 60"
+      },
+      "metric": {
+        "format_valid": true,
+        "numeric_correct": true,
+        "prediction": "60"
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "harness": "QUANTITIES_BASE",
+      "review_raw": "60",
+      "strict": true,
+      "correct": true,
+      "packet": {
+        "accepted": true,
+        "reason": "STRICT_VALUE",
+        "value": "60",
+        "rendered": "#### 60"
+      },
+      "metric": {
+        "format_valid": true,
+        "numeric_correct": true,
+        "prediction": "60"
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "harness": "BASE_BASE",
+      "review_raw": "1",
+      "strict": true,
+      "correct": true,
+      "packet": {
+        "accepted": true,
+        "reason": "STRICT_VALUE",
+        "value": "1",
+        "rendered": "#### 1"
+      },
+      "metric": {
+        "format_valid": true,
+        "numeric_correct": true,
+        "prediction": "1"
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "harness": "QUANTITIES_BASE",
+      "review_raw": "1",
+      "strict": true,
+      "correct": true,
+      "packet": {
+        "accepted": true,
+        "reason": "STRICT_VALUE",
+        "value": "1",
+        "rendered": "#### 1"
+      },
+      "metric": {
+        "format_valid": true,
+        "numeric_correct": true,
+        "prediction": "1"
+      }
+    }
+  ],
+  "task_usage": {
+    "input_tokens": 3922,
+    "output_tokens": 823,
+    "total_tokens": 4745
+  },
+  "gate_total_tokens": 212,
+  "all_observed_usage_tokens": 4957,
+  "formal_wall_seconds": 52.24,
+  "paired_uncertainty": "Four old development tasks, no repeated stochastic experiments; no population efficacy claim. Discordant-pair McNemar p=1 if none; observed zero difference is not equivalence.",
+  "source_hashes": {
+    "bottleneck_diagnostics/glm_executor_probe_20261117_v3/RUN_PLAN.json": "4fa2be88159ffe375ef0e2cbfde391411540aae749b60c4b52e5f9441564fe61",
+    "bottleneck_diagnostics/glm_executor_probe_20261117_v3/run_probe.mjs": "1c0d0e33089d4c4e3acb78c823661cbd60a17f81b08647a7a2f476daabcd48df",
+    "bottleneck_diagnostics/glm_executor_probe_20261117_v3/traced_server.mjs": "664344dc8f7410c04cb0749f63237540e93f8fed0a4bb210872d347712be1fd6",
+    "bottleneck_diagnostics/output_semantics_contract_v1/contracts.py": "e0ef3f95df9116aac3f8b93f2ded2678f6f76028ba32e60576fdb0912083b4c1"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "index": 8,
+  "task_id": "gsm8k/train/03497",
+  "harness": "BASE_BASE",
+  "stage": "draft",
+  "message": "Solve the given math problem. Do not use external tools.\n\nQUESTION:\nEmma can run all-around two arenas in 20 hours. If it takes Fernando twice as long to run his course, what's the total time it takes both of them to run all around the two arenas?\n\nGUIDANCE:\nSolve the problem and give the final number.\n\nEnd with one final line: #### <number>. No text after it.",
+  "at": "2026-11-17T06:59:50.464Z"
+}

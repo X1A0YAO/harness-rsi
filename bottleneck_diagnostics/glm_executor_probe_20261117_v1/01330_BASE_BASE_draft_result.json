@@ -1,0 +1,31 @@
+{
+  "key": "01330_BASE_BASE",
+  "task_id": "gsm8k/train/01330",
+  "harness": "BASE_BASE",
+  "stage": "draft",
+  "message": "Solve the given math problem. Do not use external tools.\n\nQUESTION:\nSara is 6 inches taller than her brother Joe. Joe is 3 inches taller than his friend Roy. If Roy is 36 inches tall, how tall is Sara?\n\nGUIDANCE:\nSolve the problem and give the final number.\n\nEnd with one final line: #### <number>. No text after it.",
+  "start_raw": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"209ba13e-c824-417f-93e7-b4634e946a6a\",\"status\":\"running\",\"turn\":1}"
+      }
+    ]
+  },
+  "session": "209ba13e-c824-417f-93e7-b4634e946a6a",
+  "result": {
+    "id": "209ba13e-c824-417f-93e7-b4634e946a6a",
+    "status": "completed",
+    "turn": 1,
+    "answer": "Roy 36, Joe 39, Sara 45.\nRoy is 36 inches tall. Joe is 3 inches taller: 36 + 3 = 39 inches. Sara is 6 inches taller than Joe: 39 + 6 = 45 inches.\n\n#### 45",
+    "error": null
+  },
+  "raw": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"209ba13e-c824-417f-93e7-b4634e946a6a\",\"status\":\"completed\",\"turn\":1,\"answer\":\"Roy 36, Joe 39, Sara 45.\\nRoy is 36 inches tall. Joe is 3 inches taller: 36 + 3 = 39 inches. Sara is 6 inches taller than Joe: 39 + 6 = 45 inches.\\n\\n#### 45\",\"error\":null}"
+      }
+    ]
+  }
+}

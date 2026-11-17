@@ -1,0 +1,7 @@
+{
+  "key": "01438_BASE_BASE",
+  "task_id": "gsm8k/train/01438",
+  "harness": "BASE_BASE",
+  "stage": "draft",
+  "message": "Solve the given math problem. Do not use external tools.\n\nQUESTION:\nBobby made a big batch of soup weighing 80 kg. Each day the batch gets reduced by half. How many kg will it reach on the fourth day after he made the soup?\n\nGUIDANCE:\nSolve the problem and give the final number.\n\nEnd with one final line: #### <number>. No text after it."
+}

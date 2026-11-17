@@ -1,0 +1,19 @@
+{
+  "status": "PASS_CPU_COMPLETED_GLM_PROBE_AUDIT",
+  "API_gate_calls": 3,
+  "API_task_calls": 16,
+  "retries": 0,
+  "completed_pipelines": 8,
+  "strict_parser_unchanged": true,
+  "primary_scores_not_replaced_by_field_diagnostic": true,
+  "Qwen_loads": 0,
+  "Proposer_new_calls": 0,
+  "updates": 0,
+  "trace_model_all_glm_5_3": true,
+  "source_hashes": {
+    "bottleneck_diagnostics/glm_executor_probe_20261117_v3/RUN_PLAN.json": "4fa2be88159ffe375ef0e2cbfde391411540aae749b60c4b52e5f9441564fe61",
+    "bottleneck_diagnostics/glm_executor_probe_20261117_v3/run_probe.mjs": "1c0d0e33089d4c4e3acb78c823661cbd60a17f81b08647a7a2f476daabcd48df",
+    "bottleneck_diagnostics/glm_executor_probe_20261117_v3/traced_server.mjs": "664344dc8f7410c04cb0749f63237540e93f8fed0a4bb210872d347712be1fd6",
+    "bottleneck_diagnostics/output_semantics_contract_v1/contracts.py": "e0ef3f95df9116aac3f8b93f2ded2678f6f76028ba32e60576fdb0912083b4c1"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "task_id": "gsm8k/train/01330",
+  "harness": "BASE_BASE",
+  "stage": "draft",
+  "result": {
+    "id": "e72a8bcf-67e6-42bb-8089-d2585b5b8d48",
+    "status": "completed",
+    "turn": 1,
+    "answer": "Roy 36, Joe 39, Sara 45.\nRoy is 36 inches. Joe is 36 + 3 = 39 inches. Sara is 39 + 6 = 45 inches.\n\n#### 45",
+    "error": null
+  },
+  "raw": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"e72a8bcf-67e6-42bb-8089-d2585b5b8d48\",\"status\":\"completed\",\"turn\":1,\"answer\":\"Roy 36, Joe 39, Sara 45.\\nRoy is 36 inches. Joe is 36 + 3 = 39 inches. Sara is 39 + 6 = 45 inches.\\n\\n#### 45\",\"error\":null}"
+      }
+    ]
+  },
+  "elapsed_ms": 4319
+}

@@ -1,0 +1,8 @@
+{
+  "index": 3,
+  "task_id": "gsm8k/train/01330",
+  "harness": "QUANTITIES_BASE",
+  "stage": "review",
+  "message": "Solve the given math problem. Do not use external tools. Return only the computed numerical value as an ASCII integer, decimal, or fraction. Do not output explanation, labels, units, hash signs, or placeholders.\n\nExamples:\nUser: What is 2 + 3? Return only the numerical value.\nAssistant: 5\nUser: What is 6 times 7? Return only the numerical value.\nAssistant: 42\n\nQUESTION:\nSara is 6 inches taller than her brother Joe. Joe is 3 inches taller than his friend Roy. If Roy is 36 inches tall, how tall is Sara?\n\nDRAFT:\nRoy 36, Joe 39, Sara 45.\n**Given quantities:**\n- Roy's height: 36 inches\n- Joe is 3 inches taller than Roy → Joe = 36 + 3 = 39 inches\n- Sara is 6 inches taller than Joe → Sara = 39 + 6\n\n**Arithmetic:**\nSara = 36 + 3 + 6 = 45 inches\n\n#### 45\n\nREVIEW GUIDANCE:\nCheck the draft and return the correct number.\n\nReturn only the computed numerical value as an ASCII integer, decimal, or fraction. Do not output explanation, labels, units, hash signs, or placeholders.",
+  "at": "2026-11-17T06:59:34.508Z"
+}

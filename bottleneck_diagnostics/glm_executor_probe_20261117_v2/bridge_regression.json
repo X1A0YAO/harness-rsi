@@ -1,0 +1,22 @@
+[
+  {
+    "mode": "request",
+    "status": "PASS"
+  },
+  {
+    "mode": "tls",
+    "status": "PASS"
+  },
+  {
+    "mode": "abort",
+    "status": "PASS"
+  },
+  {
+    "mode": "response",
+    "status": "PASS"
+  },
+  {
+    "mode": "success",
+    "status": "PASS"
+  }
+]

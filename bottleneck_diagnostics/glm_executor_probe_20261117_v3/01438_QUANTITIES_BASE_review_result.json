@@ -1,0 +1,21 @@
+{
+  "task_id": "gsm8k/train/01438",
+  "harness": "QUANTITIES_BASE",
+  "stage": "review",
+  "result": {
+    "id": "c17c30df-87d7-4ada-b237-d4dbffcffc02",
+    "status": "completed",
+    "turn": 1,
+    "answer": "5",
+    "error": null
+  },
+  "raw": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"c17c30df-87d7-4ada-b237-d4dbffcffc02\",\"status\":\"completed\",\"turn\":1,\"answer\":\"5\",\"error\":null}"
+      }
+    ]
+  },
+  "elapsed_ms": 2682
+}

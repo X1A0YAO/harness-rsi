@@ -1,0 +1,21 @@
+{
+  "task_id": "gsm8k/train/01438",
+  "harness": "QUANTITIES_BASE",
+  "stage": "draft",
+  "result": {
+    "id": "d8286b82-be5a-4f90-8962-9e755fb959e5",
+    "status": "completed",
+    "turn": 1,
+    "answer": "Day 0: 80, day 1: 40, day 2: 20, day 3: 10, day 4: 5.\n**Given quantities:**\n- Initial soup weight: 80 kg\n- Each day the batch is reduced by half\n\n**Requested quantity:**\n- Weight of the soup on the fourth day after it was made\n\n**Arithmetic:**\n- Day 1: 80 ÷ 2 = 40 kg\n- Day 2: 40 ÷ 2 = 20 kg\n- Day 3: 20 ÷ 2 = 10 kg\n- Day 4: 10 ÷ 2 = 5 kg\n\nEquivalently: 80 × (1/2)⁴ = 80/16 = 5 kg\n\n#### 5",
+    "error": null
+  },
+  "raw": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"d8286b82-be5a-4f90-8962-9e755fb959e5\",\"status\":\"completed\",\"turn\":1,\"answer\":\"Day 0: 80, day 1: 40, day 2: 20, day 3: 10, day 4: 5.\\n**Given quantities:**\\n- Initial soup weight: 80 kg\\n- Each day the batch is reduced by half\\n\\n**Requested quantity:**\\n- Weight of the soup on the fourth day after it was made\\n\\n**Arithmetic:**\\n- Day 1: 80 ÷ 2 = 40 kg\\n- Day 2: 40 ÷ 2 = 20 kg\\n- Day 3: 20 ÷ 2 = 10 kg\\n- Day 4: 10 ÷ 2 = 5 kg\\n\\nEquivalently: 80 × (1/2)⁴ = 80/16 = 5 kg\\n\\n#### 5\",\"error\":null}"
+      }
+    ]
+  },
+  "elapsed_ms": 4207
+}

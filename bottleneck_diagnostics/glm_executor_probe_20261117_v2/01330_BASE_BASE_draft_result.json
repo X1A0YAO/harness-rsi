@@ -1,0 +1,21 @@
+{
+  "task_id": "gsm8k/train/01330",
+  "harness": "BASE_BASE",
+  "stage": "draft",
+  "result": {
+    "id": "6fcea9e2-b50f-44b1-a4b1-bd67df1ccf5f",
+    "status": "failed",
+    "turn": 1,
+    "answer": null,
+    "error": "GLM connection failed (ECONNRESET); check network, CA and gateway."
+  },
+  "raw": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"6fcea9e2-b50f-44b1-a4b1-bd67df1ccf5f\",\"status\":\"failed\",\"turn\":1,\"answer\":null,\"error\":\"GLM connection failed (ECONNRESET); check network, CA and gateway.\"}"
+      }
+    ]
+  },
+  "elapsed_ms": 1247
+}

@@ -1,0 +1,75 @@
+{
+  "attempts": 8,
+  "completed_calls": 3,
+  "failed_calls": 5,
+  "completed_pipelines": 0,
+  "updates": 0,
+  "local_model_loads": 0,
+  "rows": [
+    {
+      "task_id": "gsm8k/train/01330",
+      "harness": "BASE_BASE",
+      "stage": "draft",
+      "status": "completed",
+      "error": null,
+      "source": "01330_BASE_BASE_draft_result.json"
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "harness": "BASE_BASE",
+      "stage": "review",
+      "status": "failed",
+      "error": "GLM connection failed; check network, CA and gateway.",
+      "source": "01330_BASE_BASE_review_result.json"
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "harness": "QUANTITIES_BASE",
+      "stage": "draft",
+      "status": "completed",
+      "error": null,
+      "source": "01330_QUANTITIES_BASE_draft_result.json"
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "harness": "QUANTITIES_BASE",
+      "stage": "review",
+      "status": "failed",
+      "error": "GLM connection failed; check network, CA and gateway.",
+      "source": "01330_QUANTITIES_BASE_review_result.json"
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "harness": "BASE_BASE",
+      "stage": "draft",
+      "status": "completed",
+      "error": null,
+      "source": "01438_BASE_BASE_draft_result.json"
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "harness": "BASE_BASE",
+      "stage": "review",
+      "status": "failed",
+      "error": "GLM connection failed; check network, CA and gateway.",
+      "source": "01438_BASE_BASE_review_result.json"
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "harness": "QUANTITIES_BASE",
+      "stage": "draft",
+      "status": "failed",
+      "error": "GLM connection failed; check network, CA and gateway.",
+      "source": "01438_QUANTITIES_BASE_draft_result.json"
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "harness": "BASE_BASE",
+      "stage": "draft",
+      "status": "failed",
+      "error": "GLM connection failed; check network, CA and gateway.",
+      "source": "03497_BASE_BASE_draft_result.json"
+    }
+  ],
+  "interpretation": "Failed transports are missing model outcomes, not zero rewards. Draft correctness is not final pipeline correctness."
+}

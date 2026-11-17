@@ -1,0 +1,7 @@
+{
+  "status": "TRANSPORT_FAILURE_STOP",
+  "calls": 1,
+  "seconds": 1.25,
+  "bridge_unchanged_during_run": true,
+  "updates": 0
+}
