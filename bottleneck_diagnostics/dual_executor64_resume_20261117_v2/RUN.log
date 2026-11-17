@@ -1,0 +1,36 @@
+{"phase": "round1", "pipelines": 216, "phase_count": 183, "GLM_tokens": 2253, "updates": 0}
+{"phase": "round1", "pipelines": 224, "phase_count": 191, "GLM_tokens": 4530, "updates": 0}
+{"phase": "round1", "pipelines": 232, "phase_count": 199, "GLM_tokens": 6669, "updates": 0}
+{"phase": "round1", "pipelines": 240, "phase_count": 207, "GLM_tokens": 9717, "updates": 0}
+{"phase": "round1", "pipelines": 248, "phase_count": 215, "GLM_tokens": 12688, "updates": 0}
+{"phase": "round1", "pipelines": 256, "phase_count": 223, "GLM_tokens": 15631, "updates": 0}
+{"phase": "round1", "pipelines": 264, "phase_count": 231, "GLM_tokens": 18349, "updates": 0}
+{"phase": "round1", "pipelines": 272, "phase_count": 239, "GLM_tokens": 20560, "updates": 0}
+{"phase": "round1", "pipelines": 280, "phase_count": 247, "GLM_tokens": 23007, "updates": 0}
+{"phase": "round1", "pipelines": 288, "phase_count": 255, "GLM_tokens": 25116, "updates": 0}
+{"phase_complete": "round1", "correct": {"qwen": {"BASE": 43, "P0": 39}, "glm": {"BASE": 63, "P0": 63}}, "updates": 0}
+{"training_group": 0, "rewards": [0, 0, 0, 0], "advantages": [0.0, 0.0, 0.0, 0.0], "actual_updates": 0}
+{"phase": "train", "pipelines": 296, "phase_count": 7, "GLM_tokens": 27188, "updates": 0}
+{"training_group": 1, "rewards": [1, 1, 1, 1], "advantages": [0.0, 0.0, 0.0, 0.0], "actual_updates": 0}
+{"training_group": 2, "rewards": [0, 0, 0, 0], "advantages": [0.0, 0.0, 0.0, 0.0], "actual_updates": 0}
+{"phase": "train", "pipelines": 304, "phase_count": 15, "GLM_tokens": 29451, "updates": 0}
+{"training_group": 3, "rewards": [1, 1, 1, 1], "advantages": [0.0, 0.0, 0.0, 0.0], "actual_updates": 0}
+{"training_group": 4, "rewards": [1, 1, 1, 1], "advantages": [0.0, 0.0, 0.0, 0.0], "actual_updates": 0}
+{"phase": "train", "pipelines": 312, "phase_count": 23, "GLM_tokens": 31836, "updates": 0}
+{"training_group": 5, "rewards": [1, 1, 1, 1], "advantages": [0.0, 0.0, 0.0, 0.0], "actual_updates": 0}
+{"training_group": 6, "rewards": [1, 1, 1, 1], "advantages": [0.0, 0.0, 0.0, 0.0], "actual_updates": 0}
+{"phase": "train", "pipelines": 320, "phase_count": 31, "GLM_tokens": 34280, "updates": 0}
+{"training_group": 7, "rewards": [1, 1, 1, 1], "advantages": [0.0, 0.0, 0.0, 0.0], "actual_updates": 0}
+{"training_group": 8, "rewards": [1, 1, 1, 1], "advantages": [0.0, 0.0, 0.0, 0.0], "actual_updates": 0}
+{"phase": "train", "pipelines": 328, "phase_count": 39, "GLM_tokens": 36867, "updates": 0}
+{"training_group": 9, "rewards": [1, 1, 1, 1], "advantages": [0.0, 0.0, 0.0, 0.0], "actual_updates": 0}
+{"training_group": 10, "rewards": [1, 1, 1, 1], "advantages": [0.0, 0.0, 0.0, 0.0], "actual_updates": 0}
+{"phase": "train", "pipelines": 336, "phase_count": 47, "GLM_tokens": 39437, "updates": 0}
+{"training_group": 11, "rewards": [1, 1, 1, 1], "advantages": [0.0, 0.0, 0.0, 0.0], "actual_updates": 0}
+{"training_group": 12, "rewards": [1, 1, 1, 1], "advantages": [0.0, 0.0, 0.0, 0.0], "actual_updates": 0}
+{"phase": "train", "pipelines": 344, "phase_count": 55, "GLM_tokens": 42365, "updates": 0}
+{"training_group": 13, "rewards": [1, 1, 1, 1], "advantages": [0.0, 0.0, 0.0, 0.0], "actual_updates": 0}
+{"training_group": 14, "rewards": [1, 1, 1, 1], "advantages": [0.0, 0.0, 0.0, 0.0], "actual_updates": 0}
+{"phase": "train", "pipelines": 352, "phase_count": 63, "GLM_tokens": 44991, "updates": 0}
+{"training_group": 15, "rewards": [1, 1, 1, 1], "advantages": [0.0, 0.0, 0.0, 0.0], "actual_updates": 0}
+{"status": "STOP_NO_EFFECTIVE_UPDATE", "phase": "train", "seconds": 1938.2320483830001, "new_pipeline_attempts": {"round1": 78, "train": 64}, "combined_complete_pipeline_counts": {"support": 32, "round1": 256, "train": 64}, "new_logical_stage_requests": {"qwen": 140, "glm": 144}, "new_GLM_actual_attempts": 144, "cumulative_GLM_actual_attempts": 359, "new_network_retries": 0, "new_GLM_observed_tokens": 45683, "cumulative_GLM_observed_tokens": 115472, "actual_updates": 0, "restored_completed_reuses": 178, "canary_reuses": 1, "cleanup": {"glm": {"exit_code": 0, "cleanup_confirmed": true, "cleanup_seconds": 0.031729316999872026}, "qwen": {"exit_code": 0, "cleanup_confirmed": true, "cleanup_seconds": 2.320090177999873}}}

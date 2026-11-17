@@ -1,0 +1,62 @@
+{
+  "binary_pt_files_uploaded": false,
+  "files": [
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_20261117_v1/qwen_execution/independent_A1_gradient.pt",
+      "bytes": 6424281,
+      "sha256": "f3f22273eb276fbb8475b569b01359129b8c2ff0e1ca2a6f5f2a672334af29cc",
+      "kind": "ARTIFICIAL_GATE_GRADIENT"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_20261117_v1/qwen_execution/independent_A2_gradient.pt",
+      "bytes": 6424281,
+      "sha256": "29a449a0e75ff60e98acc2dbd674248183fcaec6af93f33f6a0e382978e220e8",
+      "kind": "ARTIFICIAL_GATE_GRADIENT"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_20261117_v1/qwen_execution/independent_A3_gradient.pt",
+      "bytes": 6424281,
+      "sha256": "7c37488ee1d4a06b61ac7719d756622033aba2e22d146b69cdd6f684d2f0a138",
+      "kind": "ARTIFICIAL_GATE_GRADIENT"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_20261117_v1/qwen_execution/initial_adapter.pt",
+      "bytes": 6470991,
+      "sha256": "e064dcb3a45d60a57773efe9ee6e563a44889b6dfaf1d245676c439d3e3e13a2",
+      "kind": "MODEL_AND_OR_OPTIMIZER_STATE"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/qwen_execution/LAST_STATE.pt",
+      "bytes": 6477059,
+      "sha256": "5aa23738197f61c01ec43c43421a1ed2007edf0236549109ae1393835f4fb16d",
+      "kind": "MODEL_AND_OR_OPTIMIZER_STATE"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/qwen_execution/independent_A1_gradient.pt",
+      "bytes": 6424281,
+      "sha256": "f3f22273eb276fbb8475b569b01359129b8c2ff0e1ca2a6f5f2a672334af29cc",
+      "kind": "ARTIFICIAL_GATE_GRADIENT"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/qwen_execution/independent_A2_gradient.pt",
+      "bytes": 6424281,
+      "sha256": "29a449a0e75ff60e98acc2dbd674248183fcaec6af93f33f6a0e382978e220e8",
+      "kind": "ARTIFICIAL_GATE_GRADIENT"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/qwen_execution/independent_A3_gradient.pt",
+      "bytes": 6424281,
+      "sha256": "7c37488ee1d4a06b61ac7719d756622033aba2e22d146b69cdd6f684d2f0a138",
+      "kind": "ARTIFICIAL_GATE_GRADIENT"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/qwen_execution/initial_adapter.pt",
+      "bytes": 6470991,
+      "sha256": "e064dcb3a45d60a57773efe9ee6e563a44889b6dfaf1d245676c439d3e3e13a2",
+      "kind": "MODEL_AND_OR_OPTIMIZER_STATE"
+    }
+  ],
+  "trained_P1_exists": false,
+  "final_parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614",
+  "reason": "Complete original pt files retained locally; publish exact identities without large binary upload"
+}

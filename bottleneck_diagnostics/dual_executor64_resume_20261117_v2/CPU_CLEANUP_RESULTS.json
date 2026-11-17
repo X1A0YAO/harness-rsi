@@ -1,0 +1,16 @@
+{
+  "status": "PASS_BOUNDED_CLEANUP_AND_STATE_CPU",
+  "checks": [
+    "hung_owned_process_deadline_cleanup",
+    "bounded_RPC_completed_final_only",
+    "Node_EOF_cleanup_success",
+    "internal_bridge_exit_audit_success",
+    "Node_EOF_cleanup_delayed",
+    "internal_bridge_exit_audit_delayed",
+    "CPU_no_CUDA",
+    "CPU_full_optimizer_and_RNG_roundtrip"
+  ],
+  "real_GPU_loads": 0,
+  "real_API_calls": 0,
+  "test_only_CPU_optimizer_steps": 1
+}

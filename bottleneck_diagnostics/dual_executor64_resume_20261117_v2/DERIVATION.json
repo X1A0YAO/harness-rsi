@@ -1,0 +1,28 @@
+{
+  "old_directory": "dual_executor64_20261117_v1",
+  "source_sha256": {
+    "fm_common.py": "d63494af47805ab231b37c849ae55a4e055e2969abb68015aeaae3df5e4e8be6",
+    "fm_runtime.py": "2ab15ab4d1214adf975db17c037dde9523f1066f90c496a1b2ed9521c1b14308",
+    "fm_roles.py": "73385cf2acb19e62e2a0dc52103747145d15fae31610677873cab335dd74fc43",
+    "deterministic_role.py": "33314e2b6771b8f7402dd878e9764916ae719bacf6ad4d7e433564254fe4b7c7",
+    "fm_tensor.py": "afd9ab4cf9529463746f8273c3ab9d86ba42b8f03c43a66d8d989323226f9c8e",
+    "fm_contracts.py": "6586ff4e2e09632e2dbe60ae72fbf00703e596c1a4620d7f67ff5da503fc7e89",
+    "g4_policy.py": "253c62f3eeefd95ea3299184b99da38795d9bcf2bbfa3847782d9068ef5cb17e",
+    "policy_core.py": "8ad1aae1bea5ca7f78e48e7cbf7d0b4a79a48c36acc95078a7495d694c80d4ce",
+    "qwen_worker.py": "75479c835bf48fd798ded748d68c65da93573af55d8adcb22047a0da6f8f692b",
+    "glm_rpc.mjs": "15e1c3a2c912f39586de635de67c1beca6cadf5fd3389361789a851ec5043e0e",
+    "MODEL_SPEC.json": "14a6ef41dfd459d7741f69c2dfb9d666b5298cec524c4f3e1a1afaf378743e96",
+    "INITIAL_CHECKPOINT.json": "0f48de13ad846259a6b053edb56cee6ae108a945d142f45e9bb96adc8ec66114",
+    "runner.py": "982bb548f5e2c6de017362fe70af8aa0cf5c28fdfcad9b2b0ad4cb2ba38be271"
+  },
+  "original_seal_sha256": "2ee56f11da076139b510fe71d359bbc360f771019130e6e3460cde0da3cd1769",
+  "preserved_old_failure": true,
+  "changes": [
+    "new namespace",
+    "new remaining counters",
+    "4hGPU/5hwhole",
+    "max3new network retries",
+    "row provenance",
+    "same policy/reward/optimizer/dtypes"
+  ]
+}

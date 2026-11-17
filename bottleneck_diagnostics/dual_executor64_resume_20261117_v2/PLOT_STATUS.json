@@ -1,0 +1,10 @@
+{
+  "status": "CSV_AND_TABLE_AVAILABLE",
+  "actual_learning_updates": 0,
+  "files": [
+    "final_summary/TRAINING_CURVE.csv"
+  ],
+  "matplotlib_in_existing_round1_and_system_python": false,
+  "new_dependencies_installed": false,
+  "interpretation": "Attempt/reward diagnostics only; no parameter learning curve exists because0task updates"
+}

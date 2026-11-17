@@ -1,0 +1,1 @@
+{"status": "PASS_RESUMED_RUN_AND_ZERO_SIGNAL_AUDIT", "action_counts": {"1": 58, "0": 5, "2": 1}, "groups_same_rewards": 16, "actual_updates": 0, "old_and_new_parameter_hash_identical": true, "cumulative_Executor_attempts": 711, "new_API_in_audit": 0}

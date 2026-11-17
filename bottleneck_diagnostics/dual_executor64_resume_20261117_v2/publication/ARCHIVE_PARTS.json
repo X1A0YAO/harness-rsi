@@ -1,0 +1,53 @@
+{
+  "original_filename": "EXECUTION_EVIDENCE.tar.gz",
+  "original_bytes": 3491540,
+  "original_sha256": "ff8d798005bc560fc5f1ae09444b9e29332ab6973d4c9f89d5b4cae36f265edd",
+  "members_verified": 1238,
+  "parts": [
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publication/EXECUTION_EVIDENCE.tar.gz.part001",
+      "bytes": 500000,
+      "sha": "682b8c0940edaf4cbee38371323dc67a0216f672",
+      "sha256": "9f6eb9a74b97a3cc33e6b40e8b8044e63ddcd3ac304a152012072370e9914b40"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publication/EXECUTION_EVIDENCE.tar.gz.part002",
+      "bytes": 500000,
+      "sha": "2d3dbb74b594ab65a8148b9c59c49bae17d08106",
+      "sha256": "edefc3dfab70b788e936c07895352ad6fcba30b4511c54197f1399f10948d789"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publication/EXECUTION_EVIDENCE.tar.gz.part003",
+      "bytes": 500000,
+      "sha": "5be656dbc272f2e8f1700eee10618fdd8a193227",
+      "sha256": "33aa0634b799b2aea6fe3aab571704e55d35f309f62a5b62bcdd7d6c0fdccb1f"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publication/EXECUTION_EVIDENCE.tar.gz.part004",
+      "bytes": 500000,
+      "sha": "9f69f381455f592ae7c43b9d603603b058476baa",
+      "sha256": "fa318a81074ddd0d15ef505a1e41895b32ebecf1eca7dec3c90a3bbff3e43b60"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publication/EXECUTION_EVIDENCE.tar.gz.part005",
+      "bytes": 500000,
+      "sha": "7b52964f1795f006729b2d317de32aabd28d1c8e",
+      "sha256": "1b3af36f8399eefdfa94a9f15a778f6666a9560350c253f941bc89debd0e54b4"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publication/EXECUTION_EVIDENCE.tar.gz.part006",
+      "bytes": 500000,
+      "sha": "7979c4c9075775d2eff524fbc64ba43b4acf3737",
+      "sha256": "c73924cb30864e2977f78c92a3acb49c44a5410579cd478efdafd4c40d688f8a"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publication/EXECUTION_EVIDENCE.tar.gz.part007",
+      "bytes": 491540,
+      "sha": "de1a70814e5c8a69b03a9c5801a9cf59d9f95b07",
+      "sha256": "97d1b0b6feaa2ec1f62e282d34d4a351402005abff52481e530108f9d954b0d8"
+    }
+  ],
+  "byte_exact_reassembly_verified": true,
+  "includes_old_and_resumed_execution_text": true,
+  "new_model_or_API_calls": 0
+}

@@ -1,0 +1,14 @@
+{
+  "source": "dual_executor64_20261117_v1",
+  "source_sha256": {
+    "summarize.py": "50eaafbfc1ed71d8b55877bb27b6d709a548ce9354d53d8409198bb75197a22c",
+    "policy_attribution.py": "b9232680c7b4c0c017bcd0cb3a9c8c2480762bc46c0a9718fb3a93864a918850",
+    "cost_audit.py": "7f665da8615fdd7548429cf07b762ef288ac089f8aad21057fdc93190e758f89"
+  },
+  "changes": [
+    "aggregate prior immutable rows plus new rows",
+    "cost stages resolve request receipt within each origin_run",
+    "old failed attempts included in cumulative totals"
+  ],
+  "new_model_or_API_calls": 0
+}

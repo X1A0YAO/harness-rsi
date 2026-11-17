@@ -1,0 +1,1516 @@
+{
+  "stage": "round1",
+  "run_status": {
+    "status": "RUNNING_STAGE_SNAPSHOT"
+  },
+  "stats": {
+    "('round1', 'qwen')": {
+      "BASE": {
+        "planned": 64,
+        "completed": 64,
+        "strict": 64,
+        "correct": 43,
+        "missing": 0,
+        "Wilson95_nominal": [
+          0.549991058490915,
+          0.7742944209553081
+        ]
+      },
+      "P0": {
+        "planned": 64,
+        "completed": 64,
+        "strict": 64,
+        "correct": 39,
+        "missing": 0,
+        "Wilson95_nominal": [
+          0.4869191788027247,
+          0.7194443081175993
+        ]
+      }
+    },
+    "('round1', 'glm')": {
+      "BASE": {
+        "planned": 64,
+        "completed": 64,
+        "strict": 64,
+        "correct": 63,
+        "missing": 0,
+        "Wilson95_nominal": [
+          0.9166589839990573,
+          0.9972364580766624
+        ]
+      },
+      "P0": {
+        "planned": 64,
+        "completed": 64,
+        "strict": 64,
+        "correct": 63,
+        "missing": 0,
+        "Wilson95_nominal": [
+          0.9166589839990573,
+          0.9972364580766624
+        ]
+      }
+    }
+  },
+  "contrasts": {
+    "('round1', 'qwen')": {
+      "P0_minus_BASE": {
+        "left": "P0",
+        "right": "BASE",
+        "complete_pairs": 64,
+        "rescue": 5,
+        "regression": 9,
+        "mean_paired_difference": -0.0625,
+        "episode_cluster_bootstrap95": [
+          -0.140625,
+          0.015625
+        ],
+        "bootstrap_replicates": 10000,
+        "nominal_exact_McNemar_p": 0.4239501953125,
+        "pairs": [
+          {
+            "task_id": "gsm8k/train/07268",
+            "episode": 0,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01232",
+            "episode": 0,
+            "left_correct": 0,
+            "right_correct": 1,
+            "difference": -1,
+            "rescue": 0,
+            "regression": 1
+          },
+          {
+            "task_id": "gsm8k/train/00211",
+            "episode": 0,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01982",
+            "episode": 0,
+            "left_correct": 1,
+            "right_correct": 0,
+            "difference": 1,
+            "rescue": 1,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01707",
+            "episode": 0,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01818",
+            "episode": 0,
+            "left_correct": 0,
+            "right_correct": 0,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/02903",
+            "episode": 0,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/02544",
+            "episode": 0,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01831",
+            "episode": 1,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/02913",
+            "episode": 1,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/03939",
+            "episode": 1,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/00518",
+            "episode": 1,
+            "left_correct": 0,
+            "right_correct": 0,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/00090",
+            "episode": 1,
+            "left_correct": 0,
+            "right_correct": 0,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/06298",
+            "episode": 1,
+            "left_correct": 0,
+            "right_correct": 1,
+            "difference": -1,
+            "rescue": 0,
+            "regression": 1
+          },
+          {
+            "task_id": "gsm8k/train/02990",
+            "episode": 1,
+            "left_correct": 0,
+            "right_correct": 0,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/02481",
+            "episode": 1,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/02408",
+            "episode": 2,
+            "left_correct": 0,
+            "right_correct": 0,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04080",
+            "episode": 2,
+            "left_correct": 0,
+            "right_correct": 0,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05979",
+            "episode": 2,
+            "left_correct": 0,
+            "right_correct": 1,
+            "difference": -1,
+            "rescue": 0,
+            "regression": 1
+          },
+          {
+            "task_id": "gsm8k/train/01001",
+            "episode": 2,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04318",
+            "episode": 2,
+            "left_correct": 0,
+            "right_correct": 0,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/06208",
+            "episode": 2,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/03373",
+            "episode": 2,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/03990",
+            "episode": 2,
+            "left_correct": 0,
+            "right_correct": 1,
+            "difference": -1,
+            "rescue": 0,
+            "regression": 1
+          },
+          {
+            "task_id": "gsm8k/train/01457",
+            "episode": 3,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01088",
+            "episode": 3,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/02552",
+            "episode": 3,
+            "left_correct": 0,
+            "right_correct": 0,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05562",
+            "episode": 3,
+            "left_correct": 0,
+            "right_correct": 1,
+            "difference": -1,
+            "rescue": 0,
+            "regression": 1
+          },
+          {
+            "task_id": "gsm8k/train/05625",
+            "episode": 3,
+            "left_correct": 0,
+            "right_correct": 0,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04560",
+            "episode": 3,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04962",
+            "episode": 3,
+            "left_correct": 0,
+            "right_correct": 0,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04591",
+            "episode": 3,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01142",
+            "episode": 4,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05165",
+            "episode": 4,
+            "left_correct": 1,
+            "right_correct": 0,
+            "difference": 1,
+            "rescue": 1,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01989",
+            "episode": 4,
+            "left_correct": 0,
+            "right_correct": 0,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/07052",
+            "episode": 4,
+            "left_correct": 0,
+            "right_correct": 0,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04729",
+            "episode": 4,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01396",
+            "episode": 4,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04936",
+            "episode": 4,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05259",
+            "episode": 4,
+            "left_correct": 0,
+            "right_correct": 0,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05829",
+            "episode": 5,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05947",
+            "episode": 5,
+            "left_correct": 1,
+            "right_correct": 0,
+            "difference": 1,
+            "rescue": 1,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05572",
+            "episode": 5,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01639",
+            "episode": 5,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04530",
+            "episode": 5,
+            "left_correct": 0,
+            "right_correct": 1,
+            "difference": -1,
+            "rescue": 0,
+            "regression": 1
+          },
+          {
+            "task_id": "gsm8k/train/00822",
+            "episode": 5,
+            "left_correct": 0,
+            "right_correct": 0,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01066",
+            "episode": 5,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/00599",
+            "episode": 5,
+            "left_correct": 0,
+            "right_correct": 0,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05211",
+            "episode": 6,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/00656",
+            "episode": 6,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/00743",
+            "episode": 6,
+            "left_correct": 0,
+            "right_correct": 1,
+            "difference": -1,
+            "rescue": 0,
+            "regression": 1
+          },
+          {
+            "task_id": "gsm8k/train/01002",
+            "episode": 6,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01124",
+            "episode": 6,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04296",
+            "episode": 6,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01484",
+            "episode": 6,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01018",
+            "episode": 6,
+            "left_correct": 1,
+            "right_correct": 0,
+            "difference": 1,
+            "rescue": 1,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04774",
+            "episode": 7,
+            "left_correct": 0,
+            "right_correct": 0,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/02502",
+            "episode": 7,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/06057",
+            "episode": 7,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/06435",
+            "episode": 7,
+            "left_correct": 0,
+            "right_correct": 1,
+            "difference": -1,
+            "rescue": 0,
+            "regression": 1
+          },
+          {
+            "task_id": "gsm8k/train/04689",
+            "episode": 7,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05846",
+            "episode": 7,
+            "left_correct": 0,
+            "right_correct": 1,
+            "difference": -1,
+            "rescue": 0,
+            "regression": 1
+          },
+          {
+            "task_id": "gsm8k/train/01394",
+            "episode": 7,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/02560",
+            "episode": 7,
+            "left_correct": 1,
+            "right_correct": 0,
+            "difference": 1,
+            "rescue": 1,
+            "regression": 0
+          }
+        ],
+        "caveat": "8 support-conditioned episodes; nominal p is descriptive; do not treat repeated service requests as independent tasks"
+      }
+    },
+    "('round1', 'glm')": {
+      "P0_minus_BASE": {
+        "left": "P0",
+        "right": "BASE",
+        "complete_pairs": 64,
+        "rescue": 0,
+        "regression": 0,
+        "mean_paired_difference": 0.0,
+        "episode_cluster_bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates": 10000,
+        "nominal_exact_McNemar_p": 1.0,
+        "pairs": [
+          {
+            "task_id": "gsm8k/train/07268",
+            "episode": 0,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01232",
+            "episode": 0,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/00211",
+            "episode": 0,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01982",
+            "episode": 0,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01707",
+            "episode": 0,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01818",
+            "episode": 0,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/02903",
+            "episode": 0,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/02544",
+            "episode": 0,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01831",
+            "episode": 1,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/02913",
+            "episode": 1,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/03939",
+            "episode": 1,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/00518",
+            "episode": 1,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/00090",
+            "episode": 1,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/06298",
+            "episode": 1,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/02990",
+            "episode": 1,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/02481",
+            "episode": 1,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/02408",
+            "episode": 2,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04080",
+            "episode": 2,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05979",
+            "episode": 2,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01001",
+            "episode": 2,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04318",
+            "episode": 2,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/06208",
+            "episode": 2,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/03373",
+            "episode": 2,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/03990",
+            "episode": 2,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01457",
+            "episode": 3,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01088",
+            "episode": 3,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/02552",
+            "episode": 3,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05562",
+            "episode": 3,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05625",
+            "episode": 3,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04560",
+            "episode": 3,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04962",
+            "episode": 3,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04591",
+            "episode": 3,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01142",
+            "episode": 4,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05165",
+            "episode": 4,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01989",
+            "episode": 4,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/07052",
+            "episode": 4,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04729",
+            "episode": 4,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01396",
+            "episode": 4,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04936",
+            "episode": 4,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05259",
+            "episode": 4,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05829",
+            "episode": 5,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05947",
+            "episode": 5,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05572",
+            "episode": 5,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01639",
+            "episode": 5,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04530",
+            "episode": 5,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/00822",
+            "episode": 5,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01066",
+            "episode": 5,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/00599",
+            "episode": 5,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05211",
+            "episode": 6,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/00656",
+            "episode": 6,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/00743",
+            "episode": 6,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01002",
+            "episode": 6,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01124",
+            "episode": 6,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04296",
+            "episode": 6,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01484",
+            "episode": 6,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01018",
+            "episode": 6,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04774",
+            "episode": 7,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/02502",
+            "episode": 7,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/06057",
+            "episode": 7,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/06435",
+            "episode": 7,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/04689",
+            "episode": 7,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/05846",
+            "episode": 7,
+            "left_correct": 0,
+            "right_correct": 0,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/01394",
+            "episode": 7,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          },
+          {
+            "task_id": "gsm8k/train/02560",
+            "episode": 7,
+            "left_correct": 1,
+            "right_correct": 1,
+            "difference": 0,
+            "rescue": 0,
+            "regression": 0
+          }
+        ],
+        "caveat": "8 support-conditioned episodes; nominal p is descriptive; do not treat repeated service requests as independent tasks"
+      }
+    }
+  },
+  "query_count": 64,
+  "episode_count": 8,
+  "policy_selections": [
+    {
+      "label": "P0",
+      "episode": 0,
+      "executor": "glm",
+      "argmax": 1,
+      "probabilities": [
+        0.18012053021332153,
+        0.8071367407470036,
+        0.01151457475474325,
+        0.0012128768277534893,
+        1.527745717805612e-05
+      ],
+      "entropy": 0.5414049944053483,
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614"
+    },
+    {
+      "label": "P0",
+      "episode": 0,
+      "executor": "qwen",
+      "argmax": 1,
+      "probabilities": [
+        0.005127391401736862,
+        0.9768816149645235,
+        0.017896106995156317,
+        9.384337991139365e-05,
+        1.0432586720263057e-06
+      ],
+      "entropy": 0.12277039744604379,
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614"
+    },
+    {
+      "label": "P0",
+      "episode": 1,
+      "executor": "glm",
+      "argmax": 1,
+      "probabilities": [
+        0.10320142567311615,
+        0.7623948323779055,
+        0.13251224261065622,
+        0.0018895462033204668,
+        1.9531350016062365e-06
+      ],
+      "entropy": 0.7209022491150018,
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614"
+    },
+    {
+      "label": "P0",
+      "episode": 1,
+      "executor": "qwen",
+      "argmax": 1,
+      "probabilities": [
+        0.028935095293149898,
+        0.9573052514714295,
+        0.013667772437708569,
+        9.180668701477628e-05,
+        7.411069737686585e-08
+      ],
+      "entropy": 0.2038049180296238,
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614"
+    },
+    {
+      "label": "P0",
+      "episode": 2,
+      "executor": "glm",
+      "argmax": 1,
+      "probabilities": [
+        0.013653262470082523,
+        0.9570213653459894,
+        0.028903584751399626,
+        0.00041209128276972887,
+        9.696149758960109e-06
+      ],
+      "entropy": 0.20641769486900433,
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614"
+    },
+    {
+      "label": "P0",
+      "episode": 2,
+      "executor": "qwen",
+      "argmax": 1,
+      "probabilities": [
+        0.022465007286875373,
+        0.9550141306151816,
+        0.022464648432708727,
+        5.5667748136874494e-05,
+        5.459170974135741e-07
+      ],
+      "entropy": 0.21505586592951628,
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614"
+    },
+    {
+      "label": "P0",
+      "episode": 3,
+      "executor": "glm",
+      "argmax": 1,
+      "probabilities": [
+        0.012739488799602482,
+        0.8929456666253986,
+        0.09413212412413512,
+        0.0001816399163103054,
+        1.0805345536453827e-06
+      ],
+      "entropy": 0.38070971008217647,
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614"
+    },
+    {
+      "label": "P0",
+      "episode": 3,
+      "executor": "qwen",
+      "argmax": 1,
+      "probabilities": [
+        0.0579693669623332,
+        0.9066312608355819,
+        0.03515992175400611,
+        0.00023681865182562155,
+        2.6317962531430933e-06
+      ],
+      "entropy": 0.37367593603998234,
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614"
+    },
+    {
+      "label": "P0",
+      "episode": 4,
+      "executor": "glm",
+      "argmax": 1,
+      "probabilities": [
+        0.017870879115990113,
+        0.97549800531021,
+        0.0065742412462565045,
+        5.68339336936204e-05,
+        4.0393849737806254e-08
+      ],
+      "entropy": 0.1297113384295939,
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614"
+    },
+    {
+      "label": "P0",
+      "episode": 4,
+      "executor": "qwen",
+      "argmax": 1,
+      "probabilities": [
+        0.010471418575863638,
+        0.9424813931779763,
+        0.046929250572565716,
+        0.00011627836203797227,
+        1.659311556311523e-06
+      ],
+      "entropy": 0.24820949962978725,
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614"
+    },
+    {
+      "label": "P0",
+      "episode": 5,
+      "executor": "glm",
+      "argmax": 1,
+      "probabilities": [
+        0.004908483521299863,
+        0.9350426445654902,
+        0.05979728571809038,
+        0.0002442066180585836,
+        7.379577061015465e-06
+      ],
+      "entropy": 0.25945286520538924,
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614"
+    },
+    {
+      "label": "P0",
+      "episode": 5,
+      "executor": "qwen",
+      "argmax": 1,
+      "probabilities": [
+        0.09272719573315905,
+        0.879671405691257,
+        0.02656654568544669,
+        0.0010294474265305398,
+        5.405463606669235e-06
+      ],
+      "entropy": 0.43682683762712937,
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614"
+    },
+    {
+      "label": "P0",
+      "episode": 6,
+      "executor": "glm",
+      "argmax": 1,
+      "probabilities": [
+        0.09404378641680536,
+        0.8921655355913031,
+        0.012727318059161203,
+        0.0010442250701893764,
+        1.913486254101218e-05
+      ],
+      "entropy": 0.3870363255015414,
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614"
+    },
+    {
+      "label": "P0",
+      "episode": 6,
+      "executor": "qwen",
+      "argmax": 1,
+      "probabilities": [
+        0.21809182014815964,
+        0.7608660325934152,
+        0.017901838410287026,
+        0.0031098106503033886,
+        3.0498197834805878e-05
+      ],
+      "entropy": 0.6303489997617271,
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614"
+    },
+    {
+      "label": "P0",
+      "episode": 7,
+      "executor": "glm",
+      "argmax": 1,
+      "probabilities": [
+        0.07564087920335259,
+        0.9212370725267153,
+        0.0029328983885777635,
+        0.00018731175349771898,
+        1.8381278565438335e-06
+      ],
+      "entropy": 0.28959869632716106,
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614"
+    },
+    {
+      "label": "P0",
+      "episode": 7,
+      "executor": "qwen",
+      "argmax": 1,
+      "probabilities": [
+        0.11432474331762967,
+        0.8366533740689316,
+        0.04166628329493413,
+        0.007306355023116275,
+        4.9244295388190394e-05
+      ],
+      "entropy": 0.5659973257127686,
+      "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614"
+    }
+  ],
+  "training_groups": 0,
+  "successful_updates": 0,
+  "all_equal_reward_groups": 0,
+  "zero_advantage_group_fraction": null,
+  "nonzero_advantage_candidate_fraction": null,
+  "gradient_coefficient_zero_groups": 0,
+  "GLM_attempts_recorded": 303,
+  "GLM_result_count": 303,
+  "GLM_results_with_usage": 296,
+  "GLM_usage": {
+    "input_tokens": 72815,
+    "output_tokens": 24734,
+    "total_tokens": 97549
+  },
+  "GLM_reasoning_tokens": 11058,
+  "monetary_cost": null,
+  "initial_checkpoint": {
+    "path": "bottleneck_diagnostics/finite_menu_training_worker_20261116_v6/real_execution/terminal_adapter_optimizer.pt",
+    "file_sha256": "184b885070a06493bd09f592bf9b035f9d8346b8d67422b67d271604f986894c",
+    "parameter_sha256": "a27c6605d81a1c08de5df2e572a53e3cd6beba0d9a46cc2dd1b11458777ad614",
+    "origin": "v6 terminal after6 actual updates; not base; new optimizer history empty"
+  },
+  "missing_exact_policy_return": "Only selected configurations evaluated; no counterfactual5-action reward grid on heldout tasks",
+  "source_sha256": "3b627889dee12caa241db866c74aca26cecac6fc1171123c3610185ba90081e6"
+}

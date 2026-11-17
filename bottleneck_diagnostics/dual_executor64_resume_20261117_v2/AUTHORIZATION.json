@@ -1,0 +1,7 @@
+{
+  "approved": true,
+  "user_instruction": "\u4ece\u65ad\u70b9\u5904\u7ee7\u7eed",
+  "scope": "Same64 tasks, original support/P0/reward/K4/optimizer/update ceiling; one additional same-model load; only missing pipelines; original first/second-round objective retained",
+  "implementation_sha256": "ea594b620b31ae5b10c691cb5067282197f5b0b83c8ac05b90a706117848670c",
+  "GLM_authorization": "Existing lab GLM; no answer/format resampling;max3new network retries, cumulative actual attempts<=746"
+}

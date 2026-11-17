@@ -1,0 +1,435 @@
+{
+  "experiment_status": "STOP_NO_EFFECTIVE_UPDATE",
+  "files": [
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/ATTRIBUTION.log",
+      "bytes": 115,
+      "sha": "a40ba9f0e674ce61e60588c7cdfa23e7a1b23490",
+      "sha256": "b5386ac6fac9183ff670a0bb90a6b9c191715cee95ffba50f54bb9aa49406e2c"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/AUTHORIZATION.json",
+      "bytes": 495,
+      "sha": "b5052e170a07b61b8e8ee10822615814252cee48",
+      "sha256": "a1df4f0cc29dcf133d17cfd1ede704a2b45d30fdcb9a6a745e719cd9dd96ce94"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/COST.log",
+      "bytes": 45,
+      "sha": "65e18e6d4d178b6e5b54d329864d5217d8ec3379",
+      "sha256": "fd8087fafac5883ee3001c54123316fb3881b1e65eacb5c8a2b8908782d7723d"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/CPU.log",
+      "bytes": 79,
+      "sha": "53d607777cb815f8f6247a7369479a5d5b1594cb",
+      "sha256": "f9453ecc60d80f010ebd322973c7eda238227a8d096f4d67843ee3c57e227021"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/CPU_CLEANUP.log",
+      "bytes": 83,
+      "sha": "b3d862f47be5bf153221470a2647bce77c8a842d",
+      "sha256": "e411d5cdf12dace5f1534799774816114d02c9a26159589ed0927fc9ff351a73"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/CPU_CLEANUP_RESULTS.json",
+      "bytes": 448,
+      "sha": "43fb26f7fc29075ae4faeafef27d83cf076ec096",
+      "sha256": "32919501e96d57d3131c6b8adeac29987476e07d9fe2819f4684cbd7bfc08f3d"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/CPU_RESULTS.json",
+      "bytes": 41785,
+      "sha": "d8ef425e67a7da42a3399a42823121a75c64f3b0",
+      "sha256": "279fee277477d9083be52e5928027a0e0e0c377a5f8c648b95b38b1f31a76a4d"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/CUMULATIVE_COST.json",
+      "bytes": 798,
+      "sha": "a0023d4d751ade9e157d871cef44f5ca67c088a3",
+      "sha256": "695faeebe57054e96ba47fcbb33aa617401327718796124e6567b1147a23c480"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/DERIVATION.json",
+      "bytes": 1562,
+      "sha": "f7214ae5154671bd7117854d9e79ec064bb184f5",
+      "sha256": "6638cd6cc152f4dcac5798cc13c6370bb385c6c44f5c4ceea3155d928ab4a991"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/DIFF_FROM_STOPPED_RUN.patch",
+      "bytes": 15572,
+      "sha": "52a441ee62518919f173c8be99a146f0ba18ad1c",
+      "sha256": "6765a0dd716112304ae1c44b120fb2b020884b11a73c630d7d66b19d5ef35ef6"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/EXPERIMENT_RLOO_REPORT.md",
+      "bytes": 9026,
+      "sha": "30b4e57451499ee35b757dd6e1fbc0744987d913",
+      "sha256": "818a2cc042f6c3ddfc586b388bbc69ba61859609a8d7aad884ff6e9aac2ac2dc"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/IMPLEMENTATION.json",
+      "bytes": 25993,
+      "sha": "a467b379d2023fc92486963de718a29188914de3",
+      "sha256": "40d02370602d58016282584c93cdfb5892dcb3963276466daed7d84a83d9e2a2"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/INITIAL_CHECKPOINT.json",
+      "bytes": 386,
+      "sha": "4f5ed3ed4c27d2a6d94c16c8cd3d525aaae113cf",
+      "sha256": "0f48de13ad846259a6b053edb56cee6ae108a945d142f45e9bb96adc8ec66114"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/MODEL_SPEC.json",
+      "bytes": 1916,
+      "sha": "296fa8d295da7fe28e11d0af33266a10888cc760",
+      "sha256": "14a6ef41dfd459d7741f69c2dfb9d666b5298cec524c4f3e1a1afaf378743e96"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/PLAN.md",
+      "bytes": 3709,
+      "sha": "9e87181d94cd6db0e878757a01697bae2bf38db4",
+      "sha256": "ff66f36ed3a046bb4ac443966ad1ff7c3d60b3d058e3b329ba1c02c0f02b305e"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/PLOT_STATUS.json",
+      "bytes": 341,
+      "sha": "193cb6fd86cab5c9cb6cd9e18feea9453c791331",
+      "sha256": "636b23afcfacbddf7513113d8e1523d1c614e9ee6154eb607b35a2b19b43ec34"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/POSTFLIGHT.json",
+      "bytes": 1864,
+      "sha": "8b674e890a2611ce1027f5b4f3b367ac17ca0037",
+      "sha256": "03a1dd3bfbd9d992a0c0ea6349dcb33334f8a2133524047f567f828b0ca31887"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/POSTFLIGHT.log",
+      "bytes": 252,
+      "sha": "ad7134e5c8998b274bdef2b82b801d915f10c3a0",
+      "sha256": "eb3b1932de3e53d79bf8fd0eff31f9e1e8d959805fbe2fab619e1c015813df25"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/PREPARE.log",
+      "bytes": 52,
+      "sha": "c86e7a007f0616443cbcc4af6f48265c2bbb0ee8",
+      "sha256": "e5dd7614797e1281b78e3ce077c009cd31d61850e265025ca6032414fe2baae3"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/REPORT_DERIVATION.json",
+      "bytes": 569,
+      "sha": "580a6cff7fbe65fd564f8f421f5e11cb87b06d2d",
+      "sha256": "338766e088240bc6510e6ea498e866f07e854386d238b87d3d4e67395c088501"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/ROUND1_SUMMARY.log",
+      "bytes": 812,
+      "sha": "33e5a884984df479fd030daa015d60e9c40c5598",
+      "sha256": "fb46bb848d9512f04be23bffe5232aadc132c75cee507ca27bbd0e59851d6908"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/RUN.log",
+      "bytes": 4204,
+      "sha": "cee3e0fb8cc387713ff8af5c45cf52102f3e0d0b",
+      "sha256": "27c572bfb4084408e639d5ea7123c0581400d2ac08abe3056d4cf65178c5e506"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/SEAL.log",
+      "bytes": 116,
+      "sha": "c4ef105d035394e67de6140c557fd31bc56b4232",
+      "sha256": "f7a893566014e4b4fbf62bf929505fd7c8fa643a9ded73e1495c271ba3541562"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/SUMMARY_FINAL.log",
+      "bytes": 1503,
+      "sha": "8d28c1b6f989fee314180b142f65940d4e0b2800",
+      "sha256": "e78c32547820b718c12e2bec05f6d2cefe0902b9c18f3937a0c1f702704527fa"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/bounded_rpc.py",
+      "bytes": 1360,
+      "sha": "af4b05e5a7bdc7968337b4b7b2a0734f28248008",
+      "sha256": "859b2798597634795ec6b2114cdf14814c85bd1c5b982ca30d4b3dd5d6e2b273"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/cost_audit.py",
+      "bytes": 4087,
+      "sha": "2db12c526414c8dfb10d7e9a6d4cf6d7d5070ede",
+      "sha256": "6326e5257d2d2a100348af4794a5795bb09ad0cbb6c6cfc5dc7999fcd01e0182"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/cpu_cleanup.py",
+      "bytes": 2944,
+      "sha": "9810a7098596fec879f3b28d169200072475a90b",
+      "sha256": "9274a0ca524902c743723befd84322f2fec80cc7bb7cf282b32b89dda66abbc6"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/cpu_delayed_bridge.mjs",
+      "bytes": 649,
+      "sha": "8192a2386d6bf7e595c6379f0aca353501f7a0c4",
+      "sha256": "5534147601041ae3f6ec7773d12998e74f97701a5528992a158c724936ddc521"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/cpu_recovery.py",
+      "bytes": 7699,
+      "sha": "804ae544555ab54026aca13ac1c295e9b13afa0b",
+      "sha256": "664fcd3888a060f7685ff60e6e54ba115ef7f3c3cef28c716c56ccce8750e667"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/deterministic_role.py",
+      "bytes": 1096,
+      "sha": "69e022439c53f43dfe7dce9fd79b4384f2b85c41",
+      "sha256": "33314e2b6771b8f7402dd878e9764916ae719bacf6ad4d7e433564254fe4b7c7"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/final_summary/ANALYSIS.json",
+      "bytes": 45663,
+      "sha": "8ad919838276bfa9f5e57b44bb07d95fd454096f",
+      "sha256": "a205fcdb7fc45b9854db04886b1f3b7cd59b21bbf5394a5e1777e7dfad2c4328"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/final_summary/ATTRIBUTION.json",
+      "bytes": 2931,
+      "sha": "24d197e8b58f20e32078b0422f33f9deedbb91d6",
+      "sha256": "63094c52755f8cb50b71b73166604185e2f3a3346f539d423b93d6321d6fd0c2"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/final_summary/ATTRIBUTION_REPORT.md",
+      "bytes": 1437,
+      "sha": "145bd5773ac623a5018fca9e10f04d49dbafec04",
+      "sha256": "1dfdd99c8643d576bee4d976b80ebda9945e13c90c477a5e581507b8623a88f7"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/final_summary/COST_AUDIT.json",
+      "bytes": 26342,
+      "sha": "a478f3c3a24e6329ea04410c76484226010f0a4d",
+      "sha256": "b5dc3509fd506b64f9f7e84410846ed6c094a5f5246d29d1daed4a1f08594d29"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/final_summary/EXPERIMENT_RLOO_REPORT.md",
+      "bytes": 4898,
+      "sha": "9a8799623bb87d8d45ec26615b4785eec19f488f",
+      "sha256": "3ef197b8fc50cf0cf386408f78418a9c3d27dd9cd8dc2a841d8060f1d0835dd4"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/final_summary/PER_CONDITION_COST.csv",
+      "bytes": 4802,
+      "sha": "591d226d326b62ec6dbcd616016656ae30348501",
+      "sha256": "ee67202947d53c92e8e4d8cc74ffb424e85b419564a72cbf36d876e8a042238d"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/final_summary/TRAINING_CURVE.csv",
+      "bytes": 802,
+      "sha": "039bfeb8f6ac27cf5926ca8b87a543d3a3b257af",
+      "sha256": "4335a04218298d441fd140873beac2ef59eb65f54886df2567eef177ed89f281"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/fm_common.py",
+      "bytes": 1844,
+      "sha": "0bb6f970b8c14cdbc98152389de648f48db46cc1",
+      "sha256": "ab109ddc654954a05934d506a6442c0ced6f812d3ccaeac067f10f60345b9d48"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/fm_contracts.py",
+      "bytes": 2377,
+      "sha": "32a9b8cfa38fc8ec29e7f7f7dcda37049228e872",
+      "sha256": "6586ff4e2e09632e2dbe60ae72fbf00703e596c1a4620d7f67ff5da503fc7e89"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/fm_roles.py",
+      "bytes": 1538,
+      "sha": "872b9655208868a6f36ea03d954c48f85a7e4493",
+      "sha256": "73385cf2acb19e62e2a0dc52103747145d15fae31610677873cab335dd74fc43"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/fm_runtime.py",
+      "bytes": 29802,
+      "sha": "286a539357d8c99ee6fbb476189473230f64f393",
+      "sha256": "fed7bc8c3121c69052c8ae28e608c34bc44f99ab031b30fb8d22a3520e7e99f4"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/fm_tensor.py",
+      "bytes": 570,
+      "sha": "872120cb421e330123a0a81f44c90db58bf14e79",
+      "sha256": "afd9ab4cf9529463746f8273c3ab9d86ba42b8f03c43a66d8d989323226f9c8e"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/g4_policy.py",
+      "bytes": 3596,
+      "sha": "5dc171727fe6d20093b2f734c817e75ed758f885",
+      "sha256": "253c62f3eeefd95ea3299184b99da38795d9bcf2bbfa3847782d9068ef5cb17e"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/glm_rpc.mjs",
+      "bytes": 4810,
+      "sha": "983146ff8882e6027555458e8a16966fe7be698f",
+      "sha256": "679a4006209946ae97f20e7f6faaf9d05a35045e4a6f98b6217c2a04c5b90cb0"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/policy_attribution.py",
+      "bytes": 5310,
+      "sha": "bb59dbb51aca4071030d7d65fb6eb566862450f1",
+      "sha256": "66275237915927c0224c8cf941c8874940d98edf4b29f99d5618321eeabcbc2e"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/policy_core.py",
+      "bytes": 2172,
+      "sha": "71f1da4e28ae345c91dfd07166827f66e9748c2b",
+      "sha256": "8ad1aae1bea5ca7f78e48e7cbf7d0b4a79a48c36acc95078a7495d694c80d4ce"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/postflight.py",
+      "bytes": 15110,
+      "sha": "0160d3a1eb37d255cb799bc7556b4e5064957774",
+      "sha256": "5ae70e30cf25bbc69f7e7a3d2a3ff9345035a523fd0e5997b5d2d0d8c5303ade"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/prepare.py",
+      "bytes": 2811,
+      "sha": "5f1ec1c06433de4d02c65a65ad0ba2498ff9e107",
+      "sha256": "bf34698e5a42d7a3ff35a3e29c0debc7ce6d90d60bf6ee254949c39f5af54e65"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/prepare_reporting.py",
+      "bytes": 2115,
+      "sha": "e7e1f4a4c0b4b9d22b859d0c63922efbfd7b4e94",
+      "sha256": "1a0e90d1ffa624d2a03d3b667ef60fe95cd1f0be2a49fef4fd29ac0f51610857"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/progress.py",
+      "bytes": 1656,
+      "sha": "57dcd0649a22ef4ecb4f2dfb07f9a4b1a52c197d",
+      "sha256": "a3e8ae502c88fff99278a3427d6c31e46a68f19272e3704ff80da77386cd52f5"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publication/ARCHIVE_PARTS.json",
+      "bytes": 2420,
+      "sha": "8de98add53d14a4e07ad0daac807bca0503c748d",
+      "sha256": "277643c48b9ee0efd76a322f0567f5804c4b505a7d82b99f7664e5bb67b3eaa1"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publication/CHECKPOINT_MANIFEST.json",
+      "bytes": 2761,
+      "sha": "9e27fde44d0d0a2beac33ebc40d36ec21ccf523e",
+      "sha256": "6b015be7c1e0e3fd562cd957e7d973d02434c41bcb9926d9e48beb9252f80c9b"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publication/EXECUTION_EVIDENCE.tar.gz.part001",
+      "bytes": 500000,
+      "sha": "682b8c0940edaf4cbee38371323dc67a0216f672",
+      "sha256": "9f6eb9a74b97a3cc33e6b40e8b8044e63ddcd3ac304a152012072370e9914b40"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publication/EXECUTION_EVIDENCE.tar.gz.part002",
+      "bytes": 500000,
+      "sha": "2d3dbb74b594ab65a8148b9c59c49bae17d08106",
+      "sha256": "edefc3dfab70b788e936c07895352ad6fcba30b4511c54197f1399f10948d789"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publication/EXECUTION_EVIDENCE.tar.gz.part003",
+      "bytes": 500000,
+      "sha": "5be656dbc272f2e8f1700eee10618fdd8a193227",
+      "sha256": "33aa0634b799b2aea6fe3aab571704e55d35f309f62a5b62bcdd7d6c0fdccb1f"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publication/EXECUTION_EVIDENCE.tar.gz.part004",
+      "bytes": 500000,
+      "sha": "9f69f381455f592ae7c43b9d603603b058476baa",
+      "sha256": "fa318a81074ddd0d15ef505a1e41895b32ebecf1eca7dec3c90a3bbff3e43b60"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publication/EXECUTION_EVIDENCE.tar.gz.part005",
+      "bytes": 500000,
+      "sha": "7b52964f1795f006729b2d317de32aabd28d1c8e",
+      "sha256": "1b3af36f8399eefdfa94a9f15a778f6666a9560350c253f941bc89debd0e54b4"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publication/EXECUTION_EVIDENCE.tar.gz.part006",
+      "bytes": 500000,
+      "sha": "7979c4c9075775d2eff524fbc64ba43b4acf3737",
+      "sha256": "c73924cb30864e2977f78c92a3acb49c44a5410579cd478efdafd4c40d688f8a"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publication/EXECUTION_EVIDENCE.tar.gz.part007",
+      "bytes": 491540,
+      "sha": "de1a70814e5c8a69b03a9c5801a9cf59d9f95b07",
+      "sha256": "97d1b0b6feaa2ec1f62e282d34d4a351402005abff52481e530108f9d954b0d8"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publication/REASSEMBLY.md",
+      "bytes": 1074,
+      "sha": "ff91af51c91feb31cafb514cbdb9e165d07e2308",
+      "sha256": "8cae5d00f3bb5f47ecd61241e30121d9b886c5f177e1c6f48175e8782e3e836d"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/publish_snapshot.py",
+      "bytes": 5430,
+      "sha": "ca30ede0fa21e542884a7b5fc215905c175ee3c0",
+      "sha256": "4bb9012d0923e2719c48d6a4cb09703a553a2a85d928c730afadfc335c84a91e"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/qwen_execution/LAST_STATE_MANIFEST.json",
+      "bytes": 309,
+      "sha": "1bd9c0c419632317221537612cd813c95048a346",
+      "sha256": "9dd69197c639ab51b3044a4c0dd054d4364a3d1eee03762c2fb76caa726997fc"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/qwen_worker.py",
+      "bytes": 7344,
+      "sha": "c66a32f6943065147f19a89990611539813a7ccb",
+      "sha256": "07fa3c4483ca0c67ae7bf27e347ae857c2bcacb22b731080f9fb77fe1fea16c7"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/real_execution/RUN_STATUS.json",
+      "bytes": 857,
+      "sha": "2db03a261e74b9838e0be10e9b020975be734e1e",
+      "sha256": "4a6a53ff94226b3129c0aec73a1443787a3c67ce4a4b2ef259b26a8d763f9c1b"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/resume_runner.py",
+      "bytes": 10790,
+      "sha": "6e70430ba6fc38cf9f9f10b6a4a0566648d40311",
+      "sha256": "a624c91568c9233fcc6816af0fd9d5060eed38c256147520ad0dfea3389968c5"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/round1_summary/ANALYSIS.json",
+      "bytes": 40775,
+      "sha": "5e536067906dbf5bd15f3251791e8d8b2136a437",
+      "sha256": "108b17d2d2899bdcc370a4dc5eedb28b95579e2010eb16ac927750297bcf6311"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/round1_summary/EXPERIMENT_RLOO_REPORT.md",
+      "bytes": 3644,
+      "sha": "2a7693b64ba628162a3550296a896d2876efac95",
+      "sha256": "e04585da255ff8ece99f2b83acbc47c6e296f6cd7a8bb752aa2b9f83d5aa0ef4"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/round1_summary/TRAINING_CURVE.csv",
+      "bytes": 107,
+      "sha": "55b3d50671e547040c8ac686c72db312bafda408",
+      "sha256": "136691ddf96ba99ae46e8d98d2584438e63be7ab06346174f37053a44f1cd4f3"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/runner_base.py",
+      "bytes": 16494,
+      "sha": "5839a67dc3de113906a06ed33696db3482c916ff",
+      "sha256": "b452ddd95386cbadc8723053e78a4a17c2c0fb4d3da3103df3c31af149e34b64"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/seal_resume.py",
+      "bytes": 3746,
+      "sha": "a9be64a026512b4d15d237b13e53b800fb4efd91",
+      "sha256": "3f3992666e463e1331dc1c41c7a50497b6343ab5d767e342e0a50ad82b67c58a"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_resume_20261117_v2/summarize.py",
+      "bytes": 10998,
+      "sha": "173dcfc947f68f56f8f5091404e6833b971e2732",
+      "sha256": "3b627889dee12caa241db866c74aca26cecac6fc1171123c3610185ba90081e6"
+    }
+  ],
+  "old_experiment_changes": 0,
+  "task_updates": 0,
+  "complete_first_round_tasks": 64,
+  "second_round_executed": false
+}

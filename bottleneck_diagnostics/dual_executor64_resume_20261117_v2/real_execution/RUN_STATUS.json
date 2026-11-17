@@ -1,0 +1,38 @@
+{
+  "status": "STOP_NO_EFFECTIVE_UPDATE",
+  "phase": "train",
+  "seconds": 1938.2320483830001,
+  "new_pipeline_attempts": {
+    "round1": 78,
+    "train": 64
+  },
+  "combined_complete_pipeline_counts": {
+    "support": 32,
+    "round1": 256,
+    "train": 64
+  },
+  "new_logical_stage_requests": {
+    "qwen": 140,
+    "glm": 144
+  },
+  "new_GLM_actual_attempts": 144,
+  "cumulative_GLM_actual_attempts": 359,
+  "new_network_retries": 0,
+  "new_GLM_observed_tokens": 45683,
+  "cumulative_GLM_observed_tokens": 115472,
+  "actual_updates": 0,
+  "restored_completed_reuses": 178,
+  "canary_reuses": 1,
+  "cleanup": {
+    "glm": {
+      "exit_code": 0,
+      "cleanup_confirmed": true,
+      "cleanup_seconds": 0.031729316999872026
+    },
+    "qwen": {
+      "exit_code": 0,
+      "cleanup_confirmed": true,
+      "cleanup_seconds": 2.320090177999873
+    }
+  }
+}

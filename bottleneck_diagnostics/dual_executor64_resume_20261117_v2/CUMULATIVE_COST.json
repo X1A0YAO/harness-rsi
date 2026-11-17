@@ -1,0 +1,30 @@
+{
+  "per_Executor_completed_stage_tokens": {
+    "qwen": {
+      "input_tokens": 85711,
+      "output_tokens": 24380,
+      "stage_attempts": 352,
+      "attempts_without_token_usage": 0
+    },
+    "glm": {
+      "input_tokens": 87088,
+      "output_tokens": 28384,
+      "stage_attempts": 359,
+      "attempts_without_token_usage": 7
+    }
+  },
+  "Qwen_root_counters_both_attempts": {
+    "Executor_requests": 352,
+    "Proposer_teacher_forwards": 224,
+    "parameter_backwards": 6,
+    "updates": 0,
+    "Executor_output_tokens": 24380,
+    "root_forwards": 24604,
+    "root_fed_tokens": 193663
+  },
+  "GLM_known_total_tokens": 115472,
+  "GLM_failure_usage_unknown": 7,
+  "monetary_cost": null,
+  "source": "old+new actual receipts, including old failed requests",
+  "new_model_or_API_calls": 0
+}

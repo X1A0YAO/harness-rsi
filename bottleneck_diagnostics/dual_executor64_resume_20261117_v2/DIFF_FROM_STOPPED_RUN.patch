@@ -1,0 +1,164 @@
+--- dual_executor64_20261117_v1/runner.py
++++ dual_executor64_resume_20261117_v2/runner_base.py
+@@ -45,12 +45,12 @@
+         self.sel.close();self.stderr.close();self.other.close();return result
+ class Runner:
+     def __init__(self,out,services=None,fixture=None):
+-        self.out=out;self.services=services or {};self.fixture=fixture;self.started=time.monotonic();self.deadline=self.started+8*3600;self.seq=0;self.api_retries=0;self.glm_tokens=0;self.phase='support';self.pipeline_counts={x:0 for x in ('support','round1','train','round2')};self.stage_counts={'qwen':0,'glm':0};self.glm_attempts=0
++        self.out=out;self.services=services or {};self.fixture=fixture;self.started=time.monotonic();self.deadline=self.started+5*3600;self.seq=0;self.api_retries=0;self.glm_tokens=0;self.phase='support';self.pipeline_counts={x:0 for x in ('support','round1','train','round2')};self.stage_counts={'qwen':0,'glm':0};self.glm_attempts=0
+         self.last_host=self.started;self.data=read(ASSETS/'DATA.json');self.tasks={x['id']:x for values in self.data.values() for x in values};self.episodes=read(ASSETS/'EPISODES.json');self.schedule=read(ASSETS/'TRAIN_SCHEDULE.json');self.gold={x:read(ASSETS/(x.upper()+'_GOLD.json')) for x in self.data};self.query_ids=set(self.gold['evaluation_query']);self.feedback={};self.policies={};self.outputs=[];self.training=[];self.updates=0
+     def event(self,v):append(self.out/'EVENTS.jsonl',{'at':time.time(),'phase':self.phase,**v})
+     def guard(self):
+         if time.monotonic()>self.deadline-30:raise RuntimeError('whole experiment deadline')
+-        if self.glm_tokens>=1000000:raise RuntimeError('GLM usage1million token cap')
++        if self.glm_tokens+69789>=1000000:raise RuntimeError('GLM usage1million token cap')
+         if not self.fixture and time.monotonic()-self.last_host>60:
+             self.last_host=time.monotonic()
+             from fm_common import setup
+@@ -63,7 +63,7 @@
+         return self.services['qwen'].call(cmd,args)
+     def generate(self,executor,task,op,stage,draft,pipeline):
+         self.guard();self.stage_counts[executor]+=1
+-        if self.stage_counts[executor]>736:raise RuntimeError('Executor logical request cap')
++        if self.stage_counts[executor]>({'qwen':524,'glm':528}[executor]):raise RuntimeError('Executor logical request cap')
+         if executor=='qwen':
+             args={'key':task['id'],'operations':op,'stage':stage,'purpose':{'support':'eval_parent','train':'train_reward','round1':'eval_query','round2':'eval_query'}[self.phase],'pipeline':pipeline,'draft':draft}
+             value=self.qwen('execute',args);text=value['text'] if 'text' in value else value['decoded']
+@@ -71,13 +71,13 @@
+         rendered=message(task,op,stage,None if draft is None else draft['text'])
+         for attempt in range(3):
+             self.guard()
+-            if self.glm_attempts>=746 or time.monotonic()>self.deadline-230:raise RuntimeError('GLM attempt/deadline reserve')
++            if self.glm_attempts>=531 or time.monotonic()>self.deadline-230:raise RuntimeError('GLM attempt/deadline reserve')
+             self.glm_attempts+=1;self.event({'type':'GLM_ATTEMPT','pipeline':pipeline,'task_id':task['id'],'stage':stage,'attempt':attempt,'actual_attempt':self.glm_attempts,'message':rendered})
+             value=self.services['glm'].call('generate',{'message':rendered},timeout=210)
+             append(self.out/'GLM_RESULTS.jsonl',{'pipeline':pipeline,'task_id':task['id'],'stage':stage,'attempt':attempt,'value':value})
+             response=(value.get('result') or {}).get('response') or {};usage=response.get('metadata',{}).get('usage') or {};self.glm_tokens+=usage.get('total_tokens',0) or 0
+             if value['status']=='completed':return {'text':value['answer'],'glm':value}
+-            if not value.get('network_retryable') or attempt==2 or self.api_retries>=10:raise RuntimeError('GLM failed; no permitted retry')
++            if not value.get('network_retryable') or attempt==2 or self.api_retries>=3:raise RuntimeError('GLM failed; no permitted retry')
+             self.api_retries+=1;wait=(30,60)[attempt];self.event({'type':'NETWORK_BACKOFF','seconds':wait,'retry_budget_used':self.api_retries})
+             if not self.fixture:time.sleep(wait)
+         raise AssertionError('unreachable')
+@@ -90,7 +90,7 @@
+         goldkey='evaluation_query' if self.phase.startswith('round') else 'train_development' if self.phase=='train' else 'evaluation_support'
+         if key not in self.gold[goldkey]:raise PermissionError('closed scoring split')
+         packet=answer_value(review['text'],role='EXECUTOR_VALUE');metric=_metric.score(packet['rendered'] if packet['accepted'] else '',_metric.parse_number(self.gold[goldkey][key]))
+-        row={'pipeline':serial,'phase':self.phase,'executor':executor,'task_id':key,'operations':op,'label':label,'episode':episode,'draft':draft,'review':review,'strict':packet['accepted'],'correct':bool(metric['numeric_correct']),'metric':metric}
++        row={'pipeline':serial,'phase':self.phase,'executor':executor,'task_id':key,'operations':op,'label':label,'episode':episode,'origin_run':B.name,'draft':draft,'review':review,'strict':packet['accepted'],'correct':bool(metric['numeric_correct']),'metric':metric}
+         self.outputs.append(row);append(self.out/'PIPELINES.jsonl',row)
+         if self.seq%8==0:print(json.dumps({'phase':self.phase,'pipelines':self.seq,'phase_count':self.pipeline_counts[self.phase],'GLM_tokens':self.glm_tokens,'updates':self.updates}),flush=True)
+         return row
+--- dual_executor64_20261117_v1/fm_runtime.py
++++ dual_executor64_resume_20261117_v2/fm_runtime.py
+@@ -256,6 +256,18 @@
+             self.initial = [p.detach().cpu().clone() for p in params]
+             torch.save({'layout': layout, 'weights': self.initial, 'sha256': self.initial_hash}, out/'initial_adapter.pt')
+             self.initial_rng = (torch.get_rng_state(), torch.cuda.get_rng_state_all())
++
++        def save_resume_checkpoint(self, name):
++            if not name.endswith('.pt') or '/' in name:
++                raise ValueError('Owned checkpoint filename required')
++            path = out/name
++            torch.save({'layout': layout, 'weights': [p.detach().cpu().clone() for p in params],
++                        'parameter_sha256': self.parameter_hash(), 'optimizer': optimizer.state_dict(),
++                        'torch_rng': torch.get_rng_state(), 'cuda_rng': torch.cuda.get_rng_state_all(),
++                        'counters': dict(counter.values), 'attempts': dict(self.attempts)}, path)
++            from fm_common import sha
++            return {'path': str(path.relative_to(ROOT)), 'file_sha256': sha(path),
++                    'parameter_sha256': self.parameter_hash(), 'optimizer_state_entries': len(optimizer.state)}
+ 
+         def save_terminal(self):
+             self.terminal = [p.detach().cpu().clone() for p in params]
+@@ -451,7 +463,7 @@
+ 
+     ctx = Context()
+     backend = ExecutorBackend(Provider(), Registry(), codec.eos_id, codec.special_ids-{codec.eos_id}, codec.valid_ids,
+-                              lambda event: append(out/'backend_trace.jsonl', event), deadline, max_calls=736)
++                              lambda event: append(out/'backend_trace.jsonl', event), deadline, max_calls=524)
+     def pre_hook(module, args, kwargs):
+         ctx.guard(); roles.check()
+         n = int(kwargs['input_ids'].numel())
+--- dual_executor64_20261117_v1/fm_common.py
++++ dual_executor64_resume_20261117_v2/fm_common.py
+@@ -1,8 +1,8 @@
+ """Independent bounded experiment identities; old runs remain read-only."""
+ import hashlib,json,os,sys
+ from pathlib import Path
+-B=Path(__file__).resolve().parent;ROOT=B.parents[1];ASSETS=B/'assets_v3'
+-CAPS={'Executor_requests':736,'Proposer_teacher_forwards':450,'parameter_backwards':19,'updates':16,'Executor_output_tokens':211968,'root_forwards':220000,'root_fed_tokens':10000000,'artifact_bytes':2*1024**3}
++B=Path(__file__).resolve().parent;ROOT=B.parents[1];ASSETS=B.parent/'dual_executor64_20261117_v1/assets_v3'
++CAPS={'Executor_requests':524,'Proposer_teacher_forwards':338,'parameter_backwards':19,'updates':16,'Executor_output_tokens':150912,'root_forwards':205099,'root_fed_tokens':9891772,'artifact_bytes':2*1024**3}
+ def read(p):return json.loads(Path(p).read_text(encoding='utf-8-sig'))
+ def sha(p):
+     h=hashlib.sha256()
+--- dual_executor64_20261117_v1/glm_rpc.mjs
++++ dual_executor64_resume_20261117_v2/glm_rpc.mjs
+@@ -8,9 +8,11 @@
+ const log=(n,v)=>fs.appendFileSync(new URL(n,out),JSON.stringify(v)+'\n');
+ const env={...process.env,NODE_EXTRA_CA_CERTS:'C:\\Users\\64313\\caddy-local-root.crt'};delete env.GLM_BRIDGE_MOCK;
+ // Reuse the already validated transport wrapper unchanged, but route trace to this run.
+-const child=spawn(process.execPath,[fileURLToPath(new URL('../glm_executor_contract_live_20261117_v1/worker.mjs',base)),fixture?'--fixture='+fixture:'--trace='+fileURLToPath(new URL('TRANSPORT.jsonl',out))],{env,stdio:['pipe','pipe','pipe'],windowsHide:true});
+-let rpcid=0,calls=0,exited=false;const pending=new Map();let fatal=null;
++const child=spawn(process.execPath,fixture==='delayed'?[fileURLToPath(new URL('./cpu_delayed_bridge.mjs',base))]:[fileURLToPath(new URL('../glm_executor_contract_live_20261117_v1/worker.mjs',base)),fixture?'--fixture='+fixture:'--trace='+fileURLToPath(new URL('TRANSPORT.jsonl',out))],{env,stdio:['pipe','pipe','pipe'],windowsHide:true});
++let rpcid=0,calls=0,exited=false,parentClosed=false;const pending=new Map();let fatal=null;
++const emit=s=>{if(!parentClosed)process.stdout.write(s+'\n');};
+ const fail=code=>{fatal=code;for(const p of pending.values()){clearTimeout(p.timer);p.reject(Error(code));}pending.clear();};
++process.stdin.on('end',()=>{parentClosed=true;child.kill();fail('PARENT_INPUT_CLOSED');});
+ child.stderr.on('data',()=>log('EVENTS.jsonl',{type:'STDERR_PRESENT',body_omitted:true}));child.on('error',()=>fail('BRIDGE_PROCESS_ERROR'));child.on('exit',()=>{exited=true;fail('BRIDGE_EXIT');});
+ readline.createInterface({input:child.stdout}).on('line',line=>{try{const r=JSON.parse(line),p=pending.get(r.id);if(p){pending.delete(r.id);clearTimeout(p.timer);r.error?p.reject(Error('MCP_PROTOCOL_ERROR')):p.resolve(r.result);}}catch{fail('MALFORMED_MCP_JSON');}});
+ const rpc=(method,params)=>new Promise((resolve,reject)=>{if(fatal)return reject(Error(fatal));const id=++rpcid,timer=setTimeout(()=>{pending.delete(id);reject(Error('MCP_TIMEOUT'));},5000);pending.set(id,{resolve,reject,timer});child.stdin.write(JSON.stringify({jsonrpc:'2.0',id,method,params})+'\n');});
+@@ -20,21 +22,21 @@
+  const init=await rpc('initialize',{});if(init.serverInfo.version!=='1.1.0')throw Error('OLD_BRIDGE_PROCESS');log('EVENTS.jsonl',{type:'INITIALIZE',value:init});initialized=true;
+  for await(const line of readline.createInterface({input:process.stdin})){
+   const m=JSON.parse(line);let s=null;
+-  if(m.cmd==='finish'){console.log('@JSON@'+JSON.stringify({id:m.id,value:{calls},error:null}));break;}
++  if(m.cmd==='finish'){emit('@JSON@'+JSON.stringify({id:m.id,value:{calls},error:null}));break;}
+   try{
+-   if(m.cmd!=='generate'||calls>=746||typeof m.message!=='string')throw Error('GLM_REQUEST_BUDGET_OR_SCHEMA');
++   if(m.cmd!=='generate'||calls>=531||typeof m.message!=='string')throw Error('GLM_REQUEST_BUDGET_OR_SCHEMA');
+    const index=calls++,began=Date.now();log('EVENTS.jsonl',{type:'REQUEST',index,at:new Date().toISOString(),message:m.message});
+    s=await tool('glm_start',{message:m.message});let r;
+    while(true){r=await tool('glm_status',{session_id:s.id});if(r.status!=='running')break;if(Date.now()-began>195000)throw Error('CALL_DEADLINE');await new Promise(x=>setTimeout(x,500));}
+    log('RESPONSES.jsonl',{index,at:new Date().toISOString(),elapsed_ms:Date.now()-began,result:r});
+    if(r.status!=='completed'){
+     const isNetwork=r.response==null&&/connection failed \((ECONNRESET|ETIMEDOUT|ECONNREFUSED|EAI_AGAIN|ENETUNREACH|EHOSTUNREACH)\)|request timed out|response aborted \(ECONNRESET\)/.test(r.error??'');
+-    console.log('@JSON@'+JSON.stringify({id:m.id,value:{index,status:r.status,network_retryable:isNetwork,result:r,elapsed_ms:Date.now()-began},error:null}));
++    emit('@JSON@'+JSON.stringify({id:m.id,value:{index,status:r.status,network_retryable:isNetwork,result:r,elapsed_ms:Date.now()-began},error:null}));
+    }else{
+     const answer=executorFinalText(r);if(r.response.metadata.model!=='glm-5.3')throw Error('MODEL_MISMATCH');
+-    console.log('@JSON@'+JSON.stringify({id:m.id,value:{index,status:'completed',answer,result:r,elapsed_ms:Date.now()-began,network_retryable:false},error:null}));
++    emit('@JSON@'+JSON.stringify({id:m.id,value:{index,status:'completed',answer,result:r,elapsed_ms:Date.now()-began,network_retryable:false},error:null}));
+    }
+-  }catch(e){console.log('@JSON@'+JSON.stringify({id:m.id,error:e.message,value:null}));break;}
++  }catch(e){emit('@JSON@'+JSON.stringify({id:m.id,error:e.message,value:null}));break;}
+   finally{if(s&&!fatal)await tool('glm_close',{session_id:s.id});}
+  }
+ }finally{child.kill();for(const p of pending.values())clearTimeout(p.timer);if(!exited)await new Promise(resolve=>{const t=setTimeout(resolve,4500);child.once('exit',()=>{clearTimeout(t);resolve();});});log('EVENTS.jsonl',{type:'BRIDGE_EXIT_AUDIT',calls,initialized,cleanup_confirmed:exited,fixture:fixture??null});if(!exited)process.exitCode=1;}
+--- dual_executor64_20261117_v1/qwen_worker.py
++++ dual_executor64_resume_20261117_v2/qwen_worker.py
+@@ -13,7 +13,7 @@
+         if purpose=='eval_query' and self.phase not in ('round1','round2'):raise PermissionError('evaluation phase boundary')
+ def main():
+     if (B/'qwen_execution').exists():raise RuntimeError('GPU namespace already used; no automatic reload')
+-    out=B/'qwen_execution';out.mkdir();deadline=time.monotonic()+6*3600
++    out=B/'qwen_execution';out.mkdir();deadline=time.monotonic()+4*3600
+     setup();data=read(ASSETS/'DATA.json');access=Access(data);ctx=None
+     try:
+         for line in sys.stdin:
+@@ -68,6 +68,7 @@
+                     # Save every actual checkpoint; never choose one using query scores.
+                     import torch
+                     torch.save({'vector':ctx.vector(),'parameter_sha256':ctx.parameter_hash(),'update':access.updates},out/f'update_{access.updates:02d}_weights.pt')
++                    result['recovery_checkpoint'] = ctx.save_resume_checkpoint(f'update_{access.updates:02d}_full_state.pt')
+                 elif cmd=='seal':
+                     if access.phase!='train' or access.training_sealed:raise PermissionError('terminal seal phase')
+                     ctx.save_terminal();access.training_sealed=True;result={'updates':access.updates,'parameter_sha256':ctx.parameter_hash()};save(out/'P1_SEAL.json',result)
+@@ -75,6 +76,7 @@
+                     if access.phase!='round2' or args['name'] not in ('initial','terminal'):raise PermissionError('sealed round2 restore only')
+                     ctx.restore(args['name']);ctx.set_trainable(False);result={'parameter_sha256':ctx.parameter_hash()}
+                 elif cmd=='finish':
++                    save(out/'LAST_STATE_MANIFEST.json',ctx.save_resume_checkpoint('LAST_STATE.pt'))
+                     result={'checks':ctx.final_checks(),'counters':ctx.counter.values,'attempts':ctx.attempts,'resource':ctx.resource(),'updates':access.updates};save(out/'WORKER_SUMMARY.json',result);emit(i,result);break
+                 else:raise ValueError('unknown command')
+                 emit(i,result)
