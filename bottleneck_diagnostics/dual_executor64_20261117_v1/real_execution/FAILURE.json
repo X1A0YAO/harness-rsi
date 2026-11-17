@@ -1,0 +1,5 @@
+{
+  "error": "RuntimeError('GLM failed; no permitted retry')",
+  "traceback": "Traceback (most recent call last):\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/dual_executor64_20261117_v1/runner.py\", line 170, in main\n    status=runner.execute()\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/dual_executor64_20261117_v1/runner.py\", line 128, in execute\n    r1=self.eval_round(1,['BASE','P0'])\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/dual_executor64_20261117_v1/runner.py\", line 108, in eval_round\n    self.pipeline(ex,task['id'],op,label,ep)\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/dual_executor64_20261117_v1/runner.py\", line 88, in pipeline\n    draft=self.generate(executor,task,op,'draft',None,serial)\n  File \"/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/dual_executor64_20261117_v1/runner.py\", line 80, in generate\n    if not value.get('network_retryable') or attempt==2 or self.api_retries>=10:raise RuntimeError('GLM failed; no permitted retry')\nRuntimeError: GLM failed; no permitted retry\n",
+  "phase": "round1"
+}

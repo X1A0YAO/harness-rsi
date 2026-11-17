@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "base_tensor_and_quant_state_sha256_before": "90427292e8d8c1c7b8d0cebfe362bfa105a319be0d6c86185bf709a8f8cc83cf",
+    "base_tensor_and_quant_state_sha256_after": "90427292e8d8c1c7b8d0cebfe362bfa105a319be0d6c86185bf709a8f8cc83cf",
+    "all_Executor_root_calls_adapter_disabled": true,
+    "base_dtype_preserved": true,
+    "scope_has_no_extra_unbudgeted_parity_model_calls": true
+  },
+  "counters": {
+    "Executor_requests": 212,
+    "Proposer_teacher_forwards": 112,
+    "parameter_backwards": 3,
+    "updates": 0,
+    "Executor_output_tokens": 14789,
+    "root_forwards": 14901,
+    "root_fed_tokens": 108228
+  },
+  "attempts": {
+    "model_load_attempts": 1,
+    "model_loads": 1,
+    "tokenizer_loads": 1,
+    "optimizer_constructions": 1,
+    "optimizer_step_attempts": 0
+  },
+  "resource": {
+    "GPU_allocated": 1423533568,
+    "GPU_reserved": 2111832064,
+    "GPU_peak_allocated": 1587862528,
+    "peak_RSS_KiB": 4367844
+  },
+  "updates": 0
+}

@@ -1,0 +1,7 @@
+phase,executor,condition,complete_pipelines,stage_attempts,usage_known,input_tokens,output_tokens,reasoning_tokens,cached_input_tokens,observed_stage_seconds,attempts_without_token_usage
+round1,glm,BASE,44,95,88,20615,8617,5532,256,416.03999999999985,7
+round1,glm,P0,44,88,88,23036,8429,3318,832,348.073,0
+round1,qwen,BASE,45,90,90,21639,6339,0,0,972.1376694090013,0
+round1,qwen,P0,45,90,90,21836,6131,0,0,891.1495133050028,0
+support,glm,support_BASE,16,32,32,7445,1647,548,0,100.89999999999999,0
+support,qwen,support_BASE,16,32,32,8214,2319,0,0,234.63166211399994,0

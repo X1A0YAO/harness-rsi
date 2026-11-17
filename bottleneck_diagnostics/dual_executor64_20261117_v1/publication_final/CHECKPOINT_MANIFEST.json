@@ -1,0 +1,26 @@
+{
+  "weights_uploaded": false,
+  "reason": "Full local checkpoint and optimizer files retained intact; publish exact identities and layout, no large binary weight upload in this snapshot",
+  "files": [
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_20261117_v1/qwen_execution/independent_A1_gradient.pt",
+      "bytes": 6424281,
+      "sha256": "f3f22273eb276fbb8475b569b01359129b8c2ff0e1ca2a6f5f2a672334af29cc"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_20261117_v1/qwen_execution/independent_A2_gradient.pt",
+      "bytes": 6424281,
+      "sha256": "29a449a0e75ff60e98acc2dbd674248183fcaec6af93f33f6a0e382978e220e8"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_20261117_v1/qwen_execution/independent_A3_gradient.pt",
+      "bytes": 6424281,
+      "sha256": "7c37488ee1d4a06b61ac7719d756622033aba2e22d146b69cdd6f684d2f0a138"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_20261117_v1/qwen_execution/initial_adapter.pt",
+      "bytes": 6470991,
+      "sha256": "e064dcb3a45d60a57773efe9ee6e563a44889b6dfaf1d245676c439d3e3e13a2"
+    }
+  ]
+}

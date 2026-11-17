@@ -1,0 +1,1 @@
+{"experiment_status": "FAILED_STOP_NETWORK", "common44_correct": {"qwen": {"BASE": 28, "P0": 26}, "glm": {"BASE": 44, "P0": 44}}, "actual_Qwen_requests": 212, "actual_GLM_attempts": 215, "failed_GLM_attempts": 7, "actual_updates": 0, "all_owned_processes_exit_confirmed": true}

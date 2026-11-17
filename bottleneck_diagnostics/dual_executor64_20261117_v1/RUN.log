@@ -1,0 +1,28 @@
+{"phase": "support", "pipelines": 8, "phase_count": 8, "GLM_tokens": 2555, "updates": 0}
+{"phase": "support", "pipelines": 16, "phase_count": 16, "GLM_tokens": 4838, "updates": 0}
+{"phase": "support", "pipelines": 24, "phase_count": 24, "GLM_tokens": 6836, "updates": 0}
+{"phase": "support", "pipelines": 32, "phase_count": 32, "GLM_tokens": 9092, "updates": 0}
+{"phase": "round1", "pipelines": 40, "phase_count": 8, "GLM_tokens": 11536, "updates": 0}
+{"phase": "round1", "pipelines": 48, "phase_count": 16, "GLM_tokens": 14197, "updates": 0}
+{"phase": "round1", "pipelines": 56, "phase_count": 24, "GLM_tokens": 16736, "updates": 0}
+{"phase": "round1", "pipelines": 64, "phase_count": 32, "GLM_tokens": 18867, "updates": 0}
+{"phase": "round1", "pipelines": 72, "phase_count": 40, "GLM_tokens": 21567, "updates": 0}
+{"phase": "round1", "pipelines": 80, "phase_count": 48, "GLM_tokens": 24211, "updates": 0}
+{"phase": "round1", "pipelines": 88, "phase_count": 56, "GLM_tokens": 26594, "updates": 0}
+{"phase": "round1", "pipelines": 96, "phase_count": 64, "GLM_tokens": 29527, "updates": 0}
+{"phase": "round1", "pipelines": 104, "phase_count": 72, "GLM_tokens": 31762, "updates": 0}
+{"phase": "round1", "pipelines": 112, "phase_count": 80, "GLM_tokens": 34419, "updates": 0}
+{"phase": "round1", "pipelines": 120, "phase_count": 88, "GLM_tokens": 37084, "updates": 0}
+{"phase": "round1", "pipelines": 128, "phase_count": 96, "GLM_tokens": 39562, "updates": 0}
+{"phase": "round1", "pipelines": 136, "phase_count": 104, "GLM_tokens": 41795, "updates": 0}
+{"phase": "round1", "pipelines": 144, "phase_count": 112, "GLM_tokens": 44141, "updates": 0}
+{"phase": "round1", "pipelines": 152, "phase_count": 120, "GLM_tokens": 46405, "updates": 0}
+{"phase": "round1", "pipelines": 160, "phase_count": 128, "GLM_tokens": 54440, "updates": 0}
+{"phase": "round1", "pipelines": 168, "phase_count": 136, "GLM_tokens": 56735, "updates": 0}
+{"phase": "round1", "pipelines": 176, "phase_count": 144, "GLM_tokens": 59066, "updates": 0}
+{"phase": "round1", "pipelines": 184, "phase_count": 152, "GLM_tokens": 61757, "updates": 0}
+{"phase": "round1", "pipelines": 192, "phase_count": 160, "GLM_tokens": 64706, "updates": 0}
+{"phase": "round1", "pipelines": 200, "phase_count": 168, "GLM_tokens": 67270, "updates": 0}
+{"phase": "round1", "pipelines": 208, "phase_count": 176, "GLM_tokens": 69789, "updates": 0}
+FAILED_STOP RuntimeError('GLM failed; no permitted retry')
+{"status": "FAILED_STOP", "phase": "round1", "seconds": 3508.758547925, "pipelines": {"support": 32, "round1": 179, "train": 0, "round2": 0}, "logical_stage_requests": {"qwen": 212, "glm": 209}, "GLM_actual_attempts": 215, "network_retries": 6, "GLM_observed_usage_tokens": 69789, "updates": 0, "cleanup": {"qwen": {"exit_code": 0, "cleanup_confirmed": true}, "glm": {"exit_code": 0, "cleanup_confirmed": true}}}

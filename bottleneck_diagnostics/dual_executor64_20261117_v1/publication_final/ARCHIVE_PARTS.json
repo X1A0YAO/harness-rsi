@@ -1,0 +1,22 @@
+{
+  "original_filename": "EXECUTION_EVIDENCE.tar.gz",
+  "original_bytes": 1134266,
+  "original_sha256": "5569738746c70e6c89820b9154b158a4e9757b528f7602499d64957e2223bacd",
+  "members_verified": 585,
+  "parts": [
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_20261117_v1/publication_final/EXECUTION_EVIDENCE.tar.gz.part001",
+      "bytes": 600000,
+      "sha": "96ddb624a13a2080cf2d371d6c7a82612e05218c",
+      "sha256": "f517fbfdad3a0f81b7f225e52bcb8d8788aad38a3c576346d4bf2927e6ccb143"
+    },
+    {
+      "path": "bottleneck_diagnostics/dual_executor64_20261117_v1/publication_final/EXECUTION_EVIDENCE.tar.gz.part002",
+      "bytes": 534266,
+      "sha": "caa9b774082f8a0ef631e679f2af44cd581081b9",
+      "sha256": "7111a7254cf6f99ebc9067a1496dd575a3d6df0e6ef07ca8917fd8d76294d8d9"
+    }
+  ],
+  "byte_exact_reassembly_verified": true,
+  "additional_model_or_API_calls": 0
+}

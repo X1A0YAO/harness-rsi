@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-17T18:30:34.1307541+08:00",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti, 621.14, 8188 MiB, 3246 MiB",
+  "windows_memory": {
+    "TotalVisibleMemorySize": 33233432,
+    "FreePhysicalMemory": 7115696,
+    "TotalVirtualMemorySize": 83244080,
+    "FreeVirtualMemory": 23103572
+  }
+}

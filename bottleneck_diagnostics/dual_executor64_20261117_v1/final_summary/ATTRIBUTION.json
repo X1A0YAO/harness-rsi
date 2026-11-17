@@ -1,0 +1,118 @@
+{
+  "P1_vs_P0_attribution": {
+    "qwen": {
+      "same_operation": {
+        "N": 0,
+        "rescue": 0,
+        "regression": 0,
+        "draft_text_changes": 0,
+        "review_text_changes": 0,
+        "records": []
+      },
+      "different_operation": {
+        "N": 0,
+        "rescue": 0,
+        "regression": 0,
+        "draft_text_changes": 0,
+        "review_text_changes": 0,
+        "records": []
+      }
+    },
+    "glm": {
+      "same_operation": {
+        "N": 0,
+        "rescue": 0,
+        "regression": 0,
+        "draft_text_changes": 0,
+        "review_text_changes": 0,
+        "records": []
+      },
+      "different_operation": {
+        "N": 0,
+        "rescue": 0,
+        "regression": 0,
+        "draft_text_changes": 0,
+        "review_text_changes": 0,
+        "records": []
+      }
+    }
+  },
+  "fixed_control_cross_round_variation": {
+    "('qwen', 'BASE')": {
+      "same_operation": {
+        "N": 0,
+        "rescue": 0,
+        "regression": 0,
+        "draft_text_changes": 0,
+        "review_text_changes": 0,
+        "records": []
+      },
+      "different_operation": {
+        "N": 0,
+        "rescue": 0,
+        "regression": 0,
+        "draft_text_changes": 0,
+        "review_text_changes": 0,
+        "records": []
+      }
+    },
+    "('qwen', 'P0')": {
+      "same_operation": {
+        "N": 0,
+        "rescue": 0,
+        "regression": 0,
+        "draft_text_changes": 0,
+        "review_text_changes": 0,
+        "records": []
+      },
+      "different_operation": {
+        "N": 0,
+        "rescue": 0,
+        "regression": 0,
+        "draft_text_changes": 0,
+        "review_text_changes": 0,
+        "records": []
+      }
+    },
+    "('glm', 'BASE')": {
+      "same_operation": {
+        "N": 0,
+        "rescue": 0,
+        "regression": 0,
+        "draft_text_changes": 0,
+        "review_text_changes": 0,
+        "records": []
+      },
+      "different_operation": {
+        "N": 0,
+        "rescue": 0,
+        "regression": 0,
+        "draft_text_changes": 0,
+        "review_text_changes": 0,
+        "records": []
+      }
+    },
+    "('glm', 'P0')": {
+      "same_operation": {
+        "N": 0,
+        "rescue": 0,
+        "regression": 0,
+        "draft_text_changes": 0,
+        "review_text_changes": 0,
+        "records": []
+      },
+      "different_operation": {
+        "N": 0,
+        "rescue": 0,
+        "regression": 0,
+        "draft_text_changes": 0,
+        "review_text_changes": 0,
+        "records": []
+      }
+    }
+  },
+  "same_action_different_reward_training_groups": [],
+  "total_observed_training_groups": 0,
+  "source_sha256": "b9232680c7b4c0c017bcd0cb3a9c8c2480762bc46c0a9718fb3a93864a918850",
+  "interpretation": "Same Harness operation and fixed Executor: fresh service output differences alone cannot establish benefit caused by changed Proposer weights; sampling-policy expected reward remains unknown without counterfactual rewards."
+}

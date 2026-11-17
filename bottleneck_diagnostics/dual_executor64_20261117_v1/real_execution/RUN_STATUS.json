@@ -1,0 +1,29 @@
+{
+  "status": "FAILED_STOP",
+  "phase": "round1",
+  "seconds": 3508.758547925,
+  "pipelines": {
+    "support": 32,
+    "round1": 179,
+    "train": 0,
+    "round2": 0
+  },
+  "logical_stage_requests": {
+    "qwen": 212,
+    "glm": 209
+  },
+  "GLM_actual_attempts": 215,
+  "network_retries": 6,
+  "GLM_observed_usage_tokens": 69789,
+  "updates": 0,
+  "cleanup": {
+    "qwen": {
+      "exit_code": 0,
+      "cleanup_confirmed": true
+    },
+    "glm": {
+      "exit_code": 0,
+      "cleanup_confirmed": true
+    }
+  }
+}

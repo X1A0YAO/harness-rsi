@@ -1,0 +1,134 @@
+{
+  "per_condition": {
+    "('support', 'qwen', 'support_BASE')": {
+      "complete_pipelines": 16,
+      "stage_attempts": 32,
+      "usage_known": 32,
+      "input_tokens": 8214,
+      "output_tokens": 2319,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0,
+      "observed_stage_seconds": 234.63166211399994,
+      "attempts_without_token_usage": 0
+    },
+    "('support', 'glm', 'support_BASE')": {
+      "complete_pipelines": 16,
+      "stage_attempts": 32,
+      "usage_known": 32,
+      "input_tokens": 7445,
+      "output_tokens": 1647,
+      "reasoning_tokens": 548,
+      "cached_input_tokens": 0,
+      "observed_stage_seconds": 100.89999999999999,
+      "attempts_without_token_usage": 0
+    },
+    "('round1', 'qwen', 'BASE')": {
+      "complete_pipelines": 45,
+      "stage_attempts": 90,
+      "usage_known": 90,
+      "input_tokens": 21639,
+      "output_tokens": 6339,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0,
+      "observed_stage_seconds": 972.1376694090013,
+      "attempts_without_token_usage": 0
+    },
+    "('round1', 'qwen', 'P0')": {
+      "complete_pipelines": 45,
+      "stage_attempts": 90,
+      "usage_known": 90,
+      "input_tokens": 21836,
+      "output_tokens": 6131,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0,
+      "observed_stage_seconds": 891.1495133050028,
+      "attempts_without_token_usage": 0
+    },
+    "('round1', 'glm', 'BASE')": {
+      "complete_pipelines": 44,
+      "stage_attempts": 95,
+      "usage_known": 88,
+      "input_tokens": 20615,
+      "output_tokens": 8617,
+      "reasoning_tokens": 5532,
+      "cached_input_tokens": 256,
+      "observed_stage_seconds": 416.03999999999985,
+      "attempts_without_token_usage": 7
+    },
+    "('round1', 'glm', 'P0')": {
+      "complete_pipelines": 44,
+      "stage_attempts": 88,
+      "usage_known": 88,
+      "input_tokens": 23036,
+      "output_tokens": 8429,
+      "reasoning_tokens": 3318,
+      "cached_input_tokens": 832,
+      "observed_stage_seconds": 348.073,
+      "attempts_without_token_usage": 0
+    }
+  },
+  "Qwen_runtime": {
+    "checks": {
+      "base_tensor_and_quant_state_sha256_before": "90427292e8d8c1c7b8d0cebfe362bfa105a319be0d6c86185bf709a8f8cc83cf",
+      "base_tensor_and_quant_state_sha256_after": "90427292e8d8c1c7b8d0cebfe362bfa105a319be0d6c86185bf709a8f8cc83cf",
+      "all_Executor_root_calls_adapter_disabled": true,
+      "base_dtype_preserved": true,
+      "scope_has_no_extra_unbudgeted_parity_model_calls": true
+    },
+    "counters": {
+      "Executor_requests": 212,
+      "Proposer_teacher_forwards": 112,
+      "parameter_backwards": 3,
+      "updates": 0,
+      "Executor_output_tokens": 14789,
+      "root_forwards": 14901,
+      "root_fed_tokens": 108228
+    },
+    "attempts": {
+      "model_load_attempts": 1,
+      "model_loads": 1,
+      "tokenizer_loads": 1,
+      "optimizer_constructions": 1,
+      "optimizer_step_attempts": 0
+    },
+    "resource": {
+      "GPU_allocated": 1423533568,
+      "GPU_reserved": 2111832064,
+      "GPU_peak_allocated": 1587862528,
+      "peak_RSS_KiB": 4367844
+    },
+    "updates": 0
+  },
+  "run_status": {
+    "status": "FAILED_STOP",
+    "phase": "round1",
+    "seconds": 3508.758547925,
+    "pipelines": {
+      "support": 32,
+      "round1": 179,
+      "train": 0,
+      "round2": 0
+    },
+    "logical_stage_requests": {
+      "qwen": 212,
+      "glm": 209
+    },
+    "GLM_actual_attempts": 215,
+    "network_retries": 6,
+    "GLM_observed_usage_tokens": 69789,
+    "updates": 0,
+    "cleanup": {
+      "qwen": {
+        "exit_code": 0,
+        "cleanup_confirmed": true
+      },
+      "glm": {
+        "exit_code": 0,
+        "cleanup_confirmed": true
+      }
+    }
+  },
+  "monetary_cost": null,
+  "source_sha256": "7f665da8615fdd7548429cf07b762ef288ac089f8aad21057fdc93190e758f89",
+  "caveat": "Qwen token counts here cover completed executor stages; root counters also include Proposer scoring and attempts. GLM missing usage is unknown, not free. Stage latency includes wrapper/IO/network, not model-only compute; token budgets differ across models."
+}
