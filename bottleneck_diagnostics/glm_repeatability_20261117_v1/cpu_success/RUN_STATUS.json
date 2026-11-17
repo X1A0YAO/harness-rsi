@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE",
+  "calls": 48,
+  "seconds": 0.151,
+  "API_calls": 0,
+  "fixture": "success",
+  "cleanup_confirmed": true,
+  "child_exit_code": null,
+  "cleanup_ms": 7,
+  "updates": 0,
+  "local_model_loads": 0,
+  "retries": 0,
+  "bridge_unchanged": true,
+  "code_unchanged": true
+}

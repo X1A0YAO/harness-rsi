@@ -1,0 +1,281 @@
+{
+  "status": "TRANSPORT_FAILURE",
+  "API_calls": 0,
+  "recorded_responses": 1,
+  "completed_responses": 0,
+  "completed_pipelines": 0,
+  "planned_pipelines": 24,
+  "unique_tasks": 4,
+  "planned_repetitions_per_condition_task": 3,
+  "conditions": {
+    "BASE_BASE": {
+      "correct": 0,
+      "completed_reviews": 0,
+      "success_rate": null,
+      "sample_variance_ddof1": null,
+      "strict_valid": 0,
+      "correct_sequence": [],
+      "final_sequence": [],
+      "repeat_indices": [],
+      "planned_reviews": 12,
+      "missing_reviews": 12
+    },
+    "QUANTITIES_BASE": {
+      "correct": 0,
+      "completed_reviews": 0,
+      "success_rate": null,
+      "sample_variance_ddof1": null,
+      "strict_valid": 0,
+      "correct_sequence": [],
+      "final_sequence": [],
+      "repeat_indices": [],
+      "planned_reviews": 12,
+      "missing_reviews": 12
+    }
+  },
+  "by_task": [
+    {
+      "task_id": "gsm8k/train/01330",
+      "gold": "45",
+      "conditions": {
+        "BASE_BASE": {
+          "correct": 0,
+          "completed_reviews": 0,
+          "success_rate": null,
+          "sample_variance_ddof1": null,
+          "strict_valid": 0,
+          "correct_sequence": [],
+          "final_sequence": [],
+          "repeat_indices": [],
+          "Wilson_95_descriptive": null
+        },
+        "QUANTITIES_BASE": {
+          "correct": 0,
+          "completed_reviews": 0,
+          "success_rate": null,
+          "sample_variance_ddof1": null,
+          "strict_valid": 0,
+          "correct_sequence": [],
+          "final_sequence": [],
+          "repeat_indices": [],
+          "Wilson_95_descriptive": null
+        }
+      },
+      "paired_differences": [],
+      "mean_paired_difference": null,
+      "sample_variance_paired_difference_ddof1": null,
+      "observed_BASE_flip": false,
+      "observed_QUANTITIES_flip": false
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "gold": "5",
+      "conditions": {
+        "BASE_BASE": {
+          "correct": 0,
+          "completed_reviews": 0,
+          "success_rate": null,
+          "sample_variance_ddof1": null,
+          "strict_valid": 0,
+          "correct_sequence": [],
+          "final_sequence": [],
+          "repeat_indices": [],
+          "Wilson_95_descriptive": null
+        },
+        "QUANTITIES_BASE": {
+          "correct": 0,
+          "completed_reviews": 0,
+          "success_rate": null,
+          "sample_variance_ddof1": null,
+          "strict_valid": 0,
+          "correct_sequence": [],
+          "final_sequence": [],
+          "repeat_indices": [],
+          "Wilson_95_descriptive": null
+        }
+      },
+      "paired_differences": [],
+      "mean_paired_difference": null,
+      "sample_variance_paired_difference_ddof1": null,
+      "observed_BASE_flip": false,
+      "observed_QUANTITIES_flip": false
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "gold": "60",
+      "conditions": {
+        "BASE_BASE": {
+          "correct": 0,
+          "completed_reviews": 0,
+          "success_rate": null,
+          "sample_variance_ddof1": null,
+          "strict_valid": 0,
+          "correct_sequence": [],
+          "final_sequence": [],
+          "repeat_indices": [],
+          "Wilson_95_descriptive": null
+        },
+        "QUANTITIES_BASE": {
+          "correct": 0,
+          "completed_reviews": 0,
+          "success_rate": null,
+          "sample_variance_ddof1": null,
+          "strict_valid": 0,
+          "correct_sequence": [],
+          "final_sequence": [],
+          "repeat_indices": [],
+          "Wilson_95_descriptive": null
+        }
+      },
+      "paired_differences": [],
+      "mean_paired_difference": null,
+      "sample_variance_paired_difference_ddof1": null,
+      "observed_BASE_flip": false,
+      "observed_QUANTITIES_flip": false
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "gold": "1",
+      "conditions": {
+        "BASE_BASE": {
+          "correct": 0,
+          "completed_reviews": 0,
+          "success_rate": null,
+          "sample_variance_ddof1": null,
+          "strict_valid": 0,
+          "correct_sequence": [],
+          "final_sequence": [],
+          "repeat_indices": [],
+          "Wilson_95_descriptive": null
+        },
+        "QUANTITIES_BASE": {
+          "correct": 0,
+          "completed_reviews": 0,
+          "success_rate": null,
+          "sample_variance_ddof1": null,
+          "strict_valid": 0,
+          "correct_sequence": [],
+          "final_sequence": [],
+          "repeat_indices": [],
+          "Wilson_95_descriptive": null
+        }
+      },
+      "paired_differences": [],
+      "mean_paired_difference": null,
+      "sample_variance_paired_difference_ddof1": null,
+      "observed_BASE_flip": false,
+      "observed_QUANTITIES_flip": false
+    }
+  ],
+  "by_repeat": [
+    {
+      "repeat": 1,
+      "conditions": {
+        "BASE_BASE": {
+          "correct": 0,
+          "completed_reviews": 0,
+          "success_rate": null,
+          "sample_variance_ddof1": null,
+          "strict_valid": 0,
+          "correct_sequence": [],
+          "final_sequence": [],
+          "repeat_indices": [],
+          "Wilson_95_descriptive": null
+        },
+        "QUANTITIES_BASE": {
+          "correct": 0,
+          "completed_reviews": 0,
+          "success_rate": null,
+          "sample_variance_ddof1": null,
+          "strict_valid": 0,
+          "correct_sequence": [],
+          "final_sequence": [],
+          "repeat_indices": [],
+          "Wilson_95_descriptive": null
+        }
+      },
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "repeat": 2,
+      "conditions": {
+        "BASE_BASE": {
+          "correct": 0,
+          "completed_reviews": 0,
+          "success_rate": null,
+          "sample_variance_ddof1": null,
+          "strict_valid": 0,
+          "correct_sequence": [],
+          "final_sequence": [],
+          "repeat_indices": [],
+          "Wilson_95_descriptive": null
+        },
+        "QUANTITIES_BASE": {
+          "correct": 0,
+          "completed_reviews": 0,
+          "success_rate": null,
+          "sample_variance_ddof1": null,
+          "strict_valid": 0,
+          "correct_sequence": [],
+          "final_sequence": [],
+          "repeat_indices": [],
+          "Wilson_95_descriptive": null
+        }
+      },
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "repeat": 3,
+      "conditions": {
+        "BASE_BASE": {
+          "correct": 0,
+          "completed_reviews": 0,
+          "success_rate": null,
+          "sample_variance_ddof1": null,
+          "strict_valid": 0,
+          "correct_sequence": [],
+          "final_sequence": [],
+          "repeat_indices": [],
+          "Wilson_95_descriptive": null
+        },
+        "QUANTITIES_BASE": {
+          "correct": 0,
+          "completed_reviews": 0,
+          "success_rate": null,
+          "sample_variance_ddof1": null,
+          "strict_valid": 0,
+          "correct_sequence": [],
+          "final_sequence": [],
+          "repeat_indices": [],
+          "Wilson_95_descriptive": null
+        }
+      },
+      "rescue": 0,
+      "regression": 0
+    }
+  ],
+  "paired": [],
+  "complete_pairs": 0,
+  "rescues": 0,
+  "regressions": 0,
+  "pooled_paired_difference_descriptive": null,
+  "tasks_with_all3_rescues": [],
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0
+  },
+  "reasoning_tokens": 0,
+  "cached_input_tokens": 0,
+  "usage_missing_for_attempts": 1,
+  "seconds": 0.078,
+  "cleanup_confirmed": true,
+  "updates": 0,
+  "local_model_loads": 0,
+  "retry_count": 0,
+  "monetary_cost": null,
+  "reviews": [],
+  "independence_caveat": "Fresh sessions; service decoding RNG/seed/temperature not controlled, independence not verified.3 repeats and4 old tasks cannot support population efficacy or policy-learning claims."
+}

@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "old_files_verified_unchanged": 190,
+  "API_calls": 48,
+  "updates": 0,
+  "local_model_loads": 0,
+  "retries": 0,
+  "cleanup_confirmed": true,
+  "schedule_and_preflight_sources_unchanged": true,
+  "code_sha256": {
+    "analyze.py": "952b23d4755edc7937878cc41efa14925301e1a9dde045eccd172b53423eeed0",
+    "audit_live.mjs": "08d2bca6d22de8942e2142254411a024a317cc99417d3fc2ae4a2031f58e4805",
+    "finalize.py": "004ac48759827c3655a9d599e0d43b4f6ca65226445ed162986508407eea5463",
+    "preflight.py": "ee8c3988350dab5836298dbf21ad8409bf399123232de42f78f6ccbbd541ff08",
+    "prepare.py": "c95f8a10891a4ad7436c3d682ea2c340642e3292a6b3d91d0462ec17c15efbc9",
+    "protocol.mjs": "ea736bc2e47239a747c727d4f27f6888ed99829b389521b9f7550880e6fa85f5",
+    "run.mjs": "887cf06b467512c4153fe2a0a1128489e4b701da7d87ae29899341985baba7bd",
+    "test_cpu.mjs": "1751dca9bcb0ced3c5ac26f713f9c3c4bcc8fcb71f522ab4af18849d52d0fa90",
+    "worker.mjs": "9719a3203dfe592689fc147c0721ef6a86c7cd763a23996a3a526f56a2cdc942"
+  },
+  "new_requests_in_analysis": 0
+}

@@ -1,0 +1,161 @@
+{
+  "started": "2026-11-17T09:04:11.509Z",
+  "max_calls": 48,
+  "wall_seconds": 30,
+  "call_deadline_seconds": 5,
+  "retries": 0,
+  "updates": 0,
+  "local_model_loads": 0,
+  "fixture": "success",
+  "tasks": [
+    {
+      "gold": "45",
+      "id": "gsm8k/train/01330",
+      "question": "Sara is 6 inches taller than her brother Joe. Joe is 3 inches taller than his friend Roy. If Roy is 36 inches tall, how tall is Sara?"
+    },
+    {
+      "gold": "5",
+      "id": "gsm8k/train/01438",
+      "question": "Bobby made a big batch of soup weighing 80 kg. Each day the batch gets reduced by half. How many kg will it reach on the fourth day after he made the soup?"
+    },
+    {
+      "gold": "60",
+      "id": "gsm8k/train/03497",
+      "question": "Emma can run all-around two arenas in 20 hours. If it takes Fernando twice as long to run his course, what's the total time it takes both of them to run all around the two arenas?"
+    },
+    {
+      "gold": "1",
+      "id": "gsm8k/train/03610",
+      "question": "Four people in a law firm are planning a party. Mary will buy a platter of pasta for $20 and a loaf of bread for $2. Elle and Andrea will split the cost for buying 4 cans of soda which cost $1.50 each, and chicken wings for $10. Joe will buy a cake that costs $5. How much more will Mary spend than the rest of the firm put together?"
+    }
+  ],
+  "conditions": [
+    "BASE_BASE",
+    "QUANTITIES_BASE"
+  ],
+  "schedule": [
+    {
+      "pair_index": 0,
+      "repeat": 1,
+      "task_id": "gsm8k/train/01330",
+      "harness_order": [
+        "BASE_BASE",
+        "QUANTITIES_BASE"
+      ]
+    },
+    {
+      "pair_index": 1,
+      "repeat": 1,
+      "task_id": "gsm8k/train/01438",
+      "harness_order": [
+        "QUANTITIES_BASE",
+        "BASE_BASE"
+      ]
+    },
+    {
+      "pair_index": 2,
+      "repeat": 1,
+      "task_id": "gsm8k/train/03497",
+      "harness_order": [
+        "BASE_BASE",
+        "QUANTITIES_BASE"
+      ]
+    },
+    {
+      "pair_index": 3,
+      "repeat": 1,
+      "task_id": "gsm8k/train/03610",
+      "harness_order": [
+        "QUANTITIES_BASE",
+        "BASE_BASE"
+      ]
+    },
+    {
+      "pair_index": 4,
+      "repeat": 2,
+      "task_id": "gsm8k/train/01330",
+      "harness_order": [
+        "QUANTITIES_BASE",
+        "BASE_BASE"
+      ]
+    },
+    {
+      "pair_index": 5,
+      "repeat": 2,
+      "task_id": "gsm8k/train/01438",
+      "harness_order": [
+        "BASE_BASE",
+        "QUANTITIES_BASE"
+      ]
+    },
+    {
+      "pair_index": 6,
+      "repeat": 2,
+      "task_id": "gsm8k/train/03497",
+      "harness_order": [
+        "QUANTITIES_BASE",
+        "BASE_BASE"
+      ]
+    },
+    {
+      "pair_index": 7,
+      "repeat": 2,
+      "task_id": "gsm8k/train/03610",
+      "harness_order": [
+        "BASE_BASE",
+        "QUANTITIES_BASE"
+      ]
+    },
+    {
+      "pair_index": 8,
+      "repeat": 3,
+      "task_id": "gsm8k/train/01330",
+      "harness_order": [
+        "BASE_BASE",
+        "QUANTITIES_BASE"
+      ]
+    },
+    {
+      "pair_index": 9,
+      "repeat": 3,
+      "task_id": "gsm8k/train/01438",
+      "harness_order": [
+        "QUANTITIES_BASE",
+        "BASE_BASE"
+      ]
+    },
+    {
+      "pair_index": 10,
+      "repeat": 3,
+      "task_id": "gsm8k/train/03497",
+      "harness_order": [
+        "BASE_BASE",
+        "QUANTITIES_BASE"
+      ]
+    },
+    {
+      "pair_index": 11,
+      "repeat": 3,
+      "task_id": "gsm8k/train/03610",
+      "harness_order": [
+        "QUANTITIES_BASE",
+        "BASE_BASE"
+      ]
+    }
+  ],
+  "schedule_sha256": "c166e5a7e5d89ba4ef9f77a7955a1bc944faa6a8b6f3a59976f49b3818922f66",
+  "code_sha256": {
+    "run.mjs": "887cf06b467512c4153fe2a0a1128489e4b701da7d87ae29899341985baba7bd",
+    "worker.mjs": "9719a3203dfe592689fc147c0721ef6a86c7cd763a23996a3a526f56a2cdc942",
+    "protocol.mjs": "ea736bc2e47239a747c727d4f27f6888ed99829b389521b9f7550880e6fa85f5",
+    "SCHEDULE.json": "c166e5a7e5d89ba4ef9f77a7955a1bc944faa6a8b6f3a59976f49b3818922f66"
+  },
+  "source_sha256": {
+    "server.mjs": "61054b4d7eb8e1afb018d914f57254bceb94c96c3b20dc1f77710731b029a7ec",
+    "responses-contract.mjs": "eb5cbfd2fef9ed70523c7c97776ae9995a698b752e474426b06df64df2636f5c"
+  },
+  "parser_sha256": "e0ef3f95df9116aac3f8b93f2ded2678f6f76028ba32e60576fdb0912083b4c1",
+  "proposer": "Saved QUANTITIES_BASE selection; no new inference",
+  "protocol": "bridge1.1.0; final-message contract; unchanged strict parser and rendered prompts; max_output_tokens4096; no controllable decoding seed",
+  "API_authorization": "none needed: injected CPU transport"
+}

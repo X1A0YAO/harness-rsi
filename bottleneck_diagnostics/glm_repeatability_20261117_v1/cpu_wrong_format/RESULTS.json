@@ -1,0 +1,1277 @@
+{
+  "status": "COMPLETE",
+  "API_calls": 0,
+  "recorded_responses": 48,
+  "completed_responses": 48,
+  "completed_pipelines": 24,
+  "planned_pipelines": 24,
+  "unique_tasks": 4,
+  "planned_repetitions_per_condition_task": 3,
+  "conditions": {
+    "BASE_BASE": {
+      "correct": 0,
+      "completed_reviews": 12,
+      "success_rate": 0.0,
+      "sample_variance_ddof1": 0.0,
+      "strict_valid": 0,
+      "correct_sequence": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_sequence": [
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45"
+      ],
+      "repeat_indices": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "planned_reviews": 12,
+      "missing_reviews": 0
+    },
+    "QUANTITIES_BASE": {
+      "correct": 0,
+      "completed_reviews": 12,
+      "success_rate": 0.0,
+      "sample_variance_ddof1": 0.0,
+      "strict_valid": 0,
+      "correct_sequence": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_sequence": [
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45",
+        "Answer: 45"
+      ],
+      "repeat_indices": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "planned_reviews": 12,
+      "missing_reviews": 0
+    }
+  },
+  "by_task": [
+    {
+      "task_id": "gsm8k/train/01330",
+      "gold": "45",
+      "conditions": {
+        "BASE_BASE": {
+          "correct": 0,
+          "completed_reviews": 3,
+          "success_rate": 0.0,
+          "sample_variance_ddof1": 0.0,
+          "strict_valid": 0,
+          "correct_sequence": [
+            0,
+            0,
+            0
+          ],
+          "final_sequence": [
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45"
+          ],
+          "repeat_indices": [
+            1,
+            2,
+            3
+          ],
+          "Wilson_95_descriptive": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ]
+        },
+        "QUANTITIES_BASE": {
+          "correct": 0,
+          "completed_reviews": 3,
+          "success_rate": 0.0,
+          "sample_variance_ddof1": 0.0,
+          "strict_valid": 0,
+          "correct_sequence": [
+            0,
+            0,
+            0
+          ],
+          "final_sequence": [
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45"
+          ],
+          "repeat_indices": [
+            1,
+            2,
+            3
+          ],
+          "Wilson_95_descriptive": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ]
+        }
+      },
+      "paired_differences": [
+        0,
+        0,
+        0
+      ],
+      "mean_paired_difference": 0.0,
+      "sample_variance_paired_difference_ddof1": 0.0,
+      "observed_BASE_flip": false,
+      "observed_QUANTITIES_flip": false
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "gold": "5",
+      "conditions": {
+        "BASE_BASE": {
+          "correct": 0,
+          "completed_reviews": 3,
+          "success_rate": 0.0,
+          "sample_variance_ddof1": 0.0,
+          "strict_valid": 0,
+          "correct_sequence": [
+            0,
+            0,
+            0
+          ],
+          "final_sequence": [
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45"
+          ],
+          "repeat_indices": [
+            1,
+            2,
+            3
+          ],
+          "Wilson_95_descriptive": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ]
+        },
+        "QUANTITIES_BASE": {
+          "correct": 0,
+          "completed_reviews": 3,
+          "success_rate": 0.0,
+          "sample_variance_ddof1": 0.0,
+          "strict_valid": 0,
+          "correct_sequence": [
+            0,
+            0,
+            0
+          ],
+          "final_sequence": [
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45"
+          ],
+          "repeat_indices": [
+            1,
+            2,
+            3
+          ],
+          "Wilson_95_descriptive": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ]
+        }
+      },
+      "paired_differences": [
+        0,
+        0,
+        0
+      ],
+      "mean_paired_difference": 0.0,
+      "sample_variance_paired_difference_ddof1": 0.0,
+      "observed_BASE_flip": false,
+      "observed_QUANTITIES_flip": false
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "gold": "60",
+      "conditions": {
+        "BASE_BASE": {
+          "correct": 0,
+          "completed_reviews": 3,
+          "success_rate": 0.0,
+          "sample_variance_ddof1": 0.0,
+          "strict_valid": 0,
+          "correct_sequence": [
+            0,
+            0,
+            0
+          ],
+          "final_sequence": [
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45"
+          ],
+          "repeat_indices": [
+            1,
+            2,
+            3
+          ],
+          "Wilson_95_descriptive": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ]
+        },
+        "QUANTITIES_BASE": {
+          "correct": 0,
+          "completed_reviews": 3,
+          "success_rate": 0.0,
+          "sample_variance_ddof1": 0.0,
+          "strict_valid": 0,
+          "correct_sequence": [
+            0,
+            0,
+            0
+          ],
+          "final_sequence": [
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45"
+          ],
+          "repeat_indices": [
+            1,
+            2,
+            3
+          ],
+          "Wilson_95_descriptive": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ]
+        }
+      },
+      "paired_differences": [
+        0,
+        0,
+        0
+      ],
+      "mean_paired_difference": 0.0,
+      "sample_variance_paired_difference_ddof1": 0.0,
+      "observed_BASE_flip": false,
+      "observed_QUANTITIES_flip": false
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "gold": "1",
+      "conditions": {
+        "BASE_BASE": {
+          "correct": 0,
+          "completed_reviews": 3,
+          "success_rate": 0.0,
+          "sample_variance_ddof1": 0.0,
+          "strict_valid": 0,
+          "correct_sequence": [
+            0,
+            0,
+            0
+          ],
+          "final_sequence": [
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45"
+          ],
+          "repeat_indices": [
+            1,
+            2,
+            3
+          ],
+          "Wilson_95_descriptive": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ]
+        },
+        "QUANTITIES_BASE": {
+          "correct": 0,
+          "completed_reviews": 3,
+          "success_rate": 0.0,
+          "sample_variance_ddof1": 0.0,
+          "strict_valid": 0,
+          "correct_sequence": [
+            0,
+            0,
+            0
+          ],
+          "final_sequence": [
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45"
+          ],
+          "repeat_indices": [
+            1,
+            2,
+            3
+          ],
+          "Wilson_95_descriptive": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ]
+        }
+      },
+      "paired_differences": [
+        0,
+        0,
+        0
+      ],
+      "mean_paired_difference": 0.0,
+      "sample_variance_paired_difference_ddof1": 0.0,
+      "observed_BASE_flip": false,
+      "observed_QUANTITIES_flip": false
+    }
+  ],
+  "by_repeat": [
+    {
+      "repeat": 1,
+      "conditions": {
+        "BASE_BASE": {
+          "correct": 0,
+          "completed_reviews": 4,
+          "success_rate": 0.0,
+          "sample_variance_ddof1": 0.0,
+          "strict_valid": 0,
+          "correct_sequence": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "final_sequence": [
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45"
+          ],
+          "repeat_indices": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Wilson_95_descriptive": [
+            0,
+            0.4898908364545973
+          ]
+        },
+        "QUANTITIES_BASE": {
+          "correct": 0,
+          "completed_reviews": 4,
+          "success_rate": 0.0,
+          "sample_variance_ddof1": 0.0,
+          "strict_valid": 0,
+          "correct_sequence": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "final_sequence": [
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45"
+          ],
+          "repeat_indices": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "Wilson_95_descriptive": [
+            0,
+            0.4898908364545973
+          ]
+        }
+      },
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "repeat": 2,
+      "conditions": {
+        "BASE_BASE": {
+          "correct": 0,
+          "completed_reviews": 4,
+          "success_rate": 0.0,
+          "sample_variance_ddof1": 0.0,
+          "strict_valid": 0,
+          "correct_sequence": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "final_sequence": [
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45"
+          ],
+          "repeat_indices": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "Wilson_95_descriptive": [
+            0,
+            0.4898908364545973
+          ]
+        },
+        "QUANTITIES_BASE": {
+          "correct": 0,
+          "completed_reviews": 4,
+          "success_rate": 0.0,
+          "sample_variance_ddof1": 0.0,
+          "strict_valid": 0,
+          "correct_sequence": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "final_sequence": [
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45"
+          ],
+          "repeat_indices": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "Wilson_95_descriptive": [
+            0,
+            0.4898908364545973
+          ]
+        }
+      },
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "repeat": 3,
+      "conditions": {
+        "BASE_BASE": {
+          "correct": 0,
+          "completed_reviews": 4,
+          "success_rate": 0.0,
+          "sample_variance_ddof1": 0.0,
+          "strict_valid": 0,
+          "correct_sequence": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "final_sequence": [
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45"
+          ],
+          "repeat_indices": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "Wilson_95_descriptive": [
+            0,
+            0.4898908364545973
+          ]
+        },
+        "QUANTITIES_BASE": {
+          "correct": 0,
+          "completed_reviews": 4,
+          "success_rate": 0.0,
+          "sample_variance_ddof1": 0.0,
+          "strict_valid": 0,
+          "correct_sequence": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "final_sequence": [
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45",
+            "Answer: 45"
+          ],
+          "repeat_indices": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "Wilson_95_descriptive": [
+            0,
+            0.4898908364545973
+          ]
+        }
+      },
+      "rescue": 0,
+      "regression": 0
+    }
+  ],
+  "paired": [
+    {
+      "pair_index": 0,
+      "repeat": 1,
+      "task_id": "gsm8k/train/01330",
+      "harness_order": [
+        "BASE_BASE",
+        "QUANTITIES_BASE"
+      ],
+      "BASE_correct": 0,
+      "QUANTITIES_correct": 0,
+      "difference": 0,
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "pair_index": 1,
+      "repeat": 1,
+      "task_id": "gsm8k/train/01438",
+      "harness_order": [
+        "QUANTITIES_BASE",
+        "BASE_BASE"
+      ],
+      "BASE_correct": 0,
+      "QUANTITIES_correct": 0,
+      "difference": 0,
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "pair_index": 2,
+      "repeat": 1,
+      "task_id": "gsm8k/train/03497",
+      "harness_order": [
+        "BASE_BASE",
+        "QUANTITIES_BASE"
+      ],
+      "BASE_correct": 0,
+      "QUANTITIES_correct": 0,
+      "difference": 0,
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "pair_index": 3,
+      "repeat": 1,
+      "task_id": "gsm8k/train/03610",
+      "harness_order": [
+        "QUANTITIES_BASE",
+        "BASE_BASE"
+      ],
+      "BASE_correct": 0,
+      "QUANTITIES_correct": 0,
+      "difference": 0,
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "pair_index": 4,
+      "repeat": 2,
+      "task_id": "gsm8k/train/01330",
+      "harness_order": [
+        "QUANTITIES_BASE",
+        "BASE_BASE"
+      ],
+      "BASE_correct": 0,
+      "QUANTITIES_correct": 0,
+      "difference": 0,
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "pair_index": 5,
+      "repeat": 2,
+      "task_id": "gsm8k/train/01438",
+      "harness_order": [
+        "BASE_BASE",
+        "QUANTITIES_BASE"
+      ],
+      "BASE_correct": 0,
+      "QUANTITIES_correct": 0,
+      "difference": 0,
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "pair_index": 6,
+      "repeat": 2,
+      "task_id": "gsm8k/train/03497",
+      "harness_order": [
+        "QUANTITIES_BASE",
+        "BASE_BASE"
+      ],
+      "BASE_correct": 0,
+      "QUANTITIES_correct": 0,
+      "difference": 0,
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "pair_index": 7,
+      "repeat": 2,
+      "task_id": "gsm8k/train/03610",
+      "harness_order": [
+        "BASE_BASE",
+        "QUANTITIES_BASE"
+      ],
+      "BASE_correct": 0,
+      "QUANTITIES_correct": 0,
+      "difference": 0,
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "pair_index": 8,
+      "repeat": 3,
+      "task_id": "gsm8k/train/01330",
+      "harness_order": [
+        "BASE_BASE",
+        "QUANTITIES_BASE"
+      ],
+      "BASE_correct": 0,
+      "QUANTITIES_correct": 0,
+      "difference": 0,
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "pair_index": 9,
+      "repeat": 3,
+      "task_id": "gsm8k/train/01438",
+      "harness_order": [
+        "QUANTITIES_BASE",
+        "BASE_BASE"
+      ],
+      "BASE_correct": 0,
+      "QUANTITIES_correct": 0,
+      "difference": 0,
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "pair_index": 10,
+      "repeat": 3,
+      "task_id": "gsm8k/train/03497",
+      "harness_order": [
+        "BASE_BASE",
+        "QUANTITIES_BASE"
+      ],
+      "BASE_correct": 0,
+      "QUANTITIES_correct": 0,
+      "difference": 0,
+      "rescue": 0,
+      "regression": 0
+    },
+    {
+      "pair_index": 11,
+      "repeat": 3,
+      "task_id": "gsm8k/train/03610",
+      "harness_order": [
+        "QUANTITIES_BASE",
+        "BASE_BASE"
+      ],
+      "BASE_correct": 0,
+      "QUANTITIES_correct": 0,
+      "difference": 0,
+      "rescue": 0,
+      "regression": 0
+    }
+  ],
+  "complete_pairs": 12,
+  "rescues": 0,
+  "regressions": 0,
+  "pooled_paired_difference_descriptive": 0.0,
+  "tasks_with_all3_rescues": [],
+  "usage": {
+    "input_tokens": 480,
+    "output_tokens": 240,
+    "total_tokens": 720
+  },
+  "reasoning_tokens": 0,
+  "cached_input_tokens": 0,
+  "usage_missing_for_attempts": 0,
+  "seconds": 0.149,
+  "cleanup_confirmed": true,
+  "updates": 0,
+  "local_model_loads": 0,
+  "retry_count": 0,
+  "monetary_cost": null,
+  "reviews": [
+    {
+      "task_id": "gsm8k/train/01330",
+      "harness": "BASE_BASE",
+      "repeat": 1,
+      "pair_index": 0,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "harness": "QUANTITIES_BASE",
+      "repeat": 1,
+      "pair_index": 0,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "harness": "QUANTITIES_BASE",
+      "repeat": 1,
+      "pair_index": 1,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "harness": "BASE_BASE",
+      "repeat": 1,
+      "pair_index": 1,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "harness": "BASE_BASE",
+      "repeat": 1,
+      "pair_index": 2,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "harness": "QUANTITIES_BASE",
+      "repeat": 1,
+      "pair_index": 2,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "harness": "QUANTITIES_BASE",
+      "repeat": 1,
+      "pair_index": 3,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "harness": "BASE_BASE",
+      "repeat": 1,
+      "pair_index": 3,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "harness": "QUANTITIES_BASE",
+      "repeat": 2,
+      "pair_index": 4,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "harness": "BASE_BASE",
+      "repeat": 2,
+      "pair_index": 4,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "harness": "BASE_BASE",
+      "repeat": 2,
+      "pair_index": 5,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "harness": "QUANTITIES_BASE",
+      "repeat": 2,
+      "pair_index": 5,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "harness": "QUANTITIES_BASE",
+      "repeat": 2,
+      "pair_index": 6,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "harness": "BASE_BASE",
+      "repeat": 2,
+      "pair_index": 6,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "harness": "BASE_BASE",
+      "repeat": 2,
+      "pair_index": 7,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "harness": "QUANTITIES_BASE",
+      "repeat": 2,
+      "pair_index": 7,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "harness": "BASE_BASE",
+      "repeat": 3,
+      "pair_index": 8,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/01330",
+      "harness": "QUANTITIES_BASE",
+      "repeat": 3,
+      "pair_index": 8,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "harness": "QUANTITIES_BASE",
+      "repeat": 3,
+      "pair_index": 9,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/01438",
+      "harness": "BASE_BASE",
+      "repeat": 3,
+      "pair_index": 9,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "harness": "BASE_BASE",
+      "repeat": 3,
+      "pair_index": 10,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03497",
+      "harness": "QUANTITIES_BASE",
+      "repeat": 3,
+      "pair_index": 10,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "harness": "QUANTITIES_BASE",
+      "repeat": 3,
+      "pair_index": 11,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    },
+    {
+      "task_id": "gsm8k/train/03610",
+      "harness": "BASE_BASE",
+      "repeat": 3,
+      "pair_index": 11,
+      "response_contract_valid": true,
+      "strict_valid": false,
+      "correct": 0,
+      "final_answer": "Answer: 45",
+      "packet": {
+        "accepted": false,
+        "reason": "WHOLE_PAYLOAD_NUMERIC_GRAMMAR",
+        "value": null,
+        "rendered": null
+      },
+      "metric": {
+        "format_valid": false,
+        "numeric_correct": false,
+        "prediction": null
+      }
+    }
+  ],
+  "independence_caveat": "Fresh sessions; service decoding RNG/seed/temperature not controlled, independence not verified.3 repeats and4 old tasks cannot support population efficacy or policy-learning claims."
+}

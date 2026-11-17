@@ -1,0 +1,14 @@
+{
+  "source_directory": "glm_executor_contract_live_20261117_v1",
+  "source_sha256": {
+    "run.mjs": "fe87c9c02eacdb7498705e7e49096dff0a915f959a1b2520b2d872cf70d9cb12",
+    "worker.mjs": "9719a3203dfe592689fc147c0721ef6a86c7cd763a23996a3a526f56a2cdc942",
+    "protocol.mjs": "ea736bc2e47239a747c727d4f27f6888ed99829b389521b9f7550880e6fa85f5",
+    "test_cpu.mjs": "35c62b8f4cadf4395f4e501fa719cd8b37332868c6f4625742da1aecc5a04ed3"
+  },
+  "schedule_sha256": "c166e5a7e5d89ba4ef9f77a7955a1bc944faa6a8b6f3a59976f49b3818922f66",
+  "max_API_requests": 48,
+  "max_pipelines": 24,
+  "repeats": 3,
+  "all_old_files_preserved": true
+}

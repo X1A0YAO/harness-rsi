@@ -1,0 +1,1 @@
+{"index":0,"repeat":1,"pair_index":0,"task_id":"gsm8k/train/01330","harness":"BASE_BASE","stage":"draft","result":{"id":"3725f776-15ae-4824-9acd-382a9f6df7c3","status":"failed","turn":1,"answer":null,"error":"GLM connection failed (ECONNRESET); check network, CA and gateway.","response":null},"elapsed_ms":4}

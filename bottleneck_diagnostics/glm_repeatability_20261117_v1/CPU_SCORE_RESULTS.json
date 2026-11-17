@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "repeats_preserved": true,
+  "sample_variance_ddof1_checked": true,
+  "missing_is_not_zero": true,
+  "wrong_format_stays_wrong": true,
+  "API_calls": 0
+}

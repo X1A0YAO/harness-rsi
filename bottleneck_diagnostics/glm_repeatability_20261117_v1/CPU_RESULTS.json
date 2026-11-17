@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "prompt_exact_matches": 16,
+  "fixtures": [
+    {
+      "fixture": "success",
+      "status": "COMPLETE",
+      "calls": 48,
+      "seconds": 0.151,
+      "API_calls": 0,
+      "cleanup_confirmed": true,
+      "child_exit_code": null,
+      "cleanup_ms": 7,
+      "updates": 0,
+      "local_model_loads": 0,
+      "retries": 0,
+      "bridge_unchanged": true,
+      "code_unchanged": true
+    },
+    {
+      "fixture": "incomplete",
+      "status": "RESPONSE_INCOMPLETE",
+      "calls": 1,
+      "seconds": 0.085,
+      "API_calls": 0,
+      "cleanup_confirmed": true,
+      "child_exit_code": null,
+      "cleanup_ms": 9,
+      "updates": 0,
+      "local_model_loads": 0,
+      "retries": 0,
+      "bridge_unchanged": true,
+      "code_unchanged": true
+    },
+    {
+      "fixture": "network",
+      "status": "TRANSPORT_FAILURE",
+      "calls": 1,
+      "seconds": 0.078,
+      "API_calls": 0,
+      "cleanup_confirmed": true,
+      "child_exit_code": null,
+      "cleanup_ms": 7,
+      "updates": 0,
+      "local_model_loads": 0,
+      "retries": 0,
+      "bridge_unchanged": true,
+      "code_unchanged": true
+    },
+    {
+      "fixture": "wrong_format",
+      "status": "COMPLETE",
+      "calls": 48,
+      "seconds": 0.149,
+      "API_calls": 0,
+      "cleanup_confirmed": true,
+      "child_exit_code": null,
+      "cleanup_ms": 6,
+      "updates": 0,
+      "local_model_loads": 0,
+      "retries": 0,
+      "bridge_unchanged": true,
+      "code_unchanged": true
+    }
+  ],
+  "real_API_calls": 0,
+  "old_logs_not_overwritten": true
+}
