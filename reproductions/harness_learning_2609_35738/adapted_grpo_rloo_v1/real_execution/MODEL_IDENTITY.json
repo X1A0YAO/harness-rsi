@@ -1,0 +1,14 @@
+{
+  "base_and_quant_sha256": "65cc9e357425988a77be883e102f1a55b6379b38767d91dacde55171822a1ff6",
+  "policy_context_sha256": "0edf45a0d7c01583434d99bce17fb802154504b44b131269cda157be8ac1fc6c",
+  "adapter_sha256": "b1125a9503e8237867c9f994a5095987c58c0f4c26f1165034ba190049802561",
+  "fresh_adapter": true,
+  "historical_adapters_loaded": false,
+  "prepare_model_for_kbit_training_called": false,
+  "lora_parameters": 1605632,
+  "native_generation_eos_ids": [
+    151643,
+    151645
+  ],
+  "tokenizer_pad_id": 151643
+}

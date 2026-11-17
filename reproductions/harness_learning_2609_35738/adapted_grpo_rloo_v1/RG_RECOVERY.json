@@ -1,0 +1,77 @@
+{
+  "method": "GitHub connector fetch_file immutable commit; Git blob verification",
+  "recovered": [
+    {
+      "path": "reasoning_gym/algorithmic/word_ladder.py",
+      "blob": "reasoning_gym__algorithmic__word_ladder.py.b64",
+      "sha": "29df82ab4d92761e4bc7e48c19040601803af7b7",
+      "bytes": 11174
+    },
+    {
+      "path": "reasoning_gym/algebra/intermediate_integration.py",
+      "blob": "reasoning_gym__algebra__intermediate_integration.py.b64",
+      "sha": "6449bd55e17d96078e0ea9d51f8d99aafc4406db",
+      "bytes": 13459
+    },
+    {
+      "path": "reasoning_gym/arc/rearc_utils/generators/__init__.py",
+      "blob": "reasoning_gym__arc__rearc_utils__generators____init__.py.b64",
+      "sha": "3c0f32f03960d4f6f78c19c7ce61ea2bd24bc11e",
+      "bytes": 134
+    },
+    {
+      "path": "reasoning_gym/algorithmic/sentence_reordering.py",
+      "blob": "reasoning_gym__algorithmic__sentence_reordering.py.b64",
+      "sha": "77d14d72d38a63e03f3b87e67b7e733dc65b3b70",
+      "bytes": 5914
+    },
+    {
+      "path": "reasoning_gym/arc/arc_1d.py",
+      "blob": "reasoning_gym__arc__arc_1d.py.b64",
+      "sha": "a767c8dcb9c4062e01852ee60683f61829decb0e",
+      "bytes": 5007
+    },
+    {
+      "path": "reasoning_gym/arc/rearc_utils/generators/generators_200_299.py",
+      "blob": "reasoning_gym__arc__rearc_utils__generators__generators_200_299.py.b64",
+      "sha": "bb82c139e1f5ae5114bcca897be681db08421387",
+      "bytes": 145569
+    },
+    {
+      "path": "reasoning_gym/cognition/needle_data.py",
+      "blob": "reasoning_gym__cognition__needle_data.py.b64",
+      "sha": "5367314b6ad7881135895854c82d5650080240fc",
+      "bytes": 50850
+    },
+    {
+      "path": "reasoning_gym/arc/rearc_utils/verifiers.py",
+      "blob": "reasoning_gym__arc__rearc_utils__verifiers.py.b64",
+      "sha": "9da37bedb6daf50e03bf561d13abb10d65125e58",
+      "bytes": 276614
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/Compiler/__init__.py",
+      "blob": "reasoning_gym__code__contrib__bfit__Compiler____init__.py.b64",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0
+    },
+    {
+      "path": "reasoning_gym/cognition/number_sequences.py",
+      "blob": "reasoning_gym__cognition__number_sequences.py.b64",
+      "sha": "6fd6d503944be2d33585f8dda6f7acef48ad0c41",
+      "bytes": 9000
+    },
+    {
+      "path": "reasoning_gym/games/mahjong.py",
+      "blob": "reasoning_gym__games__mahjong.py.b64",
+      "sha": "f8ff47c161f064b6716e6c2e16ed5653536e74e7",
+      "bytes": 6163
+    },
+    {
+      "path": "reasoning_gym/games/rush_hour.py",
+      "blob": "reasoning_gym__games__rush_hour.py.b64",
+      "sha": "5274fc01949646149f19d233784254a5278fa041",
+      "bytes": 12926
+    }
+  ]
+}

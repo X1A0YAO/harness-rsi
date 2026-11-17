@@ -1,0 +1,2 @@
+[reasoning_gym_generic] PER_TRIAL_TIMEOUT_SEC=600  (each trial bounded to 600s via subprocess.terminate)  EVAL_WORKER_PROCESSES=60
+{"status": "COMPLETED", "stop": "ALL_TRAINING_GROUPS_ZERO_ADVANTAGE_NO_LEARNING", "counts": {"model_loads": 1, "proposer_requests": 12, "solver_requests": 34, "task_executions": 38, "new_tokens": 5893, "teacher_forwards": 0, "backwards": 0, "updates": 0, "root_forwards": 5893}}

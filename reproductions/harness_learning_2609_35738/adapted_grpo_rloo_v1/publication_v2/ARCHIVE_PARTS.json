@@ -1,0 +1,28 @@
+{
+  "archive_bytes": 1962819,
+  "archive_sha256": "5e6365d6e76851e879225f21d80f3c0ee930581cc44c89d0f5db53019f9e9776",
+  "parts": [
+    {
+      "name": "evidence.tar.gz.part000",
+      "bytes": 500000,
+      "sha256": "eb5c2579c440e29614a84cd13879ee3291a3e0aa0aca31b74e23ce75fc2a3ce6"
+    },
+    {
+      "name": "evidence.tar.gz.part001",
+      "bytes": 500000,
+      "sha256": "1d8c605178332047ea264fa952ffcaef70862fb2fa5f9a1eecf25d192f25844c"
+    },
+    {
+      "name": "evidence.tar.gz.part002",
+      "bytes": 500000,
+      "sha256": "ecceff9b44ad707d241ef4607416752249ec7af3c81d2910b94d37c8834381c5"
+    },
+    {
+      "name": "evidence.tar.gz.part003",
+      "bytes": 462819,
+      "sha256": "4324bdc2c6258725f8ea31c35d5da69be0409c7da96fa1943e6ef4891cdeb7b5"
+    }
+  ],
+  "members": 848,
+  "excluded": "local .pt model/optimizer snapshots; envs/caches/credentials; large upstream corpus assets never acquired"
+}

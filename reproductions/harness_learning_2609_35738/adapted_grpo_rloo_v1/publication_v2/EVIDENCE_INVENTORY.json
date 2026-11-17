@@ -1,0 +1,4242 @@
+[
+  {
+    "path": "bottleneck_diagnostics/format_proposer_probe_v1/probe_common.py",
+    "bytes": 2768,
+    "sha256": "39c0ed9714ec7d0962cc6af3607deace3c5759e58f24f286a6e7ea9455b1e894"
+  },
+  {
+    "path": "bottleneck_diagnostics/format_proposer_probe_v1/probe_runtime.py",
+    "bytes": 6529,
+    "sha256": "2e3aa5922ba4d30f35e6d95784b896739b4952df9b4d8268e894cc3bc6b4ad0a"
+  },
+  {
+    "path": "bottleneck_diagnostics/resource_load_v1/controller.py",
+    "bytes": 8321,
+    "sha256": "773eb32b14d9e5505dd02da93c91278bfc9bfd7db8ec2029088ecbac6c137eb3"
+  },
+  {
+    "path": "overnight_exploration_20261113/pilot_supervision_cpu_v1/OLD_SOURCE_ANCHORS.json",
+    "bytes": 263,
+    "sha256": "3a90c9284687dfb33d6552cadf2dc3045198a7895780b468b9ee3eff799ec8ce"
+  },
+  {
+    "path": "overnight_exploration_20261113/pilot_supervision_cpu_v1/supervision.py",
+    "bytes": 8586,
+    "sha256": "1cde8d71305d4bc8261ef15552d25eb7303b8fd1abd30baaec9fd3d146cb4092"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/REPRODUCTION_AUDIT.md",
+    "bytes": 4977,
+    "sha256": "886bbdc8cd8d03fcc1200a7dc26b048d758273ffd039185b645805a7a6c19253"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/STATUS_20261117.md",
+    "bytes": 709,
+    "sha256": "a27bfab0de94e38f295711bb12643ba13d2e3ac75a9ac08885f74f5654763228"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/BOOTSTRAP.json",
+    "bytes": 4171,
+    "sha256": "d318e181a2e66ad3bf01a22da7ca3e8de07a50b653e9982c333d8cf67baf916a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/BOOTSTRAP.log",
+    "bytes": 13690,
+    "sha256": "b8991dfe9fe7b533d5f281f8fe25b5f6a8d41da19562c980533ac6c1236b848a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CHECKPOINT_MANIFEST.json",
+    "bytes": 871,
+    "sha256": "860dfbfd43174fd2c37caeff2caf31e20c7e8073cfa8701be02248fde9251b41"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CONFIG.json",
+    "bytes": 1912,
+    "sha256": "0e1cfa0337baf73a912ce2086e5254ff6559660ac94bee52127c8bfae4825c00"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/COSTS.json",
+    "bytes": 863,
+    "sha256": "0baa440d3e3d05d48508e0db668459c40a13ee4dad5559480f284d6536825731"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_EOS_RESULTS.json",
+    "bytes": 262,
+    "sha256": "12339668d03faa9ad6282a6de1b549c34012c38897f6ad06657abd15e63f2176"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_INTEGRATION.log",
+    "bytes": 1525,
+    "sha256": "3b8be6d2ee8d09a4b0b0390b3384c8ee4c543decb95e397444b3d41a89e49f32"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_INTEGRATION_RESULTS.json",
+    "bytes": 59842,
+    "sha256": "818d5f1190095e0e4e102bb99dcfcb5902c4ff7f1cdcca2c094271457d73032e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_INTEGRATION_RESULTS_v2.json",
+    "bytes": 60325,
+    "sha256": "40f093dc9958d61683c6c6ea8bedb7ac3d7805da24f427f1ff0d3f8165e52aab"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_INTEGRATION_failed_v1.log",
+    "bytes": 1525,
+    "sha256": "3b8be6d2ee8d09a4b0b0390b3384c8ee4c543decb95e397444b3d41a89e49f32"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_INTEGRATION_v2.log",
+    "bytes": 3488,
+    "sha256": "1193797bd32d4caf3ecee3c0251cbf6eb6a4d66bb0e5635f1a494242a1086012"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_JUNIT.xml",
+    "bytes": 16417,
+    "sha256": "692c5d1533923834254b7872aad122148417c1477e7d316fc68ebb79e58817c5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_JUNIT_failed_v1.xml",
+    "bytes": 16417,
+    "sha256": "692c5d1533923834254b7872aad122148417c1477e7d316fc68ebb79e58817c5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_JUNIT_runtime.xml",
+    "bytes": 577,
+    "sha256": "f54556484f7ed9a38e7cb32ff7c3659fa6cb9665f93a2e21f319932e8692cf37"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_JUNIT_targeted_v3.xml",
+    "bytes": 414,
+    "sha256": "1381f1307dd88c1fd29c0691ea89042db392c92b2eccae86aa8d87878614f5c5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_JUNIT_v2.xml",
+    "bytes": 18534,
+    "sha256": "195f4d766268db0febb77c011b9947653217c391d9bd7955dcb16e94b7f60c67"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_NUMERICAL.log",
+    "bytes": 2125,
+    "sha256": "c5984c9fd00e50a675207b98cef4574958aca1b4b3d82d578bc7955de94f0a4b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_NUMERICAL_RESULTS.json",
+    "bytes": 300,
+    "sha256": "78f844da133cee6b5a58e6608276d59684860bf8eb8a1270f25e3776b088f7a4"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_NUMERICAL_RESULTS_failed_v1.json",
+    "bytes": 300,
+    "sha256": "78f844da133cee6b5a58e6608276d59684860bf8eb8a1270f25e3776b088f7a4"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_NUMERICAL_RESULTS_v2.json",
+    "bytes": 297,
+    "sha256": "69c581acd5874d2d9dc698359fa1da8cfcace41743859d140955f76a62060f77"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_NUMERICAL_failed_v1.log",
+    "bytes": 2125,
+    "sha256": "c5984c9fd00e50a675207b98cef4574958aca1b4b3d82d578bc7955de94f0a4b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_NUMERICAL_v2.log",
+    "bytes": 373,
+    "sha256": "d52e5e7c6747f331fe081ff09c3c284b57185b6bef5f3b1c4d45b4f6da1149e6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_PREPARATION_FAILURES.md",
+    "bytes": 2769,
+    "sha256": "ef4890319a857433692abdab5cde8669138e3a165c589b03d380c69ed363385c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_RUNTIME_SURFACE.log",
+    "bytes": 242,
+    "sha256": "5c20753af7e53260ac6600cae8bd570a67a3e071c7e7f235845fc82857642fe5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_TARGETED_v3.log",
+    "bytes": 246,
+    "sha256": "50f98a1b0cc4e9c3733183fc99bccf3f01ed061c105c12e82305e4220a2e77e8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/DATA.json",
+    "bytes": 29051,
+    "sha256": "386977f55c6780afdff5af6af52330478eeb72d5bd0f51f052e6382bff0808c2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/DEPENDENCIES.log",
+    "bytes": 294,
+    "sha256": "917593d029dcf538434998318cb738f19a478cc1a774777eaf92522f6abe9c28"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/DEPENDENCIES_NATIVE_TLS.log",
+    "bytes": 790,
+    "sha256": "09d523fd23ea07d4edee1b5ee6f69b03e5f3b295c691fcae1ab8af22629bfc4c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/EXPERIMENT_RLOO_REPORT.md",
+    "bytes": 11707,
+    "sha256": "387aef7f7663e926f7393b48e3032aa48c9ef4bca8b48101aa195cd89a860dea"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/FORENSIC_CPU.log",
+    "bytes": 1572,
+    "sha256": "c185bbe1733b5bcf53f8f1c3e0b051dafb18e1cbf355a3fa12a35a11ebcf3ca6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/FORENSIC_RESULTS.json",
+    "bytes": 8639,
+    "sha256": "ab38fb43435105f1469558e019eb4eaaf4ed5ad1846b97a57f6c5be9bc6c9168"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/GLM_ASSISTANCE.json",
+    "bytes": 1419,
+    "sha256": "9163613622f243c6719e9786fdf4c53283b4423015a2147cdd26a989404fdc8d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/GLM_REVIEW_INPUTS.json",
+    "bytes": 13727,
+    "sha256": "07081b7f8ab5148cf8bed9e39e93ac0b9cd85b21e00c5215a8df36dc1afe42d5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/GPU_EXECUTION_LATCH.json",
+    "bytes": 102,
+    "sha256": "e3bc7e7adf1bda2e5da27d50379dd9f8ad3ec3c0e39ee7b0f2e651ba41d6301b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/IMPLEMENTATION.json",
+    "bytes": 58244,
+    "sha256": "1524851593e750951fc9d8804acb1758467af7bc14d42d6600cdb00657fbc91a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/IMPLEMENTATION_pre_eos_fix.json",
+    "bytes": 58244,
+    "sha256": "1524851593e750951fc9d8804acb1758467af7bc14d42d6600cdb00657fbc91a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/IMPLEMENTATION_v2.json",
+    "bytes": 58434,
+    "sha256": "2c8f927e57dc3380289cb2f8a519396a97bdd0228699c4ae3a97f8e89631ae7f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/MODEL_SPEC.json",
+    "bytes": 1916,
+    "sha256": "14a6ef41dfd459d7741f69c2dfb9d666b5298cec524c4f3e1a1afaf378743e96"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/NEXT_MINIMAL_DIAGNOSTIC.md",
+    "bytes": 2317,
+    "sha256": "438ec0ce40057585e5d1013602b7a7b88a28a66cffc47717dc5cc7bb9023ae87"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/OFFICIAL_GRADER_CHECK.log",
+    "bytes": 473,
+    "sha256": "a2500fd35ceae1519a61a666020a8bb1811e6396ddbdee4ccf7b28468aae00b3"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/OFFLINE_PYTEST.log",
+    "bytes": 472,
+    "sha256": "3a6f688517e9d3dfbcca9c44cd9d57634bda853924fe511caefd335a61fe5d46"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/PARSER_REPLAY.json",
+    "bytes": 2199,
+    "sha256": "7c7cc9bf76486c8483dc3483527ea3eef93b92d2a7e6f42f3e9c68daeebc90c3"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/PARSER_REPLAY.log",
+    "bytes": 201,
+    "sha256": "11b85d96e5cdd02bed2a4fa28b7b789f8a8568a1a78d846ae1788261afd1e16d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/PILOT_TASK_SCORES.png",
+    "bytes": 63368,
+    "sha256": "14a948a11c816e25fcf0e110daccc9586190110b6f87a1851e63d81d8024bc83"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/PLAN.md",
+    "bytes": 6727,
+    "sha256": "57c7f8f86888f7086e9a948d6e79e473e27671251fad0f5db8b9bb6ad5f6723f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/PLAN_pre_split_fix.md",
+    "bytes": 6293,
+    "sha256": "263034dc956ca1e96da1d902ca64cbe4ea7657fb8e52ced790cbc9d9c5529924"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/PLOT_DATA.json",
+    "bytes": 712,
+    "sha256": "b60663326a1caca3da246300f44af3428c388e309954415231f30c28f634bc70"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/POSTFLIGHT.json",
+    "bytes": 13986,
+    "sha256": "db334f1d971bf9b16539467a28b84c24859534c7ca44b9c7f05ecc1b2505f91e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/POSTFLIGHT.log",
+    "bytes": 291,
+    "sha256": "6aaaf58b3530df64a7e308f5980f40902a4ce38a3c0bd0d19ba7815201798695"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/POSTFLIGHT_v2.json",
+    "bytes": 15456,
+    "sha256": "df9d0690f6127ab878c3031635b029113cbd6ef57079738c9d70b7935fc6f19d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/POSTFLIGHT_v2.log",
+    "bytes": 77,
+    "sha256": "823525d5931351630789a29fdf75e5bed9552704fa69602db855d1175c0dc6ed"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/PREPARE.log",
+    "bytes": 84,
+    "sha256": "d5b6bb1132dea6e3cb142d0235e80025ce06b5fa3543a44442e83ee08a885257"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/REAL_STDERR.log",
+    "bytes": 536,
+    "sha256": "5be94d8f1b27b970e69934ceb293030cee778f0ddd1a73f98a7c5c1d5c4ca147"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/REAL_STDOUT.log",
+    "bytes": 410,
+    "sha256": "be2d93c23c75a0882101f8b984c410f6a51f428afbc3d3c9e2636d6fe2905a52"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/RG_ACQUISITION.json",
+    "bytes": 47694,
+    "sha256": "ffd24a7a338b63f3de155630eaf29aea79fdaf376ef3a1509a7e64fba38d814e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/RG_RECOVERY.json",
+    "bytes": 2732,
+    "sha256": "93af44305af8a51db87d0ee1e97137307a7834ab45794a1c13862fcb91b79397"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/RG_TREE.json",
+    "bytes": 130180,
+    "sha256": "28d27017233b2e344076d6d61df365969dcaeb7566654254ed24c0e4caf15634"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/RUNTIME_SURFACE.md",
+    "bytes": 2209,
+    "sha256": "56205e443d5d6e7568ec17af291683bf0b5a4e6af422d28d0fb93b20d365a759"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/RUN_COMMANDS.md",
+    "bytes": 1891,
+    "sha256": "673b201827ab1f544b30d5efd8724f4e31f61c98b728116571f3668f55242462"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/SEMANTIC_AUDIT.json",
+    "bytes": 4055,
+    "sha256": "1dced62d2f0a1ce7d59d95935dc6ddf1d94e77445d5ce5ef7fc819852d331fa3"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/SEMANTIC_AUDIT.log",
+    "bytes": 4056,
+    "sha256": "c6461946558e829b33657a9d18a8ceb2b6f4ef09b42856be998e2dae2a8ce7b9"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/SUPERVISION_RESULT.json",
+    "bytes": 101,
+    "sha256": "7fb57eab99f7c0426b8bf5a4caf786ce61a833fdd2dd73d1a2ab4b5d920eceec"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/acquire_rg_sources.py",
+    "bytes": 2000,
+    "sha256": "6c52cc82f9acf282dff8d7da77cf75c25f1e908162d24b71f65b160e38177e86"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/analyze.py",
+    "bytes": 11499,
+    "sha256": "5affd2d5ead730015b6caa0256b2fd2380424a0b958fe4d8cc3505916fcbad4d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/bootstrap.py",
+    "bytes": 4747,
+    "sha256": "6e04ad5f7c27bf27013431a4591686cd24637e19f4ad6bd4c41b3610d3ddc14c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/bootstrap_failed_v1.py",
+    "bytes": 3635,
+    "sha256": "d270c0b474e6c268a154cec4c23367db53d62782d36d09a7448dd40e29c944dd"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/bootstrap_failed_v2.py",
+    "bytes": 3803,
+    "sha256": "0909feaabf3667470fc8611ea61735eb2d3ae4fb240ae95513420a2a5ddae629"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/check_eos_cpu.py",
+    "bytes": 1099,
+    "sha256": "583988672c234e6c59b629bd83f57129913668b9a66901679095fe996ce8af7a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/common.py",
+    "bytes": 910,
+    "sha256": "06eb2af8c3203e9979e32606d3d27409df9841c8bc6fed1b0ed93012bfe35932"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/cpu_checks.py",
+    "bytes": 8807,
+    "sha256": "730feec96c2795b469b7d853ca5f501e5ef672222d4a3d2976fa266ced0fe5ed"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/cpu_checks_failed_v1.py",
+    "bytes": 8672,
+    "sha256": "f55daa740139c4fb119196c7b9cf099c87feb66deb4293b198959a7f18c81b39"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/executor.py",
+    "bytes": 3940,
+    "sha256": "4c9c01354d80db84eea2ae70345a8fa1f7fb8b9d825d38b9253903535a18fb68"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/experiment.py",
+    "bytes": 9404,
+    "sha256": "aa5fa7f1f46b555234870c85eef604809c9fd396e23dd451f5a694d202c3a92a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/finalize_cpu.py",
+    "bytes": 3053,
+    "sha256": "f4f5c16e268f30bc2cfd223aaf11d54a461bac7a59eed319436b6f20a5ac024a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/fixed_tools.py",
+    "bytes": 1330,
+    "sha256": "51e1cfc48d21c577a37382111d739d8d2424848aeaf3fe207a351c5be9dca037"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/forensics_cpu.py",
+    "bytes": 4176,
+    "sha256": "a14a827002e0ab5d3022f37ced10f32f1d2ea2283aff18c0c56d4d79d9096e90"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/harness_child.py",
+    "bytes": 3066,
+    "sha256": "998a1583be8cdc22fc2918443b2f7a2258ca349a7e69d4b701f9183a9849429b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/objectives.py",
+    "bytes": 2560,
+    "sha256": "fac2f09108d3e5e3c5692eeaf549b5164926ff43fcc44c15bc1bbd6079d1276e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/postflight_cpu.py",
+    "bytes": 1402,
+    "sha256": "a183fb488f04d3b1ed5ddc980b3632829a2ddb06924ac8b6a4d247c55e9d6d3d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/postflight_v2_cpu.py",
+    "bytes": 1840,
+    "sha256": "8970f842d48bf3b5e8b086ffd9c98e31740a351c5ecee08ad1d44f0bf95c2d5a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/prepare.py",
+    "bytes": 3565,
+    "sha256": "b93057012c4b87971aabd08bffd29178ce1d473d4eaab22f85df4a1b9c8227a7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/prepare_failed_adjacent_seeds.py",
+    "bytes": 3565,
+    "sha256": "d952a87da6865f8ce074db2b907c1d217312f034535816771ac231ae71a1fb08"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/publish_snapshot.py",
+    "bytes": 5335,
+    "sha256": "769dc096f5a586ba7d4395a1afad3a7c527f06f0a6fc70f230c955800fb8b1ef"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/publish_snapshot_pre_log_fix.py",
+    "bytes": 5201,
+    "sha256": "ef96a0791dc5569f19bba9565d659a9c24a5b75bdfacc852ba51ccc11b7620f5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/COUNTERS.jsonl",
+    "bytes": 410057,
+    "sha256": "9fe47a9d701097e1e7d396e769a0666211d743ff97f58e48da1ec5a13ef8d66e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/FINAL_CHECKS.json",
+    "bytes": 507,
+    "sha256": "f801bf63ff7316f36ce57aa2849432c8f24b49897134bbd1921330d73c4cd723"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/GPU_ADMISSION.json",
+    "bytes": 45,
+    "sha256": "1a34249be60b7afdebba27330611ab87a8819bce719b5cdf425cded481a9bcef"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/MEMORY.jsonl",
+    "bytes": 3857,
+    "sha256": "05984043ca803ba74be92c665e8b74e297dca6d6189667a60bab6a8610c69cdf"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/MODEL_IDENTITY.json",
+    "bytes": 516,
+    "sha256": "ffb5af0378fbaa9ffeae0a6028ce8fe8b3489b403121537dab2e3cdf509c2607"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/RESULTS.json",
+    "bytes": 52501,
+    "sha256": "0be08fad63ec6c82b524a51fa3985f3ca83cad289fde9adfa0d5615341ec069e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/SOLVER_CAP_ADAPTATIONS.jsonl",
+    "bytes": 5092,
+    "sha256": "a2cc2aed3c11433c069538f2ff6f7f8c9b5c28089404b690791f9492cbb44a1c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/STATUS.json",
+    "bytes": 370,
+    "sha256": "9009300958d544683b647646e575eb2e1009a0cb7bd0976a7da3d7acd269dcab"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/admission_preimport.json",
+    "bytes": 196,
+    "sha256": "8fce0771472b7101de26ec0f07076c061302877f80a4e40ee5dd062e6cbe4b22"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/feedback_count_primes_0.json",
+    "bytes": 2429,
+    "sha256": "3358809e9dc995191c162c40b65ee99ee12e77347ef532a26e368f87dbe0d033"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/feedback_count_primes_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/feedback_count_primes_1.json",
+    "bytes": 2911,
+    "sha256": "5139909e94bed013af1b245540446b3654705fcb22b2cc8847e23e62a9feb2d9"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/feedback_count_primes_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/feedback_count_primes_scores.json",
+    "bytes": 1667,
+    "sha256": "1bc8da5bb171410b644ce01be502a60e08e1d9072e77adc650be070fdf3b9e36"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/feedback_maze_0.json",
+    "bytes": 1937,
+    "sha256": "6ff563cf9c943f6747ce0e7b7ceb29ed00fe327c1da6f31db2cccccf18380ad7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/feedback_maze_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/feedback_maze_1.json",
+    "bytes": 2225,
+    "sha256": "0bf29e2ecbe10cb33639163ce94e9d8e835d13bf72cf72085268fb96f2e21535"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/feedback_maze_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/feedback_maze_scores.json",
+    "bytes": 591,
+    "sha256": "f1f4869f498edf852305e8818d87473a8cd26d64871d38b2c8b2cdd422c958b7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/fixed_tool_count_primes_0.json",
+    "bytes": 768,
+    "sha256": "0a3abd0d7cf2d8e9ba51a452b0e3d7a6a440365ac3171be0c4ae6cebc3c3ac2f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/fixed_tool_count_primes_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/fixed_tool_count_primes_1.json",
+    "bytes": 774,
+    "sha256": "584b7bfc1503cc8114ad99a5300a4adb9d9a29bdc7da8a50d02e1496b61ee8b5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/fixed_tool_count_primes_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/fixed_tool_count_primes_scores.json",
+    "bytes": 462,
+    "sha256": "8a4b5b605a28bfefb4d23a028f720dd885f8b70d1c5db6323abbfaad276fe570"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/fixed_tool_maze_0.json",
+    "bytes": 1027,
+    "sha256": "53375724d1470d308d7787473c508bbf32c2d084a0c32f76fd10c68341acf616"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/fixed_tool_maze_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/fixed_tool_maze_1.json",
+    "bytes": 955,
+    "sha256": "be66f7f5995c4920e4d56f1dbf73299b91b4ff7c28cf9c821c3dbdc7333b497a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/fixed_tool_maze_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/fixed_tool_maze_scores.json",
+    "bytes": 443,
+    "sha256": "9d69658981ac1745b53106534b2d5d7ddeec862cfaeb735275ec5db096899060"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_ROLLOUT_CACHE.json",
+    "bytes": 173061,
+    "sha256": "11cb09d994530994c3e981675035011ca3fa713330b5b03865d1e169c40df7b7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_TRAINING.json",
+    "bytes": 14687,
+    "sha256": "af14bbe70543e6c59774d3d63a41709d2025c229cbba28439a81a3fb283fe9ce"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_0_0.json",
+    "bytes": 2141,
+    "sha256": "ad233d11e81cb3b7ce2600e25b2586ac1bfa556a1828f31e8d8993fa0eb8b3b3"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_0_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_0_1.json",
+    "bytes": 1935,
+    "sha256": "04b8e35b10f3e0ef8ee7c9f91e25ccce6a9bc876da4513aa9c50bc45e10f825e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_0_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_0_candidate.json",
+    "bytes": 3190,
+    "sha256": "4ada42ca9e892741d73476b70ec99c1ea7580a01b56019dd199826a9d1efa985"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_0_candidate.py",
+    "bytes": 1601,
+    "sha256": "e14198f981d10ab7324d23f1bd2fb4990054fb1f737261c1ab85c51d0ce2a7e2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_0_generation.json",
+    "bytes": 46337,
+    "sha256": "a3b6391299f142690cd3822ede0af9aa48507687c9fac814d77ed7245860282f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_0_scores.json",
+    "bytes": 536,
+    "sha256": "c2beab31371e7668f1c278151860474f2d087e5fdc568b520975872a1d8d980b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_1_0.json",
+    "bytes": 2141,
+    "sha256": "ea3030454945fa721ccf3c841f1b2ddbfa8bbf9eccbcc1ba43d909f13c54fb55"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_1_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_1_1.json",
+    "bytes": 1939,
+    "sha256": "c37e23e9fd34a89436a37ca98ff9030bd8d3deae87afc2b342b041e5f8802ff9"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_1_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_1_candidate.json",
+    "bytes": 3226,
+    "sha256": "f642d6a61062b301a3d6755428a6f8b482ff63ad8a049cba6b6f65dea5531d67"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_1_candidate.py",
+    "bytes": 1601,
+    "sha256": "e14198f981d10ab7324d23f1bd2fb4990054fb1f737261c1ab85c51d0ce2a7e2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_1_generation.json",
+    "bytes": 46933,
+    "sha256": "fdbabae7e3e7015a48bc3dbfc70e3db7e454956c13d1ca9b2f5b51e6783d776e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_1_scores.json",
+    "bytes": 536,
+    "sha256": "42397213d79ddf2607742c2c35e3de14a37a6b18d98729be46d993409559ed84"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_2_0.json",
+    "bytes": 2141,
+    "sha256": "b4d8dddecac618469a3056308d05edd92ffc854b2f249f33ffa5d9e23c2b3e9f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_2_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_2_1.json",
+    "bytes": 1935,
+    "sha256": "dbe4f98f28e45df3f4e5817f7af8c36aec42c76a9c3c30472f9debbc60122c76"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_2_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_2_candidate.json",
+    "bytes": 3096,
+    "sha256": "6bd09d56893aac36abdd46cd2c1d1129c0ebbd6418b1a486e075ee561cc7550f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_2_candidate.py",
+    "bytes": 1476,
+    "sha256": "69ac2afe9d56508ef0acc560dff8a80a4e7a1b84150d93424bd62a0406028d48"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_2_generation.json",
+    "bytes": 48565,
+    "sha256": "d89bed16d587e5183a867a7c1dee11c70ab9ef56af47c96b21576e0c283d30c7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_2_scores.json",
+    "bytes": 536,
+    "sha256": "af46ae0a0c2b64076ba74e9597e6aff35889b284be1ace2a671752aeda7ee41d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_3_0.json",
+    "bytes": 2141,
+    "sha256": "c2df3c0069e5c1d81d11678a2004f64a021fad8027ee7be7fabec5307472df09"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_3_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_3_1.json",
+    "bytes": 1939,
+    "sha256": "d98950b56c8bb78d57f429a8843d9759c881380db0fbde56b3d4258b47735ccf"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_3_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_3_candidate.json",
+    "bytes": 3153,
+    "sha256": "edc1b06850ee908673dbea45e1f966ae0ad115820b0cd49a92b463c6baaf3a21"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_3_candidate.py",
+    "bytes": 1601,
+    "sha256": "e14198f981d10ab7324d23f1bd2fb4990054fb1f737261c1ab85c51d0ce2a7e2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_3_generation.json",
+    "bytes": 46439,
+    "sha256": "b03b7fb964fcedfdde89af31aa4a76d90c821d513bb46e757cf71db449b142c7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_3_scores.json",
+    "bytes": 536,
+    "sha256": "3db4474b5276b2bcaefa252908cab170b5932aac61cccfbfc77f111532fd6f18"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/model_load_attempt.json",
+    "bytes": 76,
+    "sha256": "d5cfd237dd012044dc2f5ee60d2e45453589838fcff15735cc63b16e257a0589"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/model_metadata.json",
+    "bytes": 228,
+    "sha256": "71c76c05e7250f938888d99b80d65b7ef8a8b11eabd8c527ed6e4fd6e5647611"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/native_verified.json",
+    "bytes": 1434,
+    "sha256": "7d3502d84865d48187747c2557a103dd85c0138296b8ed86bc9f515df250fb22"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/preload_memory.json",
+    "bytes": 194,
+    "sha256": "8a39a9548d1139e55662d536036a11d809643797bee453e9bb7a1e7ac902258d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/prompt_count_primes.json",
+    "bytes": 10682,
+    "sha256": "d62c9198e522607c658fd14911e140426703fa048771a4b3d8964ed854b503ac"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/prompt_maze.json",
+    "bytes": 10070,
+    "sha256": "c1916ba35d8ff6153ccb1065d8e37bdf0fd7ae9126601e0b142887e6269dec3d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_ROLLOUT_CACHE.json",
+    "bytes": 173061,
+    "sha256": "11cb09d994530994c3e981675035011ca3fa713330b5b03865d1e169c40df7b7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_TRAINING.json",
+    "bytes": 14687,
+    "sha256": "730ea0c3153c12cf9a1039a180b72cc640b968127f176ca1425939840fe08fad"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_0_0.json",
+    "bytes": 2141,
+    "sha256": "cb817d11981c5aca0161d7e3768509bd106172f5cb2dd76d6cdcb642479fd390"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_0_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_0_1.json",
+    "bytes": 1939,
+    "sha256": "55856015faa38fafe60da5c723053896997b2ae6b7a0d0faaa9a24f279342e0e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_0_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_0_candidate.json",
+    "bytes": 3190,
+    "sha256": "ef0cb949434701da058864ceccb5a99c108511fbd72dac08f2853f277187c100"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_0_candidate.py",
+    "bytes": 1601,
+    "sha256": "e14198f981d10ab7324d23f1bd2fb4990054fb1f737261c1ab85c51d0ce2a7e2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_0_generation.json",
+    "bytes": 46337,
+    "sha256": "c6409747bacc5503e0835bcebdd66b0e3a0130a0f6e6095254c88b192064c174"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_0_scores.json",
+    "bytes": 536,
+    "sha256": "54e4ca902d116aaa788057be589ac2815fa7558ba2c869dac5afc0adf5b76769"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_1_0.json",
+    "bytes": 2141,
+    "sha256": "0ebf0403cae4723f099d6b50af72cf81c1f61a552fb7e84e56086f47aa7a8c3c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_1_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_1_1.json",
+    "bytes": 1939,
+    "sha256": "3877f932c53d1ba4a1a104762564c2a04ac12f6ce779d06ac1b70ad2edbfb50f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_1_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_1_candidate.json",
+    "bytes": 3226,
+    "sha256": "f68db8de366ec115c2e045a54f362ef20adc1121df3e2abe0172245e46b2e2d1"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_1_candidate.py",
+    "bytes": 1601,
+    "sha256": "e14198f981d10ab7324d23f1bd2fb4990054fb1f737261c1ab85c51d0ce2a7e2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_1_generation.json",
+    "bytes": 46933,
+    "sha256": "814658ff9170e70090e538a2cd23dfce415bc77ccaaa536cffa98baebf4e3b42"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_1_scores.json",
+    "bytes": 536,
+    "sha256": "3dc1ac76f2f1645e5602a88b6efff609c18da123ec9561fc3ac736b99690d537"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_2_0.json",
+    "bytes": 2139,
+    "sha256": "4c0de7794f76f42045d24cf01f3658061cea6dfb1a786859a327bed8d9838170"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_2_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_2_1.json",
+    "bytes": 1939,
+    "sha256": "3b1ad1dbae148a474c8db899bc5bfe96c25d57ce2de1fd2fe43e4a78527f6421"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_2_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_2_candidate.json",
+    "bytes": 3096,
+    "sha256": "94e101142a40b2f503821cb08199b48c3ca82fb0f052f0f1c81f15794a0b20cd"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_2_candidate.py",
+    "bytes": 1476,
+    "sha256": "69ac2afe9d56508ef0acc560dff8a80a4e7a1b84150d93424bd62a0406028d48"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_2_generation.json",
+    "bytes": 48565,
+    "sha256": "b0218a1119b08cafb8a44c71882d9c0195db47df629cb76f3570f868539f5469"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_2_scores.json",
+    "bytes": 536,
+    "sha256": "4abdb17304c8be529e5487bab9a81d24830bd39921ddf7ae7c178cea6a2bf54b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_3_0.json",
+    "bytes": 2141,
+    "sha256": "6a0b2b3111788ac388e211dd609b756be79f015ad8ed1c579d2cc5ecd6f9d793"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_3_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_3_1.json",
+    "bytes": 1939,
+    "sha256": "795b93590f73cfd06fe44efd509fb5dfc3da4bee1743f918188f683869338995"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_3_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_3_candidate.json",
+    "bytes": 3153,
+    "sha256": "37defaa5740a2a5d068d1464411c69f1bdec6cd7ca3d70de944c4bd6a741bf4d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_3_candidate.py",
+    "bytes": 1601,
+    "sha256": "e14198f981d10ab7324d23f1bd2fb4990054fb1f737261c1ab85c51d0ce2a7e2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_3_generation.json",
+    "bytes": 46439,
+    "sha256": "5ca960e27e96913ce510080e9b74807e1d56cbef90120bcec2ff1c7634de12d3"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_3_scores.json",
+    "bytes": 536,
+    "sha256": "346bce64cc9b7efb463ae63de70e8f970184544d3938a0a4ab5b9667c4ffd22f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_heldout_count_primes_0.json",
+    "bytes": 3045,
+    "sha256": "e7355726a7ebed60b32af8ef1e0e3af9f158b2916192ceda521064a1f297a281"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_heldout_count_primes_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_heldout_count_primes_1.json",
+    "bytes": 2483,
+    "sha256": "51251b5f51c997c1ea49ad9b86cb697a1c1ea17876e87cc75cfacc87a9967ded"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_heldout_count_primes_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_heldout_count_primes_scores.json",
+    "bytes": 1765,
+    "sha256": "87fad94c5de9634d03381e714b2ee6129d795f805d5bcceb2aba30f5f432e9ba"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_heldout_maze_0.json",
+    "bytes": 2231,
+    "sha256": "677541b2ef1a87db8efab6c3189e8446264637d1478d98e194d6efd69f5ca15b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_heldout_maze_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_heldout_maze_1.json",
+    "bytes": 1925,
+    "sha256": "7ee45012bc2c927201f4ddfede036ba7bd8cfe5dcb2b370a798ad1a66dc63cee"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_heldout_maze_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_heldout_maze_scores.json",
+    "bytes": 596,
+    "sha256": "95f17fb98a334d1db9bc0e9a5093e5da6f6ad1c677b5de79175b72431319257c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_repeat_count_primes_0.json",
+    "bytes": 2547,
+    "sha256": "85b5b723b5b048ceac04992de60d2fd215172cd6f5197203db3fd28504140a19"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_repeat_count_primes_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_repeat_count_primes_1.json",
+    "bytes": 2341,
+    "sha256": "8418542e840ba83680d883b8a135dcb6af24c53ce1a7363146a1a33ce63eba50"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_repeat_count_primes_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_repeat_count_primes_scores.json",
+    "bytes": 1444,
+    "sha256": "c0c9e18627005dfdf65200b539652b1dce2a13d7c9e144614f4f5a6714754696"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_repeat_maze_0.json",
+    "bytes": 2339,
+    "sha256": "64fd80b949beec4bdb461899d200b6663929d1f5e835b0bad8a7872a6db46508"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_repeat_maze_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_repeat_maze_1.json",
+    "bytes": 1939,
+    "sha256": "bfff8d1f280d80fd224f54e5f94b3ea00198b91a298bf31a16712bd75ce71174"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_repeat_maze_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/seed_repeat_maze_scores.json",
+    "bytes": 649,
+    "sha256": "f59394af81602ca3babf19771d368a288fa8928adbf90cf982241abc83720bc0"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_001_generation.json",
+    "bytes": 4090,
+    "sha256": "9ed65c09548124b53ed23469f3a903e644762f8b8f2f39d37fd1517814492640"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_002_generation.json",
+    "bytes": 6140,
+    "sha256": "cc1412f577282b3e23c9898c897d8beb0921975d39a1239570c6a028d32ba7ee"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_003_generation.json",
+    "bytes": 5631,
+    "sha256": "54c1a123af33e0f0c9cf4d9992dd7cefee279556a3657659630d4f3f7a13c711"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_004_generation.json",
+    "bytes": 4268,
+    "sha256": "775ee83ad8b804c78fca38564c6925efa459c11bfd864438c769532e541b4034"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_005_generation.json",
+    "bytes": 6430,
+    "sha256": "2e484ab04de91aa7a04091ab79da5cbb2adc5a47c17c60e479998305e2bd35cd"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_006_generation.json",
+    "bytes": 4268,
+    "sha256": "067cd02628881cc556bf9672a2b1a46e6d7c43f7328a137de8f4d4c4cdc328cc"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_007_generation.json",
+    "bytes": 5631,
+    "sha256": "be6465db0c2c84653ae3867da2d3f8f7fac9c832744be916f1ea87292736b03b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_008_generation.json",
+    "bytes": 4268,
+    "sha256": "cbba7a169f59dfe78de93b1922212f03d4943122eb6d64c3d216d3137a2e369f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_009_generation.json",
+    "bytes": 5631,
+    "sha256": "e1e829ea15a164e2a078e996ae916b513d9e3be87c016815970e23617eb0043d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_010_generation.json",
+    "bytes": 4268,
+    "sha256": "c696024332081a6b75fb352af1b6f37b3a39dc2a4127a9245ae1d38cd5959459"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_011_generation.json",
+    "bytes": 9877,
+    "sha256": "dbcaeffc16281afe34808f5ab9f86ab88f2b928ec064a777d6c804390692b975"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_012_generation.json",
+    "bytes": 12500,
+    "sha256": "78efc858a6aa3386103e87f036ba2ab693599f8fd3c5e6e2f4eece8903280f38"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_013_generation.json",
+    "bytes": 14571,
+    "sha256": "5aa05a8ef4647d670fa6aa69c85d388cb552bc87cb5494ee24d8a2d775ef91e4"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_014_generation.json",
+    "bytes": 9205,
+    "sha256": "798ffddec94b80d894e5294d67a9c569157b0dcbc376b53fc75486fda6f159f8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_015_generation.json",
+    "bytes": 10044,
+    "sha256": "6a29588d0f151769c20ccc7682f8d6b70539490ef3632781420b805c441594d7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_016_generation.json",
+    "bytes": 8395,
+    "sha256": "4875e0b07bb1b131d9a1de953ec0ace83e35191dc953733c20b5a6cfc3e02a1e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_017_generation.json",
+    "bytes": 14571,
+    "sha256": "641ca4d27c1993458989f8ad64b253a41a2148a0ecc1d0712d72c18a81f7af71"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_018_generation.json",
+    "bytes": 9205,
+    "sha256": "0601e75fdfe278d6c19ac468cb357ca50de79c265c48753b29f96a83839becf7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_019_generation.json",
+    "bytes": 5728,
+    "sha256": "2ceff27d377f2444236bf930d5d7a3886069f8c6800893563a8d27b2644b907e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_020_generation.json",
+    "bytes": 3372,
+    "sha256": "6051e10c2b688fe90157d4fd34e7a8d9a18958cb3c34271ce239aea2deac3c10"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_021_generation.json",
+    "bytes": 5728,
+    "sha256": "3e50732389b59732f0d625c776d73b22a5c785c3e881cac88709759dc45d294e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_022_generation.json",
+    "bytes": 3372,
+    "sha256": "03ff3bf7d91d10f808882c22a1fa166f2cbf6888f5e5b0def2f3bb1b306bf314"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_023_generation.json",
+    "bytes": 5728,
+    "sha256": "f14ff03c9558b843c5d09f018d2aeb7d57f162d965acf8596631c109530498fa"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_024_generation.json",
+    "bytes": 3372,
+    "sha256": "7851f6306f29bc19ad68edf3be4f97de67afdd36ff3e56f34dda70f6ccbcb07d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_025_generation.json",
+    "bytes": 5728,
+    "sha256": "356e1d78d38a823ca487b128fd917a11cd7d66a8e85725c561f749792a6dd36b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_026_generation.json",
+    "bytes": 3372,
+    "sha256": "4e41f1080b575efa3adce644c9a850d99285c7d19b37e7460e932e9ef71ba03e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_027_generation.json",
+    "bytes": 5728,
+    "sha256": "dda941787f19749155601336f7480005f5b68eb86693814c8592bda0274ba2c1"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_028_generation.json",
+    "bytes": 3372,
+    "sha256": "31f7d4471931b60d6bcf3210bbab686aeb69391dabf37a941a9faa69b6982f92"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_029_generation.json",
+    "bytes": 5728,
+    "sha256": "ef778ad62ecd0d844d2e95af2e2269e324da4b934a34571a312bf978a36fa9ce"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_030_generation.json",
+    "bytes": 3372,
+    "sha256": "5bdebd52680ab88a2aa41419f2006bc6fff4d08e7223f8715f22e9ec0c23f3d7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_031_generation.json",
+    "bytes": 5728,
+    "sha256": "04b4b679390e040b2947cc120aa84cd8dfdf9d6304b02aad8398d753efb991df"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_032_generation.json",
+    "bytes": 3372,
+    "sha256": "6d48f9eff0e57fa11d1fdaf5dfd1e6b05bf9d1296f12ef192d8981c8a1e6284a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_033_generation.json",
+    "bytes": 5728,
+    "sha256": "a17c9a6f776ab0496f7f73c705e9164c5b18e4018a41d9ad5f46a7b7beec08e5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/solver_034_generation.json",
+    "bytes": 3372,
+    "sha256": "c05a22f404b2cb29777f6259e971e58824944d8c62b84f620d6ac3d9d5159553"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_count_primes_0_0.json",
+    "bytes": 3045,
+    "sha256": "153d245c13d3c020eec9708f9d2da057caf34ac66b85d1fe0cacf2a1f044ef59"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_count_primes_0_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_count_primes_0_1.json",
+    "bytes": 2483,
+    "sha256": "199bdfe625d19affd06352afb2c23429efe9e2bc1b5b222d43dd8425a8035e8f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_count_primes_0_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_count_primes_0_candidate.json",
+    "bytes": 4402,
+    "sha256": "d1909563acc76cae67fc5d71a59f6892de5fcee6bfd0ce871755824307777194"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_count_primes_0_candidate.py",
+    "bytes": 1476,
+    "sha256": "69ac2afe9d56508ef0acc560dff8a80a4e7a1b84150d93424bd62a0406028d48"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_count_primes_0_generation.json",
+    "bytes": 49706,
+    "sha256": "35bdedbef854d4635336f1bcded540a00f56a4b9648647abd95a72a028615987"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_count_primes_0_scores.json",
+    "bytes": 1764,
+    "sha256": "4da3a00ff982d74e54c70dfd558cbfe1ef58373c191fb32f40333119bee76f74"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_count_primes_1_candidate.json",
+    "bytes": 2416,
+    "sha256": "b0b759cc2f19cc510bdd27ab0ae8784145bfa00d1c4d2cf056e5e2731ebeb775"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_count_primes_1_candidate.py",
+    "bytes": 1210,
+    "sha256": "19bad465d2a32912ae48033719f8ec6cf3915ea7748c028ddcb5b7a77f355a1f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_count_primes_1_generation.json",
+    "bytes": 46816,
+    "sha256": "6b46628a7cf5d2f70b46f14522da29f62bdae43ffbc8534c35c2776bd8a037da"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_0_0.json",
+    "bytes": 2231,
+    "sha256": "8fb88d467af4a766eb68b1ecf5e6a1bfc4fa91e1978f2513f8798f79a1d7448d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_0_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_0_1.json",
+    "bytes": 1937,
+    "sha256": "060f564f7fb2c358f0cf3dc738ffff6babd07d897f44161fda0444ade26c8405"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_0_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_0_candidate.json",
+    "bytes": 3297,
+    "sha256": "81b658ba3764ace2cdc95d606311eb114db074a3ab092b86f9021c0be4f9d375"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_0_candidate.py",
+    "bytes": 1601,
+    "sha256": "e14198f981d10ab7324d23f1bd2fb4990054fb1f737261c1ab85c51d0ce2a7e2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_0_generation.json",
+    "bytes": 46924,
+    "sha256": "2a46a28581dedb68a0129c326d367396667f6ed86291e0e563c3ca54782bf6a1"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_0_scores.json",
+    "bytes": 595,
+    "sha256": "6d4110e3c13e083f9527105ec8f65f61fb1d1953785357d1ee3f44bdfe454e1a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_1_0.json",
+    "bytes": 2231,
+    "sha256": "1214e1c77a2a5ca472a1f1675f8aced0fe873516f820dab860becb605694758c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_1_0.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_1_1.json",
+    "bytes": 1937,
+    "sha256": "4ef77a3266ffda4b3e0290abe875c1dd4feca2e78e6d2cf08d953d0413aaeb0f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_1_1.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_1_candidate.json",
+    "bytes": 3247,
+    "sha256": "03cdb73cc0e14bba6432566a570fbae14bc0b6efe9e6b97a61f48e114277a69c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_1_candidate.py",
+    "bytes": 1601,
+    "sha256": "e14198f981d10ab7324d23f1bd2fb4990054fb1f737261c1ab85c51d0ce2a7e2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_1_generation.json",
+    "bytes": 46642,
+    "sha256": "ed568acefad055808b1732c7a5f4e0e5ffca275d9c57990e9a1b040c227dba33"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_1_scores.json",
+    "bytes": 595,
+    "sha256": "b3d1480812879b859e8a80079f09269784f365c779418bee94746f312c6b7080"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/recover_sources.py",
+    "bytes": 882,
+    "sha256": "2d5026348a0f200241635f0779d4dd2c5e9d83ade497b89e5f42f44151f775ef"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/replay_parser_cpu.py",
+    "bytes": 1198,
+    "sha256": "efd58813d7815e3ee587a49d53b2edbcca0f96a0e24b44dd19f58cf729ef6dbd"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/roles.py",
+    "bytes": 3637,
+    "sha256": "be54f08009e798e4b99bd14e32a8af53715a492e10085a61132bcbce995b95ed"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/run_worker.py",
+    "bytes": 1991,
+    "sha256": "e7910a78220aa94711cceee85aaf220651cd4020e304b015fcee4ec791e211dc"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/runtime.py",
+    "bytes": 9397,
+    "sha256": "3330074c8fa80f0365f2584df54b4d45ec911339476b6bfb0aa310d91415b889"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/runtime_pre_eos_fix.py",
+    "bytes": 8922,
+    "sha256": "c7b3fc374474d465a4fb323aec2d64abd5772d6b425113a153e0b221cab4c438"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/semantic_audit.py",
+    "bytes": 3042,
+    "sha256": "529ce05f12a470be1d39a78e03bbb3d09869818734c8b32f9ed4f003f6783c07"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/supervise.py",
+    "bytes": 1194,
+    "sha256": "f962b8327e94bbb9c3b0917ca67a3d54b2d608b26a308e172f8c86b821eb7b39"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/test_integration.py",
+    "bytes": 9933,
+    "sha256": "7aea7b8b588e7cd019b116a14fe207de5e537e79e10a0b25f5293ad94a9ffcca"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/test_integration_before_float_fix.py",
+    "bytes": 9859,
+    "sha256": "fc32787d0e6c23babe3b42feeada934a603b6f70bfcde28981fc5f7cfb159353"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/test_integration_failed_v1.py",
+    "bytes": 7002,
+    "sha256": "352ba9fe1227686ff2c6437b5591d53b1046fd4fd6dd84710130943584103f67"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/test_objectives.py",
+    "bytes": 4565,
+    "sha256": "b79461e503420c508cca798eea58a66d42026da4e8f2cc1f0c6827f2d5c271cb"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/test_runtime_surface.py",
+    "bytes": 2314,
+    "sha256": "1cc783ec579a9bc98865baac453c30e9c8735cd1ecbb222eb3fc4cf29e64cf2c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/train_group.py",
+    "bytes": 7503,
+    "sha256": "c51383f971941091509c212ca97c9890ab467e267e780175e9c6fa7d13d1611e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/grader_tree_lf.patch",
+    "bytes": 11517,
+    "sha256": "0476dd463bb02105d851deaafb6bc3d29fa212852ff8bdc2bc4d222d0c41b5bd"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/.source_commit",
+    "bytes": 40,
+    "sha256": "a948a75ef6b47fb92776c70e017f2b4aeae17ea2f37ac2a4616935c3ac6f2b60"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/README.md",
+    "bytes": 8584,
+    "sha256": "fd270a3565a0b324aea6ab1bd359a8255fb726745beb2643f42c6590c3462649"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/pyproject.toml",
+    "bytes": 1724,
+    "sha256": "bbb7356ce9557c03c218a85b9bbf54cf846f1fa234ad7323b6bdcbd155439111"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/__init__.py",
+    "bytes": 668,
+    "sha256": "ce1e4c7b2d0f61ea2021395ffb228cb3bdf4a5db21cae2e72882afb4cc4b64c6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algebra/__init__.py",
+    "bytes": 1301,
+    "sha256": "f9616996d2be6494b4fbefe54ecc657c9f1e0e6b022614237f7b9a33291131f2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algebra/complex_arithmetic.py",
+    "bytes": 8782,
+    "sha256": "32beb8f40a25aa781b96f6293f11bd4de8b59c903ee30ea11e5659d8d8310d2a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algebra/intermediate_integration.py",
+    "bytes": 13459,
+    "sha256": "74838f0224b504e369d3750183e6d96586ecd365fd618e98f11b8488260ed8ef"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algebra/polynomial_equations.py",
+    "bytes": 13417,
+    "sha256": "d41b84e2daf73105922c4211d8a49307ae0b143c0bc58c20cbbdcd25852fcf1a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algebra/polynomial_multiplication.py",
+    "bytes": 10350,
+    "sha256": "4a2d9db4b720f17861b02d17add43255741b871ad4c161929ec6fd54f6112b20"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algebra/simple_equations.py",
+    "bytes": 6706,
+    "sha256": "8ff7a0f4a6d78e9fda239ef0690f10d233ced73a154aa3a00da7ab57329a0c73"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algebra/simple_integration.py",
+    "bytes": 5678,
+    "sha256": "15e275301091a609745414f1e7b05a96dfe53ed19ed910ec2df065652299c698"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/__init__.py",
+    "bytes": 6302,
+    "sha256": "f77492da35192df6b595e57978c18d669aa2310c2c25f813cea7624dcef0015f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/ab.py",
+    "bytes": 5132,
+    "sha256": "a232e9cbf1cc7fb20f913cca845504d808578866734e085c9cffda12636bab65"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/base_conversion.py",
+    "bytes": 5535,
+    "sha256": "7d1a1564b6b9e462c73aba989bc572ee75a7d5bc5604637b181345ef94bb903e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/binary_alternation.py",
+    "bytes": 4973,
+    "sha256": "84cfba9930234cfe989c83a02533df1428d77e397dcd6d6b4c930ab482280464"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/binary_matrix.py",
+    "bytes": 5899,
+    "sha256": "0697d49b6cb8812731713e2d930469023e9281c8c4354400655376a0becb6491"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/caesar_cipher.py",
+    "bytes": 4545,
+    "sha256": "c836398236ec5d9bd653d4c89c2fe6dfe19d7bd854e0be5978b4b79d08318694"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/count_primes.py",
+    "bytes": 3192,
+    "sha256": "3f59935592b1a2782b738388c5245cd7b38bf2e52e919d07d3a7a84dbae752bd"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/cryptarithm.py",
+    "bytes": 11187,
+    "sha256": "88d69025063ad6b9e70c917e69bca199ad86e22deecebfdf81d01363df914aef"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/game_of_life.py",
+    "bytes": 7193,
+    "sha256": "0cd5e37e542f2e956efcefb898ec84f4a1d34d44ba4b039e145fcb457e907f20"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/game_of_life_halting.py",
+    "bytes": 15377,
+    "sha256": "47c54e209b1ea551b191bf577bd0ad3a5eb3f94810174f2e69052a3f30706f28"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/graph_color.py",
+    "bytes": 9803,
+    "sha256": "b89db0e352de50fe841f7126904dfff1153596811171e8da70eb4ae4295d4929"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/group_anagrams.py",
+    "bytes": 6112,
+    "sha256": "85c3fe62b293f423b9c3c404afcfba53d50b4ef53e2e52caaed9c2a123adb35c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/isomorphic_strings.py",
+    "bytes": 5243,
+    "sha256": "6355eca12e11bba559a8545eb0d397693a9bd9e70f5506b15d8eaa6c4fb6fd76"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/jugs.py",
+    "bytes": 12083,
+    "sha256": "9a14c33afbb2fcf0b182d80a2c300ef62f42a70b04768032550020c50dfe0d8d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/letter_counting.py",
+    "bytes": 3369,
+    "sha256": "52e442146f1067b6cacc24cf343ea022ab2e15cd02835624b13cfb870d4bc099"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/letter_jumble.py",
+    "bytes": 7861,
+    "sha256": "1fc2b12a373460c72d9b5e0b31bd4f79c12082e708e6fd99470e91f853bec9b8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/manipulate_matrix.py",
+    "bytes": 14850,
+    "sha256": "7203c8ad02bb74fe52a91b88a9fcaca17647735a9d32acba09b04718a0458093"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/number_filtering.py",
+    "bytes": 6132,
+    "sha256": "ce86534027aad338ce6732efa1a78b58b4e27bce411ec65df9ab64a4fb198001"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/number_sorting.py",
+    "bytes": 7825,
+    "sha256": "a481e06274f9a978b213d43abd87d04943b796d73582d4b6febcfbe6a0f369f1"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/palindrome_generation.py",
+    "bytes": 5181,
+    "sha256": "6823b3787d901f0135c6483546b416d49f107046432eebb14749b67f73d2f7de"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/palindrome_partitioning.py",
+    "bytes": 7158,
+    "sha256": "a1c218cdd2bb9e90a692be8bf7877a3b93e6230c0028b5c9f506de4d971a9f4a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/pool_matrix.py",
+    "bytes": 6443,
+    "sha256": "36b24a7835769b132a22190f6477002b9ad516aa86c486e868b19e521eca8a9a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/ransom_note.py",
+    "bytes": 5993,
+    "sha256": "92319316250a2a23f9000ba2d26f28bf90207af1fe3324e07f542cabeef20866"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/rotate_matrix.py",
+    "bytes": 4529,
+    "sha256": "264be4a9224025935878fbefa458bc6a364ef31f97bc9e8cc051824977591579"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/rotten_oranges.py",
+    "bytes": 5393,
+    "sha256": "2bf3d937e65980f138afbae89ed773b952ccb29ac8a9a35bb01443ea5c73ab92"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/sentence_reordering.py",
+    "bytes": 5914,
+    "sha256": "0a5ec0e35dccd4ab85edf8a158ab575fa33a8689128735856a6f7e1ae9be77cf"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/spell_backward.py",
+    "bytes": 3752,
+    "sha256": "a27f14e886fad4d7dd1bf0506644be70c095bb71201a5e8d71128647901d9773"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/spiral_matrix.py",
+    "bytes": 5541,
+    "sha256": "7d1b8f352b72b609dab9aed7c6e585581c86666421ba78a3145e7d97cd37ed39"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/string_insertion.py",
+    "bytes": 5253,
+    "sha256": "866e1de2b8fcd9f88de5b491e1b7e306a3db1041bf139cdbb79061b23fec40bf"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/string_manipulation.py",
+    "bytes": 10368,
+    "sha256": "acd0355646b5a302cb1af04e4d39da4ff38b097c3489c3019a297a005d06d795"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/string_splitting.py",
+    "bytes": 6713,
+    "sha256": "6589eb75c508270a8e095595f8c3bf6c2a4450207f980936e29cd2f663dea081"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/string_synthesis.py",
+    "bytes": 7088,
+    "sha256": "20298210ad442b0c2de736631b56845210ebccb648c2c1aef8e2579f727cc8e2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/word_ladder.py",
+    "bytes": 11174,
+    "sha256": "8a82e0dee96401a019b6842bb99c2300e1b64b4cc03051a3f22675364acd9f5e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/word_sequence_reversal.py",
+    "bytes": 3220,
+    "sha256": "912c346511855e7de945283420c472835e7d0397f74f3ef0d639d5d3b9d93e08"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/word_sorting.py",
+    "bytes": 6492,
+    "sha256": "32d554acf0613b0cec4236a806165bebb426420a851a9e5468943a0cb8deff41"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arc/__init__.py",
+    "bytes": 396,
+    "sha256": "8bdd79e291ed79dee3107f073ee05d67de7aff973ead6e4012f12a47acebc262"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arc/arc_1d.py",
+    "bytes": 5007,
+    "sha256": "7180ae709160d07d05b46352d37afd7b3b2a10e9aec6178f554311dcb4b72b61"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arc/arc_1d_tasks.py",
+    "bytes": 41219,
+    "sha256": "6f5a06a909149e5eebe2b285eb334e79d3ca27a6f77e0f31fff9188f709688aa"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arc/arc_agi.py",
+    "bytes": 8905,
+    "sha256": "8055ffbf2e77b5225c4cbfb03db4434b67180600c20ad1decc055bd570c5d6ec"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arc/board_format.py",
+    "bytes": 3829,
+    "sha256": "009ada0bc6e556eb52d832442d161284e09dee28a5c3eb8f5380965e2ae1e2d6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arc/rearc.py",
+    "bytes": 7847,
+    "sha256": "258bc27a44dadf46e29dc9431f965962d25b7917de5265467e24593288d57ad7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arc/rearc_utils/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arc/rearc_utils/dsl.py",
+    "bytes": 35151,
+    "sha256": "6e48af452f0d306644305733b65b7cbc71aefda3063bc448ebdacf0097dfee8d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arc/rearc_utils/generators/__init__.py",
+    "bytes": 134,
+    "sha256": "cbb97af74c5fb7cd9f0465fd78e8ff512b8d99b112a7d7403ab1da03cbed9858"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arc/rearc_utils/generators/generators_00_99.py",
+    "bytes": 120701,
+    "sha256": "776aeb56206690a59eadd29c1596a57bf3a1054cce7961050899afb96758e847"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arc/rearc_utils/generators/generators_100_199.py",
+    "bytes": 118939,
+    "sha256": "fca46035627711ff4c4b4e7218966846e8a7984068df55bdc0ac4c5a6cc5537a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arc/rearc_utils/generators/generators_200_299.py",
+    "bytes": 145569,
+    "sha256": "791a4c8d08051a80110ce872d74e7fa7e729caa11ea4092b89e9825e5443f043"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arc/rearc_utils/generators/generators_300_399.py",
+    "bytes": 193233,
+    "sha256": "0e1d6efa689c8b98a2db490684d6795e43c9d9405360e996b15b2e14de88cf44"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arc/rearc_utils/utils.py",
+    "bytes": 3996,
+    "sha256": "ce068d662a3eb98d3b6197b67b7adbbc7a13a091663f4abf517716fd9d103dad"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arc/rearc_utils/verifiers.py",
+    "bytes": 276614,
+    "sha256": "58cd277527b293f5454ea771b3441fe4f76d1f1b102e97f9daed9c93bda7523b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/__init__.py",
+    "bytes": 3128,
+    "sha256": "1e0d8a82d615504f73bad10e75552bdda4ed17e2b0369f4ae7d009737659b209"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/basic_arithmetic.py",
+    "bytes": 10686,
+    "sha256": "9eb222cd9393ee7ce9e60e3cb2d00ba2da038aa0737f9fe46b866b3a6a682934"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/bitwise_arithmetic.py",
+    "bytes": 7396,
+    "sha256": "d4c0fa2bf34ed1610c4cb3b2ec6ea40bdaf2b190875c3b64536f21e5540eacb5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/calendar_arithmetic.py",
+    "bytes": 21642,
+    "sha256": "ad06cec5be9c14889c4860482218aecba128815b1357a1ee410b3aac4be54120"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/chain_sum.py",
+    "bytes": 5556,
+    "sha256": "7e811214e9e31aa67eeb5490a0cf8eb275fceab609c4523bb38ceec9f8dbcb9f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/count_bits.py",
+    "bytes": 2466,
+    "sha256": "32c9eb4539912277335c78a4fdbdbaf0af990d8ad2a0e02af5c7e641890f4d67"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/decimal_arithmetic.py",
+    "bytes": 10040,
+    "sha256": "e56416e0c10bb55f46961e93ef55826f419d1a0186ff75b6bb367d098dcca245"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/decimal_chain_sum.py",
+    "bytes": 7582,
+    "sha256": "1a4b13aceb3fc50dce3921f109b9d5b0d53aaa9c6eafc7acb01dd2988c15cc3e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/dice.py",
+    "bytes": 6468,
+    "sha256": "3b8f83d04f01b13526e2790245c09a52b2c0998c16baf92607b671d2459ba0d9"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/fraction_simplification.py",
+    "bytes": 8391,
+    "sha256": "54a6641f90029f4c2a396e577d62ba950e141fa208072055fa20940ad64678ab"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/gcd.py",
+    "bytes": 3764,
+    "sha256": "d9a0d704f1425c5f03cee24683f63f819b324b882542da45886ca2f9682e3d2c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/gsm_symbolic/__init__.py",
+    "bytes": 144,
+    "sha256": "f72ad7e5ef0ab1a572438830bd1e177ac3350da12acda3eda7ad459ea1fa20cb"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/gsm_symbolic/generators_00_49.py",
+    "bytes": 172378,
+    "sha256": "78b85da5a9225fec76d7fc27e1bad207b0dfb58b386d5e3c1089b9542c04b1e7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/gsm_symbolic/generators_50_99.py",
+    "bytes": 170045,
+    "sha256": "29e28c60ac623defb0acabdbf568771b4f43abb75027d2432c368d670ff4889e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/gsm_symbolic/gsm_symbolic.py",
+    "bytes": 3976,
+    "sha256": "511e30a979511719c65019082ea298e215f4fbfab7d7660b384fa51c0fd03ee1"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/lcm.py",
+    "bytes": 3874,
+    "sha256": "1c9e9249a6ff30b1de11dba82ca4847053a72a570d98a1d55eadf69c3bb7d834"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/leg_counting.py",
+    "bytes": 5138,
+    "sha256": "6b530e05a8c6725406f9d32f583f7da0531b50ed06c702beb04874f88c72dcd7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/number_format.py",
+    "bytes": 5769,
+    "sha256": "a30fb4f8086eff3a9fbc481e2dd423fa0d552502d3746c0a8bd2bff12e1b92e2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/power_function.py",
+    "bytes": 3742,
+    "sha256": "fd820443cce4f23ac04de5c6cded9899c4898c399ea379e36d1e744b0c0ced91"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/prime_factorization.py",
+    "bytes": 4024,
+    "sha256": "30f0822f1143c58e41f96f1bf400c91f7265688914b72abc824d8b34924f187a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/products.py",
+    "bytes": 5169,
+    "sha256": "63959e2c03580d8d408e2e91c2c30c7016d8ca2ad937fd5656e83c371d5dcbc0"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/arithmetic/time_intervals.py",
+    "bytes": 16164,
+    "sha256": "b42d9a9f992eead49d028f13e0ffd454b24676f92402e1a323cbabdd74d20100"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/coaching/__init__.py",
+    "bytes": 666,
+    "sha256": "fe6348ae36bb02ab3d5c3e814fee7b000e9bc3ee6371ecbbd594d0eec4a6234e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/coaching/attributes.py",
+    "bytes": 1528,
+    "sha256": "724868b3a8ed278261d14db00cd475b0c78de6c3cb69af6a6b5fe80555de88d8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/coaching/base_curriculum.py",
+    "bytes": 11175,
+    "sha256": "0e899f0c884e1bc7d4fb8b2fb6b15c75d6989540b3c2f7ca98470af5a81ced09"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/coaching/curriculum_config.py",
+    "bytes": 2949,
+    "sha256": "90b1094c23d8d918bfbe71b81b364e313998f7146acaee03fefbbc139955f809"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/coaching/experiment.py",
+    "bytes": 4587,
+    "sha256": "1744d4fd795b18044c56d5918e128f14178a485f889b92b7605a976ad465c792"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/coaching/registry.py",
+    "bytes": 1160,
+    "sha256": "8b33538ce47d6e029166fb30d59cdbe2f5d34b3661cd45f8c90eba19b7d70c93"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/coaching/score_board.py",
+    "bytes": 7635,
+    "sha256": "e2fc26518f11065cadd7090b8de68310fdbd229080a9a0d634386d1dcfe3100e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/__init__.py",
+    "bytes": 277,
+    "sha256": "e8de75e81aae45cd827d8a33f984f6afed7fe1c8d3977b67966f7bfe8b8326ce"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/bf.py",
+    "bytes": 4117,
+    "sha256": "dc71afe6d2da76414b4e46f1adcbe3ebba9d361f8995226815d5de98a7038f94"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/codeio.py",
+    "bytes": 11153,
+    "sha256": "c573957be85a68179520b61cc70ebb22ab39027dd0a876b2f4402df9df6be1a2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/BF-it.py",
+    "bytes": 1833,
+    "sha256": "7e63692abbc233120c8735394f2363e14bbd7bd52c16a8ed3e1f736b3f47e73d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/Compiler/Compiler.py",
+    "bytes": 8907,
+    "sha256": "b556e2b4f8745347aa29bb8819312102cf1ad381edd27d0fecb32a92c9ed6334"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/Compiler/Exceptions.py",
+    "bytes": 86,
+    "sha256": "809bb40492cd51ba8555d9d0f3e3bdee58b8914ab51d8f6b16cc06c11d3c6c00"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/Compiler/FunctionCompiler.py",
+    "bytes": 52833,
+    "sha256": "3b50039b60775a1bd098e8a8d5c8244cf256302a70c8c594e1857f33ece28660"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/Compiler/Functions.py",
+    "bytes": 1259,
+    "sha256": "d30c1c53f5cc5326505ed267cf1b4c70b751e5a2f35e111c01df7ffea069af71"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/Compiler/General.py",
+    "bytes": 45608,
+    "sha256": "1154a4e7af50e36f18f54a96b34f18b45b84ec89f8745d3ad0c5666778a50c78"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/Compiler/Globals.py",
+    "bytes": 2558,
+    "sha256": "110a48b54375b045e54dd3c5197e60db494673a8f46a8380ce374e24780903c2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/Compiler/Lexical_analyzer.py",
+    "bytes": 7763,
+    "sha256": "b6c40389277fa03e97e95f67869ab3e7923e3be73c858c856de0653263660b6d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/Compiler/LibraryFunctionCompiler.py",
+    "bytes": 4003,
+    "sha256": "e3b09c9cb833ce02088cb6b5ebecd61b37225601eaa68eddcc55a42f65002837"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/Compiler/Minify.py",
+    "bytes": 301,
+    "sha256": "0e6a4be8e27cec51cbc23e0531b60165b16a0f7de9002fa598515656253564cf"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/Compiler/Node.py",
+    "bytes": 18579,
+    "sha256": "8c3d52936d2cc62c4a0f155a61e07ba632f1cf056fb4264c093ac991b85d02de"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/Compiler/Optimizer.py",
+    "bytes": 4031,
+    "sha256": "94150682b341eb22d92f2d8761fd00e7f0487d279246f0f7b19a0695acdc98df"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/Compiler/Parser.py",
+    "bytes": 5033,
+    "sha256": "1836ca757af09ea88aabe5f1b8c1654a9a3f8f38478c4d584d57bd516d97fef6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/Compiler/Token.py",
+    "bytes": 1648,
+    "sha256": "362e6ca4a1766154de032f844ecb35700b316a59d5510ceb9a1e2eff68645139"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/Compiler/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/Interpreter.py",
+    "bytes": 2500,
+    "sha256": "36fabc74a33406727d9333292b62c94f5b9234906a8ea6b9678f32527393725f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/LICENSE.md",
+    "bytes": 1065,
+    "sha256": "e207b874e65175eb5a08a40a95d3c63e54d4b52c160c6148a78823866c9c4550"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/README.md",
+    "bytes": 3596,
+    "sha256": "5e35ab01ad71ecd6e18135eabdaeb57e1cb4d84650e96e4008649def2e4e3339"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/code/contrib/bfit/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/cognition/__init__.py",
+    "bytes": 1283,
+    "sha256": "007bf97131b1d109466c34f605e8bfc50997b5ae6c39ac44b8228ded53ff0861"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/cognition/color_cube_rotation.py",
+    "bytes": 8173,
+    "sha256": "0ea2f095bedd12372096fde20a06b5017820b3228e2603bc1f8a8dd188dab93e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/cognition/figlet_fonts.py",
+    "bytes": 6973,
+    "sha256": "a39ae5e48acca9018a8d2d13d3e2543ffc2da7a8cf100c251f53dc956833500f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/cognition/modulo_grid.py",
+    "bytes": 7053,
+    "sha256": "d82791d3fef00397e4ba7cf45909274e2aebef55e0a630c54eb5c273eafa7735"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/cognition/needle_data.py",
+    "bytes": 50850,
+    "sha256": "c9cf26529cd43f277c3efa3d3717ff9a42588c69cc522901460e9ce63eb7b525"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/cognition/needle_haystack.py",
+    "bytes": 5845,
+    "sha256": "c9f3c04bdff4b288a4265fdfacb1e7bc2b7c6d3dbe254c1dbdfb08924bad7bdc"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/cognition/number_sequences.py",
+    "bytes": 9000,
+    "sha256": "55e52b526312c06e57872d25b9ae250ddb7ec2723f35f7fcc7795cf17594f68d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/cognition/rectangle_count.py",
+    "bytes": 6045,
+    "sha256": "cbe4bb706e5db274cd9c2d600ce50e239572f700a6ba3a4043cf59f320f83769"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/cognition/rubiks_cube.py",
+    "bytes": 8419,
+    "sha256": "6e218e556f6940501d758702507fc7cc7b4ef929e9736239d8e49dfa34a09661"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/composite.py",
+    "bytes": 11266,
+    "sha256": "e12486e1c39cd081c56ad9837868698a2519a34d8edb2aa7f51ee3b4f1d63878"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/data/__init__.py",
+    "bytes": 1015,
+    "sha256": "67a961ad967b3b87eb5d021d67f2049f5526aa6f705401bf1a3ad713b75b9603"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/data/acre_objects.json",
+    "bytes": 6047,
+    "sha256": "2caa21243962bbf9c80fcf7b5844e7637e0cf7a3beb8e8ef46b465e1e92e1999"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/data/holdout_words.txt",
+    "bytes": 3000,
+    "sha256": "3ceac338c2ab8f2e5a874b9d3bec7aeb72507015e4c32dabd90899e5a52b2f2e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/data/in_the_year_2889.txt",
+    "bytes": 52851,
+    "sha256": "e9048bcd282207d6f093bff92b3ad7c94689352205105c3716f0fdf5e245a25c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/data/rush_18k.txt",
+    "bytes": 809802,
+    "sha256": "43daa0f5bfe386f89a8e941b794ee810e65d4eddca37bf8a990dd12ff332b85e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/data/wordle_words.py",
+    "bytes": 30114,
+    "sha256": "0782494e1796c2f960e9b6eb7811580f77969febb2decec309d7c788d098e8af"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/data/words.csv",
+    "bytes": 60734,
+    "sha256": "dddda1a46938d3ba6f2164d0dae29ebcccf08714c931dc799f5bf9302f0f3c15"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/dataset.py",
+    "bytes": 4530,
+    "sha256": "480caacca5b12865e13bac68937687a799977e040ace5ae0496e71c1d77971e6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/factory.py",
+    "bytes": 3220,
+    "sha256": "fc651cc93205fafab926526a7d2c7a88c9dfa569af6e895135a1db48765e75bf"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/__init__.py",
+    "bytes": 2596,
+    "sha256": "2bea8a60126b2ab0c990a56b47166e9a50ada51400bf17a96bcb4d691a219133"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/boxnet.py",
+    "bytes": 12328,
+    "sha256": "358d0f7d3fd245b4f7606a9397fd9311b1b606a7ee745168837a6724a3aa6307"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/contrib/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/contrib/sokoban/LICENSE",
+    "bytes": 1070,
+    "sha256": "e98308ef3d9f882ab78535ce1a33c70f0e28bc33deeab6fa50cf9dc7557cd13c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/contrib/sokoban/README.md",
+    "bytes": 2405,
+    "sha256": "734feb12639fbb6e566170d45d09796fb14c2e20ecab27bc51005ec4fb3dbc3c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/contrib/sokoban/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/contrib/sokoban/src/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/contrib/sokoban/src/astar.py",
+    "bytes": 2955,
+    "sha256": "ed23e2ef5156cff0eb394faad2b700d0480f6534abd267a426c66e364b21baa6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/contrib/sokoban/src/bfs.py",
+    "bytes": 2201,
+    "sha256": "99c186a4417b49ed10006049a16dcd0220a04c060576bfcfc789af0ef8ae3d4c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/contrib/sokoban/src/box.py",
+    "bytes": 1215,
+    "sha256": "57463b06e64f9383b705c37c169f2917a29cb52d01a8092a390469b767e4d003"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/contrib/sokoban/src/game.py",
+    "bytes": 6358,
+    "sha256": "6736c62d5011e1a555ff8be11222d5498497d01136d117a419107dc8ae1e95cc"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/contrib/sokoban/src/generator.py",
+    "bytes": 4191,
+    "sha256": "a7eb2cda74e0def9685c81c3dd1997daa8f9a056db65ee5d40aac238b022f881"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/contrib/sokoban/src/player.py",
+    "bytes": 4311,
+    "sha256": "44d06d629b9f14b098e04cb15c1c6736409fb1ce6b8dfd7805fd7a21ef34a8e0"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/contrib/sokoban/src/utils.py",
+    "bytes": 5916,
+    "sha256": "362a8d3401df94a8b113baeff5de39c0eaee29e31ec4a7c172a7959cc3f59cac"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/countdown.py",
+    "bytes": 10516,
+    "sha256": "349cd7042a92a8b598954f4e2e771d4d4eb0ac18f81ac4a91f1c4e765ed15321"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/emoji_mystery.py",
+    "bytes": 7005,
+    "sha256": "6345fd95cc54e614e3b92e9cc82f96b8eeb4362f95bdcaafe0424b85a895f2fd"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/futoshiki.py",
+    "bytes": 29652,
+    "sha256": "1e17d801b9695f35d04047bde037beae0e6b1e6622ef89b287ec5c2061c2db5e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/kakurasu.py",
+    "bytes": 15010,
+    "sha256": "32952922a3c863ba14acc2773230e18e2226e221cae093dd04956e7f86f69ab8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/knight_swap.py",
+    "bytes": 18461,
+    "sha256": "f19aecb8a8f50ecfd823242d51cfda95ada9c9cf259fcc77440607a1b951af8f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/mahjong.py",
+    "bytes": 6163,
+    "sha256": "421d9b55bdd6eef32b23b208cfa56e8cd4f30e43b71f9a583b6d3058955b4304"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/maze.py",
+    "bytes": 8767,
+    "sha256": "8e31f44bdf89f65b7c432a445040ce9910c4405bc8ae1282d161aa9afdc5c83a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/mini_sudoku.py",
+    "bytes": 9456,
+    "sha256": "20b77f97b1f5a9aa364940311d6647c4fa3e2b69834995371e0b20dd9f818c0c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/n_queens.py",
+    "bytes": 7094,
+    "sha256": "2738aad6232b45f21e57c0cb6d58dbcd1752a97e95e7abb8cf8c1002a4bf4c64"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/puzzle24.py",
+    "bytes": 5542,
+    "sha256": "542f8a43867de1cc0a4269fbb885fdf749954a9ea525e3edef0423f8dffdbd92"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/rush_hour.py",
+    "bytes": 12926,
+    "sha256": "75a9a4f18b7376661551e7febc67f53f4046fd967aa488912fb1aebb9fff3d61"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/sokoban.py",
+    "bytes": 5347,
+    "sha256": "19bdaa006e58627dbc76c46ae7641e34b2c9305603b1e68d47640e51c7c6b4bb"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/sudoku.py",
+    "bytes": 10087,
+    "sha256": "dcb9e0c968d33b0f7883390d7b3155aa7a6088fae9db48bba832ca9aea21f4e0"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/survo.py",
+    "bytes": 7774,
+    "sha256": "6d506c11d914f8b1d7c910c26b8da9a44e9ad8bbec1b9cf595a426f8c8cf864a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/tower_of_hanoi.py",
+    "bytes": 17791,
+    "sha256": "6a983d45cd5ef3a6380b509ef7313af859defa52d02526b022f52fae85298eef"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/tsumego.py",
+    "bytes": 13648,
+    "sha256": "5978a0f3b5b785e98b58190fb5ddf90403f16165094d2369d4a84f2a59daa021"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/geometry/__init__.py",
+    "bytes": 405,
+    "sha256": "421b34730ceaea23fdd4c3981fecab1bc1224213787b46f3fe1d5d40f8b9f428"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/geometry/advanced_geometry.py",
+    "bytes": 12181,
+    "sha256": "0a914f1a4095cf7d25e0bb2ba19d1e86bb7fe0cd8abb33a0acce81dbc6f7f34c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/geometry/simple_geometry.py",
+    "bytes": 7079,
+    "sha256": "32466b093be1da746e181447c41a3cd15a896835d410b58ad5d67c50bd2652d0"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/graphs/__init__.py",
+    "bytes": 948,
+    "sha256": "9cb2f45698555b841fe648ae866f4a964edea123e90f960b62f24555999422c8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/graphs/course_schedule.py",
+    "bytes": 7589,
+    "sha256": "379d5519579cc9d1ed0948e91056f0fe4eb0e792f031ed5608d5e7626a8a527c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/graphs/family_relationships.py",
+    "bytes": 14470,
+    "sha256": "b00459b1242416befddbb4c0bb6880d02bf1c967a1057f9c39a298d5a4bda455"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/graphs/largest_island.py",
+    "bytes": 7674,
+    "sha256": "9b3cff09d4d001443e91612c937b399c53349fc24d848503850cda25b392b502"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/graphs/path_star.py",
+    "bytes": 5465,
+    "sha256": "ae55353009956240c0eacb5033753494c60c4b67ab29f12e77ed84ee66d9fe3a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/graphs/quantum_lock.py",
+    "bytes": 9310,
+    "sha256": "2f96d165fe0a33fb3dabdc92ffb99966fbcda41351d87f1c12df497da64311d8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/graphs/shortest_path.py",
+    "bytes": 7600,
+    "sha256": "dbc76184ebe79f1a12e214b3aa791e9036709ebe7efde4f96391dc07413cc15e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/induction/__init__.py",
+    "bytes": 296,
+    "sha256": "63737d4b3429f1974d6f6838f366ebfac88e31b42eac7e9b602da3a58eccc4e3"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/induction/acre/acre.py",
+    "bytes": 3957,
+    "sha256": "77e2fe8e91d1017002cbb746779765a2c0d1d32a8542e88969720865f893e0a6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/induction/acre/blicket.py",
+    "bytes": 25789,
+    "sha256": "1b471a22b8607a2851e2ab7442c6fb6e788d0e137cb27042b1ec79a5c96d0767"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/induction/acre/const.py",
+    "bytes": 259,
+    "sha256": "39d5bdc195aa390e6e7bae51f40dddc00a404c06623442a0c05f1947a2ebdfc7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/induction/list_functions/__init__.py",
+    "bytes": 154,
+    "sha256": "7f1e3958166bbde0a4af03d71fa49f9d1f5e4549dd24d66bea2fe229630a15a8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/induction/list_functions/generators.py",
+    "bytes": 10540,
+    "sha256": "095d01c16ce16bdb6e705e7f2c68c8c2fff23a1eafe426ee6b36e89ac96ff915"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/induction/list_functions/list_functions.py",
+    "bytes": 2944,
+    "sha256": "c39605972d1ff57ba4cd890ef98f5e35756115c9b4cf7d4cdba0b6ab68d737d8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/logic/__init__.py",
+    "bytes": 1329,
+    "sha256": "cc083b9efabcc8b9a907ad7e9c454779482afdeaa29e92cd2bb847228a51361e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/logic/aiw.py",
+    "bytes": 9841,
+    "sha256": "2c51c0ed6e89251f1e375023b336a43c8ea04a6f6ce34a6b5b608082104f3e4e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/logic/circuit_logic.py",
+    "bytes": 16042,
+    "sha256": "04858f961e50c87f16aab89e2f83b000c9577dd83704a7a205b919f92d14a56f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/logic/contrib/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/logic/contrib/logic_puzzle/README.md",
+    "bytes": 736,
+    "sha256": "799403ec41032899dea2cf011f60688d8a59bd64ce415a4063c4c577e3cdd289"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/logic/contrib/logic_puzzle/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/logic/contrib/logic_puzzle/clues.py",
+    "bytes": 8295,
+    "sha256": "7d98385414ae98aa160579c70ed879356501d4a87e95f85556621d8194223ca9"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/logic/contrib/logic_puzzle/generate.py",
+    "bytes": 15718,
+    "sha256": "0b720d4d0069261b03f653400d42bea258a7bc4931f96b4527ea9f317ca2b61b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/logic/contrib/logic_puzzle/literals.py",
+    "bytes": 17104,
+    "sha256": "7a694f9ca28b7c88eff823b75fe16228c95d880cc327810e30621569d0d1e49e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/logic/contrib/logic_puzzle/puzzle.py",
+    "bytes": 11746,
+    "sha256": "80872b68f938f04ce0f03ee77db2fbaa496d280cef9202ea14369e291913b824"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/logic/contrib/logic_puzzle/sat_utils.py",
+    "bytes": 5083,
+    "sha256": "4b3e1961959e42e28b11201012397bc4a4bb99c19438236b4bc4834238018651"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/logic/knights_knaves.py",
+    "bytes": 20743,
+    "sha256": "8837a3c6dfc72bb40db168b82ad6b3da45a08a4000a006fc306368b77b622705"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/logic/propositional_logic.py",
+    "bytes": 14809,
+    "sha256": "8367b082850207e87ffeda3cccf74d96ce92f93e449c520bc2f1b96aeacff5e6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/logic/self_reference.py",
+    "bytes": 14174,
+    "sha256": "8b0eebadba3c07a56a58fd9f88830be40b49cb94882a9cb595672ae337143424"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/logic/syllogisms.py",
+    "bytes": 18824,
+    "sha256": "c2fa3a6cc9615e7970fb058856987b9a42ac64ec0177f637cb76ac97bfb86999"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/logic/zebra_puzzles.py",
+    "bytes": 3438,
+    "sha256": "41312f2635a0a7f920fd6a8006a9e8b1b7e4225d7900da504078b1fd5560e580"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/probability/__init__.py",
+    "bytes": 184,
+    "sha256": "7e1d0f8cebf8bebf2a4027cf2a43ebd98daeea9a6e40604ac45ec780f43ef926"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/probability/coin_flip.py",
+    "bytes": 5968,
+    "sha256": "a6e6ebe348bdd289bbf06bfe9360e4e1187453c82a973e2545b58a94a4b7b740"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/utils.py",
+    "bytes": 6451,
+    "sha256": "25fe815ebfce019dad92aa79e61528e0418a04edbce2aa86d019a5a3f186e9d1"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/version_manager.py",
+    "bytes": 2318,
+    "sha256": "5b36d8ae6d8ebcc5e0607abb6085ff152f8f4d6c89032e0981d50483e1431128"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/verl_verl_trainer_ppo_core_algos.py",
+    "bytes": 89039,
+    "sha256": "fadfafa83d94ba40d7ac2abeedb6e99ea0716b42f8744c421ecbb371db8b4d24"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/verl_verl_utils_torch_functional.py",
+    "bytes": 39791,
+    "sha256": "a45d2d7e98abf7851e1f658cbeb2f53daf75a52aac7d38937544c3c7265a63b0"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/verl_verl_workers_config_actor.py",
+    "bytes": 14097,
+    "sha256": "6a22efa736f5a23fd7d7bdf7f2f2b67cbfee9782d4570c83185150416bb90fd8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/verl_core_reference.py",
+    "bytes": 89039,
+    "sha256": "fadfafa83d94ba40d7ac2abeedb6e99ea0716b42f8744c421ecbb371db8b4d24"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/.gitignore",
+    "bytes": 845,
+    "sha256": "494780567ccff410088288e915533fa3f734c6e2a0e41e0a9a9334678d970e36"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/LICENSE",
+    "bytes": 1089,
+    "sha256": "dd0076e15395d9ac2a516a8ee78871e03312131fb34fe6242ea7746c17ee655e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/Makefile",
+    "bytes": 468,
+    "sha256": "343c4bf701fcb888285342e58db05f24de3e222679750c2e1c467d94dccc977b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/README.md",
+    "bytes": 9704,
+    "sha256": "11759355468d63f1a6fc1af3d64b9f8c3442d6ade68246db1105bf22ceeb71f5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/THIRD_PARTY_NOTICES.md",
+    "bytes": 3289,
+    "sha256": "8fd0dee308f4277197e9f66ea40bc5be2de9e1b02e6c02ded937825d39665b71"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/configs/experiment.example.yaml",
+    "bytes": 2360,
+    "sha256": "ed998c253bcd20e48f0c2355f08d271458a4fe327f4db5626c8ea2feecaa25e4"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/configs/rg/multistep_simple_seed.yaml",
+    "bytes": 1468,
+    "sha256": "8b1f98da98d1cd2ad3a2ddd9baf9911b53d661145fec68cd86644deafb2c437d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/configs/rg/multistep_strong_seed.yaml",
+    "bytes": 1506,
+    "sha256": "eb038c67bd41204df206403e4182acf530dd068f5b6ebe4fc4c701da1ccc62b2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/configs/rg/single_step_simple_seed.yaml",
+    "bytes": 1604,
+    "sha256": "e52d129ceba9c11b6ee6053b47eea9ac3b1fbe59523a05a921b361b9260cc649"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/docs/EVALUATION.md",
+    "bytes": 7380,
+    "sha256": "cf85e1e6cf389669535e966e7565defdaf987d0b8dad2b9c32aa8b0b28ca67b2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/docs/MULTIHOP_QA.md",
+    "bytes": 3954,
+    "sha256": "fe15802071763c1be89e092f1f247c20a10893453625b0427db0bb2177df110d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/eval_suite/FAMILY_STRATA.json",
+    "bytes": 2403,
+    "sha256": "6e111645015a8ab418f5cc8704b634cf0a349fa57af8097b751c0b582b23dd5d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/eval_suite/GRADER_STAMP.txt",
+    "bytes": 1645,
+    "sha256": "7ba9a49086454df380da39103831effde90e70788d1b0a1059c871ad44ffee33"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/eval_suite/SFT_SURFACE_FINGERPRINT.json",
+    "bytes": 444,
+    "sha256": "35d20dde5b8ad46cdb7b30bfec00a2a67e7af6a43701256f498cdea2e3fd80bb"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/eval_suite/surface_multistep_lean_v1.env",
+    "bytes": 1126,
+    "sha256": "901aab627b40e8f5f287387c1395bb85b3c379842a3e8d3265c97c1d430036f6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/eval_suite/surface_pinned_v1.env",
+    "bytes": 1081,
+    "sha256": "a97863f449a76b295b1ac17db3f75b0276883de33cc27cb09d222d9292257063"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/README.md",
+    "bytes": 7623,
+    "sha256": "6bbfa1287d454c52318612b6f7d13018b1932a8a9e18e5178a7a63de5db42555"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/__init__.py",
+    "bytes": 171,
+    "sha256": "109e14256d3c42544fa78b3caf89a0ea3b7f4c8c99d876524dcebe32984e4f7f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/__main__.py",
+    "bytes": 80,
+    "sha256": "5b32c1d4dbdbb07313ff7daa7dc7a9c16ea4c80e3ddc1b4eaede38157ac0d0e8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/benchmarks/__init__.py",
+    "bytes": 148,
+    "sha256": "3d31be941868a670cdf4427cf10646723e078fa2a1d6a6569fcd2a58725b88cd"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/benchmarks/_adapter.py",
+    "bytes": 2095,
+    "sha256": "48c64382e323e6499a18513dcdd3fb539af347bee57c74bf4ec6991572baff57"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/benchmarks/_validation.py",
+    "bytes": 3212,
+    "sha256": "4eacffb07a4cd34d9dc060c48484fdae40be3a8d7334fab03f046725b3620f4c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/benchmarks/catalog.py",
+    "bytes": 2928,
+    "sha256": "1a6d9405f44115e7670237c0962c1a66fc7072b66b8148bad0887d8c90cde1d6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/benchmarks/reasoning_gym/__init__.py",
+    "bytes": 40,
+    "sha256": "6a4902fc4c3a14f798139aa6936cfde2bc4ccca0269d187dd899f7460f9d5c9c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/benchmarks/reasoning_gym/adapter.py",
+    "bytes": 4155,
+    "sha256": "613bea38976702b5b2a1be36b07fc2fb8e7ef53e67abaca804bc9d7c40734299"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/benchmarks/reasoning_gym/samples.py",
+    "bytes": 17553,
+    "sha256": "e8e874e75913e0dd75312fe9724bb60d593d2dc93739dbfdcc3f463b62ad503d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/benchmarks/registry.py",
+    "bytes": 4948,
+    "sha256": "7f1f7957ed18a8cd36b22dbcffba8d96c9b03dd5b308ed3090228933c1ce2a2d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/benchmarks/schema.py",
+    "bytes": 4461,
+    "sha256": "baff4841b06e66b60ab37e485d0bb88e0b61a5ee27a6119a1d45d2c53a487fe3"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/evaluators/__init__.py",
+    "bytes": 528,
+    "sha256": "9a1784bdcbdaab59fdc75e90d35cc78939b1bf02f6ab9fa0769ec2f440ab9305"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/evaluators/reasoning_gym_generic.py",
+    "bytes": 32244,
+    "sha256": "737230e81b59da39a5d606fb8f2c513d81f310e6ae1f5c81aff12c20588b1b0a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/evolve.py",
+    "bytes": 94539,
+    "sha256": "c8e1c65a9572ff360a6e6fa13c67400945ee6853924e856f7e2ffc8728c486c9"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/llm.py",
+    "bytes": 97,
+    "sha256": "f4f077cd7f1b68297597fbfd56b7a79ab32d4b0b5ec3a0cc06f87ba1c4e759db"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/main.py",
+    "bytes": 23023,
+    "sha256": "7d202a68d27c88f6090f66df56eb39787ca3c3fcf99a232fa7d5e1ac8769bd76"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/pi_trace.py",
+    "bytes": 218,
+    "sha256": "ca22027c284222d74ecbf097c6f31296da3bd267d232661af527c49af06a0416"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/proposer_guidance.py",
+    "bytes": 4995,
+    "sha256": "b8edd3f7aceb944330c51a347a4a6d7e6eec09ecb16e5a60b715e4738398a54b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/proposer_guides/arc_agi.md",
+    "bytes": 445,
+    "sha256": "2f6de055348124e307d32370cb8ddad1afc59378746d2ecc7e1b3fb92d04ffeb"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/proposer_guides/circuit_logic.md",
+    "bytes": 529,
+    "sha256": "631407d865a53106fa15376696cbfaa8c8ebddbc1aa75bb0b3961fb81e9e8cd0"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/proposer_guides/common.md",
+    "bytes": 936,
+    "sha256": "33810f4a9792109bba856e7450c1a4b88fc6ff4499cbf942d8b65d623bd13c4c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/proposer_guides/profile_pinned_v1.md",
+    "bytes": 2809,
+    "sha256": "6f6757fde3019a634c73fdf1b55d008b3c3ce4345f03f6c1f5631ad0530ec36b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/proposer_guides/reasoning_gym.md",
+    "bytes": 753,
+    "sha256": "00186774b75e27ca369ad2ba60ba9baa907ee5c1d58c72b825d2a5ead62f73bd"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/proposer_guides/tower_of_hanoi.md",
+    "bytes": 456,
+    "sha256": "4758ac8bf3151c3c97307f120c6ef9bdf06e6741934d85a6ffd135ada4a4214b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/seeds/README.md",
+    "bytes": 2131,
+    "sha256": "9dbff2d538a9996874ea345a11630f8f58f73da05db9d58844008de0ffc6e4cb"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/seeds/generic_runpython_baseline.py",
+    "bytes": 3810,
+    "sha256": "a01dff1c14c3be84c9b8756421b3696d33e5661567e648f77337ff73260f8d7e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/seeds/reasoning_gym_baseline.py",
+    "bytes": 1054,
+    "sha256": "0907a66cdb0ad3e5af56428a5da7b7ea56acb1ce5253513f1cb7ab61c7af0eed"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/seeds/reasoning_gym_seed.py",
+    "bytes": 12797,
+    "sha256": "e6a2d67c9313c2df4121bac6386844d444bc53dac16ec3ebe784facf1ad6783d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/tool_calls.py",
+    "bytes": 200,
+    "sha256": "0bda9548796e5008bcc6cb0731346f97e315ff9349eabb699f2785f2c3f00bb1"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/__init__.py",
+    "bytes": 63,
+    "sha256": "596851bd74632e3ed8aae4bf1a29940dfc61c19d77d2dab766c75f7bd4e1acb9"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/attribution.py",
+    "bytes": 8474,
+    "sha256": "679ee40ab4b9f92fbd5a61cd43873e11ecc811bd6125fa10b718cef3478cd0de"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/defaults.py",
+    "bytes": 609,
+    "sha256": "cd1270b921c3c73db739f0d92d833bd185af91dbcbe9abbcaa579e3ca3ba790c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/diff_classifier.py",
+    "bytes": 16395,
+    "sha256": "e980ffc5bdab09256ac4e8e1217c5fe4762a153f57ec374c23e9f97f1ba0c081"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/eval_interface.py",
+    "bytes": 5990,
+    "sha256": "bca7bd29d80cf63dc7dbba6e03f6d27f2a6cd6c4be9e5ae3201fcb6648e53946"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/evolution_query.py",
+    "bytes": 47545,
+    "sha256": "394cfd6e0db262e8e46a0817db40b9a4adbac190dbcb8734fc21e18d3f2125ea"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/exec_guard.py",
+    "bytes": 4818,
+    "sha256": "cc7648b864b1734720aa63776f6d026abdb749b1a7738ba2eb74f1c1ed12aef6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/experiment_config.py",
+    "bytes": 5318,
+    "sha256": "e5cfdd8dd6eb367a5b01b3b1f31c8675bdee4cda02418450569cc57b9426edb4"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/gates.py",
+    "bytes": 8972,
+    "sha256": "20dc14da64b3bdca2fa3ed872a7ea764acbe71d1c444f85cd350fcf72e5eef55"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/harness_loader.py",
+    "bytes": 6853,
+    "sha256": "e67118bd224c642d3d8230646af6ebfef664b04dba8299a08a80b5ef50f008b7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/history_store.py",
+    "bytes": 12521,
+    "sha256": "0e9a4f4c6ef6c70dd47815c062a323cbdd51bdae25ac4e6872261c47b7da08ae"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/llm.py",
+    "bytes": 32031,
+    "sha256": "69253e1866ac840ae97b000625921b30fe5a2b12642073c507d0f33014f4e822"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/pi_trace.py",
+    "bytes": 11789,
+    "sha256": "008614817ceb05865385011722d4282e1a3f01d4f28a4241e3ae1ff619403fd6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/proposer_api.py",
+    "bytes": 1764,
+    "sha256": "bc128d894b5dc769b259b704944939ecf579bed9e48e815b66670157b431aace"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/protocol.py",
+    "bytes": 4899,
+    "sha256": "5a1264e84d83df09e14155de0214ee0914ce3e90017a085f2ee01a9278fb3c28"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/rate_limit.py",
+    "bytes": 6574,
+    "sha256": "1d72a8668f15b7d7bb178a128c3ebeec5a6683248f335bdd082d0306a03cbec8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/redaction.py",
+    "bytes": 1559,
+    "sha256": "f214f99dae371a1de8d4e225eb8f3a062aa0a3c725bc8132b13982f9b3c641e0"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/result_transport.py",
+    "bytes": 7728,
+    "sha256": "fc7c10e603e850d682627c10b7443bc7566275c12a6da11e6cce152d5e63a0f7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/rg_patches.py",
+    "bytes": 7780,
+    "sha256": "ab2647db05128e62710b144df04fdb0e2c3a24c4f3ed41b41515e59e53386da7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/solver_trace_analysis.py",
+    "bytes": 8141,
+    "sha256": "874996d1aced36604d53d70bff8913701692285aec13f49211259e1561fa8e10"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/splits.py",
+    "bytes": 3792,
+    "sha256": "210b015599322739fabfa4c25fa5da66d6b6591bbd67cb9531bfe5d8c4a0116c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/task_samples.py",
+    "bytes": 818,
+    "sha256": "78c9826921f25c06f89312debdcfed66a057100c7beac63625696214b16c8e9a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/tool_calls.py",
+    "bytes": 2127,
+    "sha256": "bc272983d9a2c158b89bf3b65afda15fe667da179c7c51be0482430ae7a14d50"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/tracking.py",
+    "bytes": 3896,
+    "sha256": "bec944cde2ee76487cca3ec3b4d935fd4aa57fd86862d34870a132a0bf032309"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/harness_evolve/utils/validator.py",
+    "bytes": 690,
+    "sha256": "aa7bfc048d858c85e554d86fff1b7f4ca71f88331642e7f4df51890679313d33"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/README.md",
+    "bytes": 2880,
+    "sha256": "d220d1f8eb3ec34b7b9fa685d76066e41e4911a49187495ee1d25e0d3680ae28"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/configs/agent_loops.yaml",
+    "bytes": 714,
+    "sha256": "a93b85c14503b2bd65a9946d636c7243b4e02bd23d86ffe0dfefb78225e17988"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/configs/grpo_multistep_4b.yaml",
+    "bytes": 8393,
+    "sha256": "350cb932db1f84e4bbb1a216f8a2f8be9605e54256f3eb29263247034a6e062d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/data/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/data/advance_chains.py",
+    "bytes": 11524,
+    "sha256": "2849a360919a6a4eb16e8dc8504cd0babe8bfe3768ba54a606e9d3388f2fb453"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/data/assemble_v7.py",
+    "bytes": 9834,
+    "sha256": "aba737f470b796858b733a318dfb0216f4c5115216bdc544a41e782f41316a6a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/data/build_pool.py",
+    "bytes": 27974,
+    "sha256": "6353ef566aae8b74e62567a52c7c9446d6a5ba49fb76b96cc6e67ffde3f7dfb3"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/data/build_v42_sft.py",
+    "bytes": 26104,
+    "sha256": "5ea7de9cfe00e31253449bf16c310cab41a825a4a7343b88416cba8d94ad4941"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/data/make_kfold_sft.py",
+    "bytes": 4160,
+    "sha256": "ab95e9c36cc72a4003a04cad17c3711228c001fc973f8cd54f21b07a825d0485"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/multistep/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/multistep/feedback.py",
+    "bytes": 11506,
+    "sha256": "947d03e08f5c453bd4ea469673f5bb94ebf037be9671d2201a9db2ce4582addc"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/multistep/revision_loop.py",
+    "bytes": 19214,
+    "sha256": "900e82f4d9ea03771cc0adef4234175fcba594d1d8806f7ede3cdd7cc93f74dc"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/multistep/trace.py",
+    "bytes": 5162,
+    "sha256": "8dcf06ac1783d89e78782e4660ae69228f597d7f528cd4ff7851f985181fa306"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/proposer_io.py",
+    "bytes": 8952,
+    "sha256": "d3242c195e1f359a7cc2b752bbb1bff832d534046ff9bfcbd9dd18ef8a4ef27a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/reward/README.md",
+    "bytes": 3052,
+    "sha256": "53c3eb9a41c9162abe6dc124bcf42cdceb2e04062259bfa7da18c674dc84bcdf"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/reward/__init__.py",
+    "bytes": 384,
+    "sha256": "6eefce0a1c76acd447d40bdd838b5ee60d4e00b97b716f44199bfad76aa35867"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/reward/compose_screen.py",
+    "bytes": 4450,
+    "sha256": "f3d0b13681eed8e27fadf464119edb976a5af0e39d3fd586a222d6d08ff27236"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/reward/episode.py",
+    "bytes": 25436,
+    "sha256": "c794561c5534e430ad6453421d1bd4eaf6c435f90068c4d9204492e64b5866d5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/reward/noop.py",
+    "bytes": 1264,
+    "sha256": "a998cecf8d8cb667de45078b4accbc6eca065a88e33b06e6eb1acdccda2b19d6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/reward/revision_classifier.py",
+    "bytes": 7880,
+    "sha256": "c00ce35c4712c2946e5fbb15ad54591d196d3508c19d12e6bb70c7e54d22e378"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/reward/reward_fn.py",
+    "bytes": 18450,
+    "sha256": "d48a851218c67a8e5fe34ee631202c5ec2d48abe880ff86eb86fa004b307bc69"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/reward/validity.py",
+    "bytes": 10190,
+    "sha256": "92220e4daae5a0928b08dfbc976a9dc9cd3a329b22d6762380d18ce56b9bd031"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/conftest.py",
+    "bytes": 265,
+    "sha256": "f59048d053bf8b36fcaa8597e3ca79a35ba8d3abad25430e832139fdff8f552e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_advance_chains.py",
+    "bytes": 8576,
+    "sha256": "dfd413ad4aedf334ea8b79cb84f6f63a40f90e0b6c3a4346882a04d5816c192c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_answer_balance.py",
+    "bytes": 3632,
+    "sha256": "069f6d7c3ebd779957125470cb88236e4411341171394a9485507621fb086948"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_build_pool.py",
+    "bytes": 1361,
+    "sha256": "991a7f1b77eb2b6d6e17271db2114ebfa14457d6cef3289846f771ae4f07adfb"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_build_pool_v4.py",
+    "bytes": 517,
+    "sha256": "06410eec4afb4fc22607d7ad5f4a729164bce1cfeb4e273ffaf16c9b1f26766e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_compute_pricing.py",
+    "bytes": 3385,
+    "sha256": "913fae7a01e0cec130e451144ce927e19af3d8e9e425fa8fa568278e2803096e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_compute_score.py",
+    "bytes": 6865,
+    "sha256": "2f8591589079507ec50c5fe0543d330f52a3d862c656f7776c33e5ce1b3c209f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_episode_stub.py",
+    "bytes": 15326,
+    "sha256": "cb8bcff885ea448ba3c82b95d340e3db6e339460f607c137df87bc0a08923e5e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_exec_guard_wiring.py",
+    "bytes": 1921,
+    "sha256": "ed686f8f91937690b7d57c14c14b10732f4abf0c607a2bae3c436f66cd85d589"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_feedback.py",
+    "bytes": 8795,
+    "sha256": "04e38a940892e507bb1ca542a56dae90ea956c68bd59c075a1c181784a11f7ad"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_mechanism4.py",
+    "bytes": 3195,
+    "sha256": "4c9a860bbe2ba5f40faf4fda462827b2ec7572d84322be916ba821c6b428724b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_mechanism_telemetry.py",
+    "bytes": 5075,
+    "sha256": "782459caa8786ac9ea3be114d61d5abe6986b17b4c51b952b09528f7ed0ce8e7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_menu_reward_alignment.py",
+    "bytes": 2510,
+    "sha256": "f8f7651f66c622d4b026fa6a3e06add88e1b11599493b31937a43e71be32cd8a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_miner_gen3_surface.py",
+    "bytes": 4243,
+    "sha256": "f1842c5510a0b1cf05b0fdba3df5dceff53f1cbb4d59386c4afed4c7ab6af371"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_noop_delta.py",
+    "bytes": 11530,
+    "sha256": "cb5c59b520c32ae99aa921cac965a256111823ffdb8bad9441cebc84e8ecfef3"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_parent_aware_screen.py",
+    "bytes": 5031,
+    "sha256": "4ec9a575f838145d89e0df0dc359926c3c0b6d504fc9478b6a71ec50e5b84aa9"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_parser_parity_draft_manifest.py",
+    "bytes": 2951,
+    "sha256": "bf13cc4dd465574808730e3179c19dda1f2066fc038fffd64851dc6224d7f098"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_parser_think_shapes.py",
+    "bytes": 5712,
+    "sha256": "d9e1f8eb75a137a772929d6fdb6e56453b25bbd2b05d89200737f3d80c2b8880"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_prompt_content_witness.py",
+    "bytes": 1751,
+    "sha256": "5246a8eeed0a71f37e0c6d51169cec289931e2ff1ed23965b72fd52e532204ae"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_prompt_parity.py",
+    "bytes": 6100,
+    "sha256": "cdbe59ce694ff71b822c15beb386371244ed7938c80b33fe3c3bc64cfe1faa57"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_proposer_io.py",
+    "bytes": 7388,
+    "sha256": "32bad467f678dd29844f2c17317e384adb7ccee015533c665728e25f9c2dfe00"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_revision_classifier.py",
+    "bytes": 3967,
+    "sha256": "9dc1926110d1a7594dfb6c2098fa290c139db29ef8c9fee64b70be58c72f2ae4"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_revision_loop.py",
+    "bytes": 7718,
+    "sha256": "818ccebd8be286a50eeb1dddcc418b1148b97eefe25d7aa25b28f8bc769cbbfa"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_reward_compose.py",
+    "bytes": 5791,
+    "sha256": "a4aed231931de52ac2ad996f5c681683596c43f6d2f0565daa2317eb2fb8fe67"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_reward_nollm.py",
+    "bytes": 4192,
+    "sha256": "c3f376338a5cb6c5be7c0593f857d6cec11086a051092746e852c655fa70c102"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_reward_throughput_knobs.py",
+    "bytes": 8824,
+    "sha256": "135abeb58f28e22939fecc636e2269409be108869565a67567dda3f445caa971"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_reward_timeout_term.py",
+    "bytes": 2468,
+    "sha256": "cca424251a8b7f2a4b83612d3a8378f1205cb94ba64670208f64c05c1a652569"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_reward_validity.py",
+    "bytes": 4362,
+    "sha256": "a8d1d3616b5367824c78233b0512f0c398c6aae9c69fe193cc354900bfe10256"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_screen_strings_comments.py",
+    "bytes": 3503,
+    "sha256": "a0ec4a678ad1b1211a9cb6748c64dd3d22c3c5132a33661de5dcee0322602500"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_seed_loadability.py",
+    "bytes": 1063,
+    "sha256": "7683027916661a738c4672a10e8d426a80811e728587672ee77870be2e4156ec"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_sft_constant_answer_screen.py",
+    "bytes": 1744,
+    "sha256": "f8f549ec75e22c4cb612e783e7721a84dfcc57989217366c467b74f460a6880f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_sft_family_resolution.py",
+    "bytes": 4460,
+    "sha256": "a2c8c370e7cd44ea2319df0cb85a3aa37c6b2169e668c75299f92ee54e16deb8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_solver_token_floor.py",
+    "bytes": 3388,
+    "sha256": "b0c0bee5962b9a62054542d290bc91c049720568e41f093362be5951ac424ae5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_subproc_semaphore_per_loop.py",
+    "bytes": 1266,
+    "sha256": "3e3f86e0a6300d9e090fccd24a2f8ffd89be550374394ff39668e5cf0172ecc4"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_trace.py",
+    "bytes": 5338,
+    "sha256": "d85e667cbcdf20794366285a59cee5d40c29c6b41718ce11aafc2909f870f0db"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_trial_resource_caps.py",
+    "bytes": 3560,
+    "sha256": "c8da6bd402508c5158f749310b95fc7b162d3a4dfec19ec93ca8bcf7094608f5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_turn_token_cap.py",
+    "bytes": 5208,
+    "sha256": "5e2d6b8d0513f46bec296021273a293cb29812938c822d883cfecc625c064ccd"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/he_rl/tests/test_v3_mining_filters.py",
+    "bytes": 12689,
+    "sha256": "ec5c3d43b0ed5c39fd34948dd5b26feb5b913e994911b53dcc5b4941cc5214ac"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/.gitignore",
+    "bytes": 247,
+    "sha256": "c91feac9515faff4f3940d4fc4a7424ee550509bc9963b6b84d76a5eb285d1e8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/README.md",
+    "bytes": 8595,
+    "sha256": "5c4db63d06a396b5e67faefc9a9df17eaad5d1c477e83124df0588af0d553db2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/common.py",
+    "bytes": 2344,
+    "sha256": "20eb29695da6711748a6a0c5412083a688b27ce6e0297d41e1bcc3f2631881f1"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/data/CHECKSUMS.json",
+    "bytes": 923,
+    "sha256": "98db68b92222352653bf8075c46f0ee684c6b232a9de13b5ae17b0462d2b90ae"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/evolve.py",
+    "bytes": 8621,
+    "sha256": "54f2a44dcf27d570cca77d0f4b562998602bd78d7026d1ddd099f23892c0d14f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/executor.py",
+    "bytes": 4702,
+    "sha256": "231c89ff2e14638778ee98800a4591471bdea80a7cc4ec6ae5bf0db7a2754bb8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/harness_runtime.py",
+    "bytes": 923,
+    "sha256": "5f13957adf279f9d6228f45dd8ce1b3ad9cc2428b6d8c8c40a987d1fc9517c94"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/multihop/__init__.py",
+    "bytes": 110,
+    "sha256": "cb1f84c6f7dd3df4da69ec8b0c85d92ef0880b83af35c63fb70114dd17703b42"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/multihop/lm.py",
+    "bytes": 2731,
+    "sha256": "61636e14a9f2f65d7ceb8ff506c822d1c2d79119bddf93ad4b308f70c49227a2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/multihop/metric.py",
+    "bytes": 716,
+    "sha256": "bc827c14ed60690be4876d3e44a71b4ef58943f22d5b3314a45ed1b5b55afd12"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/multihop/retriever.py",
+    "bytes": 3978,
+    "sha256": "a8432281541ebdb5414a1212fedbbe502dbbdd9fcb50514276acbc842d1a6077"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/requirements-train.txt",
+    "bytes": 647,
+    "sha256": "722573dcd0220085eed0b52593e8ce6a88bb92e3308b129432653ae1d6d6d83a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/requirements.txt",
+    "bytes": 330,
+    "sha256": "8fbae3eb21646a11d8546123bca4def7cbaaf0f9931ef94329a3c7c11f1cd389"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/retrieval_server.py",
+    "bytes": 1970,
+    "sha256": "948437e707c345981a8c44a700ae5aefea3b90296ab7c4ccdad80cc03ec7ecfb"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/revision.py",
+    "bytes": 6537,
+    "sha256": "c2771e8004cedb365130df5d0e4761ffe9d7baf8b94409d4c898d2bc4baf5c13"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/rl/agent_loop.yaml",
+    "bytes": 73,
+    "sha256": "1f13c8537a4db264323173bf0b0383b56a0e304937f3a483f5897ae065088570"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/rl/env_config.json",
+    "bytes": 452,
+    "sha256": "a74af0853d563d5103e62b81ef16dfca5d5c57b614a84cdd03f8007567a8ab86"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/rl/make_data.py",
+    "bytes": 1430,
+    "sha256": "e1c28b4d43b3b5189293a7c0aa6b3c22fc9a861239b95e5351843ab7a7ef9c3e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/rl/revision_loop.py",
+    "bytes": 11845,
+    "sha256": "2e30e0e5a8d0c18684e27c78bd576c2af87179074eefe1fd9c39c573dd0239b4"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/rl/train.sh",
+    "bytes": 5514,
+    "sha256": "27948609a0ef15a3989e6f064e66c498f0ae6438695ffc24ad20176d4f12c0ab"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/scripts/build_data.py",
+    "bytes": 9318,
+    "sha256": "2d5fef80d6d95fbff53cbd0d7049ab2c66c63467e2ea37f27a2000791f0052ef"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/scripts/build_index.py",
+    "bytes": 1933,
+    "sha256": "327cd0329ca535205987f545ee2ab59bb5ccba6889a79888abafb5b3e11043b6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/scripts/merge_checkpoint.sh",
+    "bytes": 3636,
+    "sha256": "651f6f12bfda3954c2ad452ee59f99f21f5d4fbe841af9d4478efef45d0df92a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/scripts/run_eval.sh",
+    "bytes": 7150,
+    "sha256": "090881cf98818738f74ed4db4f7e2fd488f6166065fd7662e1a84d110efc188c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/scripts/start_services.sh",
+    "bytes": 2690,
+    "sha256": "c91f8fae02b90de54d5e7caf0ec4f9a2009bb6f2c15106d5d84681cf89dc8b0b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/seed_harness.py",
+    "bytes": 3353,
+    "sha256": "c6afe95810a4d05f116b5a7bd43bcf174b55b13923a8286112f6c28d93e47b6f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/single_step.py",
+    "bytes": 11921,
+    "sha256": "659a4d2c1b46863903fb11cfd9f6203de0c7c1547f2df2c6ad00fcd9af8b8eff"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/slurm/eval.sbatch",
+    "bytes": 1017,
+    "sha256": "ea70a01b9e64808d823f50aa39f544fdd713139003c4969ac2e3c27bff0f7e63"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/multihop_qa/slurm/train.sbatch",
+    "bytes": 2220,
+    "sha256": "986fa76d380522e294ca44f6abf7778c3c88c8ea49ed2dc6520264316360f25a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/patches/prop_logic_grader_v2.patch",
+    "bytes": 5176,
+    "sha256": "02701bb8e51046b9aad22f2c6fbb87416121c2490c25e791601e49cf1ecaec57"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/pyproject.toml",
+    "bytes": 2195,
+    "sha256": "0b19d0fbe83058bc4ad7e7e7d3ba2059b72a0ab8bf1e00e72acb3d109f3d059a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/checks/verify_eval_surface.py",
+    "bytes": 7656,
+    "sha256": "813e3e045d9f3337eb57f1a3268c1a1df5720c8ac889948461fc609f135b3146"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/checks/verify_grader_tree.py",
+    "bytes": 9757,
+    "sha256": "188f218d4866cedd6d4a2ea05576c98e36b2ae152e2f38e1fb1cbcd2f63f90d0"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/checks/verify_roster_file.py",
+    "bytes": 4921,
+    "sha256": "473eeea7d3bf70f943825b9883e9fb0e632a4e32829e89e27d6db208441e3df5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/checks/verify_seed_bank_match.py",
+    "bytes": 3373,
+    "sha256": "4caaeae7e15977cdd6e95ad1b3d243cb819b71487f8d7a960872ecd161a6e71f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/build_eval_suite.py",
+    "bytes": 10042,
+    "sha256": "4c2ffa1b76a27d0ed277aa1cc66b0f9080a01a716aa8e4fd53c0c2966e4e0f63"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/build_ext_dev_slices.py",
+    "bytes": 7642,
+    "sha256": "08d3e8ff9888c7ca813f1310ca9522ee66a95e817a519acec05f561260195106"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/build_multistep_bank_ext.py",
+    "bytes": 6108,
+    "sha256": "e4fcebb07c86b24b77853b82e010e2b39fe6d4b59da17f16cc308e479110bd31"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/_common.py",
+    "bytes": 5892,
+    "sha256": "c07aa5b2138d2c7f8f577d2964bc518215e8782aef6f885922cc4e89302f9c46"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/ab.py",
+    "bytes": 1956,
+    "sha256": "5347a9be277b795dba4243f7b6d84ae11eccb89ea5f4b36e3954e8b1290deccb"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/arc_1d.py",
+    "bytes": 3058,
+    "sha256": "630c2631ef4d0521823e688bea15fdbf0ac66c7f2d8256e9354d4ede3a9dfacf"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/basic_arithmetic.py",
+    "bytes": 2338,
+    "sha256": "18b66a4702309b7b872c461e42bbf02a69c0504f52f356a31836253cf3c141fa"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/binary_alternation.py",
+    "bytes": 1820,
+    "sha256": "f0a1795ddcfe0c45818f8e2be94dd034b2c6d9dce70e6bb042056a2083379a26"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/bitwise_arithmetic.py",
+    "bytes": 1505,
+    "sha256": "fd0cdab2fc230afc0351171c497d62bbff8bcc79bad6357bf7eae66da8b19212"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/boxnet.py",
+    "bytes": 2647,
+    "sha256": "4c31c1a11a4f71a4445a6abae75b49d3d1394dcc45c8693a003af2d2e3092ef1"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/build_sft_fmt_stream.py",
+    "bytes": 12249,
+    "sha256": "469425fd2ed580ced53bcd002472dad14ffc0dfc82fce5962352eff6fbef711b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/caesar_cipher.py",
+    "bytes": 1728,
+    "sha256": "d15a5692bbad1a2b15816631f976c964b978042b37d80a81e7d10faa20aceecc"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/circuit_logic.py",
+    "bytes": 2144,
+    "sha256": "bcff7c42ca78184a79a138dac943410ce703a8855ff264c8fb7f3c767dd0f5a9"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/codeio.py",
+    "bytes": 4815,
+    "sha256": "45b01af0963ff2bd4b9441c1924700edcbe0c0baf44f22e712616c7301062829"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/color_cube_rotation.py",
+    "bytes": 3564,
+    "sha256": "c7e385d4ae77bd0c5904084a6257b9f9aa439eef0446901030adc9f0c335b136"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/complex_arithmetic.py",
+    "bytes": 2767,
+    "sha256": "a3f3c947d6e74ae1aa93d6aa2cae5c2f09658b8f0675a01c72a9eef2da04c7b8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/count_primes.py",
+    "bytes": 1726,
+    "sha256": "b9dbdbcd13f45c5ffa36e0bf2800aa986c8738d8221472fcf2f0131d27eb4540"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/countdown.py",
+    "bytes": 2702,
+    "sha256": "c3eace5eb19daa6b1601a9a43f51636cd8d3a2040799c959617957a2e9da4e97"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/emoji_mystery.py",
+    "bytes": 2422,
+    "sha256": "f1e1e13eef8c66b4d3623a90dcb5574ecd09958f51c1f49a3afba36d5cf50377"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/family_relationships.py",
+    "bytes": 2609,
+    "sha256": "52705a395bec6b5320379345045c4bd6e8e44f8a7b5d9ce5d74525c5c5631b58"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/group_anagrams.py",
+    "bytes": 2129,
+    "sha256": "20260837c7d9cd8c850ef552fb4a4f5193ca2149cc308e75633e0ab7ebc95608"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/jugs.py",
+    "bytes": 3048,
+    "sha256": "64f38f88964cf270c99847646cb6b90ea9e882e7e906866a93f9dfce98539447"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/kakurasu.py",
+    "bytes": 5478,
+    "sha256": "3677fe026ad00a75ccb9c7afd6432db339dc6948d6b75dfd5e1076f86d25d02f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/knight_swap.py",
+    "bytes": 3330,
+    "sha256": "87e98fc254d3a3851fa2f20b19c3e514174e2d2d6f2a87fab8d9003195313af2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/leg_counting.py",
+    "bytes": 2664,
+    "sha256": "d78292b5e226424d75569657c24802eb6695441c76c17fbc497c3c66dabc9859"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/letter_jumble.py",
+    "bytes": 1417,
+    "sha256": "da2d9b6d2a68ab70ca712545f88de06e3043a7d306492e29f087b3172db241d5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/mahjong_puzzle.py",
+    "bytes": 2165,
+    "sha256": "91eef62b67fd5a5f41cd526e7bdfac1071c6296b1f6ae4456cd40f1f6783d429"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/maze.py",
+    "bytes": 2531,
+    "sha256": "d115277422d0bd218598dae6e7bdf84644ef9342a9cf75952116c97d9dc99f68"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/mini_sudoku.py",
+    "bytes": 1687,
+    "sha256": "d12ca940801cfb6fa3f63e5e212032573ac88ba7dceb59ddf6eb97f6bdec15e5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/modulo_grid.py",
+    "bytes": 1375,
+    "sha256": "44ac9e3b621476838fdeaa1492772e3f9d96be0ae70316138cc77f2e64d17f2a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/n_queens.py",
+    "bytes": 3677,
+    "sha256": "110e7e54efb3e730845021ce6e3169093e961c936dabf9fd41e60166f13d08b2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/palindrome_partitioning.py",
+    "bytes": 1614,
+    "sha256": "cfbef587af41433286f42e94e0936f640ea0045224fc7b96b1d5f962843a7639"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/polynomial_equations.py",
+    "bytes": 2976,
+    "sha256": "abc302c237cc2029381f26cf587dcd134194f448c57ca5f12f2d66f8cb79fcc8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/polynomial_multiplication.py",
+    "bytes": 2391,
+    "sha256": "8fec6543bdb724c4800f308b6d2ff9cdf23b1c9deb3e31ad5e378d96126003c2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/power_function.py",
+    "bytes": 1539,
+    "sha256": "3348042b7c1a16835a09f5e10c9dd1cb488b0853cc97b9e4fbf6ebbef3005898"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/propositional_logic.py",
+    "bytes": 2004,
+    "sha256": "612ae7a938cda63c09f1d543ae7958a67e61b67b7bbd17262b285c3849f99d30"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/puzzle24.py",
+    "bytes": 1919,
+    "sha256": "e03cb7843307b1592b8f3c52c49fd5a11f299277d861abcb077fb89dfc1e60e2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/rotten_oranges.py",
+    "bytes": 2656,
+    "sha256": "8c26704101f75c6f81696ab3e48e1d5da4527b60444302fc34ac239073f84ecb"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/shortest_path.py",
+    "bytes": 2534,
+    "sha256": "f959fd7558ee29d6e3b9cce7dc47b9b66419b4124c7739e214c403077432d32b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/simple_geometry.py",
+    "bytes": 4000,
+    "sha256": "5fea92197e362b39d5e6c3350de17bd5a0c24ebf2c489c9f319e1e4aa043dc96"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/sokoban.py",
+    "bytes": 1388,
+    "sha256": "751aedd76a0dc5e689e4d655cf94af6538797a67875aa53b5d83df0849dfc89b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/sudoku.py",
+    "bytes": 1291,
+    "sha256": "cfa5f6ce1567087fc2534eaa14a5fc5bd65da6e8899acbaa5585f1d8d86e2bee"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/syllogism.py",
+    "bytes": 1738,
+    "sha256": "2c5603c178c104084d965d43b5808f4ec3c02edceef27f0ed9364963cdb5fba1"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/tower_of_hanoi.py",
+    "bytes": 3373,
+    "sha256": "106e9d10aa30d46412c47d8b8214b694268501981f3a31026e37111451570952"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/word_ladder.py",
+    "bytes": 2014,
+    "sha256": "3a68e95eb8ba722dce2afcd9ae8036dd653b6c28c2089ec3ca5048454e58ad29"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/data/perturbations/zebra_puzzles.py",
+    "bytes": 3182,
+    "sha256": "f27233a5fb403f0ba56d498c6b37f09606fd863b3d93e6dc2e18ffe664b1f283"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/eval/_env_guard.sh",
+    "bytes": 4043,
+    "sha256": "b28e5f25d4626445dc538f8950192b2b6723f97d3a057835c738d01aff5230cd"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/eval/mint_eval_bank.sh",
+    "bytes": 6188,
+    "sha256": "2925a374ef3617dc3e657b4077eb3ec9e19ec45e5e6ef76520a47fce10befcd9"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/eval/mint_eval_prompts.py",
+    "bytes": 8530,
+    "sha256": "f4f9a9689fbbc75c1151ded5c8e67a231d14a9922e98b9534d74df5794ba5aae"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/eval/report_heldout.sh",
+    "bytes": 7822,
+    "sha256": "845763e54f953b3822563abc83536046bbf789a95a1b184657b89ee1e3178cd0"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/eval/rosters/multistep_canonical24.txt",
+    "bytes": 505,
+    "sha256": "21efe87c41d347c0391c3c758b6c3d65d2747a01fb29abd8184e83d15300dc54"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/eval/rosters/multistep_fmt24.txt",
+    "bytes": 529,
+    "sha256": "63cb90c5d784b87b926a2bbde51d83e1387f5d96238f50cdba22e3e776d67cc8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/eval/rosters/single_step_canonical15.txt",
+    "bytes": 356,
+    "sha256": "c66917f2837b877c13a91bd33a245e55432378cc529aded6ff64ccf651101f5f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/eval/rosters/single_step_fmt33.txt",
+    "bytes": 983,
+    "sha256": "ef8c8e50b312c1d27b3b1e2fa669bfafa38b8c5dc532116c0dc36a01f74125e5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/eval/run_multistep_lane.sh",
+    "bytes": 12745,
+    "sha256": "5af0e872fb42aed1d0be9d0d0277caa162c8bf8b65c2a065b4efe611aa40e89b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/eval/run_single_step.sh",
+    "bytes": 17267,
+    "sha256": "b70cff794869785cf518cf53b4fc41afd2f22e15bf51eccba03b41dc21b2e7c9"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/README.md",
+    "bytes": 10155,
+    "sha256": "b66f1b168d997cb74a1a270f41bb3b0fa83820622139aa5a5a3e8963266dd227"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/_check_len_budget.py",
+    "bytes": 1520,
+    "sha256": "00b561b3996f77f1a03d7b0be3a294037080908450adb435286db7c07661b616"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/build_repair_pool.py",
+    "bytes": 17773,
+    "sha256": "ed42d1e41550237b702432392e3e1a74bbfa0c947a5fe8ff07e8255c91b0ca91"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/build_rl_evidence_bank.sh",
+    "bytes": 6316,
+    "sha256": "ac1b426664b6c3893f37d0635863c3651e9234b06126377d4a97bca39e147845"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/build_rl_pool.sh",
+    "bytes": 8787,
+    "sha256": "9a9c2a519f6bebba24c6dd4af8daff5214d10e1a5a6a1973d1ad5035d159de0d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/census_near_miss_parents.py",
+    "bytes": 6373,
+    "sha256": "5fb2156b53443b40f9a5f27de8914111da72b75222a8f504b39700a1dbccdf70"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/launch_repair_phase.sh",
+    "bytes": 7769,
+    "sha256": "c9cc5a3f53138308f7c999a4688827820aeb388e22f172f2db463e71d2fdbdce"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/merge_checkpoint.sh",
+    "bytes": 1798,
+    "sha256": "6afc03336d379cd1d35ffbfb4b4a1f222371951f2e2cae51b732b69558f5acba"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/preflight.sh",
+    "bytes": 1582,
+    "sha256": "435fb6e2a2daefb6d79ca7c136498cf4daea8aa1aa2f1ed2efa5da26b542112c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/rescore_repair_parents.sh",
+    "bytes": 3624,
+    "sha256": "7d245c118aba29026096f70a7afa0ed2173a21a406653f9b545a007aed42e72e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/roster_rl_trainable.txt",
+    "bytes": 376,
+    "sha256": "298c97f1973ad606c6ff23430706b6ddfd1aa5a261e747f09e118ccc91c8ff2b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/run_phase.sh",
+    "bytes": 3722,
+    "sha256": "095323c5adc862340921124d039243193d95a2c6d6ec52524f1c5d1df8f8e4ee"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/select_repair_parents.py",
+    "bytes": 4525,
+    "sha256": "2599d801dd8899d4f903b0b9ba228f73de022699661a89a7fa081091ccc74f3a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/serve_solver_fleet.sh",
+    "bytes": 4186,
+    "sha256": "d7a561ca0723a2b05938a452ed32b7842a3eca83514b75aafdae0d7376b464b5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/serve_solver_local.sh",
+    "bytes": 4962,
+    "sha256": "19e5c72675eef84471ab65e10f1da1cc412483f643ae57c45278bcd8531b7c26"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/train_grpo.sh",
+    "bytes": 8406,
+    "sha256": "f1834acc637379838999d075cf7bb1d92ee57c09a77e2e112bc8e4ecf4bbf136"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/train_single_step_rl.sh",
+    "bytes": 4534,
+    "sha256": "7a8bd85ea6e40436529592e1484fc88c7fd862d7bd859684ce121ee37159ba23"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/rl/verify_pool_roster.py",
+    "bytes": 5212,
+    "sha256": "5e7cbd2c3bddcc7dd15cba99613dd53684758f690473686ac38b1ccf7bb7ea4b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/run_tests.sh",
+    "bytes": 1393,
+    "sha256": "ad8d75a8da2a46222637d6d01d0396e08115ba6b969419ef228581658137bc20"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/serve/serve_dual_role.sh",
+    "bytes": 4424,
+    "sha256": "ad2545f226287414234e99e794e75ff3335e554c707af20041b2539de1c08a7c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/serve/vllm_serve.sh",
+    "bytes": 3330,
+    "sha256": "845c1dabbc8f24501f8cef6d46dc037b3eb0b9823ba8dbf3258fa8f5822409ab"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/README.md",
+    "bytes": 8980,
+    "sha256": "e12084b2c14c77647692645f63f96282d21453612a630a170a6df4daf5ef7170"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/config_template.yaml",
+    "bytes": 996,
+    "sha256": "8771e35f0e58477892b1f9e2deb039a734219003d1acc2829aea56ead5679efd"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/config_template_fmt.yaml",
+    "bytes": 1203,
+    "sha256": "d91e943fc745591066f5de913bf6a88b29c734b85665aa0e8c56161d2af8c55d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/dryrun_sft_data.py",
+    "bytes": 10537,
+    "sha256": "833cef36a18a787589388cd5d2962fd2ac2a2bf3b899f219f9020a6b92ae7244"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/env/requirements-sft-tested.txt",
+    "bytes": 6134,
+    "sha256": "c52c8b814ee41b05be5a9f33ea48f1ba05758c3d35f88fe38d7bec62a16c51d3"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/env/requirements-sft.in",
+    "bytes": 471,
+    "sha256": "844b4a335929fc93e8602468c643dfece1499d062d5b0abb7b6d363bc6a52830"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/harvest/drive_campaign.sh",
+    "bytes": 7210,
+    "sha256": "b14f2062b65914c6d38449861928a841a25da2b1c595e74960ca04cd1d38aca3"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/harvest/harvest_gen3.sh",
+    "bytes": 8725,
+    "sha256": "05b36a42350eeeed3406d93a0a793b58c87ff36d48d523e1a51e6f59239869c0"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/harvest/rosters/roster_gen3_fmt.txt",
+    "bytes": 2171,
+    "sha256": "6b65d2b2a7fe60faaf7f48722e9fd65422a7676d2ed8bc7779fc98c466e2b94f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/harvest/rosters/roster_gen3_modes.txt",
+    "bytes": 2183,
+    "sha256": "a8ea49aea826a1c57dddc6f37da82599a618d2582d695985f27f9798b44705f4"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/harvest/rosters/roster_gen3_redo8.txt",
+    "bytes": 1608,
+    "sha256": "eebbc96a30db5100239dc9d9dbc786d6caa3020621ff4bd9bb5bfeb31e040f06"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/harvest/rosters/roster_gen3_topup_retrofit.txt",
+    "bytes": 2081,
+    "sha256": "6bf43d70ad8643c58d0742cecd0e5c5c9f3207de88f311cb2d8a7f4f0c657805"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/harvest/rosters/roster_v8_later_waves.txt",
+    "bytes": 1336,
+    "sha256": "ff29bae6bd6f8b3c030db9a770d986d0094220b8aee9c5df5e863bbb839d2155"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/harvest/rosters/roster_v8_targeted.txt",
+    "bytes": 1463,
+    "sha256": "47e835ef13fc3315640a9f948679762bdfbe927260acd1018c26c31f7b9b2bd9"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/harvest/rosters/roster_v8_targeted_fmt.txt",
+    "bytes": 274,
+    "sha256": "683787b12f7a0484a9726691b651856724000a8ceaa5fc2d5c41ad26e9d7f859"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/harvest/serve_teacher_and_solvers.sh",
+    "bytes": 3648,
+    "sha256": "b20d078d44a2a14c89b60f1130d3c1514a7edd3818cbf927784d9babbda8b21e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/mining/assemble_v8_corpus.py",
+    "bytes": 6516,
+    "sha256": "6ac799c3b4086f9829ac6e925f1456abab0c1f388828d79dbf020ba0a26d5454"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/mining/run_gen3_mining.sh",
+    "bytes": 3287,
+    "sha256": "0f89a03be4bc0af8c3533f8c9032c3bbd3a861c491650a015ec488b8b95af4ac"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/mining/screen_v8_rows.py",
+    "bytes": 11324,
+    "sha256": "962aad084008a0800cd62ce8bdf26a57e3e2fc21c3b0fe5faa2b21b78e9a8d1b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/requirements-sft.txt",
+    "bytes": 1208,
+    "sha256": "4c96c7cd81698ed304c789eeb3af988e160772e88f1f961c474689e0c0332da6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/train/finish_folds_parallel.sh",
+    "bytes": 5343,
+    "sha256": "3eb86fafb971d6f1ae6b8db2a91915630a11c49a225b455c435df1317b197643"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/train/kfold_sft.sh",
+    "bytes": 9407,
+    "sha256": "91d613cc5a5ed615a713062669f656a7756fd31e0dc3f178cc50c760db660185"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/train/kfold_to_messages.py",
+    "bytes": 1548,
+    "sha256": "0e5a7cc41f2dcdadf1769d6d1605ffbcdaa132d46595c5fe0fc875d519124bd7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/train/merge_lora_unsloth.py",
+    "bytes": 1265,
+    "sha256": "7cbc0a3f35f85c95d5f7f72ae0acd5663038cccfa4dea87f05c000b762961a9a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/train/qwen35_4b_proposer_sft.yaml.tmpl",
+    "bytes": 2158,
+    "sha256": "33e5f4539c057049f3498d84ac27fec69fc6db8f0f899d0e0a09cf55081c3bd5"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/scripts/sft/train/train_proposer_sft_unsloth.py",
+    "bytes": 7153,
+    "sha256": "c9caa7717114e41dd8f5904a5476ab08b3191e7819ce244a39e60c1982aa8f08"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/multihop_qa.sha256",
+    "bytes": 2457,
+    "sha256": "1b67d66cc8947526e50783b5a74e5866eda9ad063761bf9b613d3c5ce886a936"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/multihop_qa_mocks.py",
+    "bytes": 3235,
+    "sha256": "3aa6b37cd079780a6573c92649bb248539bd50514adb13b256ade42cc4aa8653"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_attribution.py",
+    "bytes": 12709,
+    "sha256": "405217d983003ebf9f8588a4a7ced7806889a7ea3ccf506e99f63b301b07ad4b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_audit_logging.py",
+    "bytes": 10745,
+    "sha256": "2a917e8cd81f580f1adde28d5d7c17d7c70066053e101bc339eaa15e39f64a04"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_bank_reuse_readonly.py",
+    "bytes": 6257,
+    "sha256": "3d6888120ebd4503e7e808d070bba876b5e73d5b4b30d6aecfb1fba05ee169e8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_benchmark_registry.py",
+    "bytes": 4979,
+    "sha256": "bf125fed0b78308ae43198d928ecb71db65b6e462e0ae773acbf74cf933bdd49"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_candidate_isolation.py",
+    "bytes": 4296,
+    "sha256": "bc622b96c48512250afe7aa8ea52c7241fbc25fed74db91279cc31f318cfa050"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_candidate_private_cwd.py",
+    "bytes": 7599,
+    "sha256": "202982c1a17a1779d09a68dc668de2f4f9fd97fe07aa587a6f0bebe6068cd821"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_data_boundaries.py",
+    "bytes": 1544,
+    "sha256": "22e5353f689a1721fcb90a73915c90b96e8680976fe885e058e44b71c4c2e75d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_diff_classifier.py",
+    "bytes": 7663,
+    "sha256": "f179ee36e7d99800696e2a8b87818738240f0d9f12112a1b4c971bdddd4e365d"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_dryrun_sr_targets.py",
+    "bytes": 1102,
+    "sha256": "bb41bd34bb830a57a3f8667b09e821fec110cf1581f8902bbbc0dbba3bd40b35"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_eval_env_guard.py",
+    "bytes": 4016,
+    "sha256": "c207e8af1280956a380027e44fa83daba74368b53c8c99b4cfe5a4b7f23c6597"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_evidence_question_exposure.py",
+    "bytes": 7539,
+    "sha256": "3994d04b490d773ab70a9856739da90500f8d1b704aeef8a9c3a0c66db2d3459"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_evolution_query.py",
+    "bytes": 12403,
+    "sha256": "18f3f5f42249a12ffe11c8882af1ab632980a786e9cd085a937add09af1d8c68"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_evolve_gates_wiring.py",
+    "bytes": 10288,
+    "sha256": "8137d2346d4867b87cfe6e505762d6258beda814ec35d03f3d591b2d07b20c9f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_evolve_resume.py",
+    "bytes": 5398,
+    "sha256": "a4be53751c1b887d7e7baaea9af2b373ab01797c8e33c4846381511a912c1485"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_exec_guard.py",
+    "bytes": 5988,
+    "sha256": "664c96a97649710653018b8623771265caa52a52664b42ea27fb45b183663382"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_experiment_config.py",
+    "bytes": 9537,
+    "sha256": "bf111dda39fdde06b88f8a7dcad2324f50a673c1826a432185f5cfbf65926189"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_ext_task_families.py",
+    "bytes": 768,
+    "sha256": "405b24ffa264b0356787875d4229d2b0c007433af5712b0fce3faa4d14e7e094"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_format_variant_refused.py",
+    "bytes": 1312,
+    "sha256": "d7e3c61756dc9729b160c5d2d5058566dfb57757f19523cde76ba382b37c7fde"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_frontier_pinned_seed_gate.py",
+    "bytes": 1609,
+    "sha256": "445092d61257649ce61143a2967e14eeda669b0430eb6d30d5fc94dd47848c37"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_gates.py",
+    "bytes": 6226,
+    "sha256": "85fbbf6bf08f237bef32d37d09de0aca7c2dad23ddba7774b3ee7f7c96ca5303"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_harness_static_validation.py",
+    "bytes": 1389,
+    "sha256": "eb8621a7f898ffbb81922e85dd4a7df6e6f658a495204d085d60f4e8a90fff57"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_history_store_pareto.py",
+    "bytes": 2087,
+    "sha256": "1d0da820a15cf97b46ccc4a971be66866d6e3b2852d7b252c4e113183a903b84"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_history_store_trace_paths.py",
+    "bytes": 5344,
+    "sha256": "94da5bfff122007421d9616f3f99503de5a2cea8fc35dd97e6c98265004172a8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_llm_client_reuse.py",
+    "bytes": 5714,
+    "sha256": "d2c6e488836f3db9ff832ade653544130e5625abddfbccf4b3439768a26df869"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_llm_max_tokens.py",
+    "bytes": 8273,
+    "sha256": "6c5f79c7658eb1e0213cc0799a4769c262956132351c735b4be90ee0990c1795"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_manifest_split_last_sentinel.py",
+    "bytes": 1491,
+    "sha256": "eb8dc8ec9fcd796ce7c67a0f1492a2935edb73736c750b99c9d565a3cdf873f2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_multihop_qa.py",
+    "bytes": 20000,
+    "sha256": "0c893baf540d973c68f4ba38db1a546fcffe2a6131bc23d7bc4b223feb55b67e"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_multistep_question_persistence.py",
+    "bytes": 5132,
+    "sha256": "934bc15e8a6a4e23f817e4ed4cb5f042111031097d6b847eac1d30d62e862fbe"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_pi_trace_writer.py",
+    "bytes": 13592,
+    "sha256": "a57f79b795269a4f9eaeaa6af9bbf32451cea955a9bd3f339698ffccac8070bb"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_pinned_prompts.py",
+    "bytes": 3694,
+    "sha256": "f50526eec0ed067344f6caeb1c03b978af3c6b219e0553670e6f69e44cacfcf6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_prior_attempts_section.py",
+    "bytes": 10391,
+    "sha256": "39f34ac8672fd558b7963c86a4459f0d1e7539956affe724d7a3bca7c3329ac6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_prompt_profile.py",
+    "bytes": 3045,
+    "sha256": "44f99ec687ca1e7fe1a637cae0c8a14278f62b1c94bdfd24c181141f9b813652"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_prop_logic_grader_patch.py",
+    "bytes": 5185,
+    "sha256": "3312343bfa04153d446e4a80e7ed49b7c0b2356c7de080989828b4c25922fc6c"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_proposer_guidance.py",
+    "bytes": 3084,
+    "sha256": "6a00202d632abb11699f398ccd8d9e4a5f9e74b571c5784ef94c59ac4282224b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_proposer_llm_call_log.py",
+    "bytes": 10075,
+    "sha256": "d88aeceb755ea5c95e7d86a0bcdce69a8b815fe1d066b48ce18b64788c01a4c0"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_proposer_noop.py",
+    "bytes": 3111,
+    "sha256": "2084be1c581cbf0f5a2a585066dca46f246261a94e34854da98a722cd7fe19b4"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_proposer_sampling_env.py",
+    "bytes": 2725,
+    "sha256": "0f2c3c5dbeba64cac857e8456c382794eddf266c89649372f7462369f5286157"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_protocol_cli.py",
+    "bytes": 4222,
+    "sha256": "bf55aabf1cddf4beb0e711ae15e65044397f2d1e4f7e6c682d87106eff9bbe84"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_rate_limit.py",
+    "bytes": 3718,
+    "sha256": "65decf2878633388f7eebef76b8ca797a573fe4781bcd95008512611fc05ad48"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_reasoning_gym_generic_subprocess.py",
+    "bytes": 6309,
+    "sha256": "3db0687f21c64e6900e8f99d6302f6537aa87e066b45dc9e3a925beca9908a77"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_reasoning_gym_promote.py",
+    "bytes": 2064,
+    "sha256": "f9161d5adaaec11c858329fcba13c714d3a7ddc77b7a75b225c29204cb389612"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_redaction.py",
+    "bytes": 3555,
+    "sha256": "5b79e424739a72c8bf531b7e28e9a425fc9dad03812eb30707d377964e21f48f"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_report_dev_split.py",
+    "bytes": 1698,
+    "sha256": "5a152165de901427eca49d331fbe6e9981ed7397101c9a8c41ab0b2520c854c0"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_result_transport.py",
+    "bytes": 9394,
+    "sha256": "c004e53c28ef80c983e7ba6cafce820ff5faf00ec9f04cc21a11293442935f55"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_rg_none_answer.py",
+    "bytes": 1303,
+    "sha256": "fdc99ef1346e27d62f94c6e0633351c6a6484d69e5bf4912918f0ffb95350bbb"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_rg_patches.py",
+    "bytes": 4510,
+    "sha256": "97911f304fe0ded5d5cdb6dd78a272655d876a8cf46cbde1fec704e93f2a4fb8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_rg_patches_format_lines.py",
+    "bytes": 2636,
+    "sha256": "7e55a39bba26a03c05f1f6e68a1827dabc254034730f7a9dbce64f228c7281d8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_roster_comment_stripping.py",
+    "bytes": 3294,
+    "sha256": "ad06b82126c204e0f8a5d8e3bf7317aab93fc6c3339c36203596b6db82834fc3"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_roster_file_verifier.py",
+    "bytes": 5425,
+    "sha256": "3fbff126507a0e4fd74d15b8f43d5b838b9f64ed1e0d1c50eb1b3f2717f42478"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_round1_evidence_injection.py",
+    "bytes": 4848,
+    "sha256": "8ec725cc575ea7ef1d4cabbf4c3ba380a9fb2aff0ab1eb6b7c8378fc55f2abe9"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_run_reproducibility.py",
+    "bytes": 10752,
+    "sha256": "31b6b10905780e1bcb2b164bbf8b60bc7b1c164ca2c4b9a18e26ac85a078a6c9"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_runconfig_provenance.py",
+    "bytes": 1493,
+    "sha256": "f92b27b2d7e2b35d5dd9c7e00f956e9dbef56c9b2de1d18a62e598cb511cea92"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_score_provenance.py",
+    "bytes": 11173,
+    "sha256": "2c921bfb763ecc842c54ac1e6a1b143eafb733cb3e3cfab08db238939c747892"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_seed_answer_commit.py",
+    "bytes": 591,
+    "sha256": "3a24f9839ab575a48719d9633bee9473124b37c68f8d027ef440c7d9fb682373"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_seed_bank_match.py",
+    "bytes": 4565,
+    "sha256": "cca9d238dc5f5721acb3d2a197808dc38748c5983dd3c9c87a6ae94d0aae9111"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_seed_freeze.py",
+    "bytes": 1484,
+    "sha256": "e3b5b661f4ccbcad7b477c9d6d7da330d26b4a96cf6388aa25ccd5c2d916a2c6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_seed_only_failure.py",
+    "bytes": 1681,
+    "sha256": "a62e9dc2d668797eccb0c6f3b5962a32d1a9b51bbcd6a0c2e2f5911bf3e19d64"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_solver_token_telemetry.py",
+    "bytes": 2985,
+    "sha256": "da86438fbc8d52e16c19822d6e2af3698ace6899476e60c1ac70e66560bd5858"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_solver_trace_analysis.py",
+    "bytes": 3200,
+    "sha256": "12ad11523ccefd01481f981a057b56ed9ba5f6936f4eb0ac826d784002add133"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_splits.py",
+    "bytes": 4235,
+    "sha256": "2fd5faf9db3f1ac4ba0f0542f41a6b15ff12445b83e5274b8c197b8fcb5a2576"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_steer_guide_env.py",
+    "bytes": 2053,
+    "sha256": "45c20aa1098e763af61356f5a8bc0fed52c7df178f64ea9cc3e2efe4542f61a7"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_subproc_semaphore_per_loop.py",
+    "bytes": 1294,
+    "sha256": "c8460aa7730c5cab1eaa7d14064750cf2cdb557c01317ec769627b8e278f1419"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_task_samples.py",
+    "bytes": 5611,
+    "sha256": "8830c666d0e9a547fbffdf5755606063668257870a06c70e998fad5ba28fc6c8"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_tracking.py",
+    "bytes": 2703,
+    "sha256": "d2f649982f6ec9714a5919a2becbfd81e80134db842d6e8a8f35974322669f84"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_trial_resource_caps.py",
+    "bytes": 3672,
+    "sha256": "6b9676fcd739bf6f45f854e29a7466cfe542a08ce7589ca8fa5c732d1d55be32"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_truncated_tool_call_guard.py",
+    "bytes": 1830,
+    "sha256": "bbf70b725117bed31986b3970ffabc47ff885c20b2254d151d6f8db65a40280b"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_truncation_logging.py",
+    "bytes": 14803,
+    "sha256": "10539051683e4a03a49b0f876dc992bfd22d78ed040e3ab91fe1f262ccac47e6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_unparsed_tool_call_guard.py",
+    "bytes": 1674,
+    "sha256": "ff28f9fceeab312a77ab1c7c680acd0f0b978b98c97d7d908ec4272eff2f5c41"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_validation_semantic_syntax_errors.py",
+    "bytes": 1746,
+    "sha256": "e86c9c64359d462107a711635f6eaa6629f9ba0910d5aaa08c5243092c112413"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/tests/test_verify_grader_tree.py",
+    "bytes": 6449,
+    "sha256": "c0529140b57c58ef493170a84fe05dcb8ad8b30ab53eb18b2ab82421c1f6ee60"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/third_party/LICENSE-Apache-2.0.txt",
+    "bytes": 11558,
+    "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/third_party/reasoning_gym/.gitignore",
+    "bytes": 55,
+    "sha256": "c0fbe212edf741ec02c0e35acf44fbc4c99ec46a3f7790f5135d6b40cda31197"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/third_party/reasoning_gym/README.md",
+    "bytes": 3508,
+    "sha256": "aee622cc5bb8d6d9b39a22d820dae21f9846cd5c0ffff99d0b23c53e033ec220"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/third_party/reasoning_gym/grader_tree.patch",
+    "bytes": 11774,
+    "sha256": "72f62c87ccc81e610f771e6fd09c6849690f6fec61f2f15d4a531854bb5fa95a"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/third_party/reasoning_gym/setup.sh",
+    "bytes": 3658,
+    "sha256": "25e0f989fde24bd4a0c1bf017f0aa7c3dcd3a001490603394d8be00214f12105"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/third_party/verl/.gitignore",
+    "bytes": 7,
+    "sha256": "f6582bb1dd32f52aff93cd12997d11ac7f9c03290e023755c63da4604c10f217"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/third_party/verl/README.md",
+    "bytes": 2858,
+    "sha256": "286a7f4bec5068136ab2e207fb474a520f4bbe00eb36f4a50d30114a35d78ffe"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/third_party/verl/as_run.patch",
+    "bytes": 9498,
+    "sha256": "d804e1469aa3b865ff8e8d486171b5ec225c8c86a7c6664d75875239fb4422b2"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/third_party/verl/requirements-rl.txt",
+    "bytes": 2688,
+    "sha256": "10e736400a54938793ef0116cf542a603ebc8fbc927244faf2679cec4742d633"
+  },
+  {
+    "path": "reproductions/harness_learning_2609_35738/upstream/third_party/verl/setup.sh",
+    "bytes": 3387,
+    "sha256": "c2926d3c49a84cc13dc181b9e04120543c3696d1e41dffa516d0c6d305a828e4"
+  }
+]

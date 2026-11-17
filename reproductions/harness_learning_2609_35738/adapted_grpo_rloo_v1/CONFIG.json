@@ -1,0 +1,72 @@
+{
+  "kind": "RESOURCE_ADAPTED_BASE_TO_RL_NOT_ORIGINAL_SFT_REPRODUCTION",
+  "seed": 42,
+  "upstream_commit": "13946cdeb24057cb3fcdb95c62c6faec642679c7",
+  "reasoning_gym_commit": "21e6d2a9a581b3e11aafe711abfd37402f8482d5",
+  "grader_sha16": "f953b6aa3fcc3a63",
+  "data_sha256": "386977f55c6780afdff5af6af52330478eeb72d5bd0f51f052e6382bff0808c2",
+  "model_spec_sha256": "14a6ef41dfd459d7741f69c2dfb9d666b5298cec524c4f3e1a1afaf378743e96",
+  "training_family": "maze",
+  "ood_family": "count_primes",
+  "methods": [
+    "grpo",
+    "rloo"
+  ],
+  "K": 4,
+  "groups_per_method": 1,
+  "optimizer": {
+    "lr": 1e-06,
+    "weight_decay": 0.0,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "max_grad_norm": 1.0
+  },
+  "lora": {
+    "r": 8,
+    "alpha": 16,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "dropout": 0.0,
+    "fresh": true,
+    "dtype": "float32"
+  },
+  "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "likelihood": "recorded support normalized"
+  },
+  "caps": {
+    "model_loads": 1,
+    "wall_seconds": 3600,
+    "proposer_requests": 24,
+    "solver_requests": 60,
+    "task_executions": 60,
+    "new_tokens": 41472,
+    "teacher_forwards": 20,
+    "backwards": 12,
+    "updates": 2,
+    "prompt_tokens": 6144,
+    "proposer_new_tokens": 768,
+    "solver_new_tokens": 384
+  },
+  "host_admission_commit_free_GiB": 12,
+  "gpu_admission_free_MiB": 4096,
+  "runtime_commit_stop_GiB": 4,
+  "plan_sha256": "57c7f8f86888f7086e9a948d6e79e473e27671251fad0f5db8b9bb6ad5f6723f",
+  "reward": "official ladder defaults; task score reported separately",
+  "prompt_environment": {
+    "HARNESS_CONTEXT_V3": "1",
+    "HARNESS_PROMPT_PROFILE": "pinned_v1",
+    "HARNESS_EVIDENCE_INCLUDE_QUESTIONS": "1",
+    "HARNESS_EDIT_STRIP_THINK": "0",
+    "HARNESS_EDIT_DEDUP_BLOCKS": "0",
+    "HE_RL_REWARD_SHAPING": "1",
+    "HE_RL_REWARD_W_TIMEOUT": "0"
+  }
+}

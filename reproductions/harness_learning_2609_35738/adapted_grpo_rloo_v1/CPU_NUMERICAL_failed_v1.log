@@ -1,0 +1,50 @@
+test_actual_peft_roles_and_updates_cpu (__main__.NumericalChecks) ... ok
+test_grpo_against_official_ast (__main__.NumericalChecks) ... ok
+test_masks_equal_rewards_finite_difference (__main__.NumericalChecks) ... ERROR
+test_rloo_exact_unbiased (__main__.NumericalChecks) ... ok
+
+======================================================================
+ERROR: test_masks_equal_rewards_finite_difference (__main__.NumericalChecks)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/cpu_checks.py", line 69, in test_masks_equal_rewards_finite_difference
+    self.assertTrue(torch.autograd.gradcheck(lambda y:loss(y,x.detach(),m,a,method),(x,),eps=1e-6,atol=1e-6))
+  File "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/autograd/gradcheck.py", line 2056, in gradcheck
+    return _gradcheck_helper(**args)
+  File "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/autograd/gradcheck.py", line 2085, in _gradcheck_helper
+    _gradcheck_real_imag(
+  File "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/autograd/gradcheck.py", line 1495, in _gradcheck_real_imag
+    gradcheck_fn(
+  File "/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/torch/autograd/gradcheck.py", line 1636, in _slow_gradcheck
+    raise GradcheckError(
+torch.autograd.gradcheck.GradcheckError: Jacobian mismatch for output 0 with respect to input 0,
+numerical:tensor([[0.],
+        [0.],
+        [0.],
+        [0.],
+        [0.],
+        [0.],
+        [0.],
+        [0.],
+        [0.],
+        [0.],
+        [0.],
+        [0.]], dtype=torch.float64)
+analytical:tensor([[ 0.0742],
+        [ 0.0742],
+        [ 0.0000],
+        [ 0.0687],
+        [ 0.0687],
+        [ 0.0687],
+        [ 0.0196],
+        [ 0.0000],
+        [ 0.0000],
+        [-0.1625],
+        [-0.1625],
+        [-0.1625]], dtype=torch.float64)
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 58.824s
+
+FAILED (errors=1)

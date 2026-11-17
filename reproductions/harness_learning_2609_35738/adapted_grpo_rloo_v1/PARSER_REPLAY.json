@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "candidates": [
+    {
+      "key": "grpo_train_0",
+      "official_replay_status": "ok",
+      "saved_status": "ok",
+      "candidate_code_exact_match": true,
+      "match": true
+    },
+    {
+      "key": "grpo_train_1",
+      "official_replay_status": "ok",
+      "saved_status": "ok",
+      "candidate_code_exact_match": true,
+      "match": true
+    },
+    {
+      "key": "grpo_train_2",
+      "official_replay_status": "ok",
+      "saved_status": "ok",
+      "candidate_code_exact_match": true,
+      "match": true
+    },
+    {
+      "key": "grpo_train_3",
+      "official_replay_status": "ok",
+      "saved_status": "ok",
+      "candidate_code_exact_match": true,
+      "match": true
+    },
+    {
+      "key": "rloo_train_0",
+      "official_replay_status": "ok",
+      "saved_status": "ok",
+      "candidate_code_exact_match": true,
+      "match": true
+    },
+    {
+      "key": "rloo_train_1",
+      "official_replay_status": "ok",
+      "saved_status": "ok",
+      "candidate_code_exact_match": true,
+      "match": true
+    },
+    {
+      "key": "rloo_train_2",
+      "official_replay_status": "ok",
+      "saved_status": "ok",
+      "candidate_code_exact_match": true,
+      "match": true
+    },
+    {
+      "key": "rloo_train_3",
+      "official_replay_status": "ok",
+      "saved_status": "ok",
+      "candidate_code_exact_match": true,
+      "match": true
+    },
+    {
+      "key": "untrained_count_primes_0",
+      "official_replay_status": "ok",
+      "saved_status": "ok",
+      "candidate_code_exact_match": true,
+      "match": true
+    },
+    {
+      "key": "untrained_count_primes_1",
+      "official_replay_status": "static_reject",
+      "saved_status": "static_reject",
+      "candidate_code_exact_match": true,
+      "match": true
+    },
+    {
+      "key": "untrained_maze_0",
+      "official_replay_status": "ok",
+      "saved_status": "ok",
+      "candidate_code_exact_match": true,
+      "match": true
+    },
+    {
+      "key": "untrained_maze_1",
+      "official_replay_status": "ok",
+      "saved_status": "ok",
+      "candidate_code_exact_match": true,
+      "match": true
+    }
+  ],
+  "additional_model_requests": 0,
+  "additional_updates": 0
+}

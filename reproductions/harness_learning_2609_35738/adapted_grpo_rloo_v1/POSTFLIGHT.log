@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/postflight_cpu.py", line 20, in <module>
+    if snapshot['status']!='PASS':raise RuntimeError('Postflight inconsistency')
+RuntimeError: Postflight inconsistency

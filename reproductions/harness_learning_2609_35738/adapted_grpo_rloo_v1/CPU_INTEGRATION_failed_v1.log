@@ -1,0 +1,22 @@
+.....................................................F...                [100%]
+=================================== FAILURES ===================================
+_____________________ test_frozen_data_and_prompt_boundary _____________________
+
+    def test_frozen_data_and_prompt_boundary():
+        data=read(B/'DATA.json');hashes=[]
+        for family,groups in data.items():
+            for split,group in groups.items():
+                hashes.extend(digest(e['question']) for e in group['entries'])
+        assert len(hashes)==10 and len(set(hashes))==10
+        for family in data:
+            entries=data[family]['feedback']['entries'];mock={'solver_score':0.,'per_item':[{'answer':'MODEL_OUTPUT','score':0}]*2}
+            prompt=messages(family,PARENT,mock,entries);text=json.dumps(prompt)
+>           assert all(e['question'] in ''.join(x['content'] for x in prompt) for e in entries)
+E           assert False
+E            +  where False = all(<generator object test_frozen_data_and_prompt_boundary.<locals>.<genexpr> at 0x79320979e730>)
+
+reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/test_integration.py:84: AssertionError
+- generated xml file: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_JUNIT.xml -
+=========================== short test summary info ============================
+FAILED reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/test_integration.py::test_frozen_data_and_prompt_boundary
+1 failed, 56 passed in 98.99s (0:01:38)

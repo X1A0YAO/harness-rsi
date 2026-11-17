@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "model_loads": 1,
+    "task_executions": 38,
+    "solver_requests": 34,
+    "new_tokens": 5893,
+    "proposer_requests": 12,
+    "teacher_forwards": 0,
+    "backwards": 0,
+    "updates": 0,
+    "root_forwards": 5893
+  },
+  "supervision": {
+    "returncode": 0,
+    "elapsed_s": 718.1723517629999,
+    "owned_child_exit": true,
+    "retry": false
+  },
+  "completed_generations": {
+    "proposer": 12,
+    "solver": 34
+  },
+  "rollout_prompt_tokens": 33149,
+  "rollout_completion_tokens": 5893,
+  "truncated_generations": {
+    "proposer": 0,
+    "solver": 0
+  },
+  "task_Proposer_Solver_external_API_calls": 0,
+  "GLM_development_requests": 2,
+  "GLM_tokens": null,
+  "GLM_money": null,
+  "token_scope": "Logical completed generation inputs/outputs; not FLOPs, not teacher/checkpoint recomputation tokens. Incomplete request is not inferred."
+}

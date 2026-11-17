@@ -1,0 +1,42 @@
+[
+  {
+    "condition": "seed_baseline",
+    "family": "maze",
+    "task_score": 0.0
+  },
+  {
+    "condition": "seed_baseline",
+    "family": "count_primes",
+    "task_score": 0.0
+  },
+  {
+    "condition": "fixed_tool",
+    "family": "maze",
+    "task_score": 1.0
+  },
+  {
+    "condition": "fixed_tool",
+    "family": "count_primes",
+    "task_score": 1.0
+  },
+  {
+    "condition": "seed_repeat",
+    "family": "maze",
+    "task_score": 0.0
+  },
+  {
+    "condition": "seed_repeat",
+    "family": "count_primes",
+    "task_score": 0.0
+  },
+  {
+    "condition": "untrained",
+    "family": "maze",
+    "task_score": 0.0
+  },
+  {
+    "condition": "untrained",
+    "family": "count_primes",
+    "task_score": 0.0
+  }
+]

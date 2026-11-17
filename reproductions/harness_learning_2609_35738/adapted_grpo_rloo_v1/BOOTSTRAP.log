@@ -1,0 +1,163 @@
+$ /home/lxy/harness-learning-adapted-v1-env/bin/python -c import json,sysconfig;print(json.dumps(sysconfig.get_paths()["purelib"]))
+"/home/lxy/harness-learning-adapted-v1-env/lib/python3.14/site-packages"
+
+$ /home/lxy/harness-learning-adapted-v1-py310-env/bin/python -c import json,sysconfig;print(json.dumps(sysconfig.get_paths()["purelib"]))
+Could not find platform independent libraries <prefix>
+Could not find platform dependent libraries <exec_prefix>
+Consider setting $PYTHONHOME to <prefix>[:<exec_prefix>]
+Python path configuration:
+  PYTHONHOME = (not set)
+  PYTHONPATH = (not set)
+  program name = '/home/lxy/harness-learning-adapted-v1-py310-env/bin/python'
+  isolated = 0
+  environment = 1
+  user site = 1
+  import site = 1
+  sys._base_executable = '/home/lxy/harness-learning-adapted-v1-py310-env/bin/python'
+  sys.base_prefix = '/install'
+  sys.base_exec_prefix = '/install'
+  sys.platlibdir = 'lib'
+  sys.executable = '/home/lxy/harness-learning-adapted-v1-py310-env/bin/python'
+  sys.prefix = '/install'
+  sys.exec_prefix = '/install'
+  sys.path = [
+    '/install/lib/python310.zip',
+    '/install/lib/python3.10',
+    '/install/lib/lib-dynload',
+  ]
+Fatal Python error: init_fs_encoding: failed to get the Python codec of the filesystem encoding
+Python runtime state: core initialized
+ModuleNotFoundError: No module named 'encodings'
+
+Current thread 0x000070d4244f7740 (most recent call first):
+  <no Python frame>
+
+$ uv venv --python /mnt/d/Proj/harness-rsi/.venv-round1/bin/python /home/lxy/harness-learning-adapted-v1-py310-uv-env
+Using CPython 3.10.22 interpreter at: .venv-round1/bin/python
+Creating virtual environment at: /home/lxy/harness-learning-adapted-v1-py310-uv-env
+Activate with: source /home/lxy/harness-learning-adapted-v1-py310-uv-env/bin/activate
+
+$ /home/lxy/harness-learning-adapted-v1-py310-uv-env/bin/python -c import json,sysconfig;print(json.dumps(sysconfig.get_paths()["purelib"]))
+"/home/lxy/harness-learning-adapted-v1-py310-uv-env/lib/python3.10/site-packages"
+
+$ git clone --depth 1 --branch v0.1.25 https://github.com/open-thought/reasoning-gym /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym
+Cloning into '/mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym'...
+error: RPC failed; curl 56 GnuTLS recv error (-9): Error decoding the received TLS packet.
+error: 10 bytes of body are still expected
+fetch-pack: unexpected disconnect while reading sideband packet
+fatal: early EOF
+fatal: fetch-pack: invalid index-pack output
+
+$ /home/lxy/harness-learning-adapted-v1-py310-uv-env/bin/python -c import json,sysconfig;print(json.dumps(sysconfig.get_paths()["purelib"]))
+"/home/lxy/harness-learning-adapted-v1-py310-uv-env/lib/python3.10/site-packages"
+
+$ /home/lxy/harness-learning-adapted-v1-py310-uv-env/bin/python -c import json,sysconfig;print(json.dumps(sysconfig.get_paths()["purelib"]))
+"/home/lxy/harness-learning-adapted-v1-py310-uv-env/lib/python3.10/site-packages"
+
+$ git apply --unsafe-paths --directory=/mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym --check /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/upstream/third_party/reasoning_gym/grader_tree.patch
+error: patch failed: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/cryptarithm.py:21
+error: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/cryptarithm.py: patch does not apply
+error: patch failed: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/knight_swap.py:219
+error: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/knight_swap.py: patch does not apply
+error: patch failed: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/graphs/__init__.py:1
+error: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/graphs/__init__.py: patch does not apply
+error: patch failed: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/graphs/shortest_path.py:24
+error: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/graphs/shortest_path.py: patch does not apply
+
+$ /home/lxy/harness-learning-adapted-v1-py310-uv-env/bin/python -c import json,sysconfig;print(json.dumps(sysconfig.get_paths()["purelib"]))
+"/home/lxy/harness-learning-adapted-v1-py310-uv-env/lib/python3.10/site-packages"
+
+$ git apply --unsafe-paths --directory=/mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym --check /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/grader_tree_lf.patch
+
+$ git apply --unsafe-paths --directory=/mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/grader_tree_lf.patch
+
+$ uv --system-certs pip install --python /home/lxy/harness-learning-adapted-v1-py310-uv-env/bin/python --index-url https://pypi.org/simple pytest==8.3.5 httpx==0.28.1 openai==1.109.1 python-dotenv==1.1.1 bfi==1.0.4 cellpylib==2.4.0 magiccube==0.3.0 pycosat==0.6.6 pyfiglet==1.0.2 pytz==2025.2 tabulate==0.9.0 arckit==0.1.0 zss==1.2.0
+Using Python 3.10.22 environment at: /home/lxy/harness-learning-adapted-v1-py310-uv-env
+Resolved 48 packages in 3.59s
+Downloading pyfiglet (1.0MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading pygments (1.2MiB)
+Downloading matplotlib (8.4MiB)
+ Downloaded pygments
+ Downloaded pyfiglet
+ Downloaded pydantic-core
+ Downloaded matplotlib
+Prepared 14 packages in 3m 22s
+Installed 48 packages in 55ms
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + arckit==0.1.0
+ + bfi==1.0.4
+ + cellpylib==2.4.0
+ + certifi==2026.10.23
+ + contourpy==1.3.2
+ + cycler==0.12.1
+ + distro==1.9.0
+ + drawsvg==2.4.2
+ + exceptiongroup==1.3.1
+ + fonttools==4.65.0
+ + h11==0.16.0
+ + httpcore==1.0.9
+ + httpx==0.28.1
+ + idna==3.20
+ + iniconfig==2.3.1
+ + jiter==0.18.0
+ + kiwisolver==1.5.1
+ + magiccube==0.3.0
+ + markdown-it-py==4.3.0
+ + matplotlib==3.10.9
+ + mdurl==0.1.2
+ + numpy==2.2.6
+ + openai==1.109.1
+ + packaging==26.3
+ + pillow==12.3.0
+ + pluggy==1.7.0
+ + pycosat==0.6.6
+ + pydantic==2.14.3
+ + pydantic-core==2.50.4
+ + pyfiglet==1.0.2
+ + pygments==2.21.0
+ + pyparsing==3.3.3
+ + pytest==8.3.5
+ + python-dateutil==3.0.0
+ + python-dotenv==1.1.1
+ + pytz==2025.2
+ + rich==15.0.0
+ + six==1.17.0
+ + sniffio==1.3.1
+ + tabulate==0.9.0
+ + tomli==2.5.0
+ + tqdm==4.70.1
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + zss==1.2.0
+
+$ uv pip list --python /home/lxy/harness-learning-adapted-v1-py310-uv-env/bin/python --format=json
+Using Python 3.10.22 environment at: /home/lxy/harness-learning-adapted-v1-py310-uv-env
+[{"name":"annotated-types","version":"0.8.0"},{"name":"anyio","version":"4.16.0"},{"name":"arckit","version":"0.1.0"},{"name":"bfi","version":"1.0.4"},{"name":"cellpylib","version":"2.4.0"},{"name":"certifi","version":"2026.10.23"},{"name":"contourpy","version":"1.3.2"},{"name":"cycler","version":"0.12.1"},{"name":"distro","version":"1.9.0"},{"name":"drawsvg","version":"2.4.2"},{"name":"exceptiongroup","version":"1.3.1"},{"name":"fonttools","version":"4.65.0"},{"name":"h11","version":"0.16.0"},{"name":"httpcore","version":"1.0.9"},{"name":"httpx","version":"0.28.1"},{"name":"idna","version":"3.20"},{"name":"iniconfig","version":"2.3.1"},{"name":"jiter","version":"0.18.0"},{"name":"kiwisolver","version":"1.5.1"},{"name":"magiccube","version":"0.3.0"},{"name":"markdown-it-py","version":"4.3.0"},{"name":"matplotlib","version":"3.10.9"},{"name":"mdurl","version":"0.1.2"},{"name":"numpy","version":"2.2.6"},{"name":"openai","version":"1.109.1"},{"name":"packaging","version":"26.3"},{"name":"pillow","version":"12.3.0"},{"name":"pluggy","version":"1.7.0"},{"name":"pycosat","version":"0.6.6"},{"name":"pydantic","version":"2.14.3"},{"name":"pydantic-core","version":"2.50.4"},{"name":"pyfiglet","version":"1.0.2"},{"name":"pygments","version":"2.21.0"},{"name":"pyparsing","version":"3.3.3"},{"name":"pytest","version":"8.3.5"},{"name":"python-dateutil","version":"3.0.0"},{"name":"python-dotenv","version":"1.1.1"},{"name":"pytz","version":"2025.2"},{"name":"rich","version":"15.0.0"},{"name":"six","version":"1.17.0"},{"name":"sniffio","version":"1.3.1"},{"name":"tabulate","version":"0.9.0"},{"name":"tomli","version":"2.5.0"},{"name":"tqdm","version":"4.70.1"},{"name":"typing-extensions","version":"4.16.0"},{"name":"typing-inspection","version":"0.4.5"},{"name":"tzdata","version":"2026.6"},{"name":"zss","version":"1.2.0"}]
+
+$ /home/lxy/harness-learning-adapted-v1-py310-uv-env/bin/python -c import json,sysconfig;print(json.dumps(sysconfig.get_paths()["purelib"]))
+"/home/lxy/harness-learning-adapted-v1-py310-uv-env/lib/python3.10/site-packages"
+
+$ git apply --unsafe-paths --directory=/mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym --check /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/grader_tree_lf.patch
+error: patch failed: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/cryptarithm.py:21
+error: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/algorithmic/cryptarithm.py: patch does not apply
+error: patch failed: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/knight_swap.py:219
+error: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/games/knight_swap.py: patch does not apply
+error: patch failed: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/graphs/__init__.py:1
+error: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/graphs/__init__.py: patch does not apply
+error: patch failed: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/graphs/shortest_path.py:24
+error: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym/graphs/shortest_path.py: patch does not apply
+
+$ /home/lxy/harness-learning-adapted-v1-py310-uv-env/bin/python -c import json,sysconfig;print(json.dumps(sysconfig.get_paths()["purelib"]))
+"/home/lxy/harness-learning-adapted-v1-py310-uv-env/lib/python3.10/site-packages"
+
+$ uv --system-certs pip install --python /home/lxy/harness-learning-adapted-v1-py310-uv-env/bin/python --index-url https://pypi.org/simple pytest==8.3.5 httpx==0.28.1 openai==1.109.1 python-dotenv==1.1.1 bfi==1.0.4 cellpylib==2.4.0 magiccube==0.3.0 pycosat==0.6.6 pyfiglet==1.0.2 pytz==2025.2 tabulate==0.9.0 arckit==0.1.0 zss==1.2.0
+Using Python 3.10.22 environment at: /home/lxy/harness-learning-adapted-v1-py310-uv-env
+Checked 13 packages in 30ms
+
+$ uv pip list --python /home/lxy/harness-learning-adapted-v1-py310-uv-env/bin/python --format=json
+Using Python 3.10.22 environment at: /home/lxy/harness-learning-adapted-v1-py310-uv-env
+[{"name":"annotated-types","version":"0.8.0"},{"name":"anyio","version":"4.16.0"},{"name":"arckit","version":"0.1.0"},{"name":"bfi","version":"1.0.4"},{"name":"cellpylib","version":"2.4.0"},{"name":"certifi","version":"2026.10.23"},{"name":"contourpy","version":"1.3.2"},{"name":"cycler","version":"0.12.1"},{"name":"distro","version":"1.9.0"},{"name":"drawsvg","version":"2.4.2"},{"name":"exceptiongroup","version":"1.3.1"},{"name":"fonttools","version":"4.65.0"},{"name":"h11","version":"0.16.0"},{"name":"httpcore","version":"1.0.9"},{"name":"httpx","version":"0.28.1"},{"name":"idna","version":"3.20"},{"name":"iniconfig","version":"2.3.1"},{"name":"jiter","version":"0.18.0"},{"name":"kiwisolver","version":"1.5.1"},{"name":"magiccube","version":"0.3.0"},{"name":"markdown-it-py","version":"4.3.0"},{"name":"matplotlib","version":"3.10.9"},{"name":"mdurl","version":"0.1.2"},{"name":"numpy","version":"2.2.6"},{"name":"openai","version":"1.109.1"},{"name":"packaging","version":"26.3"},{"name":"pillow","version":"12.3.0"},{"name":"pluggy","version":"1.7.0"},{"name":"pycosat","version":"0.6.6"},{"name":"pydantic","version":"2.14.3"},{"name":"pydantic-core","version":"2.50.4"},{"name":"pyfiglet","version":"1.0.2"},{"name":"pygments","version":"2.21.0"},{"name":"pyparsing","version":"3.3.3"},{"name":"pytest","version":"8.3.5"},{"name":"python-dateutil","version":"3.0.0"},{"name":"python-dotenv","version":"1.1.1"},{"name":"pytz","version":"2025.2"},{"name":"rich","version":"15.0.0"},{"name":"six","version":"1.17.0"},{"name":"sniffio","version":"1.3.1"},{"name":"tabulate","version":"0.9.0"},{"name":"tomli","version":"2.5.0"},{"name":"tqdm","version":"4.70.1"},{"name":"typing-extensions","version":"4.16.0"},{"name":"typing-inspection","version":"0.4.5"},{"name":"tzdata","version":"2026.6"},{"name":"zss","version":"1.2.0"}]
+

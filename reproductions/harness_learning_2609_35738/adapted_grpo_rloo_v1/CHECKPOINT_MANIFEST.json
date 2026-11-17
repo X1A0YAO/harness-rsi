@@ -1,0 +1,20 @@
+[
+  {
+    "local_path": "/mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_terminal_adapter_optimizer.pt",
+    "bytes": 6468015,
+    "sha256": "f7c94794f9f26539e1f2d5ae0e40781deddb778a4d7ec7be20952107863f6c44",
+    "uploaded": false
+  },
+  {
+    "local_path": "/mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/initial_fresh_adapter.pt",
+    "bytes": 6454611,
+    "sha256": "780eb0d63958e194a1077c702bccf9346d36b5ff1209db4f637c8a3234f24fb8",
+    "uploaded": false
+  },
+  {
+    "local_path": "/mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_terminal_adapter_optimizer.pt",
+    "bytes": 6468015,
+    "sha256": "99ddf7e90cf377a71d0c0652f15824a904ef9b23e760e52ca2a15c56925e9140",
+    "uploaded": false
+  }
+]

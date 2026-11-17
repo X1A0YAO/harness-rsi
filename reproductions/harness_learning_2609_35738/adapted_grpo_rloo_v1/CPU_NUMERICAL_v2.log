@@ -1,0 +1,9 @@
+test_actual_peft_roles_and_updates_cpu (__main__.NumericalChecks) ... ok
+test_grpo_against_official_ast (__main__.NumericalChecks) ... ok
+test_masks_equal_rewards_finite_difference (__main__.NumericalChecks) ... ok
+test_rloo_exact_unbiased (__main__.NumericalChecks) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 73.058s
+
+OK

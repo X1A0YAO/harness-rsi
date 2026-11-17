@@ -1,0 +1,5 @@
+Using Python 3.10.22 environment at: /home/lxy/harness-learning-adapted-v1-py310-uv-env
+error: Request failed after 3 retries in 126.6s
+  cause: Failed to fetch: https://pypi.org/simple/anyio/
+  cause: error sending request for url (https://pypi.org/simple/anyio/)
+  cause: operation timed out

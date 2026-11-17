@@ -1,0 +1,1211 @@
+{
+  "elapsed_s": 129.94003394300006,
+  "downloaded": [
+    {
+      "path": "reasoning_gym/__init__.py",
+      "git_sha": "f98e49afcb3124e1da13b60fc5efab784fec404b",
+      "bytes": 668,
+      "sha256": "ce1e4c7b2d0f61ea2021395ffb228cb3bdf4a5db21cae2e72882afb4cc4b64c6"
+    },
+    {
+      "path": "LICENSE",
+      "git_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "reasoning_gym/algebra/polynomial_multiplication.py",
+      "git_sha": "f0541ac38e806ece06e4999dc307016912a3b915",
+      "bytes": 10350,
+      "sha256": "4a2d9db4b720f17861b02d17add43255741b871ad4c161929ec6fd54f6112b20"
+    },
+    {
+      "path": "reasoning_gym/algebra/__init__.py",
+      "git_sha": "51013bf84f7833e0ebb74573a3b2ae7d6104f24c",
+      "bytes": 1301,
+      "sha256": "f9616996d2be6494b4fbefe54ecc657c9f1e0e6b022614237f7b9a33291131f2"
+    },
+    {
+      "path": "pyproject.toml",
+      "git_sha": "e38bd682900120c6218c11763a1b105892d80582",
+      "bytes": 1724,
+      "sha256": "bbb7356ce9557c03c218a85b9bbf54cf846f1fa234ad7323b6bdcbd155439111"
+    },
+    {
+      "path": "README.md",
+      "git_sha": "923beb2cf81aa779952e50747cc6aafd7d9090cb",
+      "bytes": 8584,
+      "sha256": "fd270a3565a0b324aea6ab1bd359a8255fb726745beb2643f42c6590c3462649"
+    },
+    {
+      "path": "reasoning_gym/algebra/complex_arithmetic.py",
+      "git_sha": "fa4b0b34effe333dd25037e236f1c5ca5515f564",
+      "bytes": 8782,
+      "sha256": "32beb8f40a25aa781b96f6293f11bd4de8b59c903ee30ea11e5659d8d8310d2a"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/__init__.py",
+      "git_sha": "1816ddaeb18174f8358898b645b13f87ab82df4c",
+      "bytes": 6302,
+      "sha256": "f77492da35192df6b595e57978c18d669aa2310c2c25f813cea7624dcef0015f"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/binary_matrix.py",
+      "git_sha": "db1f6088520c77045cdd1d626b8b0cf1f208228e",
+      "bytes": 5899,
+      "sha256": "0697d49b6cb8812731713e2d930469023e9281c8c4354400655376a0becb6491"
+    },
+    {
+      "path": "reasoning_gym/algebra/simple_integration.py",
+      "git_sha": "d9fdfb2cddab5246066dd9942a7e3bbede08a843",
+      "bytes": 5678,
+      "sha256": "15e275301091a609745414f1e7b05a96dfe53ed19ed910ec2df065652299c698"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/binary_alternation.py",
+      "git_sha": "ffffd2ab667da9aacb2831b7f57daeec7045bcfd",
+      "bytes": 4973,
+      "sha256": "84cfba9930234cfe989c83a02533df1428d77e397dcd6d6b4c930ab482280464"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/caesar_cipher.py",
+      "git_sha": "104492398db06f44cf630dc2fb322dcaf140d3c4",
+      "bytes": 4545,
+      "sha256": "c836398236ec5d9bd653d4c89c2fe6dfe19d7bd854e0be5978b4b79d08318694"
+    },
+    {
+      "path": "reasoning_gym/algebra/simple_equations.py",
+      "git_sha": "ee9f81a8878a367974bef63e56feb843437b94d9",
+      "bytes": 6706,
+      "sha256": "8ff7a0f4a6d78e9fda239ef0690f10d233ced73a154aa3a00da7ab57329a0c73"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/cryptarithm.py",
+      "git_sha": "952943b81a02d7dbe2c91e7b892d6052f30d59aa",
+      "bytes": 14717,
+      "sha256": "9dfd7012e4fda20c15e62559b7a508d211992fa33fc8641ca76ef384119bb10f"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/ab.py",
+      "git_sha": "61168d2d342af4ce6330a3432e189b16e1a5e86f",
+      "bytes": 5132,
+      "sha256": "a232e9cbf1cc7fb20f913cca845504d808578866734e085c9cffda12636bab65"
+    },
+    {
+      "path": "reasoning_gym/algebra/polynomial_equations.py",
+      "git_sha": "b3d1279259b61475c3ab3f4cc3a22ea9623a50d7",
+      "bytes": 13417,
+      "sha256": "d41b84e2daf73105922c4211d8a49307ae0b143c0bc58c20cbbdcd25852fcf1a"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/isomorphic_strings.py",
+      "git_sha": "39b0cb8b3b39ecf2ff1aa2e6ee3a3624c2900710",
+      "bytes": 5243,
+      "sha256": "6355eca12e11bba559a8545eb0d397693a9bd9e70f5506b15d8eaa6c4fb6fd76"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/graph_color.py",
+      "git_sha": "36ab7c48ef52b0a1d3d244d66beed5295ce6830f",
+      "bytes": 9803,
+      "sha256": "b89db0e352de50fe841f7126904dfff1153596811171e8da70eb4ae4295d4929"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/group_anagrams.py",
+      "git_sha": "665408470a416984d696a2bf797cb4922ea74a30",
+      "bytes": 6112,
+      "sha256": "85c3fe62b293f423b9c3c404afcfba53d50b4ef53e2e52caaed9c2a123adb35c"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/count_primes.py",
+      "git_sha": "1fcacd05402e71cb02b6e61f1404da24f99c2dad",
+      "bytes": 3192,
+      "sha256": "3f59935592b1a2782b738388c5245cd7b38bf2e52e919d07d3a7a84dbae752bd"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/game_of_life_halting.py",
+      "git_sha": "d676f63c0947976e832eb335e16f56dac68d172a",
+      "bytes": 15377,
+      "sha256": "47c54e209b1ea551b191bf577bd0ad3a5eb3f94810174f2e69052a3f30706f28"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/letter_jumble.py",
+      "git_sha": "55e4d8fb3df8107773724021f324cbcc22517c9d",
+      "bytes": 7861,
+      "sha256": "1fc2b12a373460c72d9b5e0b31bd4f79c12082e708e6fd99470e91f853bec9b8"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/letter_counting.py",
+      "git_sha": "509a6171e4a793dadace32ac596df2b3fe2a9187",
+      "bytes": 3369,
+      "sha256": "52e442146f1067b6cacc24cf343ea022ab2e15cd02835624b13cfb870d4bc099"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/jugs.py",
+      "git_sha": "cecd01133ce6c3ecc2025fc55305915fc336e2e9",
+      "bytes": 12083,
+      "sha256": "9a14c33afbb2fcf0b182d80a2c300ef62f42a70b04768032550020c50dfe0d8d"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/game_of_life.py",
+      "git_sha": "4e56a20223050c8ddc2860525732c557c4078335",
+      "bytes": 7193,
+      "sha256": "0cd5e37e542f2e956efcefb898ec84f4a1d34d44ba4b039e145fcb457e907f20"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/palindrome_generation.py",
+      "git_sha": "9385c0893c9d42a7f6145c2f36ab276668a5fc51",
+      "bytes": 5181,
+      "sha256": "6823b3787d901f0135c6483546b416d49f107046432eebb14749b67f73d2f7de"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/number_sorting.py",
+      "git_sha": "7406d96fa9d26e834b01a7f70d3aa41b4943df6e",
+      "bytes": 7825,
+      "sha256": "a481e06274f9a978b213d43abd87d04943b796d73582d4b6febcfbe6a0f369f1"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/manipulate_matrix.py",
+      "git_sha": "fd0197195220321d2c6e533a24e3bb8ac13fdb4c",
+      "bytes": 14850,
+      "sha256": "7203c8ad02bb74fe52a91b88a9fcaca17647735a9d32acba09b04718a0458093"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/pool_matrix.py",
+      "git_sha": "66a17fee658d4da8655bacaffe0864b0de27d253",
+      "bytes": 6443,
+      "sha256": "36b24a7835769b132a22190f6477002b9ad516aa86c486e868b19e521eca8a9a"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/number_filtering.py",
+      "git_sha": "884dff3d277434ea9b0828e27e3cbe9cc8cea8e1",
+      "bytes": 6132,
+      "sha256": "ce86534027aad338ce6732efa1a78b58b4e27bce411ec65df9ab64a4fb198001"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/ransom_note.py",
+      "git_sha": "176e69fbd7a6bd150cf2a9d4ebefa71fa73eef1a",
+      "bytes": 5993,
+      "sha256": "92319316250a2a23f9000ba2d26f28bf90207af1fe3324e07f542cabeef20866"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/base_conversion.py",
+      "git_sha": "81de935f52367fc8bfaeca1164377389d49baffe",
+      "bytes": 5535,
+      "sha256": "7d1a1564b6b9e462c73aba989bc572ee75a7d5bc5604637b181345ef94bb903e"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/rotten_oranges.py",
+      "git_sha": "f10fb53d06bf276e60c47870a350f7c9ca114f9a",
+      "bytes": 5393,
+      "sha256": "2bf3d937e65980f138afbae89ed773b952ccb29ac8a9a35bb01443ea5c73ab92"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/string_insertion.py",
+      "git_sha": "7df2d4b20c1e1f1332cd0e6a62b8c23d2f17ec04",
+      "bytes": 5253,
+      "sha256": "866e1de2b8fcd9f88de5b491e1b7e306a3db1041bf139cdbb79061b23fec40bf"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/spiral_matrix.py",
+      "git_sha": "228d15d63793f306916c9ca06f6de8a1de6e175a",
+      "bytes": 5541,
+      "sha256": "7d1b8f352b72b609dab9aed7c6e585581c86666421ba78a3145e7d97cd37ed39"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/palindrome_partitioning.py",
+      "git_sha": "cd66954c151fbb0f616d964a9d767c34042beabb",
+      "bytes": 7158,
+      "sha256": "a1c218cdd2bb9e90a692be8bf7877a3b93e6230c0028b5c9f506de4d971a9f4a"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/spell_backward.py",
+      "git_sha": "ab26f843a7f3e3162307414f0e6c374c748385ec",
+      "bytes": 3752,
+      "sha256": "a27f14e886fad4d7dd1bf0506644be70c095bb71201a5e8d71128647901d9773"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/string_synthesis.py",
+      "git_sha": "f201854d5dfaf65f994f46d4bee57d68352727dd",
+      "bytes": 7088,
+      "sha256": "20298210ad442b0c2de736631b56845210ebccb648c2c1aef8e2579f727cc8e2"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/string_manipulation.py",
+      "git_sha": "bebb8a6888e217f07a81cb81448f6745dfa07326",
+      "bytes": 10368,
+      "sha256": "acd0355646b5a302cb1af04e4d39da4ff38b097c3489c3019a297a005d06d795"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/word_sequence_reversal.py",
+      "git_sha": "3a02f46aebd73bd6daec52c48ebdb26455225bb6",
+      "bytes": 3220,
+      "sha256": "912c346511855e7de945283420c472835e7d0397f74f3ef0d639d5d3b9d93e08"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/word_sorting.py",
+      "git_sha": "b83c88072193bff0c20edd8d0153d7a446e79bac",
+      "bytes": 6492,
+      "sha256": "32d554acf0613b0cec4236a806165bebb426420a851a9e5468943a0cb8deff41"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/string_splitting.py",
+      "git_sha": "8bd8192dd707caa1ab6cc9a55f0c50730dfd9536",
+      "bytes": 6713,
+      "sha256": "6589eb75c508270a8e095595f8c3bf6c2a4450207f980936e29cd2f663dea081"
+    },
+    {
+      "path": "reasoning_gym/arc/arc_agi.py",
+      "git_sha": "3d6894fc8454c765e12004e3a5d6ac5449867301",
+      "bytes": 8905,
+      "sha256": "8055ffbf2e77b5225c4cbfb03db4434b67180600c20ad1decc055bd570c5d6ec"
+    },
+    {
+      "path": "reasoning_gym/arc/board_format.py",
+      "git_sha": "b0a40636e0122bfe0ba0e587a14123d0891c0ff4",
+      "bytes": 3829,
+      "sha256": "009ada0bc6e556eb52d832442d161284e09dee28a5c3eb8f5380965e2ae1e2d6"
+    },
+    {
+      "path": "reasoning_gym/arc/arc_1d_tasks.py",
+      "git_sha": "b454220d9bead1397c575012fc8539f77a5568d0",
+      "bytes": 41219,
+      "sha256": "6f5a06a909149e5eebe2b285eb334e79d3ca27a6f77e0f31fff9188f709688aa"
+    },
+    {
+      "path": "reasoning_gym/arc/rearc_utils/__init__.py",
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reasoning_gym/arc/rearc.py",
+      "git_sha": "05d3563fa41c8fad9fcb108ea4b93244005b777f",
+      "bytes": 7847,
+      "sha256": "258bc27a44dadf46e29dc9431f965962d25b7917de5265467e24593288d57ad7"
+    },
+    {
+      "path": "reasoning_gym/arc/rearc_utils/dsl.py",
+      "git_sha": "464971895f991f367f0a1897e9ef9f01c629d885",
+      "bytes": 35151,
+      "sha256": "6e48af452f0d306644305733b65b7cbc71aefda3063bc448ebdacf0097dfee8d"
+    },
+    {
+      "path": "reasoning_gym/arc/__init__.py",
+      "git_sha": "47ba75b178aaac854ace21d10848fa9af61dca59",
+      "bytes": 396,
+      "sha256": "8bdd79e291ed79dee3107f073ee05d67de7aff973ead6e4012f12a47acebc262"
+    },
+    {
+      "path": "reasoning_gym/arc/rearc_utils/generators/generators_100_199.py",
+      "git_sha": "3508bdb52d41caab951e391338977b4c47737417",
+      "bytes": 118939,
+      "sha256": "fca46035627711ff4c4b4e7218966846e8a7984068df55bdc0ac4c5a6cc5537a"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/rotate_matrix.py",
+      "git_sha": "c027733b66405120eb89043821eea03cb490621c",
+      "bytes": 4529,
+      "sha256": "264be4a9224025935878fbefa458bc6a364ef31f97bc9e8cc051824977591579"
+    },
+    {
+      "path": "reasoning_gym/arc/rearc_utils/generators/generators_00_99.py",
+      "git_sha": "d7d157cb0900e7b84c6319df47276878a247028c",
+      "bytes": 120701,
+      "sha256": "776aeb56206690a59eadd29c1596a57bf3a1054cce7961050899afb96758e847"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/__init__.py",
+      "git_sha": "487052799169da7bb0eef77c35c4b6e9fb527267",
+      "bytes": 3128,
+      "sha256": "1e0d8a82d615504f73bad10e75552bdda4ed17e2b0369f4ae7d009737659b209"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/basic_arithmetic.py",
+      "git_sha": "b3958b26fef62fb2503ddb34e4d5625104cc658d",
+      "bytes": 10686,
+      "sha256": "9eb222cd9393ee7ce9e60e3cb2d00ba2da038aa0737f9fe46b866b3a6a682934"
+    },
+    {
+      "path": "reasoning_gym/arc/rearc_utils/utils.py",
+      "git_sha": "456c50e45dd6a39971384491c116fcbaae29305e",
+      "bytes": 3996,
+      "sha256": "ce068d662a3eb98d3b6197b67b7adbbc7a13a091663f4abf517716fd9d103dad"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/chain_sum.py",
+      "git_sha": "d4778b7a01165a662bf807497967db39f3075af2",
+      "bytes": 5556,
+      "sha256": "7e811214e9e31aa67eeb5490a0cf8eb275fceab609c4523bb38ceec9f8dbcb9f"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/calendar_arithmetic.py",
+      "git_sha": "023432d5b1dec0cf8fa945b902b7d77b2d166cbb",
+      "bytes": 21642,
+      "sha256": "ad06cec5be9c14889c4860482218aecba128815b1357a1ee410b3aac4be54120"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/decimal_arithmetic.py",
+      "git_sha": "93dc0c8a3cc7d168d03f06ea83de97dfe8c4f973",
+      "bytes": 10040,
+      "sha256": "e56416e0c10bb55f46961e93ef55826f419d1a0186ff75b6bb367d098dcca245"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/count_bits.py",
+      "git_sha": "366f21830c12d764ad90e9ca927cae4ce1ed67df",
+      "bytes": 2466,
+      "sha256": "32c9eb4539912277335c78a4fdbdbaf0af990d8ad2a0e02af5c7e641890f4d67"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/dice.py",
+      "git_sha": "46f15e4192765403d817262c0d8d8ef28207e379",
+      "bytes": 6468,
+      "sha256": "3b8f83d04f01b13526e2790245c09a52b2c0998c16baf92607b671d2459ba0d9"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/fraction_simplification.py",
+      "git_sha": "75a19966b5453dd6cfed4dc6a2de523132786039",
+      "bytes": 8391,
+      "sha256": "54a6641f90029f4c2a396e577d62ba950e141fa208072055fa20940ad64678ab"
+    },
+    {
+      "path": "reasoning_gym/arc/rearc_utils/generators/generators_300_399.py",
+      "git_sha": "99cb14a65b7bc8494783a216885ec724f32d535b",
+      "bytes": 193233,
+      "sha256": "0e1d6efa689c8b98a2db490684d6795e43c9d9405360e996b15b2e14de88cf44"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/decimal_chain_sum.py",
+      "git_sha": "a58a5f1a629d98bb3c0b2ce38e9ee35bc89d1f60",
+      "bytes": 7582,
+      "sha256": "1a4b13aceb3fc50dce3921f109b9d5b0d53aaa9c6eafc7acb01dd2988c15cc3e"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/gsm_symbolic/__init__.py",
+      "git_sha": "17f2f35cb5138e6ee79f0126b9e124872feee68e",
+      "bytes": 144,
+      "sha256": "f72ad7e5ef0ab1a572438830bd1e177ac3350da12acda3eda7ad459ea1fa20cb"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/bitwise_arithmetic.py",
+      "git_sha": "28fccc9879e452c2c22c98b689fb7a0323bd2999",
+      "bytes": 7396,
+      "sha256": "d4c0fa2bf34ed1610c4cb3b2ec6ea40bdaf2b190875c3b64536f21e5540eacb5"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/lcm.py",
+      "git_sha": "71ca660fd729f0d2b351dbcd27347ac9bb2d0fef",
+      "bytes": 3874,
+      "sha256": "1c9e9249a6ff30b1de11dba82ca4847053a72a570d98a1d55eadf69c3bb7d834"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/gsm_symbolic/gsm_symbolic.py",
+      "git_sha": "962f5f521ac5073fed95a3eb6393447bb96bd697",
+      "bytes": 3976,
+      "sha256": "511e30a979511719c65019082ea298e215f4fbfab7d7660b384fa51c0fd03ee1"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/leg_counting.py",
+      "git_sha": "4c515aa38f44ab48023526c5f7def24a42dd3404",
+      "bytes": 5138,
+      "sha256": "6b530e05a8c6725406f9d32f583f7da0531b50ed06c702beb04874f88c72dcd7"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/number_format.py",
+      "git_sha": "c9663a8deba33380c95cba6a7242a3d352d6c275",
+      "bytes": 5769,
+      "sha256": "a30fb4f8086eff3a9fbc481e2dd423fa0d552502d3746c0a8bd2bff12e1b92e2"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/power_function.py",
+      "git_sha": "c5db17a0fc264559b30015187b4ed833d554c875",
+      "bytes": 3742,
+      "sha256": "fd820443cce4f23ac04de5c6cded9899c4898c399ea379e36d1e744b0c0ced91"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/prime_factorization.py",
+      "git_sha": "0a3072842bbb46de951a99659954691a8ffa1b55",
+      "bytes": 4024,
+      "sha256": "30f0822f1143c58e41f96f1bf400c91f7265688914b72abc824d8b34924f187a"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/gcd.py",
+      "git_sha": "b019dd7b608da3ac4c41022267772e9d430dd905",
+      "bytes": 3764,
+      "sha256": "d9a0d704f1425c5f03cee24683f63f819b324b882542da45886ca2f9682e3d2c"
+    },
+    {
+      "path": "reasoning_gym/coaching/__init__.py",
+      "git_sha": "2b4927a8d7a2451f3b55d479183b66d58cbf7f18",
+      "bytes": 666,
+      "sha256": "fe6348ae36bb02ab3d5c3e814fee7b000e9bc3ee6371ecbbd594d0eec4a6234e"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/time_intervals.py",
+      "git_sha": "1cf7c1b09be83d57fcdc0db2f134236b8c386adc",
+      "bytes": 16164,
+      "sha256": "b42d9a9f992eead49d028f13e0ffd454b24676f92402e1a323cbabdd74d20100"
+    },
+    {
+      "path": "reasoning_gym/coaching/curriculum_config.py",
+      "git_sha": "452e29a3d84a73d97543da8610cac249188fb6e3",
+      "bytes": 2949,
+      "sha256": "90b1094c23d8d918bfbe71b81b364e313998f7146acaee03fefbbc139955f809"
+    },
+    {
+      "path": "reasoning_gym/coaching/attributes.py",
+      "git_sha": "737d4cb0cb239a08d076d9998acd95c5f72ff609",
+      "bytes": 1528,
+      "sha256": "724868b3a8ed278261d14db00cd475b0c78de6c3cb69af6a6b5fe80555de88d8"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/products.py",
+      "git_sha": "b504935ce9479fc948e3f261ed405ef090df3a33",
+      "bytes": 5169,
+      "sha256": "63959e2c03580d8d408e2e91c2c30c7016d8ca2ad937fd5656e83c371d5dcbc0"
+    },
+    {
+      "path": "reasoning_gym/coaching/registry.py",
+      "git_sha": "076ea1cdeba972b2a07625d7e0de80c6396cd9b7",
+      "bytes": 1160,
+      "sha256": "8b33538ce47d6e029166fb30d59cdbe2f5d34b3661cd45f8c90eba19b7d70c93"
+    },
+    {
+      "path": "reasoning_gym/code/__init__.py",
+      "git_sha": "89d039c104c9cce7a4f81c5672f6b011a61937df",
+      "bytes": 277,
+      "sha256": "e8de75e81aae45cd827d8a33f984f6afed7fe1c8d3977b67966f7bfe8b8326ce"
+    },
+    {
+      "path": "reasoning_gym/code/bf.py",
+      "git_sha": "973a41a646ef47b65c5fda9257b8b3a706de85a7",
+      "bytes": 4117,
+      "sha256": "dc71afe6d2da76414b4e46f1adcbe3ebba9d361f8995226815d5de98a7038f94"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/gsm_symbolic/generators_50_99.py",
+      "git_sha": "0f862e17a9342ce8c1bfec01d1374ca753428132",
+      "bytes": 170045,
+      "sha256": "29e28c60ac623defb0acabdbf568771b4f43abb75027d2432c368d670ff4889e"
+    },
+    {
+      "path": "reasoning_gym/coaching/experiment.py",
+      "git_sha": "53384e62e6ca53addb36a59750a8f8407cd05dcb",
+      "bytes": 4587,
+      "sha256": "1744d4fd795b18044c56d5918e128f14178a485f889b92b7605a976ad465c792"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/__init__.py",
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/BF-it.py",
+      "git_sha": "ccdb3fc03fe1cafdcfb76a2d7ddecbda985db86e",
+      "bytes": 1833,
+      "sha256": "7e63692abbc233120c8735394f2363e14bbd7bd52c16a8ed3e1f736b3f47e73d"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/Compiler/Exceptions.py",
+      "git_sha": "5d11702cecab5e9e0677116ca3da52555648b658",
+      "bytes": 86,
+      "sha256": "809bb40492cd51ba8555d9d0f3e3bdee58b8914ab51d8f6b16cc06c11d3c6c00"
+    },
+    {
+      "path": "reasoning_gym/coaching/base_curriculum.py",
+      "git_sha": "c47551419639a3df7d9e1cf3ecd2430a4e92dcc0",
+      "bytes": 11175,
+      "sha256": "0e899f0c884e1bc7d4fb8b2fb6b15c75d6989540b3c2f7ca98470af5a81ced09"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/Compiler/FunctionCompiler.py",
+      "git_sha": "1603ac643ea0975c24cd9bba190f2ca65f470199",
+      "bytes": 52833,
+      "sha256": "3b50039b60775a1bd098e8a8d5c8244cf256302a70c8c594e1857f33ece28660"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/Compiler/Globals.py",
+      "git_sha": "0eaaac80ee1e298daf83d75aa47b5018c965e98e",
+      "bytes": 2558,
+      "sha256": "110a48b54375b045e54dd3c5197e60db494673a8f46a8380ce374e24780903c2"
+    },
+    {
+      "path": "reasoning_gym/arithmetic/gsm_symbolic/generators_00_49.py",
+      "git_sha": "68af4149ee5aeea2a6d46bf524f2072d8f3b4e3a",
+      "bytes": 172378,
+      "sha256": "78b85da5a9225fec76d7fc27e1bad207b0dfb58b386d5e3c1089b9542c04b1e7"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/Compiler/General.py",
+      "git_sha": "6abab5cf4d17e06c4cd97383be0b85d9b04a249b",
+      "bytes": 45608,
+      "sha256": "1154a4e7af50e36f18f54a96b34f18b45b84ec89f8745d3ad0c5666778a50c78"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/Compiler/LibraryFunctionCompiler.py",
+      "git_sha": "feb2497a4e65ce9742c5bb8ca0d017625f010ee9",
+      "bytes": 4003,
+      "sha256": "e3b09c9cb833ce02088cb6b5ebecd61b37225601eaa68eddcc55a42f65002837"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/Compiler/Minify.py",
+      "git_sha": "ea0411e342773fd89a150a46ae6a7428bb2f105a",
+      "bytes": 301,
+      "sha256": "0e6a4be8e27cec51cbc23e0531b60165b16a0f7de9002fa598515656253564cf"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/Compiler/Optimizer.py",
+      "git_sha": "992bfe49c05f699ed470b8de3dea27704fc615c0",
+      "bytes": 4031,
+      "sha256": "94150682b341eb22d92f2d8761fd00e7f0487d279246f0f7b19a0695acdc98df"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/Compiler/Token.py",
+      "git_sha": "df43a6f5c65df10c83000a8c4c39ec7007d0014b",
+      "bytes": 1648,
+      "sha256": "362e6ca4a1766154de032f844ecb35700b316a59d5510ceb9a1e2eff68645139"
+    },
+    {
+      "path": "reasoning_gym/coaching/score_board.py",
+      "git_sha": "533e201b8a4c2c10db006f2ceb0983a0fd693dd7",
+      "bytes": 7635,
+      "sha256": "e2fc26518f11065cadd7090b8de68310fdbd229080a9a0d634386d1dcfe3100e"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/Compiler/Functions.py",
+      "git_sha": "a4ed4b9a098f22abc0c916f8887a87e7f976df33",
+      "bytes": 1259,
+      "sha256": "d30c1c53f5cc5326505ed267cf1b4c70b751e5a2f35e111c01df7ffea069af71"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/Interpreter.py",
+      "git_sha": "9281772bc026d168d80cd1a37dfbd459b58a653e",
+      "bytes": 2500,
+      "sha256": "36fabc74a33406727d9333292b62c94f5b9234906a8ea6b9678f32527393725f"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/Compiler/Compiler.py",
+      "git_sha": "e1f602584d96878077bc05c377780852a5d98002",
+      "bytes": 8907,
+      "sha256": "b556e2b4f8745347aa29bb8819312102cf1ad381edd27d0fecb32a92c9ed6334"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/LICENSE.md",
+      "git_sha": "e1249203e7e963f5f23eace7b7ca6113871be489",
+      "bytes": 1065,
+      "sha256": "e207b874e65175eb5a08a40a95d3c63e54d4b52c160c6148a78823866c9c4550"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/Compiler/Node.py",
+      "git_sha": "581ace92db43d1579f803a1dc02faf3d71973b7b",
+      "bytes": 18579,
+      "sha256": "8c3d52936d2cc62c4a0f155a61e07ba632f1cf056fb4264c093ac991b85d02de"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/README.md",
+      "git_sha": "2b503c05b07f78c8eadc9ef573e4161db29a59a8",
+      "bytes": 3596,
+      "sha256": "5e35ab01ad71ecd6e18135eabdaeb57e1cb4d84650e96e4008649def2e4e3339"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/Compiler/Parser.py",
+      "git_sha": "900ae41d2bb14e98913f6b80893ace5bff7af601",
+      "bytes": 5033,
+      "sha256": "1836ca757af09ea88aabe5f1b8c1654a9a3f8f38478c4d584d57bd516d97fef6"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/__init__.py",
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reasoning_gym/cognition/__init__.py",
+      "git_sha": "890ac81fca33e5d50110697362727ef4259a8522",
+      "bytes": 1283,
+      "sha256": "007bf97131b1d109466c34f605e8bfc50997b5ae6c39ac44b8228ded53ff0861"
+    },
+    {
+      "path": "reasoning_gym/cognition/figlet_fonts.py",
+      "git_sha": "e54f5c56073f7456b5a7aa8e1f745c1ac0d90cc8",
+      "bytes": 6973,
+      "sha256": "a39ae5e48acca9018a8d2d13d3e2543ffc2da7a8cf100c251f53dc956833500f"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/Compiler/Lexical_analyzer.py",
+      "git_sha": "091bbcf7d8c2f6c7f11abf818f260d195dcbb445",
+      "bytes": 7763,
+      "sha256": "b6c40389277fa03e97e95f67869ab3e7923e3be73c858c856de0653263660b6d"
+    },
+    {
+      "path": "reasoning_gym/cognition/modulo_grid.py",
+      "git_sha": "8fe0b52adacc7d9df2815727940d1425fa99bbb3",
+      "bytes": 7053,
+      "sha256": "d82791d3fef00397e4ba7cf45909274e2aebef55e0a630c54eb5c273eafa7735"
+    },
+    {
+      "path": "reasoning_gym/cognition/color_cube_rotation.py",
+      "git_sha": "e2aa9c63eca4eaea4cfb49f6caedac5e5a00ea88",
+      "bytes": 8173,
+      "sha256": "0ea2f095bedd12372096fde20a06b5017820b3228e2603bc1f8a8dd188dab93e"
+    },
+    {
+      "path": "reasoning_gym/cognition/rubiks_cube.py",
+      "git_sha": "cb51e4bce395bc291a53732e2b1e666dc017493d",
+      "bytes": 8419,
+      "sha256": "6e218e556f6940501d758702507fc7cc7b4ef929e9736239d8e49dfa34a09661"
+    },
+    {
+      "path": "reasoning_gym/cognition/needle_haystack.py",
+      "git_sha": "90fbdbc0975a983e492c518901c67d0c3f64d297",
+      "bytes": 5845,
+      "sha256": "c9f3c04bdff4b288a4265fdfacb1e7bc2b7c6d3dbe254c1dbdfb08924bad7bdc"
+    },
+    {
+      "path": "reasoning_gym/data/__init__.py",
+      "git_sha": "bfff2eb755d2a62aa2952b14798725aa4627801e",
+      "bytes": 1015,
+      "sha256": "67a961ad967b3b87eb5d021d67f2049f5526aa6f705401bf1a3ad713b75b9603"
+    },
+    {
+      "path": "reasoning_gym/code/codeio.py",
+      "git_sha": "36b4469d9761baaaeabc082d0b518211e6ff6f73",
+      "bytes": 11153,
+      "sha256": "c573957be85a68179520b61cc70ebb22ab39027dd0a876b2f4402df9df6be1a2"
+    },
+    {
+      "path": "reasoning_gym/data/acre_objects.json",
+      "git_sha": "ffb2a8c1beb6ca6ff2926e0873b7103913c83094",
+      "bytes": 6047,
+      "sha256": "2caa21243962bbf9c80fcf7b5844e7637e0cf7a3beb8e8ef46b465e1e92e1999"
+    },
+    {
+      "path": "reasoning_gym/data/wordle_words.py",
+      "git_sha": "9742314df24dc59d2203b4260162db431d98abdd",
+      "bytes": 30114,
+      "sha256": "0782494e1796c2f960e9b6eb7811580f77969febb2decec309d7c788d098e8af"
+    },
+    {
+      "path": "reasoning_gym/composite.py",
+      "git_sha": "a96af3436f59ac4fa9acceead37ceffda87c6482",
+      "bytes": 11266,
+      "sha256": "e12486e1c39cd081c56ad9837868698a2519a34d8edb2aa7f51ee3b4f1d63878"
+    },
+    {
+      "path": "reasoning_gym/data/holdout_words.txt",
+      "git_sha": "1ccdea7324d79af7033f64ddb0a3db520677b8db",
+      "bytes": 3000,
+      "sha256": "3ceac338c2ab8f2e5a874b9d3bec7aeb72507015e4c32dabd90899e5a52b2f2e"
+    },
+    {
+      "path": "reasoning_gym/data/words.csv",
+      "git_sha": "941fe6c880dfc8d49a217768659d9f4a1cbaaa29",
+      "bytes": 60734,
+      "sha256": "dddda1a46938d3ba6f2164d0dae29ebcccf08714c931dc799f5bf9302f0f3c15"
+    },
+    {
+      "path": "reasoning_gym/dataset.py",
+      "git_sha": "29aea3305db8caa3ad69af972c4bfe1cd9e5bdc8",
+      "bytes": 4530,
+      "sha256": "480caacca5b12865e13bac68937687a799977e040ace5ae0496e71c1d77971e6"
+    },
+    {
+      "path": "reasoning_gym/data/in_the_year_2889.txt",
+      "git_sha": "7d0042014352a52888aef721a276c150cdedf5ae",
+      "bytes": 52851,
+      "sha256": "e9048bcd282207d6f093bff92b3ad7c94689352205105c3716f0fdf5e245a25c"
+    },
+    {
+      "path": "reasoning_gym/games/__init__.py",
+      "git_sha": "91e5ca737b647cfc789860864ba2bd27c8a595ed",
+      "bytes": 2596,
+      "sha256": "2bea8a60126b2ab0c990a56b47166e9a50ada51400bf17a96bcb4d691a219133"
+    },
+    {
+      "path": "reasoning_gym/games/contrib/__init__.py",
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reasoning_gym/cognition/rectangle_count.py",
+      "git_sha": "8c11af17cca3be29bd7a80fcd67d74390ae5fe00",
+      "bytes": 6045,
+      "sha256": "cbe4bb706e5db274cd9c2d600ce50e239572f700a6ba3a4043cf59f320f83769"
+    },
+    {
+      "path": "reasoning_gym/games/contrib/sokoban/LICENSE",
+      "git_sha": "84d0d484489e8a14c259e4441d3afbb3b13152b4",
+      "bytes": 1070,
+      "sha256": "e98308ef3d9f882ab78535ce1a33c70f0e28bc33deeab6fa50cf9dc7557cd13c"
+    },
+    {
+      "path": "reasoning_gym/games/boxnet.py",
+      "git_sha": "c4adb00a33068ddfbab9e32450ad9fae452efec9",
+      "bytes": 12328,
+      "sha256": "358d0f7d3fd245b4f7606a9397fd9311b1b606a7ee745168837a6724a3aa6307"
+    },
+    {
+      "path": "reasoning_gym/games/contrib/sokoban/__init__.py",
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reasoning_gym/games/contrib/sokoban/src/__init__.py",
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reasoning_gym/games/contrib/sokoban/src/bfs.py",
+      "git_sha": "d6a376c9ea2174fa877a9c7ac673563472e651b7",
+      "bytes": 2201,
+      "sha256": "99c186a4417b49ed10006049a16dcd0220a04c060576bfcfc789af0ef8ae3d4c"
+    },
+    {
+      "path": "reasoning_gym/games/contrib/sokoban/src/astar.py",
+      "git_sha": "10b185f63753d8aae8f28b0bae69f68b9a7f31a0",
+      "bytes": 2955,
+      "sha256": "ed23e2ef5156cff0eb394faad2b700d0480f6534abd267a426c66e364b21baa6"
+    },
+    {
+      "path": "reasoning_gym/games/contrib/sokoban/src/game.py",
+      "git_sha": "be50b52ce29fd148a6d9e0d13599723f5988fca9",
+      "bytes": 6358,
+      "sha256": "6736c62d5011e1a555ff8be11222d5498497d01136d117a419107dc8ae1e95cc"
+    },
+    {
+      "path": "reasoning_gym/factory.py",
+      "git_sha": "3d2f39a6c01e4c17a280033f9acfe7ab08fb966d",
+      "bytes": 3220,
+      "sha256": "fc651cc93205fafab926526a7d2c7a88c9dfa569af6e895135a1db48765e75bf"
+    },
+    {
+      "path": "reasoning_gym/games/contrib/sokoban/src/utils.py",
+      "git_sha": "106fb8d17531eca5b3d6aaa07d3eee3499ab6fb6",
+      "bytes": 5916,
+      "sha256": "362a8d3401df94a8b113baeff5de39c0eaee29e31ec4a7c172a7959cc3f59cac"
+    },
+    {
+      "path": "reasoning_gym/games/contrib/sokoban/src/generator.py",
+      "git_sha": "3fdfd2b08a5d005fb4a33b775a579d406dc8b68f",
+      "bytes": 4191,
+      "sha256": "a7eb2cda74e0def9685c81c3dd1997daa8f9a056db65ee5d40aac238b022f881"
+    },
+    {
+      "path": "reasoning_gym/games/emoji_mystery.py",
+      "git_sha": "18efa8f17b6587d6dfb778cf8530c2c6b6b3ec45",
+      "bytes": 7005,
+      "sha256": "6345fd95cc54e614e3b92e9cc82f96b8eeb4362f95bdcaafe0424b85a895f2fd"
+    },
+    {
+      "path": "reasoning_gym/games/contrib/sokoban/src/box.py",
+      "git_sha": "e816db9a0e3eaa8c5f94ccdf627e7a23deb19a94",
+      "bytes": 1215,
+      "sha256": "57463b06e64f9383b705c37c169f2917a29cb52d01a8092a390469b767e4d003"
+    },
+    {
+      "path": "reasoning_gym/games/countdown.py",
+      "git_sha": "202b2e1c8461d21dbef473604c79c9072e5c21c6",
+      "bytes": 10516,
+      "sha256": "349cd7042a92a8b598954f4e2e771d4d4eb0ac18f81ac4a91f1c4e765ed15321"
+    },
+    {
+      "path": "reasoning_gym/games/contrib/sokoban/src/player.py",
+      "git_sha": "1299ea7cbd300a90ec0c861bda0d00406f97e7b6",
+      "bytes": 4311,
+      "sha256": "44d06d629b9f14b098e04cb15c1c6736409fb1ce6b8dfd7805fd7a21ef34a8e0"
+    },
+    {
+      "path": "reasoning_gym/games/futoshiki.py",
+      "git_sha": "4246e8b99e8e27b0d679fbfbf89e70b6046c0093",
+      "bytes": 29652,
+      "sha256": "1e17d801b9695f35d04047bde037beae0e6b1e6622ef89b287ec5c2061c2db5e"
+    },
+    {
+      "path": "reasoning_gym/games/maze.py",
+      "git_sha": "30ea938d0a12690f0738cd8217e7c3346471e2eb",
+      "bytes": 8767,
+      "sha256": "8e31f44bdf89f65b7c432a445040ce9910c4405bc8ae1282d161aa9afdc5c83a"
+    },
+    {
+      "path": "reasoning_gym/games/mini_sudoku.py",
+      "git_sha": "5efd2aaa0b3a1ecde5381ee65b2c39110369e0ea",
+      "bytes": 9456,
+      "sha256": "20b77f97b1f5a9aa364940311d6647c4fa3e2b69834995371e0b20dd9f818c0c"
+    },
+    {
+      "path": "reasoning_gym/games/kakurasu.py",
+      "git_sha": "a95539a58e67e9ebd1857729b0275db0a2dcd93b",
+      "bytes": 15010,
+      "sha256": "32952922a3c863ba14acc2773230e18e2226e221cae093dd04956e7f86f69ab8"
+    },
+    {
+      "path": "reasoning_gym/games/n_queens.py",
+      "git_sha": "06e53f0c44559fbae6a1b7eeb32010ad75450c99",
+      "bytes": 7094,
+      "sha256": "2738aad6232b45f21e57c0cb6d58dbcd1752a97e95e7abb8cf8c1002a4bf4c64"
+    },
+    {
+      "path": "reasoning_gym/games/puzzle24.py",
+      "git_sha": "4334be8190984461163463597d398b3976b8f29d",
+      "bytes": 5542,
+      "sha256": "542f8a43867de1cc0a4269fbb885fdf749954a9ea525e3edef0423f8dffdbd92"
+    },
+    {
+      "path": "reasoning_gym/games/knight_swap.py",
+      "git_sha": "9c7b4db36fd274071074708baa23c9f38c6133f3",
+      "bytes": 18479,
+      "sha256": "a9de444d885125e0e6d42de9c34a705c3a22c9fed670375927ee8fe182542e95"
+    },
+    {
+      "path": "reasoning_gym/games/sokoban.py",
+      "git_sha": "8a5686949ab4931bc2ff83b4081e7601761745b6",
+      "bytes": 5347,
+      "sha256": "19bdaa006e58627dbc76c46ae7641e34b2c9305603b1e68d47640e51c7c6b4bb"
+    },
+    {
+      "path": "reasoning_gym/games/sudoku.py",
+      "git_sha": "d658ff5f19ed682556a8c0d1d06e7368befc8a8f",
+      "bytes": 10087,
+      "sha256": "dcb9e0c968d33b0f7883390d7b3155aa7a6088fae9db48bba832ca9aea21f4e0"
+    },
+    {
+      "path": "reasoning_gym/geometry/__init__.py",
+      "git_sha": "3026ec4b541a449eff6cf07340da53a84c02b54a",
+      "bytes": 405,
+      "sha256": "421b34730ceaea23fdd4c3981fecab1bc1224213787b46f3fe1d5d40f8b9f428"
+    },
+    {
+      "path": "reasoning_gym/games/tower_of_hanoi.py",
+      "git_sha": "2fe59914a73cdda9425e4dcb4de8cc62aefafedc",
+      "bytes": 17791,
+      "sha256": "6a983d45cd5ef3a6380b509ef7313af859defa52d02526b022f52fae85298eef"
+    },
+    {
+      "path": "reasoning_gym/geometry/advanced_geometry.py",
+      "git_sha": "d45cfc4a329c8de41b36940357f98327140e315f",
+      "bytes": 12181,
+      "sha256": "0a914f1a4095cf7d25e0bb2ba19d1e86bb7fe0cd8abb33a0acce81dbc6f7f34c"
+    },
+    {
+      "path": "reasoning_gym/geometry/simple_geometry.py",
+      "git_sha": "b1c0d49920e6ccbaeef498a730e542b6517f7b1b",
+      "bytes": 7079,
+      "sha256": "32466b093be1da746e181447c41a3cd15a896835d410b58ad5d67c50bd2652d0"
+    },
+    {
+      "path": "reasoning_gym/games/survo.py",
+      "git_sha": "6f2fac9fb790aa7619cf47852b768c8ecd887bed",
+      "bytes": 7774,
+      "sha256": "6d506c11d914f8b1d7c910c26b8da9a44e9ad8bbec1b9cf595a426f8c8cf864a"
+    },
+    {
+      "path": "reasoning_gym/games/tsumego.py",
+      "git_sha": "fe8ace2bf26692eb1bc9859309158a9cce47ca8e",
+      "bytes": 13648,
+      "sha256": "5978a0f3b5b785e98b58190fb5ddf90403f16165094d2369d4a84f2a59daa021"
+    },
+    {
+      "path": "reasoning_gym/graphs/largest_island.py",
+      "git_sha": "eddedc89f6cb210cb2a3d8585e47bc6fb12b91ff",
+      "bytes": 7674,
+      "sha256": "9b3cff09d4d001443e91612c937b399c53349fc24d848503850cda25b392b502"
+    },
+    {
+      "path": "reasoning_gym/graphs/__init__.py",
+      "git_sha": "1018e33a6c3b5d3b963e6e3d8078ee92e8e42ada",
+      "bytes": 1094,
+      "sha256": "e506b5df0b2b17b2de7d955887abc6d4019db26d221aedd913dbb40a63339630"
+    },
+    {
+      "path": "reasoning_gym/graphs/shortest_path.py",
+      "git_sha": "4e33a9b2031f48b1bb420bb8005d7cd53eac1e64",
+      "bytes": 7586,
+      "sha256": "40756d552a64f6c7b513e2e6eb2d57755e31f70b766fff62113f786165dcaabd"
+    },
+    {
+      "path": "reasoning_gym/graphs/quantum_lock.py",
+      "git_sha": "5aaa754667a65c584a7204b9dfe9e34d9ad0de31",
+      "bytes": 9310,
+      "sha256": "2f96d165fe0a33fb3dabdc92ffb99966fbcda41351d87f1c12df497da64311d8"
+    },
+    {
+      "path": "reasoning_gym/induction/__init__.py",
+      "git_sha": "814d846c79b48b1a7760162df5631529eafe495f",
+      "bytes": 296,
+      "sha256": "63737d4b3429f1974d6f6838f366ebfac88e31b42eac7e9b602da3a58eccc4e3"
+    },
+    {
+      "path": "reasoning_gym/induction/acre/acre.py",
+      "git_sha": "d2211a6b1abf0438d626d896eb44b5e7a328267d",
+      "bytes": 3957,
+      "sha256": "77e2fe8e91d1017002cbb746779765a2c0d1d32a8542e88969720865f893e0a6"
+    },
+    {
+      "path": "reasoning_gym/graphs/family_relationships.py",
+      "git_sha": "1de0c1c83a8fc0abd91630dbc0bfe106f3da603e",
+      "bytes": 14470,
+      "sha256": "b00459b1242416befddbb4c0bb6880d02bf1c967a1057f9c39a298d5a4bda455"
+    },
+    {
+      "path": "reasoning_gym/games/contrib/sokoban/README.md",
+      "git_sha": "44d565eacf8ce579b26d21b63f24abfe74adff70",
+      "bytes": 2405,
+      "sha256": "734feb12639fbb6e566170d45d09796fb14c2e20ecab27bc51005ec4fb3dbc3c"
+    },
+    {
+      "path": "reasoning_gym/induction/list_functions/__init__.py",
+      "git_sha": "d99a03b97527546a7e228b362da5cea875616f7b",
+      "bytes": 154,
+      "sha256": "7f1e3958166bbde0a4af03d71fa49f9d1f5e4549dd24d66bea2fe229630a15a8"
+    },
+    {
+      "path": "reasoning_gym/induction/list_functions/generators.py",
+      "git_sha": "b88444881f78af82911dad479c6c7f8daa4dfe93",
+      "bytes": 10540,
+      "sha256": "095d01c16ce16bdb6e705e7f2c68c8c2fff23a1eafe426ee6b36e89ac96ff915"
+    },
+    {
+      "path": "reasoning_gym/induction/acre/blicket.py",
+      "git_sha": "7d3658a16a666761affbcebafdfe9e91ebe4533d",
+      "bytes": 25789,
+      "sha256": "1b471a22b8607a2851e2ab7442c6fb6e788d0e137cb27042b1ec79a5c96d0767"
+    },
+    {
+      "path": "reasoning_gym/induction/list_functions/list_functions.py",
+      "git_sha": "c1b0deda62135c0c390a5f09d94255326cc4bf5b",
+      "bytes": 2944,
+      "sha256": "c39605972d1ff57ba4cd890ef98f5e35756115c9b4cf7d4cdba0b6ab68d737d8"
+    },
+    {
+      "path": "reasoning_gym/logic/__init__.py",
+      "git_sha": "601161151d74659a1b4e9ae26a680c72df2590ba",
+      "bytes": 1329,
+      "sha256": "cc083b9efabcc8b9a907ad7e9c454779482afdeaa29e92cd2bb847228a51361e"
+    },
+    {
+      "path": "reasoning_gym/graphs/path_star.py",
+      "git_sha": "53be8845a31021e93806e5343bb5d58de7581633",
+      "bytes": 5465,
+      "sha256": "ae55353009956240c0eacb5033753494c60c4b67ab29f12e77ed84ee66d9fe3a"
+    },
+    {
+      "path": "reasoning_gym/logic/circuit_logic.py",
+      "git_sha": "a77f1a6ef64031f6531811372f5f3eda760d7341",
+      "bytes": 16042,
+      "sha256": "04858f961e50c87f16aab89e2f83b000c9577dd83704a7a205b919f92d14a56f"
+    },
+    {
+      "path": "reasoning_gym/logic/contrib/logic_puzzle/README.md",
+      "git_sha": "5a448243fbee27fa487e4e7ca063a2a8ba3ad97f",
+      "bytes": 736,
+      "sha256": "799403ec41032899dea2cf011f60688d8a59bd64ce415a4063c4c577e3cdd289"
+    },
+    {
+      "path": "reasoning_gym/logic/contrib/logic_puzzle/__init__.py",
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reasoning_gym/logic/contrib/__init__.py",
+      "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reasoning_gym/logic/aiw.py",
+      "git_sha": "e6c1109f899bba278af99afedd7f2eacc996d221",
+      "bytes": 9841,
+      "sha256": "2c51c0ed6e89251f1e375023b336a43c8ea04a6f6ce34a6b5b608082104f3e4e"
+    },
+    {
+      "path": "reasoning_gym/induction/acre/const.py",
+      "git_sha": "337ee09912fb890240ff583c2c458658135b0505",
+      "bytes": 259,
+      "sha256": "39d5bdc195aa390e6e7bae51f40dddc00a404c06623442a0c05f1947a2ebdfc7"
+    },
+    {
+      "path": "reasoning_gym/logic/contrib/logic_puzzle/generate.py",
+      "git_sha": "9bc4bb02ef38c2f7d8a8c3dc06c788fcb8c0c7f5",
+      "bytes": 15718,
+      "sha256": "0b720d4d0069261b03f653400d42bea258a7bc4931f96b4527ea9f317ca2b61b"
+    },
+    {
+      "path": "reasoning_gym/logic/contrib/logic_puzzle/puzzle.py",
+      "git_sha": "640b3a0fadbee534cb8e81940858367ded6453bf",
+      "bytes": 11746,
+      "sha256": "80872b68f938f04ce0f03ee77db2fbaa496d280cef9202ea14369e291913b824"
+    },
+    {
+      "path": "reasoning_gym/logic/contrib/logic_puzzle/clues.py",
+      "git_sha": "96096737562ae245965b6a37c8a413c2aab18243",
+      "bytes": 8295,
+      "sha256": "7d98385414ae98aa160579c70ed879356501d4a87e95f85556621d8194223ca9"
+    },
+    {
+      "path": "reasoning_gym/logic/knights_knaves.py",
+      "git_sha": "cd2970eceab8550dc05b9d8a9ecdc6d9b709b408",
+      "bytes": 20743,
+      "sha256": "8837a3c6dfc72bb40db168b82ad6b3da45a08a4000a006fc306368b77b622705"
+    },
+    {
+      "path": "reasoning_gym/logic/zebra_puzzles.py",
+      "git_sha": "909b24ce2a2baf76d73494e435c9647930a1610e",
+      "bytes": 3438,
+      "sha256": "41312f2635a0a7f920fd6a8006a9e8b1b7e4225d7900da504078b1fd5560e580"
+    },
+    {
+      "path": "reasoning_gym/logic/self_reference.py",
+      "git_sha": "d2c9d68c153642eced31aca8ef23dff68e371dba",
+      "bytes": 14174,
+      "sha256": "8b0eebadba3c07a56a58fd9f88830be40b49cb94882a9cb595672ae337143424"
+    },
+    {
+      "path": "reasoning_gym/logic/contrib/logic_puzzle/sat_utils.py",
+      "git_sha": "5454aef119f1a3ca1ad85bb22d1d04f2d2425e96",
+      "bytes": 5083,
+      "sha256": "4b3e1961959e42e28b11201012397bc4a4bb99c19438236b4bc4834238018651"
+    },
+    {
+      "path": "reasoning_gym/probability/__init__.py",
+      "git_sha": "e08e34bdc2ba56c82eaf2ec91e64b2346c07b561",
+      "bytes": 184,
+      "sha256": "7e1d0f8cebf8bebf2a4027cf2a43ebd98daeea9a6e40604ac45ec780f43ef926"
+    },
+    {
+      "path": "reasoning_gym/version_manager.py",
+      "git_sha": "9b01f075eea5a8b2b4bda0232de4fddc0ece4ed2",
+      "bytes": 2318,
+      "sha256": "5b36d8ae6d8ebcc5e0607abb6085ff152f8f4d6c89032e0981d50483e1431128"
+    },
+    {
+      "path": "reasoning_gym/utils.py",
+      "git_sha": "83ab6d46ba155cc945e40a93d73dd84175c80f9d",
+      "bytes": 6451,
+      "sha256": "25fe815ebfce019dad92aa79e61528e0418a04edbce2aa86d019a5a3f186e9d1"
+    },
+    {
+      "path": "reasoning_gym/probability/coin_flip.py",
+      "git_sha": "6aeac2321f40859e1cbfdad951fc90c63e410870",
+      "bytes": 5968,
+      "sha256": "a6e6ebe348bdd289bbf06bfe9360e4e1187453c82a973e2545b58a94a4b7b740"
+    },
+    {
+      "path": "reasoning_gym/logic/contrib/logic_puzzle/literals.py",
+      "git_sha": "7e6cc354d23660312fb4606a76b434d9a6eb5d65",
+      "bytes": 17104,
+      "sha256": "7a694f9ca28b7c88eff823b75fe16228c95d880cc327810e30621569d0d1e49e"
+    },
+    {
+      "path": "reasoning_gym/logic/syllogisms.py",
+      "git_sha": "6a56594f02b36ae115b7c2d69346d64c67ea71af",
+      "bytes": 18824,
+      "sha256": "c2fa3a6cc9615e7970fb058856987b9a42ac64ec0177f637cb76ac97bfb86999"
+    },
+    {
+      "path": "reasoning_gym/graphs/course_schedule.py",
+      "git_sha": "3e6bc744292fb15db5970d4b55613e42f777fcda",
+      "bytes": 7589,
+      "sha256": "379d5519579cc9d1ed0948e91056f0fe4eb0e792f031ed5608d5e7626a8a527c"
+    },
+    {
+      "path": "reasoning_gym/logic/propositional_logic.py",
+      "git_sha": "961f94f313433a835f59c2213db92e2a5272917c",
+      "bytes": 14809,
+      "sha256": "8367b082850207e87ffeda3cccf74d96ce92f93e449c520bc2f1b96aeacff5e6"
+    },
+    {
+      "path": "reasoning_gym/data/rush_18k.txt",
+      "git_sha": "afbbc6164e26944168ea5051496b856532928c82",
+      "bytes": 809802,
+      "sha256": "43daa0f5bfe386f89a8e941b794ee810e65d4eddca37bf8a990dd12ff332b85e"
+    }
+  ],
+  "omitted_unused_large_assets": [
+    {
+      "path": "reasoning_gym/data/anagrams.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a5a67887ce6e07a5558e2961d8c4618175271ee",
+      "size": 8027234,
+      "url": "https://api.github.com/repos/open-thought/reasoning-gym/git/blobs/6a5a67887ce6e07a5558e2961d8c4618175271ee"
+    },
+    {
+      "path": "reasoning_gym/data/codeio-hq.jsonl.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5356927177112b697bee3a27006fd2b6113f7639",
+      "size": 2594920,
+      "url": "https://api.github.com/repos/open-thought/reasoning-gym/git/blobs/5356927177112b697bee3a27006fd2b6113f7639"
+    },
+    {
+      "path": "reasoning_gym/data/codeio.jsonl.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "960e17cf948db9fe37b5cf62bdaaf62f6fe3dbcf",
+      "size": 2350897,
+      "url": "https://api.github.com/repos/open-thought/reasoning-gym/git/blobs/960e17cf948db9fe37b5cf62bdaaf62f6fe3dbcf"
+    },
+    {
+      "path": "reasoning_gym/data/words3to10.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a3ac5af796b51a4bce8db9dd889bd49ed296850",
+      "size": 1338903,
+      "url": "https://api.github.com/repos/open-thought/reasoning-gym/git/blobs/4a3ac5af796b51a4bce8db9dd889bd49ed296850"
+    }
+  ],
+  "errors": [
+    {
+      "path": "reasoning_gym/algorithmic/word_ladder.py",
+      "error": "URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1017)'))"
+    },
+    {
+      "path": "reasoning_gym/algebra/intermediate_integration.py",
+      "error": "URLError(TimeoutError('_ssl.c:1000: The handshake operation timed out'))"
+    },
+    {
+      "path": "reasoning_gym/arc/rearc_utils/generators/__init__.py",
+      "error": "URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1017)'))"
+    },
+    {
+      "path": "reasoning_gym/algorithmic/sentence_reordering.py",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "path": "reasoning_gym/arc/arc_1d.py",
+      "error": "URLError(TimeoutError('_ssl.c:1000: The handshake operation timed out'))"
+    },
+    {
+      "path": "reasoning_gym/arc/rearc_utils/verifiers.py",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "path": "reasoning_gym/arc/rearc_utils/generators/generators_200_299.py",
+      "error": "TimeoutError('The read operation timed out')"
+    },
+    {
+      "path": "reasoning_gym/cognition/needle_data.py",
+      "error": "URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1017)'))"
+    },
+    {
+      "path": "reasoning_gym/code/contrib/bfit/Compiler/__init__.py",
+      "error": "URLError(TimeoutError('_ssl.c:1000: The handshake operation timed out'))"
+    },
+    {
+      "path": "reasoning_gym/games/mahjong.py",
+      "error": "URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1017)'))"
+    },
+    {
+      "path": "reasoning_gym/cognition/number_sequences.py",
+      "error": "URLError(TimeoutError('_ssl.c:1000: The handshake operation timed out'))"
+    },
+    {
+      "path": "reasoning_gym/games/rush_hour.py",
+      "error": "URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1017)'))"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETED_BOUNDED_PILOT",
+  "stop": "ALL_TRAINING_GROUPS_ZERO_ADVANTAGE_NO_LEARNING",
+  "elapsed_s": 716.252954448,
+  "counts": {
+    "model_loads": 1,
+    "proposer_requests": 12,
+    "solver_requests": 34,
+    "task_executions": 38,
+    "new_tokens": 5893,
+    "teacher_forwards": 0,
+    "backwards": 0,
+    "updates": 0,
+    "root_forwards": 5893
+  }
+}

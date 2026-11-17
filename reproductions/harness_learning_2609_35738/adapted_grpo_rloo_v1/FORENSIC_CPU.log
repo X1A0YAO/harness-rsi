@@ -1,0 +1,84 @@
+{
+  "paired_cache": {
+    "complete_saved_cache_equal": true,
+    "candidate_reward_equal": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "completion_ids_equal": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "behavior_logps_equal": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "same_base_sampler_context": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "group_advantages": {
+      "grpo": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rloo": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "weights": {
+    "grpo": {
+      "tensor_count": 112,
+      "all_tensor_bytes_equal_initial": true,
+      "optimizer_state_entries": 0,
+      "finite": true,
+      "actual_update_flag": false
+    },
+    "rloo": {
+      "tensor_count": 112,
+      "all_tensor_bytes_equal_initial": true,
+      "optimizer_state_entries": 0,
+      "finite": true,
+      "actual_update_flag": false
+    }
+  },
+  "feedback_tagged_counts": {
+    "maze": {
+      "tagged": 0,
+      "n": 2
+    },
+    "count_primes": {
+      "tagged": 2,
+      "n": 2
+    }
+  },
+  "cuda_initialized": false,
+  "additional_model_loads": 0,
+  "additional_model_requests": 0,
+  "additional_updates": 0,
+  "wilson95_n2": {
+    "zero_success": [
+      0.0,
+      0.6576197724933469
+    ],
+    "two_success": [
+      0.34238022750665303,
+      1.0
+    ]
+  },
+  "uncertainty_scope": "Per-family descriptive Wilson intervals assume iid tasks; no CI computed by treating candidates on repeated same questions as independent."
+}

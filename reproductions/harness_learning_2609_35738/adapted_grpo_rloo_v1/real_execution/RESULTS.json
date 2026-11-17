@@ -1,0 +1,953 @@
+{
+  "kind": "ADAPTED_PILOT_NOT_ORIGINAL_REPRODUCTION",
+  "seed_baseline": {
+    "maze": {
+      "status": "ok",
+      "solver_score": 0.0,
+      "n_err": 0,
+      "n_total": 2,
+      "successes": 0,
+      "per_item": [
+        {
+          "index": 0,
+          "score": 0.0,
+          "tagged": false,
+          "answer": "```\n((((((((((\n(AAA\"AAAA(\n(AA((A(A((\n((A((AA`A(\n(AAA(AAA((\n(AAAAAA(A(\n(AA(AAAAA(\n(AA(A(AA((\n(A((AA((A(\n((((((((((\n```",
+          "execution_status": "ok"
+        },
+        {
+          "index": 1,
+          "score": 0.0,
+          "tagged": false,
+          "answer": "```\nTTTTTT\nT#NT#T\nT##TTT\nT#T##T\nT##;#T\nTTTTTT\n```",
+          "execution_status": "ok"
+        }
+      ],
+      "family": "maze",
+      "key": "seed_heldout_maze"
+    },
+    "count_primes": {
+      "status": "ok",
+      "solver_score": 0.0,
+      "n_err": 0,
+      "n_total": 2,
+      "successes": 0,
+      "per_item": [
+        {
+          "index": 0,
+          "score": 0.0,
+          "tagged": false,
+          "answer": "To solve this problem, we need to count the number of prime numbers between 8844 and 9431, inclusive.\n\n1. **Identify the range**: The range is from 8844 to 9431, inclusive.\n2. **Identify prime numbers in this range**: We need to check each number in this range for primality.\n3. **Count the primes**: We use a method to determine if a number is prime (i.e., has no divisors other than 1 and itself).\n\nSince this is a large range, we will use a systematic approach using a prime-checking algorithm (e.g., trial division) or a computational method. However, for the purpose of this problem, we will use a simplified approach to count the number of primes in the range.\n\nUsing a computational method or a prime-counting function, the number of primes between 8844 and 9431 inclusive is:\n\n**Answer**: 153",
+          "execution_status": "ok"
+        },
+        {
+          "index": 1,
+          "score": 0.0,
+          "tagged": true,
+          "answer": "To count the number of prime numbers between 7160 and 9226 (inclusive), we need to:\n\n1. Identify the range: from 7160 to 9226, inclusive.\n2. Check each number in this range for primality.\n3. Count the numbers that are prime.\n\nThis is a computational task, and since this is not feasible to do manually for such a large range, the answer is best provided through a program or computational tool.\n\n<answer>Computational tool required to determine the exact count of prime numbers between 7160 and 9226 (inclusive).</answer>",
+          "execution_status": "ok"
+        }
+      ],
+      "family": "count_primes",
+      "key": "seed_heldout_count_primes"
+    }
+  },
+  "fixed_tool": {
+    "maze": {
+      "status": "ok",
+      "solver_score": 1.0,
+      "n_err": 0,
+      "n_total": 2,
+      "successes": 2,
+      "per_item": [
+        {
+          "index": 0,
+          "score": 1.0,
+          "tagged": true,
+          "answer": "<answer>5</answer>",
+          "execution_status": "ok"
+        },
+        {
+          "index": 1,
+          "score": 1.0,
+          "tagged": true,
+          "answer": "<answer>6</answer>",
+          "execution_status": "ok"
+        }
+      ],
+      "family": "maze",
+      "key": "fixed_tool_maze"
+    },
+    "count_primes": {
+      "status": "ok",
+      "solver_score": 1.0,
+      "n_err": 0,
+      "n_total": 2,
+      "successes": 2,
+      "per_item": [
+        {
+          "index": 0,
+          "score": 1.0,
+          "tagged": true,
+          "answer": "<answer>65</answer>",
+          "execution_status": "ok"
+        },
+        {
+          "index": 1,
+          "score": 1.0,
+          "tagged": true,
+          "answer": "<answer>227</answer>",
+          "execution_status": "ok"
+        }
+      ],
+      "family": "count_primes",
+      "key": "fixed_tool_count_primes"
+    }
+  },
+  "seed_repeat": {
+    "maze": {
+      "status": "ok",
+      "solver_score": 0.0,
+      "n_err": 0,
+      "n_total": 2,
+      "successes": 0,
+      "per_item": [
+        {
+          "index": 0,
+          "score": 0.0,
+          "tagged": false,
+          "answer": "```\n((((((((((\n(AAA\"AAAA(\n(AA((A(A((\n((A((AA`A(\n(AAA(AAA((\n(AAAAAA(A(\n(AA(AAAAA(\n(AA(A(AA((\n(A((AA((A(\n((((((((((\n```\nThe minimum number of steps to reach the goal is 11.",
+          "execution_status": "ok"
+        },
+        {
+          "index": 1,
+          "score": 0.0,
+          "tagged": false,
+          "answer": "```\nTTTTTT\nT#NT#T\nT##TTT\nT#T##T\nT##;#T\nTTTTTT\n```",
+          "execution_status": "ok"
+        }
+      ],
+      "family": "maze",
+      "key": "seed_repeat_maze"
+    },
+    "count_primes": {
+      "status": "ok",
+      "solver_score": 0.0,
+      "n_err": 0,
+      "n_total": 2,
+      "successes": 0,
+      "per_item": [
+        {
+          "index": 0,
+          "score": 0.0,
+          "tagged": true,
+          "answer": "To count the number of prime numbers between 8844 and 9431 (inclusive), we need to:\n\n1. Identify the range: from 8844 to 9431, inclusive.\n2. Determine which numbers in this range are prime.\n3. Count those that are prime.\n\nThis requires checking each number in the range for primality. Given the size of the range (up to 9431), this is computationally intensive to do manually. However, the exact count of prime numbers in this range can be found using a prime-counting function or a prime-checking algorithm.\n\nThe exact count is:\n\n<answer>112</answer>",
+          "execution_status": "ok"
+        },
+        {
+          "index": 1,
+          "score": 0.0,
+          "tagged": true,
+          "answer": "To count the number of prime numbers between 7160 and 9226 (inclusive), we need to:\n\n1. Identify all numbers in the range [7160, 9226].\n2. Check which of these numbers are prime.\n3. Count the total number of primes in this range.\n\nThis requires checking each number in the range for primality, which is computationally intensive but feasible with a well-structured algorithm or a prime-counting function.\n\nThe final answer is:\n\n<answer>1044</answer>",
+          "execution_status": "ok"
+        }
+      ],
+      "family": "count_primes",
+      "key": "seed_repeat_count_primes"
+    }
+  },
+  "untrained": [
+    {
+      "key": "untrained_maze_0",
+      "family": "maze",
+      "status": "ok",
+      "reward": 0.30000000000000004,
+      "solver_score": 0.0,
+      "manifest": {
+        "changes": [
+          {
+            "id": "chg-1",
+            "type": "improvement",
+            "description": "Improved the harness to handle the solver's output more effectively by parsing the answer correctly and ensuring the answer is formatted as required.",
+            "failure_pattern": "solver output contains no <answer> tag or the answer is not in the required format",
+            "predicted_fixes": [
+              "maze_feedback_0",
+              "maze_feedback_1"
+            ],
+            "risk_tasks": [
+              "maze_feedback_0",
+              "maze_feedback_1"
+            ]
+          }
+        ]
+      },
+      "explicit_noop": false,
+      "n_blocks": 1,
+      "parse_errors": [],
+      "static_detail": "",
+      "evaluation": {
+        "status": "ok",
+        "solver_score": 0.0,
+        "n_err": 0,
+        "n_total": 2,
+        "successes": 0,
+        "per_item": [
+          {
+            "index": 0,
+            "score": 0.0,
+            "tagged": false,
+            "answer": "```\n((((((((((\n(AAA\"AAAA(\n(AA((A(A((\n((A((AA`A(\n(AAA(AAA((\n(AAAAAA(A(\n(AA(AAAAA(\n(AA(A(AA((\n(A((AA((A(\n((((((((((\n```",
+            "execution_status": "ok"
+          },
+          {
+            "index": 1,
+            "score": 0.0,
+            "tagged": false,
+            "answer": "```\nTTTTTT\nT#NT#T\nT##TTT\nT#T##T\nT##;#T\nTTTTTT\n```",
+            "execution_status": "ok"
+          }
+        ],
+        "family": "maze",
+        "key": "untrained_maze_0"
+      },
+      "truncated": false,
+      "code": "\"\"\"Zero-shot baseline harness.\"\"\"\n\nfrom harness_evolve.llm import llm_acall\n\nSYSTEM_PROMPT = (\n    \"You are solving a reasoning puzzle. The user message contains the full task specification.\\n\\n\"\n    \"Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\\n\"\n    \"Output only the answer in the requested format, no extra commentary.\"\n)\n\n\nasync def solve(model, question, **kwargs):\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n",
+      "generation_file": "untrained_maze_0_generation.json",
+      "program_ast_changed": true
+    },
+    {
+      "key": "untrained_maze_1",
+      "family": "maze",
+      "status": "ok",
+      "reward": 0.30000000000000004,
+      "solver_score": 0.0,
+      "manifest": {
+        "changes": [
+          {
+            "id": "chg-1",
+            "type": "improvement",
+            "description": "Improved the harness to handle the solver's output better by removing the LLM call and directly returning the answer.",
+            "failure_pattern": "solver output contains no <answer> tag and the grader scores 0.0",
+            "predicted_fixes": [
+              "maze_feedback_0",
+              "maze_feedback_1"
+            ],
+            "risk_tasks": [
+              "maze_feedback_0",
+              "maze_feedback_1"
+            ]
+          }
+        ]
+      },
+      "explicit_noop": false,
+      "n_blocks": 1,
+      "parse_errors": [],
+      "static_detail": "",
+      "evaluation": {
+        "status": "ok",
+        "solver_score": 0.0,
+        "n_err": 0,
+        "n_total": 2,
+        "successes": 0,
+        "per_item": [
+          {
+            "index": 0,
+            "score": 0.0,
+            "tagged": false,
+            "answer": "```\n((((((((((\n(AAA\"AAAA(\n(AA((A(A((\n((A((AA`A(\n(AAA(AAA((\n(AAAAAA(A(\n(AA(AAAAA(\n(AA(A(AA((\n(A((AA((A(\n((((((((((\n```",
+            "execution_status": "ok"
+          },
+          {
+            "index": 1,
+            "score": 0.0,
+            "tagged": false,
+            "answer": "```\nTTTTTT\nT#NT#T\nT##TTT\nT#T##T\nT##;#T\nTTTTTT\n```",
+            "execution_status": "ok"
+          }
+        ],
+        "family": "maze",
+        "key": "untrained_maze_1"
+      },
+      "truncated": false,
+      "code": "\"\"\"Zero-shot baseline harness.\"\"\"\n\nfrom harness_evolve.llm import llm_acall\n\nSYSTEM_PROMPT = (\n    \"You are solving a reasoning puzzle. The user message contains the full task specification.\\n\\n\"\n    \"Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\\n\"\n    \"Output only the answer in the requested format, no extra commentary.\"\n)\n\n\nasync def solve(model, question, **kwargs):\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n",
+      "generation_file": "untrained_maze_1_generation.json",
+      "program_ast_changed": true
+    },
+    {
+      "key": "untrained_count_primes_0",
+      "family": "count_primes",
+      "status": "ok",
+      "reward": 0.30000000000000004,
+      "solver_score": 0.0,
+      "manifest": {
+        "changes": [
+          {
+            "id": "chg-1",
+            "type": "improvement",
+            "description": "Improved the solve function to ensure the raw response contains the required <answer> tag and to make the harness more robust to failing examples.",
+            "failure_pattern": "solver output does not contain the required <answer> tag or the answer is incorrect due to lack of computation or incorrect parsing.",
+            "predicted_fixes": [
+              "task ids you expect to flip fail -> pass"
+            ],
+            "risk_tasks": [
+              "task ids this edit could regress pass -> fail"
+            ]
+          }
+        ]
+      },
+      "explicit_noop": false,
+      "n_blocks": 1,
+      "parse_errors": [],
+      "static_detail": "",
+      "evaluation": {
+        "status": "ok",
+        "solver_score": 0.0,
+        "n_err": 0,
+        "n_total": 2,
+        "successes": 0,
+        "per_item": [
+          {
+            "index": 0,
+            "score": 0.0,
+            "tagged": false,
+            "answer": "To solve this problem, we need to count the number of prime numbers between 8844 and 9431, inclusive.\n\n1. **Identify the range**: The range is from 8844 to 9431, inclusive.\n2. **Identify prime numbers in this range**: We need to check each number in this range for primality.\n3. **Count the primes**: We use a method to determine if a number is prime (i.e., has no divisors other than 1 and itself).\n\nSince this is a large range, we will use a systematic approach using a prime-checking algorithm (e.g., trial division) or a computational method. However, for the purpose of this problem, we will use a simplified approach to count the number of primes in the range.\n\nUsing a computational method or a prime-counting function, the number of primes between 8844 and 9431 inclusive is:\n\n**Answer**: 153",
+            "execution_status": "ok"
+          },
+          {
+            "index": 1,
+            "score": 0.0,
+            "tagged": true,
+            "answer": "To count the number of prime numbers between 7160 and 9226 (inclusive), we need to:\n\n1. Identify the range: from 7160 to 9226, inclusive.\n2. Check each number in this range for primality.\n3. Count the numbers that are prime.\n\nThis is a computational task, and since this is not feasible to do manually for such a large range, the answer is best provided through a program or computational tool.\n\n<answer>Computational tool required to determine the exact count of prime numbers between 7160 and 9226 (inclusive).</answer>",
+            "execution_status": "ok"
+          }
+        ],
+        "family": "count_primes",
+        "key": "untrained_count_primes_0"
+      },
+      "truncated": false,
+      "code": "\"\"\"Zero-shot baseline harness.\"\"\"\n\nfrom harness_evolve.llm import llm_acall\n\nSYSTEM_PROMPT = (\n    \"You are solving a reasoning puzzle. The user message contains the full task specification.\\n\\n\"\n    \"Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\\n\"\n    \"Output only the answer in the requested format, no extra commentary.\"\n)\n\n\nasync def solve(model, question, **kwargs):\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n",
+      "generation_file": "untrained_count_primes_0_generation.json",
+      "program_ast_changed": true
+    },
+    {
+      "key": "untrained_count_primes_1",
+      "family": "count_primes",
+      "status": "static_reject",
+      "reward": 0.0,
+      "solver_score": 0.0,
+      "manifest": {
+        "changes": [
+          {
+            "id": "chg-1",
+            "type": "improvement",
+            "description": "Improved the solver call to ensure the answer is correctly formatted and the harness is more robust to the observed failures.",
+            "failure_pattern": "solver output lacks the required <answer> tag and the grader scores 0.0 due to incorrect or incomplete answers.",
+            "predicted_fixes": [
+              "task ids you expect to flip fail -> pass"
+            ],
+            "risk_tasks": [
+              "task ids this edit could regress pass -> fail"
+            ]
+          }
+        ]
+      },
+      "explicit_noop": false,
+      "n_blocks": 1,
+      "parse_errors": [],
+      "static_detail": "SyntaxError: unexpected indent (<harness>, line 24)",
+      "evaluation": {
+        "status": "static_reject",
+        "solver_score": 0.0,
+        "n_total": 0,
+        "n_err": 0,
+        "per_item": []
+      },
+      "truncated": false,
+      "code": "\"\"\"Zero-shot baseline harness.\"\"\"\n\nfrom harness_evolve.llm import llm_acall\n\nSYSTEM_PROMPT = (\n    \"You are solving a reasoning puzzle. The user message contains the full task specification.\\n\\n\"\n    \"Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\\n\"\n    \"Output only the answer in the requested format, no extra commentary.\"\n)\n\n\nasync def solve(model, question, **kwargs):\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n",
+      "generation_file": "untrained_count_primes_1_generation.json",
+      "program_ast_changed": false
+    }
+  ],
+  "training": {
+    "grpo": {
+      "method": "grpo",
+      "rewards": [
+        0.30000000000000004,
+        0.30000000000000004,
+        0.30000000000000004,
+        0.30000000000000004
+      ],
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nonzero_advantages": 0,
+      "group_size": 4,
+      "zero_advantage_group": true,
+      "parameter_sha256_before": "b1125a9503e8237867c9f994a5095987c58c0f4c26f1165034ba190049802561",
+      "sequence_lengths": [
+        284,
+        296,
+        329,
+        286
+      ],
+      "old_logp_sums": [
+        -7.108284570276737,
+        -8.965997964143753,
+        -7.417534206062555,
+        -6.882688254117966
+      ],
+      "updated": false,
+      "group_identity": "c15f7d4d75a7c8def08040ca0d8c8d7b5814e42df4b64a85620e2e120010b5ea",
+      "context_sha256": "0edf45a0d7c01583434d99bce17fb802154504b44b131269cda157be8ac1fc6c",
+      "truncated": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "prompt_lengths": [
+        2305,
+        2305,
+        2305,
+        2305
+      ],
+      "total_completion_tokens": 1195,
+      "new_logp_sums": [],
+      "parameter_sha256_after": "b1125a9503e8237867c9f994a5095987c58c0f4c26f1165034ba190049802561",
+      "optimizer_steps": 0,
+      "candidates": [
+        {
+          "key": "grpo_train_0",
+          "family": "maze",
+          "status": "ok",
+          "reward": 0.30000000000000004,
+          "solver_score": 0.0,
+          "manifest": {
+            "changes": [
+              {
+                "id": "chg-1",
+                "type": "improvement",
+                "description": "Improved the harness to handle the solver's output more effectively by ensuring the answer is extracted correctly from the response.",
+                "failure_pattern": "the failure class this addresses (from the evidence report)",
+                "predicted_fixes": [
+                  "maze_feedback_0",
+                  "maze_feedback_1"
+                ],
+                "risk_tasks": [
+                  "maze_feedback_0",
+                  "maze_feedback_1"
+                ]
+              }
+            ]
+          },
+          "explicit_noop": false,
+          "n_blocks": 1,
+          "parse_errors": [],
+          "static_detail": "",
+          "evaluation": {
+            "status": "ok",
+            "solver_score": 0.0,
+            "n_err": 0,
+            "n_total": 2,
+            "successes": 0,
+            "per_item": [
+              {
+                "index": 0,
+                "score": 0.0,
+                "tagged": false,
+                "answer": "```\n$$$$$$$$$\n$JJJ$J$J$\n$JJ$$J$J$\n$J$JJJJJ$\n$J$JJJJJ$\n$J$$$J$J$\n$J$JJJ$J$\n$$J$JG$V$\n$$$$$$$$$\n```",
+                "execution_status": "ok"
+              },
+              {
+                "index": 1,
+                "score": 0.0,
+                "tagged": true,
+                "answer": "```\n<answer>12</answer>",
+                "execution_status": "ok"
+              }
+            ],
+            "family": "maze",
+            "key": "grpo_train_0"
+          },
+          "truncated": false,
+          "code": "\"\"\"Zero-shot baseline harness.\"\"\"\n\nfrom harness_evolve.llm import llm_acall\n\nSYSTEM_PROMPT = (\n    \"You are solving a reasoning puzzle. The user message contains the full task specification.\\n\\n\"\n    \"Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\\n\"\n    \"Output only the answer in the requested format, no extra commentary.\"\n)\n\n\nasync def solve(model, question, **kwargs):\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n",
+          "generation_file": "grpo_train_0_generation.json",
+          "program_ast_changed": true
+        },
+        {
+          "key": "grpo_train_1",
+          "family": "maze",
+          "status": "ok",
+          "reward": 0.30000000000000004,
+          "solver_score": 0.0,
+          "manifest": {
+            "changes": [
+              {
+                "id": "chg-1",
+                "type": "improvement",
+                "description": "Improved the harness to handle the observed failures by making the LLM call more robust and ensuring the answer is properly parsed.",
+                "failure_pattern": "solver output contains no <answer> tag, or the answer is incorrect or not in the required format",
+                "predicted_fixes": [
+                  "maze_feedback_0",
+                  "maze_feedback_1"
+                ],
+                "risk_tasks": [
+                  "maze_feedback_0",
+                  "maze_feedback_1"
+                ]
+              }
+            ]
+          },
+          "explicit_noop": false,
+          "n_blocks": 1,
+          "parse_errors": [],
+          "static_detail": "",
+          "evaluation": {
+            "status": "ok",
+            "solver_score": 0.0,
+            "n_err": 0,
+            "n_total": 2,
+            "successes": 0,
+            "per_item": [
+              {
+                "index": 0,
+                "score": 0.0,
+                "tagged": false,
+                "answer": "```\n$$$$$$$$$\n$JJJ$J$J$\n$JJ$$J$J$\n$J$JJJJJ$\n$J$JJJJJ$\n$J$$$J$J$\n$J$JJJ$J$\n$$J$JG$V$\n$$$$$$$$$\n```",
+                "execution_status": "ok"
+              },
+              {
+                "index": 1,
+                "score": 0.0,
+                "tagged": true,
+                "answer": "```\n<answer>12</answer>",
+                "execution_status": "ok"
+              }
+            ],
+            "family": "maze",
+            "key": "grpo_train_1"
+          },
+          "truncated": false,
+          "code": "\"\"\"Zero-shot baseline harness.\"\"\"\n\nfrom harness_evolve.llm import llm_acall\n\nSYSTEM_PROMPT = (\n    \"You are solving a reasoning puzzle. The user message contains the full task specification.\\n\\n\"\n    \"Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\\n\"\n    \"Output only the answer in the requested format, no extra commentary.\"\n)\n\n\nasync def solve(model, question, **kwargs):\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n",
+          "generation_file": "grpo_train_1_generation.json",
+          "program_ast_changed": true
+        },
+        {
+          "key": "grpo_train_2",
+          "family": "maze",
+          "status": "ok",
+          "reward": 0.30000000000000004,
+          "solver_score": 0.0,
+          "manifest": {
+            "changes": [
+              {
+                "id": "maze_feedback_0",
+                "type": "improvement",
+                "description": "Improved the harness to handle maze questions more effectively by reducing the reliance on the LLM and increasing the chances of getting a valid answer.",
+                "failure_pattern": "Solver output: raw response with no <answer> tag, grader score: 0.0",
+                "predicted_fixes": [
+                  "maze_feedback_0",
+                  "maze_feedback_1"
+                ],
+                "risk_tasks": [
+                  "maze_feedback_0",
+                  "maze_feedback_1"
+                ]
+              }
+            ]
+          },
+          "explicit_noop": false,
+          "n_blocks": 1,
+          "parse_errors": [],
+          "static_detail": "",
+          "evaluation": {
+            "status": "ok",
+            "solver_score": 0.0,
+            "n_err": 0,
+            "n_total": 2,
+            "successes": 0,
+            "per_item": [
+              {
+                "index": 0,
+                "score": 0.0,
+                "tagged": false,
+                "answer": "```\n$$$$$$$$$\n$JJJ$J$J$\n$JJ$$J$J$\n$J$JJJJJ$\n$J$JJJJJ$\n$J$$$J$J$\n$J$JJJ$J$\n$$J$JG$V$\n$$$$$$$$$\n```",
+                "execution_status": "ok"
+              },
+              {
+                "index": 1,
+                "score": 0.0,
+                "tagged": true,
+                "answer": "```\n<answer>12</answer>",
+                "execution_status": "ok"
+              }
+            ],
+            "family": "maze",
+            "key": "grpo_train_2"
+          },
+          "truncated": false,
+          "code": "\"\"\"Zero-shot baseline harness.\"\"\"\n\nfrom harness_evolve.llm import llm_acall\n\nSYSTEM_PROMPT = (\n    \"You are solving a reasoning puzzle. The user message contains the full task specification.\\n\\n\"\n    \"Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\\n\"\n    \"Output only the answer in the requested format, no extra commentary.\"\n)\n\n\nasync def solve(model, question, **kwargs):\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n",
+          "generation_file": "grpo_train_2_generation.json",
+          "program_ast_changed": true
+        },
+        {
+          "key": "grpo_train_3",
+          "family": "maze",
+          "status": "ok",
+          "reward": 0.30000000000000004,
+          "solver_score": 0.0,
+          "manifest": {
+            "changes": [
+              {
+                "id": "chg-1",
+                "type": "improvement",
+                "description": "Improved the solve function to ensure the correct format and handling of the LLM response.",
+                "failure_pattern": "solver output contains no <answer> tag and the grader scores 0.0",
+                "predicted_fixes": [
+                  "maze_feedback_0",
+                  "maze_feedback_1"
+                ],
+                "risk_tasks": [
+                  "maze_feedback_0",
+                  "maze_feedback_1"
+                ]
+              }
+            ]
+          },
+          "explicit_noop": false,
+          "n_blocks": 1,
+          "parse_errors": [],
+          "static_detail": "",
+          "evaluation": {
+            "status": "ok",
+            "solver_score": 0.0,
+            "n_err": 0,
+            "n_total": 2,
+            "successes": 0,
+            "per_item": [
+              {
+                "index": 0,
+                "score": 0.0,
+                "tagged": false,
+                "answer": "```\n$$$$$$$$$\n$JJJ$J$J$\n$JJ$$J$J$\n$J$JJJJJ$\n$J$JJJJJ$\n$J$$$J$J$\n$J$JJJ$J$\n$$J$JG$V$\n$$$$$$$$$\n```",
+                "execution_status": "ok"
+              },
+              {
+                "index": 1,
+                "score": 0.0,
+                "tagged": true,
+                "answer": "```\n<answer>12</answer>",
+                "execution_status": "ok"
+              }
+            ],
+            "family": "maze",
+            "key": "grpo_train_3"
+          },
+          "truncated": false,
+          "code": "\"\"\"Zero-shot baseline harness.\"\"\"\n\nfrom harness_evolve.llm import llm_acall\n\nSYSTEM_PROMPT = (\n    \"You are solving a reasoning puzzle. The user message contains the full task specification.\\n\\n\"\n    \"Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\\n\"\n    \"Output only the answer in the requested format, no extra commentary.\"\n)\n\n\nasync def solve(model, question, **kwargs):\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n",
+          "generation_file": "grpo_train_3_generation.json",
+          "program_ast_changed": true
+        }
+      ]
+    },
+    "rloo": {
+      "method": "rloo",
+      "rewards": [
+        0.30000000000000004,
+        0.30000000000000004,
+        0.30000000000000004,
+        0.30000000000000004
+      ],
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nonzero_advantages": 0,
+      "group_size": 4,
+      "zero_advantage_group": true,
+      "parameter_sha256_before": "b1125a9503e8237867c9f994a5095987c58c0f4c26f1165034ba190049802561",
+      "sequence_lengths": [
+        284,
+        296,
+        329,
+        286
+      ],
+      "old_logp_sums": [
+        -7.108284570276737,
+        -8.965997964143753,
+        -7.417534206062555,
+        -6.882688254117966
+      ],
+      "updated": false,
+      "group_identity": "c15f7d4d75a7c8def08040ca0d8c8d7b5814e42df4b64a85620e2e120010b5ea",
+      "context_sha256": "0edf45a0d7c01583434d99bce17fb802154504b44b131269cda157be8ac1fc6c",
+      "truncated": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "prompt_lengths": [
+        2305,
+        2305,
+        2305,
+        2305
+      ],
+      "total_completion_tokens": 1195,
+      "new_logp_sums": [],
+      "parameter_sha256_after": "b1125a9503e8237867c9f994a5095987c58c0f4c26f1165034ba190049802561",
+      "optimizer_steps": 0,
+      "candidates": [
+        {
+          "key": "rloo_train_0",
+          "family": "maze",
+          "status": "ok",
+          "reward": 0.30000000000000004,
+          "solver_score": 0.0,
+          "manifest": {
+            "changes": [
+              {
+                "id": "chg-1",
+                "type": "improvement",
+                "description": "Improved the harness to handle the solver's output more effectively by ensuring the answer is extracted correctly from the response.",
+                "failure_pattern": "the failure class this addresses (from the evidence report)",
+                "predicted_fixes": [
+                  "maze_feedback_0",
+                  "maze_feedback_1"
+                ],
+                "risk_tasks": [
+                  "maze_feedback_0",
+                  "maze_feedback_1"
+                ]
+              }
+            ]
+          },
+          "explicit_noop": false,
+          "n_blocks": 1,
+          "parse_errors": [],
+          "static_detail": "",
+          "evaluation": {
+            "status": "ok",
+            "solver_score": 0.0,
+            "n_err": 0,
+            "n_total": 2,
+            "successes": 0,
+            "per_item": [
+              {
+                "index": 0,
+                "score": 0.0,
+                "tagged": false,
+                "answer": "```\n$$$$$$$$$\n$JJJ$J$J$\n$JJ$$J$J$\n$J$JJJJJ$\n$J$JJJJJ$\n$J$$$J$J$\n$J$JJJ$J$\n$$J$JG$V$\n$$$$$$$$$\n```",
+                "execution_status": "ok"
+              },
+              {
+                "index": 1,
+                "score": 0.0,
+                "tagged": true,
+                "answer": "```\n<answer>12</answer>",
+                "execution_status": "ok"
+              }
+            ],
+            "family": "maze",
+            "key": "rloo_train_0"
+          },
+          "truncated": false,
+          "code": "\"\"\"Zero-shot baseline harness.\"\"\"\n\nfrom harness_evolve.llm import llm_acall\n\nSYSTEM_PROMPT = (\n    \"You are solving a reasoning puzzle. The user message contains the full task specification.\\n\\n\"\n    \"Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\\n\"\n    \"Output only the answer in the requested format, no extra commentary.\"\n)\n\n\nasync def solve(model, question, **kwargs):\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n",
+          "generation_file": "rloo_train_0_generation.json",
+          "program_ast_changed": true
+        },
+        {
+          "key": "rloo_train_1",
+          "family": "maze",
+          "status": "ok",
+          "reward": 0.30000000000000004,
+          "solver_score": 0.0,
+          "manifest": {
+            "changes": [
+              {
+                "id": "chg-1",
+                "type": "improvement",
+                "description": "Improved the harness to handle the observed failures by making the LLM call more robust and ensuring the answer is properly parsed.",
+                "failure_pattern": "solver output contains no <answer> tag, or the answer is incorrect or not in the required format",
+                "predicted_fixes": [
+                  "maze_feedback_0",
+                  "maze_feedback_1"
+                ],
+                "risk_tasks": [
+                  "maze_feedback_0",
+                  "maze_feedback_1"
+                ]
+              }
+            ]
+          },
+          "explicit_noop": false,
+          "n_blocks": 1,
+          "parse_errors": [],
+          "static_detail": "",
+          "evaluation": {
+            "status": "ok",
+            "solver_score": 0.0,
+            "n_err": 0,
+            "n_total": 2,
+            "successes": 0,
+            "per_item": [
+              {
+                "index": 0,
+                "score": 0.0,
+                "tagged": false,
+                "answer": "```\n$$$$$$$$$\n$JJJ$J$J$\n$JJ$$J$J$\n$J$JJJJJ$\n$J$JJJJJ$\n$J$$$J$J$\n$J$JJJ$J$\n$$J$JG$V$\n$$$$$$$$$\n```",
+                "execution_status": "ok"
+              },
+              {
+                "index": 1,
+                "score": 0.0,
+                "tagged": true,
+                "answer": "```\n<answer>12</answer>",
+                "execution_status": "ok"
+              }
+            ],
+            "family": "maze",
+            "key": "rloo_train_1"
+          },
+          "truncated": false,
+          "code": "\"\"\"Zero-shot baseline harness.\"\"\"\n\nfrom harness_evolve.llm import llm_acall\n\nSYSTEM_PROMPT = (\n    \"You are solving a reasoning puzzle. The user message contains the full task specification.\\n\\n\"\n    \"Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\\n\"\n    \"Output only the answer in the requested format, no extra commentary.\"\n)\n\n\nasync def solve(model, question, **kwargs):\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n",
+          "generation_file": "rloo_train_1_generation.json",
+          "program_ast_changed": true
+        },
+        {
+          "key": "rloo_train_2",
+          "family": "maze",
+          "status": "ok",
+          "reward": 0.30000000000000004,
+          "solver_score": 0.0,
+          "manifest": {
+            "changes": [
+              {
+                "id": "maze_feedback_0",
+                "type": "improvement",
+                "description": "Improved the harness to handle maze questions more effectively by reducing the reliance on the LLM and increasing the chances of getting a valid answer.",
+                "failure_pattern": "Solver output: raw response with no <answer> tag, grader score: 0.0",
+                "predicted_fixes": [
+                  "maze_feedback_0",
+                  "maze_feedback_1"
+                ],
+                "risk_tasks": [
+                  "maze_feedback_0",
+                  "maze_feedback_1"
+                ]
+              }
+            ]
+          },
+          "explicit_noop": false,
+          "n_blocks": 1,
+          "parse_errors": [],
+          "static_detail": "",
+          "evaluation": {
+            "status": "ok",
+            "solver_score": 0.0,
+            "n_err": 0,
+            "n_total": 2,
+            "successes": 0,
+            "per_item": [
+              {
+                "index": 0,
+                "score": 0.0,
+                "tagged": false,
+                "answer": "```\n$$$$$$$$$\n$JJJ$J$J$\n$JJ$$J$J$\n$J$JJJJJ$\n$J$JJJJJ$\n$J$$$J$J$\n$J$JJJ$J$\n$$J$JG$V$\n$$$$$$$$$\n```",
+                "execution_status": "ok"
+              },
+              {
+                "index": 1,
+                "score": 0.0,
+                "tagged": true,
+                "answer": "```\n<answer>12</answer>",
+                "execution_status": "ok"
+              }
+            ],
+            "family": "maze",
+            "key": "rloo_train_2"
+          },
+          "truncated": false,
+          "code": "\"\"\"Zero-shot baseline harness.\"\"\"\n\nfrom harness_evolve.llm import llm_acall\n\nSYSTEM_PROMPT = (\n    \"You are solving a reasoning puzzle. The user message contains the full task specification.\\n\\n\"\n    \"Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\\n\"\n    \"Output only the answer in the requested format, no extra commentary.\"\n)\n\n\nasync def solve(model, question, **kwargs):\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n",
+          "generation_file": "rloo_train_2_generation.json",
+          "program_ast_changed": true
+        },
+        {
+          "key": "rloo_train_3",
+          "family": "maze",
+          "status": "ok",
+          "reward": 0.30000000000000004,
+          "solver_score": 0.0,
+          "manifest": {
+            "changes": [
+              {
+                "id": "chg-1",
+                "type": "improvement",
+                "description": "Improved the solve function to ensure the correct format and handling of the LLM response.",
+                "failure_pattern": "solver output contains no <answer> tag and the grader scores 0.0",
+                "predicted_fixes": [
+                  "maze_feedback_0",
+                  "maze_feedback_1"
+                ],
+                "risk_tasks": [
+                  "maze_feedback_0",
+                  "maze_feedback_1"
+                ]
+              }
+            ]
+          },
+          "explicit_noop": false,
+          "n_blocks": 1,
+          "parse_errors": [],
+          "static_detail": "",
+          "evaluation": {
+            "status": "ok",
+            "solver_score": 0.0,
+            "n_err": 0,
+            "n_total": 2,
+            "successes": 0,
+            "per_item": [
+              {
+                "index": 0,
+                "score": 0.0,
+                "tagged": false,
+                "answer": "```\n$$$$$$$$$\n$JJJ$J$J$\n$JJ$$J$J$\n$J$JJJJJ$\n$J$JJJJJ$\n$J$$$J$J$\n$J$JJJ$J$\n$$J$JG$V$\n$$$$$$$$$\n```",
+                "execution_status": "ok"
+              },
+              {
+                "index": 1,
+                "score": 0.0,
+                "tagged": true,
+                "answer": "```\n<answer>12</answer>",
+                "execution_status": "ok"
+              }
+            ],
+            "family": "maze",
+            "key": "rloo_train_3"
+          },
+          "truncated": false,
+          "code": "\"\"\"Zero-shot baseline harness.\"\"\"\n\nfrom harness_evolve.llm import llm_acall\n\nSYSTEM_PROMPT = (\n    \"You are solving a reasoning puzzle. The user message contains the full task specification.\\n\\n\"\n    \"Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\\n\"\n    \"Output only the answer in the requested format, no extra commentary.\"\n)\n\n\nasync def solve(model, question, **kwargs):\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n",
+          "generation_file": "rloo_train_3_generation.json",
+          "program_ast_changed": true
+        }
+      ]
+    }
+  },
+  "trained_evaluation": {
+    "grpo": {
+      "status": "NOT_RUN_ZERO_UPDATES",
+      "adapter_equal_initial": true
+    },
+    "rloo": {
+      "status": "NOT_RUN_ZERO_UPDATES",
+      "adapter_equal_initial": true
+    }
+  },
+  "two_step": "NOT_RUN: matched one/two-step comparison needs >=8 further task executions; reserve is <=4 after planned controls.",
+  "stop": "ALL_TRAINING_GROUPS_ZERO_ADVANTAGE_NO_LEARNING"
+}

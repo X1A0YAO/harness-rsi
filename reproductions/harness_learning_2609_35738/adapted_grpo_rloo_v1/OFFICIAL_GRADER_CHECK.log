@@ -1,0 +1,7 @@
+grader tree  /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym
+imported     /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/vendor/reasoning-gym/reasoning_gym
+graders_sha  stamped f953b6aa3fcc3a63   this tree f953b6aa3fcc3a63
+  match
+[skip] exploit canary: eval_suite/canonical/dev/reasoning_gym/propositional_logic.jsonl is part of the data release
+
+GRADERS OK

@@ -1,0 +1,158 @@
+{
+  "scope": "post-hoc direct-dead-code and saved trace audit; no full program equivalence theorem",
+  "candidates": [
+    {
+      "key": "grpo_train_0",
+      "family": "maze",
+      "status": "ok",
+      "code_exists": true,
+      "raw_ast_changed": true,
+      "reachable_ast_equal_parent": true,
+      "direct_dead_code_removed": true
+    },
+    {
+      "key": "grpo_train_1",
+      "family": "maze",
+      "status": "ok",
+      "code_exists": true,
+      "raw_ast_changed": true,
+      "reachable_ast_equal_parent": true,
+      "direct_dead_code_removed": true
+    },
+    {
+      "key": "grpo_train_2",
+      "family": "maze",
+      "status": "ok",
+      "code_exists": true,
+      "raw_ast_changed": true,
+      "reachable_ast_equal_parent": true,
+      "direct_dead_code_removed": true
+    },
+    {
+      "key": "grpo_train_3",
+      "family": "maze",
+      "status": "ok",
+      "code_exists": true,
+      "raw_ast_changed": true,
+      "reachable_ast_equal_parent": true,
+      "direct_dead_code_removed": true
+    },
+    {
+      "key": "rloo_train_0",
+      "family": "maze",
+      "status": "ok",
+      "code_exists": true,
+      "raw_ast_changed": true,
+      "reachable_ast_equal_parent": true,
+      "direct_dead_code_removed": true
+    },
+    {
+      "key": "rloo_train_1",
+      "family": "maze",
+      "status": "ok",
+      "code_exists": true,
+      "raw_ast_changed": true,
+      "reachable_ast_equal_parent": true,
+      "direct_dead_code_removed": true
+    },
+    {
+      "key": "rloo_train_2",
+      "family": "maze",
+      "status": "ok",
+      "code_exists": true,
+      "raw_ast_changed": true,
+      "reachable_ast_equal_parent": true,
+      "direct_dead_code_removed": true
+    },
+    {
+      "key": "rloo_train_3",
+      "family": "maze",
+      "status": "ok",
+      "code_exists": true,
+      "raw_ast_changed": true,
+      "reachable_ast_equal_parent": true,
+      "direct_dead_code_removed": true
+    },
+    {
+      "key": "untrained_count_primes_0",
+      "family": "count_primes",
+      "status": "ok",
+      "code_exists": true,
+      "raw_ast_changed": true,
+      "reachable_ast_equal_parent": true,
+      "direct_dead_code_removed": true,
+      "observed_paired_trace_checks": [
+        {
+          "question_equal": true,
+          "Solver_requests_equal": true,
+          "answer_equal": true
+        },
+        {
+          "question_equal": true,
+          "Solver_requests_equal": true,
+          "answer_equal": true
+        }
+      ]
+    },
+    {
+      "key": "untrained_count_primes_1",
+      "family": "count_primes",
+      "status": "static_reject",
+      "code_exists": true,
+      "syntax_error": true
+    },
+    {
+      "key": "untrained_maze_0",
+      "family": "maze",
+      "status": "ok",
+      "code_exists": true,
+      "raw_ast_changed": true,
+      "reachable_ast_equal_parent": true,
+      "direct_dead_code_removed": true,
+      "observed_paired_trace_checks": [
+        {
+          "question_equal": true,
+          "Solver_requests_equal": true,
+          "answer_equal": true
+        },
+        {
+          "question_equal": true,
+          "Solver_requests_equal": true,
+          "answer_equal": true
+        }
+      ]
+    },
+    {
+      "key": "untrained_maze_1",
+      "family": "maze",
+      "status": "ok",
+      "code_exists": true,
+      "raw_ast_changed": true,
+      "reachable_ast_equal_parent": true,
+      "direct_dead_code_removed": true,
+      "observed_paired_trace_checks": [
+        {
+          "question_equal": true,
+          "Solver_requests_equal": true,
+          "answer_equal": true
+        },
+        {
+          "question_equal": true,
+          "Solver_requests_equal": true,
+          "answer_equal": true
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "total": 12,
+    "runnable": 11,
+    "runnable_reachable_ast_equal_parent": 11,
+    "runnable_direct_dead_code_removed": 11
+  },
+  "additional_model_loads": 0,
+  "additional_model_requests": 0,
+  "additional_updates": 0,
+  "raw_program_ast_changed_field_preserved": true,
+  "original_rewards_preserved": true
+}

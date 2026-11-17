@@ -1,0 +1,17 @@
+warning: The `--native-tls` flag is deprecated and will be removed in a future release. Use `--system-certs` instead.
+Using Python 3.10.22 environment at: /home/lxy/harness-learning-adapted-v1-py310-uv-env
+Resolved 48 packages in 53.06s
+   Building pycosat==0.6.6
+   Building cellpylib==2.4.0
+   Building zss==1.2.0
+      Built zss==1.2.0
+      Built cellpylib==2.4.0
+Downloading pydantic-core (2.2MiB)
+      Built pycosat==0.6.6
+Downloading matplotlib (8.4MiB)
+Downloading pygments (1.2MiB)
+Downloading pyfiglet (1.0MiB)
+error: Failed to download `bfi==1.0.4`
+  cause: Failed to extract archive: bfi-1.0.4-py3-none-any.whl
+  cause: I/O operation failed during extraction
+  cause: Failed to download distribution due to network timeout. Try increasing UV_HTTP_TIMEOUT (current value: 15s).

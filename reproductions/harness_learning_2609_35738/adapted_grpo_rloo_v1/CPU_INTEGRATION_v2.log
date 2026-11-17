@@ -1,0 +1,46 @@
+.........................................................F               [100%]
+=================================== FAILURES ===================================
+_______ test_real_experiment_orchestration_mocked_generation_zero_update _______
+
+tmp_path = PosixPath('/tmp/pytest-of-lxy/pytest-0/test_real_experiment_orchestra0')
+
+    def test_real_experiment_orchestration_mocked_generation_zero_update(tmp_path):
+        """Execute the REAL run() flow with explicit CPU generation doubles, no model evidence."""
+        import torch
+        from transformers import Qwen3Config,Qwen3ForCausalLM
+        from peft import LoraConfig,get_peft_model
+        from roles import Roles,parameter_hash,policy_context
+        from experiment import run
+        class ScriptedCPU(MockEngine):
+            def __init__(self):
+                super().__init__('<answer>INCORRECT</answer>');self.torch=torch
+                self.model=get_peft_model(Qwen3ForCausalLM(Qwen3Config(vocab_size=16,hidden_size=16,intermediate_size=32,num_hidden_layers=1,num_attention_heads=2,num_key_value_heads=1,head_dim=8,attention_dropout=0.)),LoraConfig(r=2,lora_alpha=4,target_modules=['q_proj','v_proj'],task_type='CAUSAL_LM'))
+                self.roles=Roles(torch,self.model);self.params=self.roles.params
+                self.initial=[p.detach().clone() for p in self.params];self.context_sha=policy_context(torch,self.model)
+                self.count={k:0 for k in ('updates','task_executions','proposer_requests','solver_requests','teacher_forwards','backwards')}
+            def add(self,key):self.count[key]+=1
+            def task(self,key):self.add('task_executions');super().task(key)
+            def solver(self,*args,**kwargs):self.add('solver_requests');return super().solver(*args,**kwargs)
+            def adapter_sha(self):return parameter_hash(torch,self.model,True)
+            def reset(self):
+                with torch.no_grad():
+                    for p,x in zip(self.params,self.initial):p.copy_(x)
+            def optimizer(self):return torch.optim.AdamW(self.params,lr=1e-6,weight_decay=0)
+            def generate(self,prompt,role,seed,key):
+                assert role=='proposer';self.add('proposer_requests')
+                # Scripted policy is a deterministic singleton; it is not the tiny LM distribution.
+                return {'text':PATCH,'prompt_ids':[1],'completion_ids':[2],'supports':[[2]],'old_logps':[0.],
+                        'truncated':False,'parameter_sha256':self.adapter_sha(),'policy_context_sha256':self.context_sha}
+        engine=ScriptedCPU();before=engine.adapter_sha();result=run(engine,tmp_path)
+        assert result['stop']=='ALL_TRAINING_GROUPS_ZERO_ADVANTAGE_NO_LEARNING'
+>       assert result['training']['grpo']['rewards']==result['training']['rloo']['rewards']==[.3]*4
+E       assert [0.3000000000...0000000000004] == [0.3, 0.3, 0.3, 0.3]
+E         
+E         At index 0 diff: 0.30000000000000004 != 0.3
+E         Use -v to get more diff
+
+reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/test_integration.py:147: AssertionError
+- generated xml file: /mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_JUNIT_v2.xml -
+=========================== short test summary info ============================
+FAILED reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/test_integration.py::test_real_experiment_orchestration_mocked_generation_zero_update
+1 failed, 57 passed in 100.37s (0:01:40)

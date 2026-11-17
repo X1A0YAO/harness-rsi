@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "model_loads": 1,
+    "proposer_requests": 12,
+    "solver_requests": 34,
+    "task_executions": 38,
+    "new_tokens": 5893,
+    "teacher_forwards": 0,
+    "backwards": 0,
+    "updates": 0,
+    "root_forwards": 5893
+  },
+  "base_sha256_before": "65cc9e357425988a77be883e102f1a55b6379b38767d91dacde55171822a1ff6",
+  "base_sha256_after": "65cc9e357425988a77be883e102f1a55b6379b38767d91dacde55171822a1ff6",
+  "no_parameters_trainable_outside_role": true,
+  "GPU_max_allocated": 1786712576
+}

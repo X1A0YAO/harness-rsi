@@ -1,0 +1,876 @@
+{
+  "files": [
+    {
+      "path": "reproductions/harness_learning_2609_35738/REPRODUCTION_AUDIT.md",
+      "bytes": 4977,
+      "sha256": "886bbdc8cd8d03fcc1200a7dc26b048d758273ffd039185b645805a7a6c19253",
+      "git_sha": "6c69cdc96f1b42900e08777f4744837bfd820a67"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/STATUS_20261117.md",
+      "bytes": 709,
+      "sha256": "a27bfab0de94e38f295711bb12643ba13d2e3ac75a9ac08885f74f5654763228",
+      "git_sha": "9c593e16449b0e01f63adfdf0be6e07241df66bb"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/BOOTSTRAP.json",
+      "bytes": 4171,
+      "sha256": "d318e181a2e66ad3bf01a22da7ca3e8de07a50b653e9982c333d8cf67baf916a",
+      "git_sha": "355a7c4902f7c7b3d3214daeaa5853f134a71fd9"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/BOOTSTRAP.log",
+      "bytes": 13690,
+      "sha256": "b8991dfe9fe7b533d5f281f8fe25b5f6a8d41da19562c980533ac6c1236b848a",
+      "git_sha": "d6239f2c084f537947f98e84bce65bea4c20bcd4"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CHECKPOINT_MANIFEST.json",
+      "bytes": 871,
+      "sha256": "860dfbfd43174fd2c37caeff2caf31e20c7e8073cfa8701be02248fde9251b41",
+      "git_sha": "9e2c720a9eb548fa9220f176a3ebc6a27b6f9ebb"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CONFIG.json",
+      "bytes": 1912,
+      "sha256": "0e1cfa0337baf73a912ce2086e5254ff6559660ac94bee52127c8bfae4825c00",
+      "git_sha": "a64659805079553ac80c2461742dd6ecf66135ce"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/COSTS.json",
+      "bytes": 863,
+      "sha256": "0baa440d3e3d05d48508e0db668459c40a13ee4dad5559480f284d6536825731",
+      "git_sha": "d693fba92a2c38e61acda46f94fb07c5e8acf2e4"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_EOS_RESULTS.json",
+      "bytes": 262,
+      "sha256": "12339668d03faa9ad6282a6de1b549c34012c38897f6ad06657abd15e63f2176",
+      "git_sha": "72635714f05b225965af830a7313e45bed577611"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_INTEGRATION.log",
+      "bytes": 1525,
+      "sha256": "3b8be6d2ee8d09a4b0b0390b3384c8ee4c543decb95e397444b3d41a89e49f32",
+      "git_sha": "6fd17df76a41d407281f2cb5f7acd5a4b76c11cc"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_INTEGRATION_RESULTS.json",
+      "bytes": 59842,
+      "sha256": "818d5f1190095e0e4e102bb99dcfcb5902c4ff7f1cdcca2c094271457d73032e",
+      "git_sha": "312cda2a1999307a2aa48570a97ed9ce360bde2a"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_INTEGRATION_RESULTS_v2.json",
+      "bytes": 60325,
+      "sha256": "40f093dc9958d61683c6c6ea8bedb7ac3d7805da24f427f1ff0d3f8165e52aab",
+      "git_sha": "c93c783113cdc8341d03a322ab87d086456bf3ad"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_INTEGRATION_failed_v1.log",
+      "bytes": 1525,
+      "sha256": "3b8be6d2ee8d09a4b0b0390b3384c8ee4c543decb95e397444b3d41a89e49f32",
+      "git_sha": "6fd17df76a41d407281f2cb5f7acd5a4b76c11cc"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_INTEGRATION_v2.log",
+      "bytes": 3488,
+      "sha256": "1193797bd32d4caf3ecee3c0251cbf6eb6a4d66bb0e5635f1a494242a1086012",
+      "git_sha": "6147ccd9c3ea685a1ef3a1a0b92c8621c9b90486"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_JUNIT.xml",
+      "bytes": 16417,
+      "sha256": "692c5d1533923834254b7872aad122148417c1477e7d316fc68ebb79e58817c5",
+      "git_sha": "be002be1dd225819542a1694985971c56ca8419c"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_JUNIT_failed_v1.xml",
+      "bytes": 16417,
+      "sha256": "692c5d1533923834254b7872aad122148417c1477e7d316fc68ebb79e58817c5",
+      "git_sha": "be002be1dd225819542a1694985971c56ca8419c"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_JUNIT_runtime.xml",
+      "bytes": 577,
+      "sha256": "f54556484f7ed9a38e7cb32ff7c3659fa6cb9665f93a2e21f319932e8692cf37",
+      "git_sha": "467ae8fed38d9bf700e2a9421cea9ef071930537"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_JUNIT_targeted_v3.xml",
+      "bytes": 414,
+      "sha256": "1381f1307dd88c1fd29c0691ea89042db392c92b2eccae86aa8d87878614f5c5",
+      "git_sha": "eb3ea3efe8e06d3a9b477cc4d3cce9d379527986"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_JUNIT_v2.xml",
+      "bytes": 18534,
+      "sha256": "195f4d766268db0febb77c011b9947653217c391d9bd7955dcb16e94b7f60c67",
+      "git_sha": "d892db8c59b691c719286a8e31eaa07061ab6241"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_NUMERICAL.log",
+      "bytes": 2125,
+      "sha256": "c5984c9fd00e50a675207b98cef4574958aca1b4b3d82d578bc7955de94f0a4b",
+      "git_sha": "4694ab786d4dbde6c58f83c6fe952b4092bd5f58"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_NUMERICAL_RESULTS.json",
+      "bytes": 300,
+      "sha256": "78f844da133cee6b5a58e6608276d59684860bf8eb8a1270f25e3776b088f7a4",
+      "git_sha": "08bb177adf3cc13303023db331deb22aeaaa4299"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_NUMERICAL_RESULTS_failed_v1.json",
+      "bytes": 300,
+      "sha256": "78f844da133cee6b5a58e6608276d59684860bf8eb8a1270f25e3776b088f7a4",
+      "git_sha": "08bb177adf3cc13303023db331deb22aeaaa4299"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_NUMERICAL_RESULTS_v2.json",
+      "bytes": 297,
+      "sha256": "69c581acd5874d2d9dc698359fa1da8cfcace41743859d140955f76a62060f77",
+      "git_sha": "fe54e201e062859d0a2144c13cf66aa26aac8916"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_NUMERICAL_failed_v1.log",
+      "bytes": 2125,
+      "sha256": "c5984c9fd00e50a675207b98cef4574958aca1b4b3d82d578bc7955de94f0a4b",
+      "git_sha": "4694ab786d4dbde6c58f83c6fe952b4092bd5f58"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_NUMERICAL_v2.log",
+      "bytes": 373,
+      "sha256": "d52e5e7c6747f331fe081ff09c3c284b57185b6bef5f3b1c4d45b4f6da1149e6",
+      "git_sha": "287418aedc7feae83405bd40ea1ebf8a287732ac"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_PREPARATION_FAILURES.md",
+      "bytes": 2769,
+      "sha256": "ef4890319a857433692abdab5cde8669138e3a165c589b03d380c69ed363385c",
+      "git_sha": "5b757ab3c6bea919d762a3bf43592e6fa85a0343"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_RUNTIME_SURFACE.log",
+      "bytes": 242,
+      "sha256": "5c20753af7e53260ac6600cae8bd570a67a3e071c7e7f235845fc82857642fe5",
+      "git_sha": "33dca74b048505e8bb5253f808f7770b052c7977"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CPU_TARGETED_v3.log",
+      "bytes": 246,
+      "sha256": "50f98a1b0cc4e9c3733183fc99bccf3f01ed061c105c12e82305e4220a2e77e8",
+      "git_sha": "c46160193b4ccb0e641ae6d383b8f14318f98361"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/DATA.json",
+      "bytes": 29051,
+      "sha256": "386977f55c6780afdff5af6af52330478eeb72d5bd0f51f052e6382bff0808c2",
+      "git_sha": "15cb9deb63a1d925a26b158655186b2d45c87cf6"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/DEPENDENCIES.log",
+      "bytes": 294,
+      "sha256": "917593d029dcf538434998318cb738f19a478cc1a774777eaf92522f6abe9c28",
+      "git_sha": "d262bec09e6e3144b0289491e4f2f0d3b86329d2"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/DEPENDENCIES_NATIVE_TLS.log",
+      "bytes": 790,
+      "sha256": "09d523fd23ea07d4edee1b5ee6f69b03e5f3b295c691fcae1ab8af22629bfc4c",
+      "git_sha": "a452fd868320eee02fcc4d61545e4fc9b257b7c4"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/EXPERIMENT_RLOO_REPORT.md",
+      "bytes": 11707,
+      "sha256": "387aef7f7663e926f7393b48e3032aa48c9ef4bca8b48101aa195cd89a860dea",
+      "git_sha": "20cbb695dd0e7886ac7877a215869a687841b26d"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/FORENSIC_CPU.log",
+      "bytes": 1572,
+      "sha256": "c185bbe1733b5bcf53f8f1c3e0b051dafb18e1cbf355a3fa12a35a11ebcf3ca6",
+      "git_sha": "7cb900f69d0c5e0bb6a35f335eda9455ba95f04d"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/FORENSIC_RESULTS.json",
+      "bytes": 8639,
+      "sha256": "ab38fb43435105f1469558e019eb4eaaf4ed5ad1846b97a57f6c5be9bc6c9168",
+      "git_sha": "a61cb015b06058486a5536ae3af8b38c28437062"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/GLM_ASSISTANCE.json",
+      "bytes": 1419,
+      "sha256": "9163613622f243c6719e9786fdf4c53283b4423015a2147cdd26a989404fdc8d",
+      "git_sha": "9ed3e084c12929ae99725735770441d8692f7cac"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/GLM_REVIEW_INPUTS.json",
+      "bytes": 13727,
+      "sha256": "07081b7f8ab5148cf8bed9e39e93ac0b9cd85b21e00c5215a8df36dc1afe42d5",
+      "git_sha": "bd4ff55a3d816937639947babfad14d63398dfeb"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/GPU_EXECUTION_LATCH.json",
+      "bytes": 102,
+      "sha256": "e3bc7e7adf1bda2e5da27d50379dd9f8ad3ec3c0e39ee7b0f2e651ba41d6301b",
+      "git_sha": "17ae948ff601c475ba8c060155dc44263631794c"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/IMPLEMENTATION.json",
+      "bytes": 58244,
+      "sha256": "1524851593e750951fc9d8804acb1758467af7bc14d42d6600cdb00657fbc91a",
+      "git_sha": "5d3ee82e53cdfe56f468e788d3ada28f06cd7aa4"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/IMPLEMENTATION_pre_eos_fix.json",
+      "bytes": 58244,
+      "sha256": "1524851593e750951fc9d8804acb1758467af7bc14d42d6600cdb00657fbc91a",
+      "git_sha": "5d3ee82e53cdfe56f468e788d3ada28f06cd7aa4"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/IMPLEMENTATION_v2.json",
+      "bytes": 58434,
+      "sha256": "2c8f927e57dc3380289cb2f8a519396a97bdd0228699c4ae3a97f8e89631ae7f",
+      "git_sha": "18cd3b58e82ca1836d00262101478356d6f0aba1"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/MODEL_SPEC.json",
+      "bytes": 1916,
+      "sha256": "14a6ef41dfd459d7741f69c2dfb9d666b5298cec524c4f3e1a1afaf378743e96",
+      "git_sha": "296fa8d295da7fe28e11d0af33266a10888cc760"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/NEXT_MINIMAL_DIAGNOSTIC.md",
+      "bytes": 2317,
+      "sha256": "438ec0ce40057585e5d1013602b7a7b88a28a66cffc47717dc5cc7bb9023ae87",
+      "git_sha": "899927ecbde7e2587528d96e20c087c04e70758a"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/OFFICIAL_GRADER_CHECK.log",
+      "bytes": 473,
+      "sha256": "a2500fd35ceae1519a61a666020a8bb1811e6396ddbdee4ccf7b28468aae00b3",
+      "git_sha": "9a49ce0b9862ed4f04b70381eadb98292fa925f8"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/OFFLINE_PYTEST.log",
+      "bytes": 472,
+      "sha256": "3a6f688517e9d3dfbcca9c44cd9d57634bda853924fe511caefd335a61fe5d46",
+      "git_sha": "9bafdfc763a4e2f7addb7b46f5773c4b01e84f53"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/PARSER_REPLAY.json",
+      "bytes": 2199,
+      "sha256": "7c7cc9bf76486c8483dc3483527ea3eef93b92d2a7e6f42f3e9c68daeebc90c3",
+      "git_sha": "ba18368e119150e32d53db1f43d5b14b14454778"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/PARSER_REPLAY.log",
+      "bytes": 201,
+      "sha256": "11b85d96e5cdd02bed2a4fa28b7b789f8a8568a1a78d846ae1788261afd1e16d",
+      "git_sha": "4251ee193a5bb4ddbf69687baff82ec3f28a1bfb"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/PILOT_TASK_SCORES.png",
+      "bytes": 63368,
+      "sha256": "14a948a11c816e25fcf0e110daccc9586190110b6f87a1851e63d81d8024bc83",
+      "git_sha": "fb7a10a928cb47406a9f919dd5a822013d11a698"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/PLAN.md",
+      "bytes": 6727,
+      "sha256": "57c7f8f86888f7086e9a948d6e79e473e27671251fad0f5db8b9bb6ad5f6723f",
+      "git_sha": "1f775e147d1833a0aa1ff442966988b2b50429eb"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/PLAN_pre_split_fix.md",
+      "bytes": 6293,
+      "sha256": "263034dc956ca1e96da1d902ca64cbe4ea7657fb8e52ced790cbc9d9c5529924",
+      "git_sha": "f3a0691153c5956acaeacb03c4649cdd984803cd"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/PLOT_DATA.json",
+      "bytes": 712,
+      "sha256": "b60663326a1caca3da246300f44af3428c388e309954415231f30c28f634bc70",
+      "git_sha": "c4b5c0c3f72dd573b91894c6aa049860dc27a722"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/POSTFLIGHT.json",
+      "bytes": 13986,
+      "sha256": "db334f1d971bf9b16539467a28b84c24859534c7ca44b9c7f05ecc1b2505f91e",
+      "git_sha": "193eb72a2611ebb1f138f460322ae5ef6bb168c4"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/POSTFLIGHT.log",
+      "bytes": 291,
+      "sha256": "6aaaf58b3530df64a7e308f5980f40902a4ce38a3c0bd0d19ba7815201798695",
+      "git_sha": "90be9991a89935759de7cc7cb5200bdbeab9537b"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/POSTFLIGHT_v2.json",
+      "bytes": 15456,
+      "sha256": "df9d0690f6127ab878c3031635b029113cbd6ef57079738c9d70b7935fc6f19d",
+      "git_sha": "1e56717f22102de2b38bb04c14d30deb76d01610"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/POSTFLIGHT_v2.log",
+      "bytes": 77,
+      "sha256": "823525d5931351630789a29fdf75e5bed9552704fa69602db855d1175c0dc6ed",
+      "git_sha": "575e237c79799da4b6d3a5728686968dec993ef3"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/PREPARE.log",
+      "bytes": 84,
+      "sha256": "d5b6bb1132dea6e3cb142d0235e80025ce06b5fa3543a44442e83ee08a885257",
+      "git_sha": "d4e5d9381ca1ca652e611cca393e98e713c011f1"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/REAL_STDERR.log",
+      "bytes": 536,
+      "sha256": "5be94d8f1b27b970e69934ceb293030cee778f0ddd1a73f98a7c5c1d5c4ca147",
+      "git_sha": "367572a6f1345bbad76ae4a1619b0c5a5831d732"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/REAL_STDOUT.log",
+      "bytes": 410,
+      "sha256": "be2d93c23c75a0882101f8b984c410f6a51f428afbc3d3c9e2636d6fe2905a52",
+      "git_sha": "5acdbd8050d4f0bcffadd504ef6fbb4a613bb23b"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/RG_ACQUISITION.json",
+      "bytes": 47694,
+      "sha256": "ffd24a7a338b63f3de155630eaf29aea79fdaf376ef3a1509a7e64fba38d814e",
+      "git_sha": "a60c94ec87329b419c46349be388050539b61b33"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/RG_RECOVERY.json",
+      "bytes": 2732,
+      "sha256": "93af44305af8a51db87d0ee1e97137307a7834ab45794a1c13862fcb91b79397",
+      "git_sha": "1e1cf67d9d4501ddcc55f72988c98174c0231a88"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/RG_TREE.json",
+      "bytes": 130180,
+      "sha256": "28d27017233b2e344076d6d61df365969dcaeb7566654254ed24c0e4caf15634",
+      "git_sha": "ca3c24834c79bd92e63833937d21d40bac104885"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/RUNTIME_SURFACE.md",
+      "bytes": 2209,
+      "sha256": "56205e443d5d6e7568ec17af291683bf0b5a4e6af422d28d0fb93b20d365a759",
+      "git_sha": "732dc729502a50fd4c79bc255ca98d1320136df3"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/RUN_COMMANDS.md",
+      "bytes": 1891,
+      "sha256": "673b201827ab1f544b30d5efd8724f4e31f61c98b728116571f3668f55242462",
+      "git_sha": "7a05523075d793589de130feedf9d795429f8b4e"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/SEMANTIC_AUDIT.json",
+      "bytes": 4055,
+      "sha256": "1dced62d2f0a1ce7d59d95935dc6ddf1d94e77445d5ce5ef7fc819852d331fa3",
+      "git_sha": "5541ef549475081305784238423e23d2bfb5121d"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/SEMANTIC_AUDIT.log",
+      "bytes": 4056,
+      "sha256": "c6461946558e829b33657a9d18a8ceb2b6f4ef09b42856be998e2dae2a8ce7b9",
+      "git_sha": "28026ae5b779a114d0f1c52676e001cbcc3101ed"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/SUPERVISION_RESULT.json",
+      "bytes": 101,
+      "sha256": "7fb57eab99f7c0426b8bf5a4caf786ce61a833fdd2dd73d1a2ab4b5d920eceec",
+      "git_sha": "c3bdba17e50891df4c62b2acf97e9c85e2cc4d7f"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/acquire_rg_sources.py",
+      "bytes": 2000,
+      "sha256": "6c52cc82f9acf282dff8d7da77cf75c25f1e908162d24b71f65b160e38177e86",
+      "git_sha": "35bcc8712dbdeb01ab59e04b3e623331c8fe0496"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/analyze.py",
+      "bytes": 11499,
+      "sha256": "5affd2d5ead730015b6caa0256b2fd2380424a0b958fe4d8cc3505916fcbad4d",
+      "git_sha": "5d5649248c08c9633113208537b40d4ea75c038b"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/bootstrap.py",
+      "bytes": 4747,
+      "sha256": "6e04ad5f7c27bf27013431a4591686cd24637e19f4ad6bd4c41b3610d3ddc14c",
+      "git_sha": "2d28fbd56405b3d8d04d3894123a91ed0602ed00"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/bootstrap_failed_v1.py",
+      "bytes": 3635,
+      "sha256": "d270c0b474e6c268a154cec4c23367db53d62782d36d09a7448dd40e29c944dd",
+      "git_sha": "974a988dfe0e24744030859e05b9e48841c8d73c"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/bootstrap_failed_v2.py",
+      "bytes": 3803,
+      "sha256": "0909feaabf3667470fc8611ea61735eb2d3ae4fb240ae95513420a2a5ddae629",
+      "git_sha": "ef80508a6bf9308972efae202cbf9ca676f6cbea"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/check_eos_cpu.py",
+      "bytes": 1099,
+      "sha256": "583988672c234e6c59b629bd83f57129913668b9a66901679095fe996ce8af7a",
+      "git_sha": "5c5e616af1eccf4f00829c003e12d6883a19bfa4"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/common.py",
+      "bytes": 910,
+      "sha256": "06eb2af8c3203e9979e32606d3d27409df9841c8bc6fed1b0ed93012bfe35932",
+      "git_sha": "1a2b0a5527cdc0055284ef69fad9bc8a6278fe94"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/cpu_checks.py",
+      "bytes": 8807,
+      "sha256": "730feec96c2795b469b7d853ca5f501e5ef672222d4a3d2976fa266ced0fe5ed",
+      "git_sha": "3e354f691704fd214cd002fee1a399a1736011e8"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/cpu_checks_failed_v1.py",
+      "bytes": 8672,
+      "sha256": "f55daa740139c4fb119196c7b9cf099c87feb66deb4293b198959a7f18c81b39",
+      "git_sha": "92e63795848b2ff60e08dd4346b606bbdc708d34"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/executor.py",
+      "bytes": 3940,
+      "sha256": "4c9c01354d80db84eea2ae70345a8fa1f7fb8b9d825d38b9253903535a18fb68",
+      "git_sha": "c10bb937d6d78f7e6a45f74a250e205ec8a7d6fd"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/experiment.py",
+      "bytes": 9404,
+      "sha256": "aa5fa7f1f46b555234870c85eef604809c9fd396e23dd451f5a694d202c3a92a",
+      "git_sha": "84a1f1de9e1059ed90127c344dd709a3edcae56d"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/finalize_cpu.py",
+      "bytes": 3053,
+      "sha256": "f4f5c16e268f30bc2cfd223aaf11d54a461bac7a59eed319436b6f20a5ac024a",
+      "git_sha": "f8a119b83176cccb98cef7579b540badc1b302e2"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/fixed_tools.py",
+      "bytes": 1330,
+      "sha256": "51e1cfc48d21c577a37382111d739d8d2424848aeaf3fe207a351c5be9dca037",
+      "git_sha": "bcd8d79668d7f0ea0e1e3a4552c275ef46e55382"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/forensics_cpu.py",
+      "bytes": 4176,
+      "sha256": "a14a827002e0ab5d3022f37ced10f32f1d2ea2283aff18c0c56d4d79d9096e90",
+      "git_sha": "d5bdd95f568afb18aed102131ace786ecea3d274"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/harness_child.py",
+      "bytes": 3066,
+      "sha256": "998a1583be8cdc22fc2918443b2f7a2258ca349a7e69d4b701f9183a9849429b",
+      "git_sha": "752602a4b78d263cc73f3306635be391c2cfce47"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/objectives.py",
+      "bytes": 2560,
+      "sha256": "fac2f09108d3e5e3c5692eeaf549b5164926ff43fcc44c15bc1bbd6079d1276e",
+      "git_sha": "e94169649e7216841feb8e94559ca08d4d2f0b8e"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/postflight_cpu.py",
+      "bytes": 1402,
+      "sha256": "a183fb488f04d3b1ed5ddc980b3632829a2ddb06924ac8b6a4d247c55e9d6d3d",
+      "git_sha": "96e94bdeeb3a509633461e9e0b0649c2e4379b7b"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/postflight_v2_cpu.py",
+      "bytes": 1840,
+      "sha256": "8970f842d48bf3b5e8b086ffd9c98e31740a351c5ecee08ad1d44f0bf95c2d5a",
+      "git_sha": "7956bc7a96f231fd9f3d76c4fb0c9814319048e1"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/prepare.py",
+      "bytes": 3565,
+      "sha256": "b93057012c4b87971aabd08bffd29178ce1d473d4eaab22f85df4a1b9c8227a7",
+      "git_sha": "491d73e1a4695bcb3af35dac716dbe00c2476754"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/prepare_failed_adjacent_seeds.py",
+      "bytes": 3565,
+      "sha256": "d952a87da6865f8ce074db2b907c1d217312f034535816771ac231ae71a1fb08",
+      "git_sha": "1ced066652fab3e3194eb67ac4012c96b6c32391"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/publication_v2/ARCHIVE_PARTS.json",
+      "bytes": 916,
+      "sha256": "73245d66c913ce0f8154153fda9ffaf25d35cd39994dd2004595a30b4a8a3f31",
+      "git_sha": "6e034c274afaf5f0d54f67dcab20d226b1ee56ed"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/publication_v2/EVIDENCE_INVENTORY.json",
+      "bytes": 188859,
+      "sha256": "ec1fd70c743eb55a26ea5b19faeee498cba806e496d3b362ac99fe961f7ddb6c",
+      "git_sha": "9eed405feacd30fb98418bda89ad47a185427ace"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/publication_v2/REASSEMBLY.md",
+      "bytes": 1059,
+      "sha256": "8fa80d72bf99b6ecfa907b0621b1a343ff1095bf88ccf358cbf9a042aa82a7d6",
+      "git_sha": "b82ab0ee17afa653cce6373636bca73ecd399185"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/publication_v2/evidence.tar.gz.part000",
+      "bytes": 500000,
+      "sha256": "eb5c2579c440e29614a84cd13879ee3291a3e0aa0aca31b74e23ce75fc2a3ce6",
+      "git_sha": "9cb2806ba1116a3a2874afb64a56eb8ec798d24c"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/publication_v2/evidence.tar.gz.part001",
+      "bytes": 500000,
+      "sha256": "1d8c605178332047ea264fa952ffcaef70862fb2fa5f9a1eecf25d192f25844c",
+      "git_sha": "8bb8e8d07ce9d7c4af6b6b8150d79fa72f164629"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/publication_v2/evidence.tar.gz.part002",
+      "bytes": 500000,
+      "sha256": "ecceff9b44ad707d241ef4607416752249ec7af3c81d2910b94d37c8834381c5",
+      "git_sha": "9c7ab89c1f8911f9f6932409766b8c22a7673163"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/publication_v2/evidence.tar.gz.part003",
+      "bytes": 462819,
+      "sha256": "4324bdc2c6258725f8ea31c35d5da69be0409c7da96fa1943e6ef4891cdeb7b5",
+      "git_sha": "8a1728ecdeb0c03148eff32b2bacbf794038d98c"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/publish_snapshot.py",
+      "bytes": 5335,
+      "sha256": "769dc096f5a586ba7d4395a1afad3a7c527f06f0a6fc70f230c955800fb8b1ef",
+      "git_sha": "113a35c48d2adb51ae5f02bac672edab770771bd"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/publish_snapshot_pre_log_fix.py",
+      "bytes": 5201,
+      "sha256": "ef96a0791dc5569f19bba9565d659a9c24a5b75bdfacc852ba51ccc11b7620f5",
+      "git_sha": "c5b3c8f5bc4073b3b2666afe04aeccdd893dc0e0"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/FINAL_CHECKS.json",
+      "bytes": 507,
+      "sha256": "f801bf63ff7316f36ce57aa2849432c8f24b49897134bbd1921330d73c4cd723",
+      "git_sha": "129233b2ba94e34bf274d14f87490fa8b6c8199c"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/GPU_ADMISSION.json",
+      "bytes": 45,
+      "sha256": "1a34249be60b7afdebba27330611ab87a8819bce719b5cdf425cded481a9bcef",
+      "git_sha": "1d6b79f26de59f4a16b94ceac0ec45a0dee3d325"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/MODEL_IDENTITY.json",
+      "bytes": 516,
+      "sha256": "ffb5af0378fbaa9ffeae0a6028ce8fe8b3489b403121537dab2e3cdf509c2607",
+      "git_sha": "2e477d4e8d5b24e457e82117d821b4007381f834"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/RESULTS.json",
+      "bytes": 52501,
+      "sha256": "0be08fad63ec6c82b524a51fa3985f3ca83cad289fde9adfa0d5615341ec069e",
+      "git_sha": "5b5517c8e36ee9f9040bdae006c299a9fa42c644"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/STATUS.json",
+      "bytes": 370,
+      "sha256": "9009300958d544683b647646e575eb2e1009a0cb7bd0976a7da3d7acd269dcab",
+      "git_sha": "b752fce3adc186f7f7afab0836c614b1fa77167d"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/admission_preimport.json",
+      "bytes": 196,
+      "sha256": "8fce0771472b7101de26ec0f07076c061302877f80a4e40ee5dd062e6cbe4b22",
+      "git_sha": "3a3afc864b83f0056641646e677396008b53690b"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_ROLLOUT_CACHE.json",
+      "bytes": 173061,
+      "sha256": "11cb09d994530994c3e981675035011ca3fa713330b5b03865d1e169c40df7b7",
+      "git_sha": "62b00135b7af69ac9f288e56061896cc756d7f95"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_TRAINING.json",
+      "bytes": 14687,
+      "sha256": "af14bbe70543e6c59774d3d63a41709d2025c229cbba28439a81a3fb283fe9ce",
+      "git_sha": "c0abbb90407dacb22ded6198031ed62c2a66aaa3"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_0_candidate.json",
+      "bytes": 3190,
+      "sha256": "4ada42ca9e892741d73476b70ec99c1ea7580a01b56019dd199826a9d1efa985",
+      "git_sha": "0f16ab09d03de3bbd6dfae87efc76128e2f9c962"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_0_candidate.py",
+      "bytes": 1601,
+      "sha256": "e14198f981d10ab7324d23f1bd2fb4990054fb1f737261c1ab85c51d0ce2a7e2",
+      "git_sha": "cdbe15f837e389d1e866d23db160ace3a43e4bb1"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_1_candidate.json",
+      "bytes": 3226,
+      "sha256": "f642d6a61062b301a3d6755428a6f8b482ff63ad8a049cba6b6f65dea5531d67",
+      "git_sha": "775443fc22d6b12cb18d23c908b473719c0f495d"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_1_candidate.py",
+      "bytes": 1601,
+      "sha256": "e14198f981d10ab7324d23f1bd2fb4990054fb1f737261c1ab85c51d0ce2a7e2",
+      "git_sha": "cdbe15f837e389d1e866d23db160ace3a43e4bb1"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_2_candidate.json",
+      "bytes": 3096,
+      "sha256": "6bd09d56893aac36abdd46cd2c1d1129c0ebbd6418b1a486e075ee561cc7550f",
+      "git_sha": "0de6d40816120b58ab178f6c0a282e5be9d30edc"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_2_candidate.py",
+      "bytes": 1476,
+      "sha256": "69ac2afe9d56508ef0acc560dff8a80a4e7a1b84150d93424bd62a0406028d48",
+      "git_sha": "e78b28ba4a60b97221508c686b719980122b76fa"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_3_candidate.json",
+      "bytes": 3153,
+      "sha256": "edc1b06850ee908673dbea45e1f966ae0ad115820b0cd49a92b463c6baaf3a21",
+      "git_sha": "b652bdd8e14e5233dc21fb5b0beba614c8b4a940"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/grpo_train_3_candidate.py",
+      "bytes": 1601,
+      "sha256": "e14198f981d10ab7324d23f1bd2fb4990054fb1f737261c1ab85c51d0ce2a7e2",
+      "git_sha": "cdbe15f837e389d1e866d23db160ace3a43e4bb1"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/model_metadata.json",
+      "bytes": 228,
+      "sha256": "71c76c05e7250f938888d99b80d65b7ef8a8b11eabd8c527ed6e4fd6e5647611",
+      "git_sha": "74d051c2ad6949f4c3ba8ee655f392d08e503d69"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/native_verified.json",
+      "bytes": 1434,
+      "sha256": "7d3502d84865d48187747c2557a103dd85c0138296b8ed86bc9f515df250fb22",
+      "git_sha": "b0017d3b6bdd7c3e1de7368ff745914b378c14e9"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/preload_memory.json",
+      "bytes": 194,
+      "sha256": "8a39a9548d1139e55662d536036a11d809643797bee453e9bb7a1e7ac902258d",
+      "git_sha": "a04b9942734e54271070bf0383e7070856adec52"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_ROLLOUT_CACHE.json",
+      "bytes": 173061,
+      "sha256": "11cb09d994530994c3e981675035011ca3fa713330b5b03865d1e169c40df7b7",
+      "git_sha": "62b00135b7af69ac9f288e56061896cc756d7f95"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_TRAINING.json",
+      "bytes": 14687,
+      "sha256": "730ea0c3153c12cf9a1039a180b72cc640b968127f176ca1425939840fe08fad",
+      "git_sha": "e0384c40b6913873bbcc4d47bd8c70cd151897e2"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_0_candidate.json",
+      "bytes": 3190,
+      "sha256": "ef0cb949434701da058864ceccb5a99c108511fbd72dac08f2853f277187c100",
+      "git_sha": "525664dc19193b4bace0da880be2adbb0c8f04aa"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_0_candidate.py",
+      "bytes": 1601,
+      "sha256": "e14198f981d10ab7324d23f1bd2fb4990054fb1f737261c1ab85c51d0ce2a7e2",
+      "git_sha": "cdbe15f837e389d1e866d23db160ace3a43e4bb1"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_1_candidate.json",
+      "bytes": 3226,
+      "sha256": "f68db8de366ec115c2e045a54f362ef20adc1121df3e2abe0172245e46b2e2d1",
+      "git_sha": "c1fa8f2624e18ba4636a8d791881215e7e290d06"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_1_candidate.py",
+      "bytes": 1601,
+      "sha256": "e14198f981d10ab7324d23f1bd2fb4990054fb1f737261c1ab85c51d0ce2a7e2",
+      "git_sha": "cdbe15f837e389d1e866d23db160ace3a43e4bb1"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_2_candidate.json",
+      "bytes": 3096,
+      "sha256": "94e101142a40b2f503821cb08199b48c3ca82fb0f052f0f1c81f15794a0b20cd",
+      "git_sha": "ffd9859efea5d1a4404d7bdf9c3fe1f7840101df"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_2_candidate.py",
+      "bytes": 1476,
+      "sha256": "69ac2afe9d56508ef0acc560dff8a80a4e7a1b84150d93424bd62a0406028d48",
+      "git_sha": "e78b28ba4a60b97221508c686b719980122b76fa"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_3_candidate.json",
+      "bytes": 3153,
+      "sha256": "37defaa5740a2a5d068d1464411c69f1bdec6cd7ca3d70de944c4bd6a741bf4d",
+      "git_sha": "61abb16060dbc021a17b0fbeb90ed563d7976885"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/rloo_train_3_candidate.py",
+      "bytes": 1601,
+      "sha256": "e14198f981d10ab7324d23f1bd2fb4990054fb1f737261c1ab85c51d0ce2a7e2",
+      "git_sha": "cdbe15f837e389d1e866d23db160ace3a43e4bb1"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_count_primes_0_candidate.json",
+      "bytes": 4402,
+      "sha256": "d1909563acc76cae67fc5d71a59f6892de5fcee6bfd0ce871755824307777194",
+      "git_sha": "163b2f670c8aef0255581e106c3f36a742e90a81"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_count_primes_0_candidate.py",
+      "bytes": 1476,
+      "sha256": "69ac2afe9d56508ef0acc560dff8a80a4e7a1b84150d93424bd62a0406028d48",
+      "git_sha": "e78b28ba4a60b97221508c686b719980122b76fa"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_count_primes_1_candidate.json",
+      "bytes": 2416,
+      "sha256": "b0b759cc2f19cc510bdd27ab0ae8784145bfa00d1c4d2cf056e5e2731ebeb775",
+      "git_sha": "67375a53c4161435a20a37b7a25ddb33499f39c4"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_count_primes_1_candidate.py",
+      "bytes": 1210,
+      "sha256": "19bad465d2a32912ae48033719f8ec6cf3915ea7748c028ddcb5b7a77f355a1f",
+      "git_sha": "297cec2f2aa3d5d9dc7bb11cbda5be9aa728e6d3"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_0_candidate.json",
+      "bytes": 3297,
+      "sha256": "81b658ba3764ace2cdc95d606311eb114db074a3ab092b86f9021c0be4f9d375",
+      "git_sha": "3f28462f87bd4f14029a9b4db568c9a2b8336e6c"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_0_candidate.py",
+      "bytes": 1601,
+      "sha256": "e14198f981d10ab7324d23f1bd2fb4990054fb1f737261c1ab85c51d0ce2a7e2",
+      "git_sha": "cdbe15f837e389d1e866d23db160ace3a43e4bb1"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_1_candidate.json",
+      "bytes": 3247,
+      "sha256": "03cdb73cc0e14bba6432566a570fbae14bc0b6efe9e6b97a61f48e114277a69c",
+      "git_sha": "7bffb925126767b28afa621f265cd517941c8eb5"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/real_execution/untrained_maze_1_candidate.py",
+      "bytes": 1601,
+      "sha256": "e14198f981d10ab7324d23f1bd2fb4990054fb1f737261c1ab85c51d0ce2a7e2",
+      "git_sha": "cdbe15f837e389d1e866d23db160ace3a43e4bb1"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/recover_sources.py",
+      "bytes": 882,
+      "sha256": "2d5026348a0f200241635f0779d4dd2c5e9d83ade497b89e5f42f44151f775ef",
+      "git_sha": "ccd6e8548b61eb4ad4209775bd441b6c6ec4a3a0"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/replay_parser_cpu.py",
+      "bytes": 1198,
+      "sha256": "efd58813d7815e3ee587a49d53b2edbcca0f96a0e24b44dd19f58cf729ef6dbd",
+      "git_sha": "79670062f2f5b70f20ede54fef97bed764039954"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/roles.py",
+      "bytes": 3637,
+      "sha256": "be54f08009e798e4b99bd14e32a8af53715a492e10085a61132bcbce995b95ed",
+      "git_sha": "ba5fa0b57cd79a62c8cc0d77b5d15e3b061550ee"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/run_worker.py",
+      "bytes": 1991,
+      "sha256": "e7910a78220aa94711cceee85aaf220651cd4020e304b015fcee4ec791e211dc",
+      "git_sha": "3b90dc2150fa05000878baf484fa492e2f828c9e"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/runtime.py",
+      "bytes": 9397,
+      "sha256": "3330074c8fa80f0365f2584df54b4d45ec911339476b6bfb0aa310d91415b889",
+      "git_sha": "97f5ef1d086f61f65ccd36761d0314da4c6df285"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/runtime_pre_eos_fix.py",
+      "bytes": 8922,
+      "sha256": "c7b3fc374474d465a4fb323aec2d64abd5772d6b425113a153e0b221cab4c438",
+      "git_sha": "776965f335fd9c90cb1c1686b0da54d12b9ed263"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/semantic_audit.py",
+      "bytes": 3042,
+      "sha256": "529ce05f12a470be1d39a78e03bbb3d09869818734c8b32f9ed4f003f6783c07",
+      "git_sha": "560e4195495c4ab96f01caa25394947a2c0dc163"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/supervise.py",
+      "bytes": 1194,
+      "sha256": "f962b8327e94bbb9c3b0917ca67a3d54b2d608b26a308e172f8c86b821eb7b39",
+      "git_sha": "e98763ef74de31b4fc6f07a2a9eb59b414eba702"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/test_integration.py",
+      "bytes": 9933,
+      "sha256": "7aea7b8b588e7cd019b116a14fe207de5e537e79e10a0b25f5293ad94a9ffcca",
+      "git_sha": "0f1cdc613560c7d6c7fc17a6f357c97e61128acd"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/test_integration_before_float_fix.py",
+      "bytes": 9859,
+      "sha256": "fc32787d0e6c23babe3b42feeada934a603b6f70bfcde28981fc5f7cfb159353",
+      "git_sha": "6aabbe9a69d6732d19d326363eb1edb5b87caea6"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/test_integration_failed_v1.py",
+      "bytes": 7002,
+      "sha256": "352ba9fe1227686ff2c6437b5591d53b1046fd4fd6dd84710130943584103f67",
+      "git_sha": "2c3bf4e1b4d4211acb294d716c80c91d1e82a044"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/test_objectives.py",
+      "bytes": 4565,
+      "sha256": "b79461e503420c508cca798eea58a66d42026da4e8f2cc1f0c6827f2d5c271cb",
+      "git_sha": "8ee3d493dded9400ff999b872848e3594b0c2234"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/test_runtime_surface.py",
+      "bytes": 2314,
+      "sha256": "1cc783ec579a9bc98865baac453c30e9c8735cd1ecbb222eb3fc4cf29e64cf2c",
+      "git_sha": "a3cc1ca20e07eded6777e525ae4d694c126def45"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/train_group.py",
+      "bytes": 7503,
+      "sha256": "c51383f971941091509c212ca97c9890ab467e267e780175e9c6fa7d13d1611e",
+      "git_sha": "0e6fe3f6ec1f00d67561595a449420b3221e1f15"
+    },
+    {
+      "path": "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/verl_core_reference.py",
+      "bytes": 89039,
+      "sha256": "fadfafa83d94ba40d7ac2abeedb6e99ea0716b42f8744c421ecbb371db8b4d24",
+      "git_sha": "2039fe56f62f52190846fbf8b8b31dc0df160929"
+    }
+  ],
+  "mode": "add-only on parent tree; no old file changes",
+  "archive_verified_members": 848
+}

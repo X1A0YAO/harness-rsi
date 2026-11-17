@@ -1,0 +1,374 @@
+{
+  "candidates": [
+    {
+      "key": "grpo_train_0",
+      "family": "maze",
+      "status": "ok",
+      "reward": 0.30000000000000004,
+      "solver_score": 0.0,
+      "truncated": false,
+      "program_ast_changed": true,
+      "string_erased_ast_equals_parent": false,
+      "functions": [
+        "solve"
+      ],
+      "call_names": [
+        "llm_acall",
+        "llm_acall",
+        "get",
+        "get"
+      ],
+      "imports": [
+        "harness_evolve.llm"
+      ],
+      "manifest_failure_patterns": [
+        "the failure class this addresses (from the evidence report)"
+      ]
+    },
+    {
+      "key": "grpo_train_1",
+      "family": "maze",
+      "status": "ok",
+      "reward": 0.30000000000000004,
+      "solver_score": 0.0,
+      "truncated": false,
+      "program_ast_changed": true,
+      "string_erased_ast_equals_parent": false,
+      "functions": [
+        "solve"
+      ],
+      "call_names": [
+        "llm_acall",
+        "llm_acall",
+        "get",
+        "get"
+      ],
+      "imports": [
+        "harness_evolve.llm"
+      ],
+      "manifest_failure_patterns": [
+        "solver output contains no <answer> tag, or the answer is incorrect or not in the required format"
+      ]
+    },
+    {
+      "key": "grpo_train_2",
+      "family": "maze",
+      "status": "ok",
+      "reward": 0.30000000000000004,
+      "solver_score": 0.0,
+      "truncated": false,
+      "program_ast_changed": true,
+      "string_erased_ast_equals_parent": false,
+      "functions": [
+        "solve"
+      ],
+      "call_names": [
+        "llm_acall",
+        "llm_acall",
+        "get",
+        "get"
+      ],
+      "imports": [
+        "harness_evolve.llm"
+      ],
+      "manifest_failure_patterns": [
+        "Solver output: raw response with no <answer> tag, grader score: 0.0"
+      ]
+    },
+    {
+      "key": "grpo_train_3",
+      "family": "maze",
+      "status": "ok",
+      "reward": 0.30000000000000004,
+      "solver_score": 0.0,
+      "truncated": false,
+      "program_ast_changed": true,
+      "string_erased_ast_equals_parent": false,
+      "functions": [
+        "solve"
+      ],
+      "call_names": [
+        "llm_acall",
+        "llm_acall",
+        "get",
+        "get"
+      ],
+      "imports": [
+        "harness_evolve.llm"
+      ],
+      "manifest_failure_patterns": [
+        "solver output contains no <answer> tag and the grader scores 0.0"
+      ]
+    },
+    {
+      "key": "rloo_train_0",
+      "family": "maze",
+      "status": "ok",
+      "reward": 0.30000000000000004,
+      "solver_score": 0.0,
+      "truncated": false,
+      "program_ast_changed": true,
+      "string_erased_ast_equals_parent": false,
+      "functions": [
+        "solve"
+      ],
+      "call_names": [
+        "llm_acall",
+        "llm_acall",
+        "get",
+        "get"
+      ],
+      "imports": [
+        "harness_evolve.llm"
+      ],
+      "manifest_failure_patterns": [
+        "the failure class this addresses (from the evidence report)"
+      ]
+    },
+    {
+      "key": "rloo_train_1",
+      "family": "maze",
+      "status": "ok",
+      "reward": 0.30000000000000004,
+      "solver_score": 0.0,
+      "truncated": false,
+      "program_ast_changed": true,
+      "string_erased_ast_equals_parent": false,
+      "functions": [
+        "solve"
+      ],
+      "call_names": [
+        "llm_acall",
+        "llm_acall",
+        "get",
+        "get"
+      ],
+      "imports": [
+        "harness_evolve.llm"
+      ],
+      "manifest_failure_patterns": [
+        "solver output contains no <answer> tag, or the answer is incorrect or not in the required format"
+      ]
+    },
+    {
+      "key": "rloo_train_2",
+      "family": "maze",
+      "status": "ok",
+      "reward": 0.30000000000000004,
+      "solver_score": 0.0,
+      "truncated": false,
+      "program_ast_changed": true,
+      "string_erased_ast_equals_parent": false,
+      "functions": [
+        "solve"
+      ],
+      "call_names": [
+        "llm_acall",
+        "llm_acall",
+        "get",
+        "get"
+      ],
+      "imports": [
+        "harness_evolve.llm"
+      ],
+      "manifest_failure_patterns": [
+        "Solver output: raw response with no <answer> tag, grader score: 0.0"
+      ]
+    },
+    {
+      "key": "rloo_train_3",
+      "family": "maze",
+      "status": "ok",
+      "reward": 0.30000000000000004,
+      "solver_score": 0.0,
+      "truncated": false,
+      "program_ast_changed": true,
+      "string_erased_ast_equals_parent": false,
+      "functions": [
+        "solve"
+      ],
+      "call_names": [
+        "llm_acall",
+        "llm_acall",
+        "get",
+        "get"
+      ],
+      "imports": [
+        "harness_evolve.llm"
+      ],
+      "manifest_failure_patterns": [
+        "solver output contains no <answer> tag and the grader scores 0.0"
+      ]
+    },
+    {
+      "key": "untrained_count_primes_0",
+      "family": "count_primes",
+      "status": "ok",
+      "reward": 0.30000000000000004,
+      "solver_score": 0.0,
+      "truncated": false,
+      "program_ast_changed": true,
+      "string_erased_ast_equals_parent": false,
+      "functions": [
+        "solve"
+      ],
+      "call_names": [
+        "llm_acall",
+        "llm_acall",
+        "get",
+        "get"
+      ],
+      "imports": [
+        "harness_evolve.llm"
+      ],
+      "manifest_failure_patterns": [
+        "solver output does not contain the required <answer> tag or the answer is incorrect due to lack of computation or incorrect parsing."
+      ]
+    },
+    {
+      "key": "untrained_count_primes_1",
+      "family": "count_primes",
+      "status": "static_reject",
+      "reward": 0.0,
+      "solver_score": 0.0,
+      "truncated": false,
+      "program_ast_changed": false,
+      "syntax_invalid": true,
+      "manifest_failure_patterns": [
+        "solver output lacks the required <answer> tag and the grader scores 0.0 due to incorrect or incomplete answers."
+      ]
+    },
+    {
+      "key": "untrained_maze_0",
+      "family": "maze",
+      "status": "ok",
+      "reward": 0.30000000000000004,
+      "solver_score": 0.0,
+      "truncated": false,
+      "program_ast_changed": true,
+      "string_erased_ast_equals_parent": false,
+      "functions": [
+        "solve"
+      ],
+      "call_names": [
+        "llm_acall",
+        "llm_acall",
+        "get",
+        "get"
+      ],
+      "imports": [
+        "harness_evolve.llm"
+      ],
+      "manifest_failure_patterns": [
+        "solver output contains no <answer> tag or the answer is not in the required format"
+      ]
+    },
+    {
+      "key": "untrained_maze_1",
+      "family": "maze",
+      "status": "ok",
+      "reward": 0.30000000000000004,
+      "solver_score": 0.0,
+      "truncated": false,
+      "program_ast_changed": true,
+      "string_erased_ast_equals_parent": false,
+      "functions": [
+        "solve"
+      ],
+      "call_names": [
+        "llm_acall",
+        "llm_acall",
+        "get",
+        "get"
+      ],
+      "imports": [
+        "harness_evolve.llm"
+      ],
+      "manifest_failure_patterns": [
+        "solver output contains no <answer> tag and the grader scores 0.0"
+      ]
+    }
+  ],
+  "paired_cache": {
+    "complete_saved_cache_equal": true,
+    "candidate_reward_equal": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "completion_ids_equal": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "behavior_logps_equal": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "same_base_sampler_context": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "group_advantages": {
+      "grpo": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rloo": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "weights": {
+    "grpo": {
+      "tensor_count": 112,
+      "all_tensor_bytes_equal_initial": true,
+      "optimizer_state_entries": 0,
+      "finite": true,
+      "actual_update_flag": false
+    },
+    "rloo": {
+      "tensor_count": 112,
+      "all_tensor_bytes_equal_initial": true,
+      "optimizer_state_entries": 0,
+      "finite": true,
+      "actual_update_flag": false
+    }
+  },
+  "feedback_tagged_counts": {
+    "maze": {
+      "tagged": 0,
+      "n": 2
+    },
+    "count_primes": {
+      "tagged": 2,
+      "n": 2
+    }
+  },
+  "cuda_initialized": false,
+  "additional_model_loads": 0,
+  "additional_model_requests": 0,
+  "additional_updates": 0,
+  "wilson95_n2": {
+    "zero_success": [
+      0.0,
+      0.6576197724933469
+    ],
+    "two_success": [
+      0.34238022750665303,
+      1.0
+    ]
+  },
+  "uncertainty_scope": "Per-family descriptive Wilson intervals assume iid tasks; no CI computed by treating candidates on repeated same questions as independent."
+}
