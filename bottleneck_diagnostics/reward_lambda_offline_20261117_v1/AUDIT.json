@@ -1,0 +1,14 @@
+{
+  "status": "PASS_CPU_READ_ONLY_RESCORING_AUDIT",
+  "source_files_rechecked": 638,
+  "candidate_rows_checked": 212,
+  "sets": 42,
+  "exact_fraction_identity_and_ranks_checked": true,
+  "scores_monotonic_in_lambda": true,
+  "N2_positive_net_no_regression_checked": true,
+  "model_loads": 0,
+  "GPU_operations": 0,
+  "backwards": 0,
+  "updates": 0,
+  "paid_API_calls": 0
+}

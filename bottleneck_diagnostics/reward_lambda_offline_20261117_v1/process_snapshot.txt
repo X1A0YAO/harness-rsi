@@ -1,0 +1,77 @@
+    PID    PPID STAT COMMAND
+      1       0 Ss   /sbin/init
+      2       1 Sl+  /init
+      3       2 S+   init-watcher
+      8       2 Sl+  plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+     48       1 S<s  /usr/lib/systemd/systemd-journald
+     80       1 Ss   /usr/lib/systemd/systemd-resolved
+     86       1 Ss   /usr/lib/systemd/systemd-udevd
+    107       1 Ss   /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+    108      86 S    (udev-worker)
+    109       1 Ss   /usr/sbin/cron -f -P
+    110      86 S    (udev-worker)
+    111      86 S    (udev-worker)
+    112       1 Ss   @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+    113      86 S    (udev-worker)
+    115      86 S    (udev-worker)
+    116      86 S    (udev-worker)
+    118      86 S    (udev-worker)
+    120      86 S    (udev-worker)
+    121      86 S    (udev-worker)
+    122      86 S    (udev-worker)
+    123       1 Ss   /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+    124      86 S    (udev-worker)
+    126      86 S    (udev-worker)
+    128      86 S    (udev-worker)
+    129       1 Ssl  /usr/lib/snapd/snapd
+    130      86 S    (udev-worker)
+    131      86 S    (udev-worker)
+    132      86 S    (udev-worker)
+    133       1 Ss   /usr/lib/systemd/systemd-logind
+    134      86 S    (udev-worker)
+    136      86 S    (udev-worker)
+    137      86 S    (udev-worker)
+    140      86 S    (udev-worker)
+    141      86 S    (udev-worker)
+    142       1 Ssl  /usr/libexec/wsl-pro-service
+    145      86 S    (udev-worker)
+    148      86 S    (udev-worker)
+    154      86 S    (udev-worker)
+    155      86 S    (udev-worker)
+    158      86 S    (udev-worker)
+    160      86 S    (udev-worker)
+    161      86 S    (udev-worker)
+    163      86 S    (udev-worker)
+    164      86 S    (udev-worker)
+    165       1 Ssl  /usr/sbin/rsyslogd -n -iNONE
+    166      86 S    (udev-worker)
+    169      86 S    (udev-worker)
+    173      86 S    (udev-worker)
+    179       1 Ss+  /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d - linux
+    180      86 S    (udev-worker)
+    181      86 S    (udev-worker)
+    187      86 S    (udev-worker)
+    188      86 S    (udev-worker)
+    189      86 S    (udev-worker)
+    190      86 S    (udev-worker)
+    191      86 S    (udev-worker)
+    192      86 S    (udev-worker)
+    193      86 S    (udev-worker)
+    194      86 S    (udev-worker)
+    195      86 S    (udev-worker)
+    196      86 S    (udev-worker)
+    201      86 S    (udev-worker)
+    204      86 S    (udev-worker)
+    206      86 S    (udev-worker)
+    211     107 S    /usr/sbin/chronyd -n -F 1 -x
+    234     211 S    /usr/sbin/chronyd -n -F 1 -x
+    241       1 Ssl  /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+    289       1 Ss   /usr/lib/systemd/systemd-timedated
+    334       2 Ss   /init
+    335     334 S    /init
+    336     335 Ss+  bash -lc cd /mnt/d/Proj/harness-rsi && .venv-round1/bin/python -B bottleneck_diagnostics/reward_lambda_offline_20261117_v1/audit.py > bottleneck_diagnostics/reward_lambda_offline_20261117_v1/audit.log 2>&1 && ps -eo pid,ppid,stat,args > /mnt/d/Proj/harness-rsi/bottleneck_diagnostics/reward_lambda_offline_20261117_v1/process_snapshot.txt
+    337       2 Ss   login -- lxy
+    379       1 Ss   /usr/lib/systemd/systemd --user
+    381     379 S    (sd-pam)
+    404     337 Ss+  -bash
+    441     336 R+   ps -eo pid,ppid,stat,args

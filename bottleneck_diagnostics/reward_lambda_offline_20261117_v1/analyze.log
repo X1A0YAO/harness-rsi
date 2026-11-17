@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/reward_lambda_offline_20261117_v1/analyze.py", line 122, in <module>
+    if __name__=='__main__':main()
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/reward_lambda_offline_20261117_v1/analyze.py", line 96, in main
+    grid('overnight_exploration_20261115/new_question_interaction_v1','grid8x4')
+  File "/mnt/d/Proj/harness-rsi/bottleneck_diagnostics/reward_lambda_offline_20261117_v1/analyze.py", line 52, in grid
+    table[label][r['task_id']]={'correct':int(correct),'strict':int(strict),'op':(r.get('d',label[1]),r.get('r',label[3])),'source':path.relative_to(ROOT).as_posix()}
+TypeError: 'NoneType' object is not subscriptable

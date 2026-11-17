@@ -1,0 +1,1 @@
+{"sets": 42, "candidate_rows": 212, "source_files": 638, "unrankable": [{"set": "eval64_frozen_20261116_v3/ep6", "reason": "No common observed parent/candidate tasks; no ranking"}, {"set": "eval64_frozen_20261116_v3/ep7", "reason": "No comparable parent or candidate"}], "CPU_formula_tests": "PASS", "new_model_calls": 0}
