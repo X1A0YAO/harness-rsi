@@ -1,0 +1,54 @@
+--- maze_branch_1/A
++++ maze_branch_1/B
+@@ -158,4 +158,6 @@
+ <answer>4</answer>
+ Patched grader score: 0.0
++
++The answer tags were parsed successfully, but the numeric answer was incorrect.
+ </evidence_report>
+ 
+--- maze_branch_2/A
++++ maze_branch_2/B
+@@ -158,4 +158,6 @@
+ <answer>4</answer>
+ Patched grader score: 0.0
++
++The answer tags were parsed successfully, but the numeric answer was incorrect.
+ </evidence_report>
+ 
+--- maze_branch_3/A
++++ maze_branch_3/B
+@@ -158,4 +158,6 @@
+ <answer>4</answer>
+ Patched grader score: 0.0
++
++The answer tags were parsed successfully, but the numeric answer was incorrect.
+ </evidence_report>
+ 
+--- count_primes_branch_1/A
++++ count_primes_branch_1/B
+@@ -122,4 +122,6 @@
+ <answer>539</answer>
+ Patched grader score: 0.0
++
++The answer tags were parsed successfully, but the numeric answer was incorrect.
+ </evidence_report>
+ 
+--- count_primes_branch_2/A
++++ count_primes_branch_2/B
+@@ -122,4 +122,6 @@
+ <answer>539</answer>
+ Patched grader score: 0.0
++
++The answer tags were parsed successfully, but the numeric answer was incorrect.
+ </evidence_report>
+ 
+--- count_primes_branch_3/A
++++ count_primes_branch_3/B
+@@ -122,4 +122,6 @@
+ <answer>539</answer>
+ Patched grader score: 0.0
++
++The answer tags were parsed successfully, but the numeric answer was incorrect.
+ </evidence_report>
+ 

@@ -1,0 +1,2044 @@
+{
+  "status": "COMPLETE",
+  "A_slots_reused": 6,
+  "B_new_slots": 6,
+  "families": {
+    "maze": {
+      "A": {
+        "metrics": {
+          "dev": {
+            "seed": 0.0,
+            "seed_perfect": 0,
+            "slots": [
+              {
+                "key": "maze_branch_1",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 2,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              },
+              {
+                "key": "maze_branch_2",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 2,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              },
+              {
+                "key": "maze_branch_3",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 2,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              }
+            ],
+            "mean_official": 0.0,
+            "best_official_oracle": 0.0,
+            "mean_zero_failure": 0.0,
+            "mean_delta_official": 0.0
+          },
+          "heldout": {
+            "seed": 0.5,
+            "seed_perfect": 1,
+            "slots": [
+              {
+                "key": "maze_branch_1",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 2,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 1.0,
+                    "candidate_score": 0.0,
+                    "delta": -1.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              },
+              {
+                "key": "maze_branch_2",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 2,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 1.0,
+                    "candidate_score": 0.0,
+                    "delta": -1.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              },
+              {
+                "key": "maze_branch_3",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 2,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 1.0,
+                    "candidate_score": 0.0,
+                    "delta": -1.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              }
+            ],
+            "mean_official": 0.0,
+            "best_official_oracle": 0.0,
+            "mean_zero_failure": 0.0,
+            "mean_delta_official": -0.5
+          }
+        },
+        "candidates": [
+          {
+            "key": "maze_branch_1",
+            "application_status": "ok",
+            "explicit_noop": false,
+            "raw_ast_changed": true,
+            "truncated": false,
+            "manifest": {
+              "changes": [
+                {
+                  "id": "chg-1",
+                  "type": "improvement",
+                  "description": "Enable return_message=True to get the full assistant message including tool calls for better parsing of solver outputs",
+                  "failure_pattern": "Solver outputs include <answer>...</answer> tags but the harness fails to parse the answer correctly",
+                  "predicted_fixes": [
+                    "dev item 1",
+                    "dev item 2"
+                  ],
+                  "risk_tasks": []
+                }
+              ]
+            },
+            "source_sha256": "d04bfe60a2d9316af2a03cf963b12b821d975ddec9a4b5056af63ed3d0da2d40",
+            "pairs": {
+              "dev": [
+                {
+                  "task_key": "maze_dev_maze_branch_1_0",
+                  "solver_seed": 500000,
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "maze_dev_maze_branch_1_1",
+                  "solver_seed": 500100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ],
+              "heldout": [
+                {
+                  "task_key": "maze_heldout_maze_branch_1_0",
+                  "solver_seed": 501000,
+                  "item": 0,
+                  "seed_score": 1.0,
+                  "score": 0.0,
+                  "delta": -1.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "maze_heldout_maze_branch_1_1",
+                  "solver_seed": 501100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ]
+            },
+            "replay": {
+              "maze_dev_maze_branch_1_0": "MATCH",
+              "maze_dev_maze_branch_1_1": "MATCH",
+              "maze_heldout_maze_branch_1_0": "MATCH",
+              "maze_heldout_maze_branch_1_1": "MATCH"
+            }
+          },
+          {
+            "key": "maze_branch_2",
+            "application_status": "ok",
+            "explicit_noop": false,
+            "raw_ast_changed": true,
+            "truncated": false,
+            "manifest": {
+              "changes": [
+                {
+                  "id": "chg-1",
+                  "type": "improvement",
+                  "description": "Ensure the solver's response is parsed to extract the answer content directly",
+                  "failure_pattern": "Solver output contains <answer> tags but the harness fails to extract the answer content",
+                  "predicted_fixes": [
+                    "dev_item_1",
+                    "dev_item_2"
+                  ],
+                  "risk_tasks": []
+                }
+              ]
+            },
+            "source_sha256": "429ad9e6480b06961304d3ae78745030c4aaa12270f1f42c6a5be02000357abc",
+            "pairs": {
+              "dev": [
+                {
+                  "task_key": "maze_dev_maze_branch_2_0",
+                  "solver_seed": 500000,
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "runtime_err",
+                  "error": "KeyError('message')",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "maze_dev_maze_branch_2_1",
+                  "solver_seed": 500100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "runtime_err",
+                  "error": "KeyError('message')",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ],
+              "heldout": [
+                {
+                  "task_key": "maze_heldout_maze_branch_2_0",
+                  "solver_seed": 501000,
+                  "item": 0,
+                  "seed_score": 1.0,
+                  "score": 0.0,
+                  "delta": -1.0,
+                  "score_status": "runtime_err",
+                  "error": "KeyError('message')",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "maze_heldout_maze_branch_2_1",
+                  "solver_seed": 501100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "runtime_err",
+                  "error": "KeyError('message')",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ]
+            },
+            "replay": {
+              "maze_dev_maze_branch_2_0": "MATCH",
+              "maze_dev_maze_branch_2_1": "MATCH",
+              "maze_heldout_maze_branch_2_0": "MATCH",
+              "maze_heldout_maze_branch_2_1": "MATCH"
+            }
+          },
+          {
+            "key": "maze_branch_3",
+            "application_status": "ok",
+            "explicit_noop": false,
+            "raw_ast_changed": true,
+            "truncated": false,
+            "manifest": {
+              "changes": [
+                {
+                  "id": "chg-1",
+                  "type": "improvement",
+                  "description": "Added return_message=True to llm_acall to get the full assistant message including tool calls, allowing for better parsing of the answer",
+                  "failure_pattern": "Solver outputs contain <answer>...</answer> tags but the harness doesn't properly extract the answer",
+                  "predicted_fixes": [
+                    "dev item 1",
+                    "dev item 2"
+                  ],
+                  "risk_tasks": []
+                }
+              ]
+            },
+            "source_sha256": "5346d2bf0ee3ef23294c6da5a3da62e5afcb0010590f72ad78d2dfb3493cfaac",
+            "pairs": {
+              "dev": [
+                {
+                  "task_key": "maze_dev_maze_branch_3_0",
+                  "solver_seed": 500000,
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "maze_dev_maze_branch_3_1",
+                  "solver_seed": 500100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ],
+              "heldout": [
+                {
+                  "task_key": "maze_heldout_maze_branch_3_0",
+                  "solver_seed": 501000,
+                  "item": 0,
+                  "seed_score": 1.0,
+                  "score": 0.0,
+                  "delta": -1.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "maze_heldout_maze_branch_3_1",
+                  "solver_seed": 501100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ]
+            },
+            "replay": {
+              "maze_dev_maze_branch_3_0": "MATCH",
+              "maze_dev_maze_branch_3_1": "MATCH",
+              "maze_heldout_maze_branch_3_0": "MATCH",
+              "maze_heldout_maze_branch_3_1": "MATCH"
+            }
+          }
+        ],
+        "actual_pair_tally": {
+          "dev": {
+            "actual_trials": 6,
+            "improvements": 0,
+            "regressions": 0,
+            "ties": 6,
+            "rescued_full_credit": 0,
+            "lost_full_credit": 0
+          },
+          "heldout": {
+            "actual_trials": 6,
+            "improvements": 0,
+            "regressions": 3,
+            "ties": 3,
+            "rescued_full_credit": 0,
+            "lost_full_credit": 3
+          }
+        }
+      },
+      "B": {
+        "metrics": {
+          "dev": {
+            "seed": 0.0,
+            "seed_perfect": 0,
+            "slots": [
+              {
+                "key": "B_maze_branch_1",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 2,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              },
+              {
+                "key": "B_maze_branch_2",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 2,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              },
+              {
+                "key": "B_maze_branch_3",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 2,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              }
+            ],
+            "mean_official": 0.0,
+            "best_official_oracle": 0.0,
+            "mean_zero_failure": 0.0,
+            "mean_delta_official": 0.0
+          },
+          "heldout": {
+            "seed": 0.5,
+            "seed_perfect": 1,
+            "slots": [
+              {
+                "key": "B_maze_branch_1",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 2,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 1.0,
+                    "candidate_score": 0.0,
+                    "delta": -1.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              },
+              {
+                "key": "B_maze_branch_2",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 2,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 1.0,
+                    "candidate_score": 0.0,
+                    "delta": -1.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              },
+              {
+                "key": "B_maze_branch_3",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 2,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 1.0,
+                    "candidate_score": 0.0,
+                    "delta": -1.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              }
+            ],
+            "mean_official": 0.0,
+            "best_official_oracle": 0.0,
+            "mean_zero_failure": 0.0,
+            "mean_delta_official": -0.5
+          }
+        },
+        "candidates": [
+          {
+            "key": "B_maze_branch_1",
+            "application_status": "ok",
+            "explicit_noop": false,
+            "raw_ast_changed": true,
+            "truncated": false,
+            "manifest": {
+              "changes": [
+                {
+                  "id": "chg-1",
+                  "type": "improvement",
+                  "description": "Added return_message=True to llm_acall to get the full assistant message including tool calls, allowing for more precise answer parsing",
+                  "failure_pattern": "Incorrect numeric answers due to lack of structured output parsing",
+                  "predicted_fixes": [
+                    "dev_item_1",
+                    "dev_item_2"
+                  ],
+                  "risk_tasks": []
+                }
+              ]
+            },
+            "source_sha256": "d04bfe60a2d9316af2a03cf963b12b821d975ddec9a4b5056af63ed3d0da2d40",
+            "pairs": {
+              "dev": [
+                {
+                  "task_key": "maze_dev_B_maze_branch_1_0",
+                  "solver_seed": 500000,
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "maze_dev_B_maze_branch_1_1",
+                  "solver_seed": 500100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ],
+              "heldout": [
+                {
+                  "task_key": "maze_heldout_B_maze_branch_1_0",
+                  "solver_seed": 501000,
+                  "item": 0,
+                  "seed_score": 1.0,
+                  "score": 0.0,
+                  "delta": -1.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "maze_heldout_B_maze_branch_1_1",
+                  "solver_seed": 501100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ]
+            },
+            "replay": {
+              "maze_dev_B_maze_branch_1_0": "MATCH",
+              "maze_dev_B_maze_branch_1_1": "MATCH",
+              "maze_heldout_B_maze_branch_1_0": "MATCH",
+              "maze_heldout_B_maze_branch_1_1": "MATCH"
+            }
+          },
+          {
+            "key": "B_maze_branch_2",
+            "application_status": "ok",
+            "explicit_noop": false,
+            "raw_ast_changed": true,
+            "truncated": false,
+            "manifest": {
+              "changes": [
+                {
+                  "id": "chg-1",
+                  "type": "improvement",
+                  "description": "Enable return_message=True to get the full assistant message including tool calls for better answer parsing",
+                  "failure_pattern": "Incorrect numeric answer due to lack of structured data parsing",
+                  "predicted_fixes": [
+                    "dev_item_1",
+                    "dev_item_2"
+                  ],
+                  "risk_tasks": []
+                }
+              ]
+            },
+            "source_sha256": "d04bfe60a2d9316af2a03cf963b12b821d975ddec9a4b5056af63ed3d0da2d40",
+            "pairs": {
+              "dev": [
+                {
+                  "task_key": "maze_dev_B_maze_branch_2_0",
+                  "solver_seed": 500000,
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "maze_dev_B_maze_branch_2_1",
+                  "solver_seed": 500100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ],
+              "heldout": [
+                {
+                  "task_key": "maze_heldout_B_maze_branch_2_0",
+                  "solver_seed": 501000,
+                  "item": 0,
+                  "seed_score": 1.0,
+                  "score": 0.0,
+                  "delta": -1.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "maze_heldout_B_maze_branch_2_1",
+                  "solver_seed": 501100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ]
+            },
+            "replay": {
+              "maze_dev_B_maze_branch_2_0": "MATCH",
+              "maze_dev_B_maze_branch_2_1": "MATCH",
+              "maze_heldout_B_maze_branch_2_0": "MATCH",
+              "maze_heldout_B_maze_branch_2_1": "MATCH"
+            }
+          },
+          {
+            "key": "B_maze_branch_3",
+            "application_status": "ok",
+            "explicit_noop": false,
+            "raw_ast_changed": true,
+            "truncated": false,
+            "manifest": {
+              "changes": [
+                {
+                  "id": "chg-1",
+                  "type": "improvement",
+                  "description": "Added return_message=True to llm_acall to capture the full assistant message including tool calls, allowing for better parsing of the answer",
+                  "failure_pattern": "Incorrect numeric answer due to incomplete or misparsed response",
+                  "predicted_fixes": [
+                    "dev item 1",
+                    "dev item 2"
+                  ],
+                  "risk_tasks": []
+                }
+              ]
+            },
+            "source_sha256": "d04bfe60a2d9316af2a03cf963b12b821d975ddec9a4b5056af63ed3d0da2d40",
+            "pairs": {
+              "dev": [
+                {
+                  "task_key": "maze_dev_B_maze_branch_3_0",
+                  "solver_seed": 500000,
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "maze_dev_B_maze_branch_3_1",
+                  "solver_seed": 500100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ],
+              "heldout": [
+                {
+                  "task_key": "maze_heldout_B_maze_branch_3_0",
+                  "solver_seed": 501000,
+                  "item": 0,
+                  "seed_score": 1.0,
+                  "score": 0.0,
+                  "delta": -1.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "maze_heldout_B_maze_branch_3_1",
+                  "solver_seed": 501100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "grader_type_error",
+                  "error": "expected string or bytes-like object",
+                  "scorer_input": null,
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ]
+            },
+            "replay": {
+              "maze_dev_B_maze_branch_3_0": "MATCH",
+              "maze_dev_B_maze_branch_3_1": "MATCH",
+              "maze_heldout_B_maze_branch_3_0": "MATCH",
+              "maze_heldout_B_maze_branch_3_1": "MATCH"
+            }
+          }
+        ],
+        "actual_pair_tally": {
+          "dev": {
+            "actual_trials": 6,
+            "improvements": 0,
+            "regressions": 0,
+            "ties": 6,
+            "rescued_full_credit": 0,
+            "lost_full_credit": 0
+          },
+          "heldout": {
+            "actual_trials": 6,
+            "improvements": 0,
+            "regressions": 3,
+            "ties": 3,
+            "rescued_full_credit": 0,
+            "lost_full_credit": 3
+          }
+        }
+      },
+      "paired_branches": [
+        {
+          "proposer_seed": 4251,
+          "branch": 1,
+          "A": "maze_branch_1",
+          "B": "B_maze_branch_1",
+          "split": {
+            "dev": {
+              "A_official": 0.0,
+              "B_official": 0.0,
+              "B_minus_A": 0.0,
+              "A_actual": 0.0,
+              "B_actual": 0.0,
+              "B_minus_A_zero_failure": 0.0,
+              "A_failed_to_apply": false,
+              "B_failed_to_apply": false
+            },
+            "heldout": {
+              "A_official": 0.0,
+              "B_official": 0.0,
+              "B_minus_A": 0.0,
+              "A_actual": 0.0,
+              "B_actual": 0.0,
+              "B_minus_A_zero_failure": 0.0,
+              "A_failed_to_apply": false,
+              "B_failed_to_apply": false
+            }
+          }
+        },
+        {
+          "proposer_seed": 4252,
+          "branch": 2,
+          "A": "maze_branch_2",
+          "B": "B_maze_branch_2",
+          "split": {
+            "dev": {
+              "A_official": 0.0,
+              "B_official": 0.0,
+              "B_minus_A": 0.0,
+              "A_actual": 0.0,
+              "B_actual": 0.0,
+              "B_minus_A_zero_failure": 0.0,
+              "A_failed_to_apply": false,
+              "B_failed_to_apply": false
+            },
+            "heldout": {
+              "A_official": 0.0,
+              "B_official": 0.0,
+              "B_minus_A": 0.0,
+              "A_actual": 0.0,
+              "B_actual": 0.0,
+              "B_minus_A_zero_failure": 0.0,
+              "A_failed_to_apply": false,
+              "B_failed_to_apply": false
+            }
+          }
+        },
+        {
+          "proposer_seed": 4253,
+          "branch": 3,
+          "A": "maze_branch_3",
+          "B": "B_maze_branch_3",
+          "split": {
+            "dev": {
+              "A_official": 0.0,
+              "B_official": 0.0,
+              "B_minus_A": 0.0,
+              "A_actual": 0.0,
+              "B_actual": 0.0,
+              "B_minus_A_zero_failure": 0.0,
+              "A_failed_to_apply": false,
+              "B_failed_to_apply": false
+            },
+            "heldout": {
+              "A_official": 0.0,
+              "B_official": 0.0,
+              "B_minus_A": 0.0,
+              "A_actual": 0.0,
+              "B_actual": 0.0,
+              "B_minus_A_zero_failure": 0.0,
+              "A_failed_to_apply": false,
+              "B_failed_to_apply": false
+            }
+          }
+        }
+      ]
+    },
+    "count_primes": {
+      "A": {
+        "metrics": {
+          "dev": {
+            "seed": 0.0,
+            "seed_perfect": 0,
+            "slots": [
+              {
+                "key": "count_primes_branch_1",
+                "failed": true,
+                "raw": null,
+                "official": 0.0,
+                "runtime_errors": 0,
+                "zero_failure": 0.0,
+                "paired": []
+              },
+              {
+                "key": "count_primes_branch_2",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 0,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              },
+              {
+                "key": "count_primes_branch_3",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 0,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              }
+            ],
+            "mean_official": 0.0,
+            "best_official_oracle": 0.0,
+            "mean_zero_failure": 0.0,
+            "mean_delta_official": 0.0
+          },
+          "heldout": {
+            "seed": 0.0,
+            "seed_perfect": 0,
+            "slots": [
+              {
+                "key": "count_primes_branch_1",
+                "failed": true,
+                "raw": null,
+                "official": 0.0,
+                "runtime_errors": 0,
+                "zero_failure": 0.0,
+                "paired": []
+              },
+              {
+                "key": "count_primes_branch_2",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 0,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              },
+              {
+                "key": "count_primes_branch_3",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 0,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              }
+            ],
+            "mean_official": 0.0,
+            "best_official_oracle": 0.0,
+            "mean_zero_failure": 0.0,
+            "mean_delta_official": 0.0
+          }
+        },
+        "candidates": [
+          {
+            "key": "count_primes_branch_1",
+            "application_status": "mismatch",
+            "explicit_noop": false,
+            "raw_ast_changed": false,
+            "truncated": false,
+            "manifest": {
+              "changes": [
+                {
+                  "id": "chg-1",
+                  "type": "improvement",
+                  "description": "Change the harness to use the solver to compute the answer directly, without relying on the solver to generate code that is not being executed.",
+                  "failure_pattern": "The solver is generating Python code but the harness is not executing it.",
+                  "predicted_fixes": [
+                    "dev_item_1",
+                    "dev_item_2"
+                  ],
+                  "risk_tasks": []
+                }
+              ]
+            },
+            "source_sha256": null,
+            "pairs": {},
+            "replay": {}
+          },
+          {
+            "key": "count_primes_branch_2",
+            "application_status": "ok",
+            "explicit_noop": false,
+            "raw_ast_changed": true,
+            "truncated": false,
+            "manifest": {
+              "changes": [
+                {
+                  "id": "chg-1",
+                  "type": "improvement",
+                  "description": "Added answer verification to ensure the answer is correct by checking if the count of primes is within a reasonable range",
+                  "failure_pattern": "Incorrect answer generation due to lack of answer verification",
+                  "predicted_fixes": [
+                    "dev item 1",
+                    "dev item 2"
+                  ],
+                  "risk_tasks": []
+                }
+              ]
+            },
+            "source_sha256": "555ed50629c9e26b8f12b89e97dded69da8b596e39bbe9f6f6448009c1c49de5",
+            "pairs": {
+              "dev": [
+                {
+                  "task_key": "count_primes_dev_count_primes_branch_2_0",
+                  "solver_seed": 510000,
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": "Error: Answer is not a number",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "count_primes_dev_count_primes_branch_2_1",
+                  "solver_seed": 510100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": "Error: Answer is not a number",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ],
+              "heldout": [
+                {
+                  "task_key": "count_primes_heldout_count_primes_branch_2_0",
+                  "solver_seed": 511000,
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": "Error: Answer is not a number",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "count_primes_heldout_count_primes_branch_2_1",
+                  "solver_seed": 511100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": "Error: Answer is not a number",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ]
+            },
+            "replay": {
+              "count_primes_dev_count_primes_branch_2_0": "MATCH",
+              "count_primes_dev_count_primes_branch_2_1": "MATCH",
+              "count_primes_heldout_count_primes_branch_2_0": "MATCH",
+              "count_primes_heldout_count_primes_branch_2_1": "MATCH"
+            }
+          },
+          {
+            "key": "count_primes_branch_3",
+            "application_status": "ok",
+            "explicit_noop": false,
+            "raw_ast_changed": true,
+            "truncated": false,
+            "manifest": {
+              "changes": [
+                {
+                  "id": "chg-1",
+                  "type": "improvement",
+                  "description": "Extract the answer from the solver's response directly instead of relying on the solver to generate code and then the answer.",
+                  "failure_pattern": "The solver generates code and then the answer, which is not the correct format for the task.",
+                  "predicted_fixes": [
+                    "dev_item_1",
+                    "dev_item_2"
+                  ],
+                  "risk_tasks": []
+                }
+              ]
+            },
+            "source_sha256": "41fa669cb9c16acc3a1cf1f690c3200b3b89eeb313458e420129dd2ef26a0e1d",
+            "pairs": {
+              "dev": [
+                {
+                  "task_key": "count_primes_dev_count_primes_branch_3_0",
+                  "solver_seed": 510000,
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": ">643",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "count_primes_dev_count_primes_branch_3_1",
+                  "solver_seed": 510100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": ">539",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ],
+              "heldout": [
+                {
+                  "task_key": "count_primes_heldout_count_primes_branch_3_0",
+                  "solver_seed": 511000,
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": ">370",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "count_primes_heldout_count_primes_branch_3_1",
+                  "solver_seed": 511100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": ">16",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ]
+            },
+            "replay": {
+              "count_primes_dev_count_primes_branch_3_0": "MATCH",
+              "count_primes_dev_count_primes_branch_3_1": "MATCH",
+              "count_primes_heldout_count_primes_branch_3_0": "MATCH",
+              "count_primes_heldout_count_primes_branch_3_1": "MATCH"
+            }
+          }
+        ],
+        "actual_pair_tally": {
+          "dev": {
+            "actual_trials": 4,
+            "improvements": 0,
+            "regressions": 0,
+            "ties": 4,
+            "rescued_full_credit": 0,
+            "lost_full_credit": 0
+          },
+          "heldout": {
+            "actual_trials": 4,
+            "improvements": 0,
+            "regressions": 0,
+            "ties": 4,
+            "rescued_full_credit": 0,
+            "lost_full_credit": 0
+          }
+        }
+      },
+      "B": {
+        "metrics": {
+          "dev": {
+            "seed": 0.0,
+            "seed_perfect": 0,
+            "slots": [
+              {
+                "key": "B_count_primes_branch_1",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 0,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              },
+              {
+                "key": "B_count_primes_branch_2",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 0,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              },
+              {
+                "key": "B_count_primes_branch_3",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 0,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              }
+            ],
+            "mean_official": 0.0,
+            "best_official_oracle": 0.0,
+            "mean_zero_failure": 0.0,
+            "mean_delta_official": 0.0
+          },
+          "heldout": {
+            "seed": 0.0,
+            "seed_perfect": 0,
+            "slots": [
+              {
+                "key": "B_count_primes_branch_1",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 0,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              },
+              {
+                "key": "B_count_primes_branch_2",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 0,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              },
+              {
+                "key": "B_count_primes_branch_3",
+                "failed": false,
+                "raw": 0.0,
+                "official": 0.0,
+                "runtime_errors": 0,
+                "zero_failure": 0.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 0.0,
+                    "delta": 0.0
+                  }
+                ]
+              }
+            ],
+            "mean_official": 0.0,
+            "best_official_oracle": 0.0,
+            "mean_zero_failure": 0.0,
+            "mean_delta_official": 0.0
+          }
+        },
+        "candidates": [
+          {
+            "key": "B_count_primes_branch_1",
+            "application_status": "ok",
+            "explicit_noop": false,
+            "raw_ast_changed": true,
+            "truncated": false,
+            "manifest": {
+              "changes": [
+                {
+                  "id": "chg-1",
+                  "type": "improvement",
+                  "description": "Add code execution trace to the harness response to enable precise answer validation",
+                  "failure_pattern": "Incorrect numeric answers due to solver's lack of code execution capability",
+                  "predicted_fixes": [
+                    "dev item 1",
+                    "dev item 2"
+                  ],
+                  "risk_tasks": []
+                }
+              ]
+            },
+            "source_sha256": "ec2c9a189e6e14582d53680388beacb814d294a225965cf24f214783701df28a",
+            "pairs": {
+              "dev": [
+                {
+                  "task_key": "count_primes_dev_B_count_primes_branch_1_0",
+                  "solver_seed": 510000,
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": "643",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "count_primes_dev_B_count_primes_branch_1_1",
+                  "solver_seed": 510100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": "539",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ],
+              "heldout": [
+                {
+                  "task_key": "count_primes_heldout_B_count_primes_branch_1_0",
+                  "solver_seed": 511000,
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": "370",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "count_primes_heldout_B_count_primes_branch_1_1",
+                  "solver_seed": 511100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": "16",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ]
+            },
+            "replay": {
+              "count_primes_dev_B_count_primes_branch_1_0": "MATCH",
+              "count_primes_dev_B_count_primes_branch_1_1": "MATCH",
+              "count_primes_heldout_B_count_primes_branch_1_0": "MATCH",
+              "count_primes_heldout_B_count_primes_branch_1_1": "MATCH"
+            }
+          },
+          {
+            "key": "B_count_primes_branch_2",
+            "application_status": "ok",
+            "explicit_noop": false,
+            "raw_ast_changed": true,
+            "truncated": false,
+            "manifest": {
+              "changes": [
+                {
+                  "id": "chg-1",
+                  "type": "improvement",
+                  "description": "Ensure the answer is correctly extracted and returned in the required format",
+                  "failure_pattern": "Incorrect numeric answer due to improper parsing or formatting",
+                  "predicted_fixes": [
+                    "dev item 1",
+                    "dev item 2"
+                  ],
+                  "risk_tasks": []
+                }
+              ]
+            },
+            "source_sha256": "7dc623598a7091c12244136f5a5bec5baa40ac5fe2cdbb2091a20098544ec4a8",
+            "pairs": {
+              "dev": [
+                {
+                  "task_key": "count_primes_dev_B_count_primes_branch_2_0",
+                  "solver_seed": 510000,
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": "643",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "count_primes_dev_B_count_primes_branch_2_1",
+                  "solver_seed": 510100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": "539",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ],
+              "heldout": [
+                {
+                  "task_key": "count_primes_heldout_B_count_primes_branch_2_0",
+                  "solver_seed": 511000,
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": "370",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "count_primes_heldout_B_count_primes_branch_2_1",
+                  "solver_seed": 511100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": "16",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ]
+            },
+            "replay": {
+              "count_primes_dev_B_count_primes_branch_2_0": "MATCH",
+              "count_primes_dev_B_count_primes_branch_2_1": "MATCH",
+              "count_primes_heldout_B_count_primes_branch_2_0": "MATCH",
+              "count_primes_heldout_B_count_primes_branch_2_1": "MATCH"
+            }
+          },
+          {
+            "key": "B_count_primes_branch_3",
+            "application_status": "ok",
+            "explicit_noop": false,
+            "raw_ast_changed": true,
+            "truncated": false,
+            "manifest": {
+              "changes": [
+                {
+                  "id": "chg-1",
+                  "type": "improvement",
+                  "description": "Ensure the answer is correctly extracted and formatted by including the answer in the traces",
+                  "failure_pattern": "Incorrect numeric answer due to parsing issues",
+                  "predicted_fixes": [
+                    "dev item 1",
+                    "dev item 2"
+                  ],
+                  "risk_tasks": []
+                }
+              ]
+            },
+            "source_sha256": "7dc623598a7091c12244136f5a5bec5baa40ac5fe2cdbb2091a20098544ec4a8",
+            "pairs": {
+              "dev": [
+                {
+                  "task_key": "count_primes_dev_B_count_primes_branch_3_0",
+                  "solver_seed": 510000,
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": "643",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "count_primes_dev_B_count_primes_branch_3_1",
+                  "solver_seed": 510100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": "539",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ],
+              "heldout": [
+                {
+                  "task_key": "count_primes_heldout_B_count_primes_branch_3_0",
+                  "solver_seed": 511000,
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": "370",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                },
+                {
+                  "task_key": "count_primes_heldout_B_count_primes_branch_3_1",
+                  "solver_seed": 511100,
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "score": 0.0,
+                  "delta": 0.0,
+                  "score_status": "ok",
+                  "error": null,
+                  "scorer_input": "16",
+                  "requested_calls": 1,
+                  "actual_calls": 1,
+                  "solver_messages_changed": false,
+                  "effective_model_inputs_changed": false,
+                  "completion_tokens_changed": false
+                }
+              ]
+            },
+            "replay": {
+              "count_primes_dev_B_count_primes_branch_3_0": "MATCH",
+              "count_primes_dev_B_count_primes_branch_3_1": "MATCH",
+              "count_primes_heldout_B_count_primes_branch_3_0": "MATCH",
+              "count_primes_heldout_B_count_primes_branch_3_1": "MATCH"
+            }
+          }
+        ],
+        "actual_pair_tally": {
+          "dev": {
+            "actual_trials": 6,
+            "improvements": 0,
+            "regressions": 0,
+            "ties": 6,
+            "rescued_full_credit": 0,
+            "lost_full_credit": 0
+          },
+          "heldout": {
+            "actual_trials": 6,
+            "improvements": 0,
+            "regressions": 0,
+            "ties": 6,
+            "rescued_full_credit": 0,
+            "lost_full_credit": 0
+          }
+        }
+      },
+      "paired_branches": [
+        {
+          "proposer_seed": 4261,
+          "branch": 1,
+          "A": "count_primes_branch_1",
+          "B": "B_count_primes_branch_1",
+          "split": {
+            "dev": {
+              "A_official": 0.0,
+              "B_official": 0.0,
+              "B_minus_A": 0.0,
+              "A_actual": null,
+              "B_actual": 0.0,
+              "B_minus_A_zero_failure": 0.0,
+              "A_failed_to_apply": true,
+              "B_failed_to_apply": false
+            },
+            "heldout": {
+              "A_official": 0.0,
+              "B_official": 0.0,
+              "B_minus_A": 0.0,
+              "A_actual": null,
+              "B_actual": 0.0,
+              "B_minus_A_zero_failure": 0.0,
+              "A_failed_to_apply": true,
+              "B_failed_to_apply": false
+            }
+          }
+        },
+        {
+          "proposer_seed": 4262,
+          "branch": 2,
+          "A": "count_primes_branch_2",
+          "B": "B_count_primes_branch_2",
+          "split": {
+            "dev": {
+              "A_official": 0.0,
+              "B_official": 0.0,
+              "B_minus_A": 0.0,
+              "A_actual": 0.0,
+              "B_actual": 0.0,
+              "B_minus_A_zero_failure": 0.0,
+              "A_failed_to_apply": false,
+              "B_failed_to_apply": false
+            },
+            "heldout": {
+              "A_official": 0.0,
+              "B_official": 0.0,
+              "B_minus_A": 0.0,
+              "A_actual": 0.0,
+              "B_actual": 0.0,
+              "B_minus_A_zero_failure": 0.0,
+              "A_failed_to_apply": false,
+              "B_failed_to_apply": false
+            }
+          }
+        },
+        {
+          "proposer_seed": 4263,
+          "branch": 3,
+          "A": "count_primes_branch_3",
+          "B": "B_count_primes_branch_3",
+          "split": {
+            "dev": {
+              "A_official": 0.0,
+              "B_official": 0.0,
+              "B_minus_A": 0.0,
+              "A_actual": 0.0,
+              "B_actual": 0.0,
+              "B_minus_A_zero_failure": 0.0,
+              "A_failed_to_apply": false,
+              "B_failed_to_apply": false
+            },
+            "heldout": {
+              "A_official": 0.0,
+              "B_official": 0.0,
+              "B_minus_A": 0.0,
+              "A_actual": 0.0,
+              "B_actual": 0.0,
+              "B_minus_A_zero_failure": 0.0,
+              "A_failed_to_apply": false,
+              "B_failed_to_apply": false
+            }
+          }
+        }
+      ]
+    }
+  },
+  "aggregate": {
+    "A": {
+      "heldout_macro": {
+        "seed": 0.25,
+        "mean_official": 0.0,
+        "mean_zero_failure": 0.0,
+        "best_official_oracle": 0.0
+      },
+      "heldout_actual": {
+        "actual_trials": 10,
+        "improvements": 0,
+        "regressions": 3,
+        "ties": 7,
+        "rescued_full_credit": 0,
+        "lost_full_credit": 3
+      }
+    },
+    "B": {
+      "heldout_macro": {
+        "seed": 0.25,
+        "mean_official": 0.0,
+        "mean_zero_failure": 0.0,
+        "best_official_oracle": 0.0
+      },
+      "heldout_actual": {
+        "actual_trials": 12,
+        "improvements": 0,
+        "regressions": 3,
+        "ties": 9,
+        "rescued_full_credit": 0,
+        "lost_full_credit": 3
+      }
+    }
+  },
+  "trace_audit_counts": {
+    "MATCH": 44
+  },
+  "wall_seconds": 693.6822281569999,
+  "generation": {
+    "solver": {
+      "requests": 24,
+      "input_tokens": 3252,
+      "new_tokens": 4920,
+      "capped": 3
+    },
+    "proposer": {
+      "requests": 6,
+      "input_tokens": 15726,
+      "new_tokens": 1432,
+      "capped": 0
+    }
+  },
+  "telemetry": {
+    "counts": {
+      "model_loads": 1,
+      "proposer_requests": 6,
+      "solver_requests": 24,
+      "task_executions": 24,
+      "new_tokens": 6352,
+      "root_forwards": 6352,
+      "backwards": 0,
+      "updates": 0,
+      "external_api_calls": 0
+    },
+    "base_sha256_before": "a4d6ef64108b5bf79c216bc91b1ad73b94fa77eed152626e88bef1aac14f86bb",
+    "base_sha256_after": "a4d6ef64108b5bf79c216bc91b1ad73b94fa77eed152626e88bef1aac14f86bb",
+    "peak_allocated_mib": 3156.88623046875,
+    "peak_reserved_mib": 3416.0
+  }
+}

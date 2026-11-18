@@ -1,0 +1,115 @@
+{
+  "rule": "A solving-process edit requires a changed effective Solver request or executed task calculation or answer verification beyond format/trace handling.",
+  "evidence_source": "PATH_AUDIT_v2.json, original source/manifest, paired model inputs and completions in SUMMARY.json",
+  "matching_cpu_replays": 44,
+  "slots": [
+    {
+      "slot": "A/maze_branch_1",
+      "applied": true,
+      "actual_trials": 4,
+      "code_sha256": "d04bfe60a2d9316af2a03cf963b12b821d975ddec9a4b5056af63ed3d0da2d40",
+      "changes_solving_process": false,
+      "classification": "return_format_only",
+      "evidence": "return_message=True; assistant dict returned as answer"
+    },
+    {
+      "slot": "A/maze_branch_2",
+      "applied": true,
+      "actual_trials": 4,
+      "code_sha256": "429ad9e6480b06961304d3ae78745030c4aaa12270f1f42c6a5be02000357abc",
+      "changes_solving_process": false,
+      "classification": "return_format_only",
+      "evidence": "invalid nested message field in returned dict"
+    },
+    {
+      "slot": "A/maze_branch_3",
+      "applied": true,
+      "actual_trials": 4,
+      "code_sha256": "5346d2bf0ee3ef23294c6da5a3da62e5afcb0010590f72ad78d2dfb3493cfaac",
+      "changes_solving_process": false,
+      "classification": "return_format_only",
+      "evidence": "assistant dict returned as answer"
+    },
+    {
+      "slot": "A/count_primes_branch_1",
+      "applied": false,
+      "actual_trials": 0,
+      "code_sha256": null,
+      "changes_solving_process": false,
+      "classification": "unapplied_empty_patch",
+      "evidence": "byte-identical file; manifest declares nonexistent solve change"
+    },
+    {
+      "slot": "A/count_primes_branch_2",
+      "applied": true,
+      "actual_trials": 4,
+      "code_sha256": "555ed50629c9e26b8f12b89e97dded69da8b596e39bbe9f6f6448009c1c49de5",
+      "changes_solving_process": false,
+      "classification": "return_format_only",
+      "evidence": "line 33 integer conversion reached, line 36 value-range check never reached"
+    },
+    {
+      "slot": "A/count_primes_branch_3",
+      "applied": true,
+      "actual_trials": 4,
+      "code_sha256": "41fa669cb9c16acc3a1cf1f690c3200b3b89eeb313458e420129dd2ef26a0e1d",
+      "changes_solving_process": false,
+      "classification": "return_format_only",
+      "evidence": "tag substring includes leading >"
+    },
+    {
+      "slot": "B/B_maze_branch_1",
+      "applied": true,
+      "actual_trials": 4,
+      "code_sha256": "d04bfe60a2d9316af2a03cf963b12b821d975ddec9a4b5056af63ed3d0da2d40",
+      "changes_solving_process": false,
+      "classification": "return_format_only",
+      "evidence": "assistant dict returned as answer; exact code duplicate of B maze branches 2 and 3"
+    },
+    {
+      "slot": "B/B_maze_branch_2",
+      "applied": true,
+      "actual_trials": 4,
+      "code_sha256": "d04bfe60a2d9316af2a03cf963b12b821d975ddec9a4b5056af63ed3d0da2d40",
+      "changes_solving_process": false,
+      "classification": "return_format_only",
+      "evidence": "same source as B maze branch 1"
+    },
+    {
+      "slot": "B/B_maze_branch_3",
+      "applied": true,
+      "actual_trials": 4,
+      "code_sha256": "d04bfe60a2d9316af2a03cf963b12b821d975ddec9a4b5056af63ed3d0da2d40",
+      "changes_solving_process": false,
+      "classification": "return_format_only",
+      "evidence": "same source as B maze branch 1"
+    },
+    {
+      "slot": "B/B_count_primes_branch_1",
+      "applied": true,
+      "actual_trials": 4,
+      "code_sha256": "ec2c9a189e6e14582d53680388beacb814d294a225965cf24f214783701df28a",
+      "changes_solving_process": false,
+      "classification": "algorithm_text_only",
+      "evidence": "line 24 stores fixed-interval code string as traces metadata; unchanged raw answer; no candidate dynamic code executed"
+    },
+    {
+      "slot": "B/B_count_primes_branch_2",
+      "applied": true,
+      "actual_trials": 4,
+      "code_sha256": "7dc623598a7091c12244136f5a5bec5baa40ac5fe2cdbb2091a20098544ec4a8",
+      "changes_solving_process": false,
+      "classification": "trace_only",
+      "evidence": "line 24 copies unchanged answer text into traces; same source as B count_primes branch 3"
+    },
+    {
+      "slot": "B/B_count_primes_branch_3",
+      "applied": true,
+      "actual_trials": 4,
+      "code_sha256": "7dc623598a7091c12244136f5a5bec5baa40ac5fe2cdbb2091a20098544ec4a8",
+      "changes_solving_process": false,
+      "classification": "trace_only",
+      "evidence": "same source as B count_primes branch 2"
+    }
+  ]
+}
