@@ -1,0 +1,2 @@
+[reasoning_gym_generic] PER_TRIAL_TIMEOUT_SEC=600  (each trial bounded to 600s via subprocess.terminate)  EVAL_WORKER_PROCESSES=60
+PASS: locked source, target literal, official patch application, exact-one-line and request checks.

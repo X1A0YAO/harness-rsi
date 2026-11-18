@@ -1,0 +1,16 @@
+{
+  "parts": [
+    {
+      "file": "evidence.tar.gz.part000",
+      "bytes": 70908,
+      "sha256": "cb31a17b5e77e7de347f2b3c4e9b3928c491d95a552051b3db70fb495c598f92"
+    }
+  ],
+  "members": 44,
+  "archive_sha256": "cb31a17b5e77e7de347f2b3c4e9b3928c491d95a552051b3db70fb495c598f92",
+  "reassembly": "Concatenate parts in order, check archive_sha256, and open the result as tar.gz.",
+  "local_adapter_snapshot": {
+    "path": "execution/initial_fresh_adapter.pt",
+    "sha256": "780eb0d63958e194a1077c702bccf9346d36b5ff1209db4f637c8a3234f24fb8"
+  }
+}

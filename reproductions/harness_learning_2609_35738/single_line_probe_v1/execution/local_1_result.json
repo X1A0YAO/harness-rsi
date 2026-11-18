@@ -1,0 +1,20 @@
+{
+  "key": "local_1",
+  "provider": "qwen3-1.7b",
+  "status": "parse_err",
+  "parse_status": "parse_err",
+  "errors": [
+    "change manifest section missing (===CHANGE_MANIFEST=== not found)"
+  ],
+  "static_detail": "",
+  "manifest": null,
+  "qwen_reply_tokens_with_eos": 49,
+  "within_limit": true,
+  "truncated": false,
+  "only_target_line_changed": false,
+  "replacement": null,
+  "execution_status": null,
+  "solver_calls": 0,
+  "passed": false,
+  "message_comparison": null
+}

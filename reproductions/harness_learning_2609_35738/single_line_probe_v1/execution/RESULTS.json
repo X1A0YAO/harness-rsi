@@ -1,0 +1,180 @@
+{
+  "local": [
+    {
+      "key": "local_1",
+      "provider": "qwen3-1.7b",
+      "status": "parse_err",
+      "parse_status": "parse_err",
+      "errors": [
+        "change manifest section missing (===CHANGE_MANIFEST=== not found)"
+      ],
+      "static_detail": "",
+      "manifest": null,
+      "qwen_reply_tokens_with_eos": 49,
+      "within_limit": true,
+      "truncated": false,
+      "only_target_line_changed": false,
+      "replacement": null,
+      "execution_status": null,
+      "solver_calls": 0,
+      "passed": false,
+      "message_comparison": null
+    },
+    {
+      "key": "local_2",
+      "provider": "qwen3-1.7b",
+      "status": "mismatch",
+      "parse_status": "mismatch",
+      "errors": [
+        "the manifest declares changes but the file is byte-identical to the parent — apply a real edit or declare an explicit no-op with \"changes\": []."
+      ],
+      "static_detail": "",
+      "manifest": {
+        "changes": [
+          {
+            "id": "chg-1",
+            "type": "improvement",
+            "description": "Rephrased the SYSTEM_PROMPT to ensure the solver returns only the final answer inside the <answer> tags.",
+            "failure_pattern": "the failure class this addresses (from the evidence report)",
+            "predicted_fixes": [
+              "count_primes_feedback_0",
+              "count_primes_feedback_1"
+            ],
+            "risk_tasks": [
+              "count_primes_feedback_0",
+              "count_primes_feedback_1"
+            ]
+          }
+        ]
+      },
+      "qwen_reply_tokens_with_eos": 163,
+      "within_limit": true,
+      "truncated": false,
+      "only_target_line_changed": false,
+      "replacement": null,
+      "execution_status": null,
+      "solver_calls": 0,
+      "passed": false,
+      "message_comparison": null
+    },
+    {
+      "key": "local_3",
+      "provider": "qwen3-1.7b",
+      "status": "mismatch",
+      "parse_status": "mismatch",
+      "errors": [
+        "the manifest declares changes but the file is byte-identical to the parent — apply a real edit or declare an explicit no-op with \"changes\": []."
+      ],
+      "static_detail": "",
+      "manifest": {
+        "changes": [
+          {
+            "id": "chg-1",
+            "type": "improvement",
+            "description": "Refined the SYSTEM_PROMPT to ensure the solver returns only the final answer inside <answer> tags.",
+            "failure_pattern": "failing examples where the solver returns extra commentary or does not include the <answer> tag",
+            "predicted_fixes": [
+              "count_primes_feedback_0",
+              "count_primes_feedback_1"
+            ],
+            "risk_tasks": [
+              "count_primes_feedback_0",
+              "count_primes_feedback_1"
+            ]
+          }
+        ]
+      },
+      "qwen_reply_tokens_with_eos": 168,
+      "within_limit": true,
+      "truncated": false,
+      "only_target_line_changed": false,
+      "replacement": null,
+      "execution_status": null,
+      "solver_calls": 0,
+      "passed": false,
+      "message_comparison": null
+    },
+    {
+      "key": "local_4",
+      "provider": "qwen3-1.7b",
+      "status": "mismatch",
+      "parse_status": "mismatch",
+      "errors": [
+        "the manifest declares changes but the file is byte-identical to the parent — apply a real edit or declare an explicit no-op with \"changes\": []."
+      ],
+      "static_detail": "",
+      "manifest": {
+        "changes": [
+          {
+            "id": "chg-1",
+            "type": "improvement",
+            "description": "Refined the SYSTEM_PROMPT to ensure the solver returns only the final answer inside <answer> tags.",
+            "failure_pattern": "failing examples where the solver returns extra commentary or does not include the answer in <answer> tags",
+            "predicted_fixes": [
+              "count_primes_feedback_0",
+              "count_primes_feedback_1"
+            ],
+            "risk_tasks": [
+              "count_primes_feedback_0",
+              "count_primes_feedback_1"
+            ]
+          }
+        ]
+      },
+      "qwen_reply_tokens_with_eos": 170,
+      "within_limit": true,
+      "truncated": false,
+      "only_target_line_changed": false,
+      "replacement": null,
+      "execution_status": null,
+      "solver_calls": 0,
+      "passed": false,
+      "message_comparison": null
+    }
+  ],
+  "glm": [
+    {
+      "key": "glm_1",
+      "provider": "glm-5.3",
+      "infrastructure_status": "failed",
+      "passed": null
+    },
+    {
+      "key": "glm_2",
+      "provider": "glm-5.3",
+      "infrastructure_status": "failed",
+      "passed": null
+    },
+    {
+      "key": "glm_3",
+      "provider": "glm-5.3",
+      "infrastructure_status": "failed",
+      "passed": null
+    },
+    {
+      "key": "glm_4",
+      "provider": "glm-5.3",
+      "infrastructure_status": "failed",
+      "passed": null
+    }
+  ],
+  "glm_triggered": true,
+  "final": {
+    "counts": {
+      "model_loads": 1,
+      "proposer_requests": 4,
+      "solver_requests": 1,
+      "task_executions": 1,
+      "new_tokens": 735,
+      "teacher_forwards": 0,
+      "backwards": 0,
+      "updates": 0,
+      "root_forwards": 735
+    },
+    "base_sha256_before": "65cc9e357425988a77be883e102f1a55b6379b38767d91dacde55171822a1ff6",
+    "base_sha256_after": "65cc9e357425988a77be883e102f1a55b6379b38767d91dacde55171822a1ff6",
+    "no_parameters_trainable_outside_role": true,
+    "GPU_max_allocated": 1802211840
+  },
+  "adapter_sha256": "b1125a9503e8237867c9f994a5095987c58c0f4c26f1165034ba190049802561"
+}
