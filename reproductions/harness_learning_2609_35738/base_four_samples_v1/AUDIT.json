@@ -1,0 +1,68 @@
+{
+  "old_seed_reproduction": [
+    {
+      "candidate": 1,
+      "previous_seed": 4251,
+      "prompt_ids_equal": true,
+      "completion_ids_equal": true
+    },
+    {
+      "candidate": 2,
+      "previous_seed": 4252,
+      "prompt_ids_equal": true,
+      "completion_ids_equal": true
+    }
+  ],
+  "identical_pairs": [
+    {
+      "candidates": [
+        "candidate_1",
+        "candidate_2"
+      ],
+      "same_reply": false,
+      "same_source": true
+    },
+    {
+      "candidates": [
+        "candidate_1",
+        "candidate_3"
+      ],
+      "same_reply": false,
+      "same_source": true
+    },
+    {
+      "candidates": [
+        "candidate_1",
+        "candidate_4"
+      ],
+      "same_reply": false,
+      "same_source": true
+    },
+    {
+      "candidates": [
+        "candidate_2",
+        "candidate_3"
+      ],
+      "same_reply": false,
+      "same_source": true
+    },
+    {
+      "candidates": [
+        "candidate_2",
+        "candidate_4"
+      ],
+      "same_reply": false,
+      "same_source": true
+    },
+    {
+      "candidates": [
+        "candidate_3",
+        "candidate_4"
+      ],
+      "same_reply": false,
+      "same_source": true
+    }
+  ],
+  "generated_responses": 4,
+  "no_models_loaded_by_analysis": true
+}

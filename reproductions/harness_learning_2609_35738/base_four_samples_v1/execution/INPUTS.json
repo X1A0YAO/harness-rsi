@@ -1,0 +1,13 @@
+{
+  "files": {
+    "reproductions/harness_learning_2609_35738/base_sft_grpo_v1/execution/EVAL_PROMPT.json": "be68416c4b9b0e028567a29b65727d82c277f4668dfe4e7261948793567cba93",
+    "reproductions/harness_learning_2609_35738/base_sft_grpo_v1/TRAIN_DATA.json": "df2dd81bb208c741e295eaac393c9d85d516d40ac20a567eaa9c7b85f3f96cff",
+    "reproductions/harness_learning_2609_35738/base_sft_grpo_v1/TEST_DATA.json": "cc1aa07b1558f487776ffa166e6ae7c85f53ced413cdd1a1e4dcbbf9f5efd790",
+    "reproductions/harness_learning_2609_35738/base_sft_grpo_v1/execution/base/IDENTITY.json": "2dddcca9422a1f06bb7b08f3eef2da4d60504ae1a20abc282289296e03b19fc7",
+    "reproductions/harness_learning_2609_35738/base_sft_grpo_v1/SEAL.json": "a8916c3f3ad116effa2c82084db3dbe3045e6d2c6a253603e0344b13782bae4f",
+    "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/IMPLEMENTATION_v2.json": "2c8f927e57dc3380289cb2f8a519396a97bdd0228699c4ae3a97f8e89631ae7f",
+    "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/CONFIG.json": "0e1cfa0337baf73a912ce2086e5254ff6559660ac94bee52127c8bfae4825c00",
+    "reproductions/harness_learning_2609_35738/base_four_samples_v1/pilot.py": "6844dcc0f4957fa71acd056bd061ef22873fd4aa460a3e0ce7c2013aead177bc"
+  },
+  "feedback_and_scoring_disjoint": true
+}
