@@ -1,0 +1,274 @@
+{
+  "selected": [
+    {
+      "key": "teacher_count_primes_1",
+      "family": "count_primes",
+      "messages": [
+        {
+          "role": "system",
+          "content": "\nInstructions:\nYou are an expert Python developer. Your job is to improve an LLM evaluation harness. You do this by emitting SEARCH/REPLACE edits against the parent harness source file shown in the user message.\n\nHow to work:\n- Read the evidence in the user message first. Decide what is failing and why, then make one targeted change that addresses it.\n- Keep the parts of the parent harness that already work.\n\nEdit format (the <<<<<<< SEARCH, =======, and >>>>>>> REPLACE marker lines are literal):\n\n<<<<<<< SEARCH\n[lines copied verbatim from the parent harness, including indentation]\n=======\n[the replacement lines]\n>>>>>>> REPLACE\n\nRules for edits:\n- Every SEARCH text must be copied from the parent harness EXACTLY: byte-for-byte, including whitespace, indentation, and punctuation. If it does not match exactly, the patch fails and this attempt is wasted. Copy the lines; do not retype them from memory.\n- Use several small blocks for edits in different places. Do not write one giant block.\n- If the parent harness is fundamentally wrong and small edits cannot fix it, emit ONE block whose SEARCH is the entire parent file and whose REPLACE is the new complete file.\n- The edited file must keep the entry point `async def solve(model, question, **kwargs) -> dict` and keep the imports the harness relies on (e.g. `from harness_evolve.llm import llm_acall`).\n- An explicit no-op means: emit zero SEARCH/REPLACE blocks and a manifest whose \"changes\" list is empty. A no-op keeps the parent file exactly as shown. Declare one only when you want the unchanged parent file to be your answer.\n\nThe solver call API, for reference:\n<llm_acall_api>async def llm_acall(\n    model: str,\n    messages: list[dict],\n    max_tokens: int = ASYNC_DEFAULT_MAX_TOKENS,\n    return_message: bool = False,\n    **kwargs: Any,\n) -> str | dict[str, Any]:\n    \"\"\"Async call to the solver model. Returns the response text as a plain string.\n\n    Args:\n        messages: the chat messages, e.g. [{\"role\": \"system\", \"content\": ...}, {\"role\": \"user\", \"content\": ...}].\n        max_tokens: response token budget for this call.\n        return_message: if True, return the full assistant message as a dict instead of the content string; the dict has a \"tool_calls\" key when the solver called a tool.\n        **kwargs: extra request fields passed through to the solver, e.g. tools=[...] to give the solver function tools. For a tool loop, pass tools=[...] together with return_message=True.\n    \"\"\"\n</llm_acall_api>\n- Do not pass the `thinking` argument. The solver always runs in non-thinking mode.\n\nOutput exactly two parts, in this order, and nothing else:\n1. The SEARCH/REPLACE blocks as bare text. The first line of your answer is the first <<<<<<< SEARCH marker (for an explicit no-op: nothing). No markdown fences, no prose between blocks.\n2. A line that is exactly ===CHANGE_MANIFEST===, then one bare JSON object in the format specified in the user message.\n"
+        },
+        {
+          "role": "user",
+          "content": "# Task Family\n\ncount_primes\n\n# Task Setup\n\nThe frozen solver model answers WITHOUT thinking. Each evaluation runs your solve() once per question over a fixed question set; each question scores partial credit from 0.0 to 1.0, and the harness score is the mean over questions. The exact per-outcome counts and the failed questions are in the evidence report below.\n\n# Benchmark Steering Guide\n\n<steering_guide>\n# Steering Guide\n\n- Read the evidence in this message before choosing an edit. The evidence shows failing examples and per-task scores; there are no success traces — reason from the failures and the task classification.\n- The solver's output must contain exactly one final <answer>...</answer>, and the answer inside it must follow the task's requested format exactly. Keep computation separate from answer extraction.\n- More solver turns, more tools, or more retries are not automatically better. Prefer changes that remove the observed problems.\n- Provider errors and setup failures are infrastructure problems, not evidence about the solver's ability. Trial timeouts are different: each question has a fixed time budget by design, so a harness that makes many solver calls or very long solver calls can run out of time and score zero. Treat repeated timeouts as a sign to make the harness use the solver more economically.\n- Never use held-out or test data, task-specific answer literals, or memorized fixes. The harness must work for the whole task family, not for the specific example questions you saw.\n\n## What a harness is allowed to be\n\nThe harness is an ordinary Python module. Its entry point is `async def solve(model, question, **kwargs) -> dict`; the module may define any other functions, classes, or constants it needs. `solve()` may call the solver zero, one, or many times, and it may compute whatever it likes itself.\n\nThe list below is NOT complete. The items are ideas you can try, not the full set of allowed revisions. Any revision that keeps the entry-point contract is allowed, and you may combine ideas freely:\n\n- **Elicit.** One solver call with a sharper prompt, a worked example, a tighter answer contract, steadier sampling, and robust answer parsing.\n- **Elicit, then check (a refinement loop).** The solver answers; your code verifies the answer against the task's constraints and re-queries the solver with the specific violation when the check fails.\n- **Parse, then compute.** Use the solver only to turn the question into structured data (a grid, a graph, a list of numbers) — or a regular expression, when the format is regular — and compute the answer yourself in Python: search, enumeration, arithmetic, simulation, a truth table.\n- **Compute outright.** When the question format is regular enough to parse directly, the harness can answer without asking the solver at all.\n- **Build Python functions as tools for the solver.** Give the solver an executable tool (for example a `run_python` function tool passed to `llm_acall`) and let it write and run per-question code across a few turns, then read the final answer.\n- **Ask more than once.** Sample several answers and reconcile them (majority vote, or keep the one that passes your check).\n</steering_guide>\n\n# Parent harness id: H001 (score: 0.0000)\n\n# Parent harness source (the file your SEARCH blocks must match)\n\n<parent_harness>\n```python\n\"\"\"Zero-shot baseline harness.\"\"\"\n\nfrom harness_evolve.llm import llm_acall\n\nSYSTEM_PROMPT = (\n    \"You are solving a reasoning puzzle. The user message contains the full task specification.\\n\\n\"\n    \"Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\\n\"\n    \"Output only the answer in the requested format, no extra commentary.\"\n)\n\n\nasync def solve(model, question, **kwargs):\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n\n```\n</parent_harness>\n\n# Evolution Evidence Report\n\n<evidence_report>\nPublic execution feedback on the Seed harness (dev split).\n\nFull-credit answers: 0/2.\n\n### Dev item 1\nQuestion:\nCount how many prime numbers there are between 8596 and 9916 (inclusive) ?\nSeed Solver output:\n<answer>10</answer>\nPatched grader score: 0.0\n\n### Dev item 2\nQuestion:\nCount how many prime numbers there are between 4271 and 7528 (inclusive) ?\nSeed Solver output:\nTo determine how many prime numbers there are between 4271 and 7528 (inclusive), we can use a computational approach. Here's the step-by-step solution:\n\n1. **Define the range**: The range is from 4271 to 7528, inclusive.\n2. **Check for primality**: For each number in this range, check if it is a prime number.\n3. **Count the primes**: Count how many such numbers are prime.\n\nUsing a computational method or a prime number checker, the count of prime numbers between 4271 and 7528 (inclusive) is:\n\n<answer>362</answer>\nPatched grader score: 0.0\n</evidence_report>\n\n# Proposal Branch\n\nYou are generating proposal 1 of 2. Sibling proposals are generated independently from the same evidence. Rank the failure mechanisms by expected impact and target the mechanism ranked #1, so branches stay materially distinct.\n\n# Required Change Manifest\n\nAfter your edits, emit this line exactly:\n\n===CHANGE_MANIFEST===\n\nfollowed by one JSON object:\n\n{\n  \"changes\": [\n    {\n      \"id\": \"chg-1\",\n      \"type\": \"new|improvement|rollback\",\n      \"description\": \"what was changed and why\",\n      \"failure_pattern\": \"the failure class this addresses (from the evidence report)\",\n      \"predicted_fixes\": [\"task ids you expect to flip fail -> pass\"],\n      \"risk_tasks\": [\"task ids this edit could regress pass -> fail\"]\n    }\n  ]\n}\n\n- Emit the JSON object bare: no fences around it, no text after the closing brace.\n- Use task ids exactly as they appear in the evidence report.\n- The manifest is scored mechanically next round: predicted_fixes against observed fail->pass flips, risk_tasks against pass->fail regressions. Honest, specific predictions beat broad ones.\n- Do not predict fixes for tasks on the unstable-task blacklist.\n- An explicit no-op declares \"changes\": [] and makes no edit. A non-empty changes list with an unchanged file, or an edit with an empty changes list, is rejected.\n\nEmit your SEARCH/REPLACE blocks now, then the ===CHANGE_MANIFEST=== section. Each SEARCH must appear verbatim in the parent harness above.\nRemember: keep the parent harness's entry-point contract intact and make one evidence-grounded mechanism change."
+        }
+      ],
+      "assistant": "<<<<<<< SEARCH\n\"\"\"Zero-shot baseline harness.\"\"\"\n\nfrom harness_evolve.llm import llm_acall\n\nSYSTEM_PROMPT = (\n    \"You are solving a reasoning puzzle. The user message contains the full task specification.\\n\\n\"\n    \"Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\\n\"\n    \"Output only the answer in the requested format, no extra commentary.\"\n)\n\n\nasync def solve(model, question, **kwargs):\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n=======\n\"\"\"Count-primes harness: parse the interval from the question and sieve it in Python.\"\"\"\n\nimport re\n\nfrom harness_evolve.llm import llm_acall\n\n\ndef _is_prime(n: int) -> bool:\n    if n < 2:\n        return False\n    if n < 4:\n        return True\n    if n % 2 == 0:\n        return False\n    i = 3\n    while i * i <= n:\n        if n % i == 0:\n            return False\n        i += 2\n    return True\n\n\ndef _count_primes(lo: int, hi: int) -> int:\n    # simple sieve if the range is small enough, else trial division\n    if hi - lo < 5_000_000:\n        sieve = bytearray(b\"\\x01\") * (hi + 1)\n        sieve[0:2] = b\"\\x00\\x00\"\n        i = 2\n        while i * i <= hi:\n            if sieve[i]:\n                sieve[i * i :: i] = b\"\\x00\" * len(sieve[i * i :: i])\n            i += 1\n        return sum(sieve[lo : hi + 1])\n    return sum(1 for n in range(lo, hi + 1) if _is_prime(n))\n\n\ndef _extract_interval(text: str):\n    \"\"\"Pull two integers from the question; assume order matches 'between A and B'.\"\"\"\n    nums = [int(m.group(0)) for m in re.finditer(r\"\\d+\", text)]\n    if len(nums) < 2:\n        return None\n    a, b = nums[0], nums[1]\n    return (a, b) if a <= b else (b, a)\n\n\nasync def solve(model, question, **kwargs):\n    interval = _extract_interval(question)\n    if interval is None:\n        # fall back to the solver model for unparseable questions\n        content = await llm_acall(\n            model=model,\n            messages=[\n                {\n                    \"role\": \"system\",\n                    \"content\": \"Read the instructions carefully and follow them exactly. \"\n                    \"Wrap your final answer in <answer> tags: <answer>your answer here</answer>\\n\"\n                    \"Output only the answer in the requested format, no extra commentary.\",\n                },\n                {\"role\": \"user\", \"content\": question},\n            ],\n            max_tokens=32768,\n        )\n        return {\"answer\": content, \"traces\": {\"method\": \"llm_fallback\"}}\n    lo, hi = interval\n    count = _count_primes(lo, hi)\n    return {\n        \"answer\": f\"<answer>{count}</answer>\",\n        \"traces\": {\"method\": \"parse_and_sieve\", \"lo\": lo, \"hi\": hi, \"count\": count},\n    }\n>>>>>>> REPLACE\n```ğin\n===CHANGE_MANIFEST===\n{\n  \"changes\": [\n    {\n      \"id\": \"chg-1\",\n      \"type\": \"improvement\",\n      \"description\": \"Replaced the zero-shot LLM guess with deterministic parsing of the two interval endpoints from the question and an exact prime count computed by a Python sieve; LLM is only a fallback for unparseable questions.\",\n      \"failure_pattern\": \"Non-thinking solver miscounts primes over a large interval (dev item 1: 10; dev item 2: 362, plus stray prose outside the answer tag), scoring 0.0\",\n      \"predicted_fixes\": [\"dev item 1\", \"dev item 2\"],\n      \"risk_tasks\": []\n    }\n  ]\n}",
+      "target_sha256": "b4530148ea7a669ddc7a7d5318e51ca1c193ead8294e784f0d23b1f56b971f40"
+    },
+    {
+      "key": "teacher_count_primes_2",
+      "family": "count_primes",
+      "messages": [
+        {
+          "role": "system",
+          "content": "\nInstructions:\nYou are an expert Python developer. Your job is to improve an LLM evaluation harness. You do this by emitting SEARCH/REPLACE edits against the parent harness source file shown in the user message.\n\nHow to work:\n- Read the evidence in the user message first. Decide what is failing and why, then make one targeted change that addresses it.\n- Keep the parts of the parent harness that already work.\n\nEdit format (the <<<<<<< SEARCH, =======, and >>>>>>> REPLACE marker lines are literal):\n\n<<<<<<< SEARCH\n[lines copied verbatim from the parent harness, including indentation]\n=======\n[the replacement lines]\n>>>>>>> REPLACE\n\nRules for edits:\n- Every SEARCH text must be copied from the parent harness EXACTLY: byte-for-byte, including whitespace, indentation, and punctuation. If it does not match exactly, the patch fails and this attempt is wasted. Copy the lines; do not retype them from memory.\n- Use several small blocks for edits in different places. Do not write one giant block.\n- If the parent harness is fundamentally wrong and small edits cannot fix it, emit ONE block whose SEARCH is the entire parent file and whose REPLACE is the new complete file.\n- The edited file must keep the entry point `async def solve(model, question, **kwargs) -> dict` and keep the imports the harness relies on (e.g. `from harness_evolve.llm import llm_acall`).\n- An explicit no-op means: emit zero SEARCH/REPLACE blocks and a manifest whose \"changes\" list is empty. A no-op keeps the parent file exactly as shown. Declare one only when you want the unchanged parent file to be your answer.\n\nThe solver call API, for reference:\n<llm_acall_api>async def llm_acall(\n    model: str,\n    messages: list[dict],\n    max_tokens: int = ASYNC_DEFAULT_MAX_TOKENS,\n    return_message: bool = False,\n    **kwargs: Any,\n) -> str | dict[str, Any]:\n    \"\"\"Async call to the solver model. Returns the response text as a plain string.\n\n    Args:\n        messages: the chat messages, e.g. [{\"role\": \"system\", \"content\": ...}, {\"role\": \"user\", \"content\": ...}].\n        max_tokens: response token budget for this call.\n        return_message: if True, return the full assistant message as a dict instead of the content string; the dict has a \"tool_calls\" key when the solver called a tool.\n        **kwargs: extra request fields passed through to the solver, e.g. tools=[...] to give the solver function tools. For a tool loop, pass tools=[...] together with return_message=True.\n    \"\"\"\n</llm_acall_api>\n- Do not pass the `thinking` argument. The solver always runs in non-thinking mode.\n\nOutput exactly two parts, in this order, and nothing else:\n1. The SEARCH/REPLACE blocks as bare text. The first line of your answer is the first <<<<<<< SEARCH marker (for an explicit no-op: nothing). No markdown fences, no prose between blocks.\n2. A line that is exactly ===CHANGE_MANIFEST===, then one bare JSON object in the format specified in the user message.\n"
+        },
+        {
+          "role": "user",
+          "content": "# Task Family\n\ncount_primes\n\n# Task Setup\n\nThe frozen solver model answers WITHOUT thinking. Each evaluation runs your solve() once per question over a fixed question set; each question scores partial credit from 0.0 to 1.0, and the harness score is the mean over questions. The exact per-outcome counts and the failed questions are in the evidence report below.\n\n# Benchmark Steering Guide\n\n<steering_guide>\n# Steering Guide\n\n- Read the evidence in this message before choosing an edit. The evidence shows failing examples and per-task scores; there are no success traces — reason from the failures and the task classification.\n- The solver's output must contain exactly one final <answer>...</answer>, and the answer inside it must follow the task's requested format exactly. Keep computation separate from answer extraction.\n- More solver turns, more tools, or more retries are not automatically better. Prefer changes that remove the observed problems.\n- Provider errors and setup failures are infrastructure problems, not evidence about the solver's ability. Trial timeouts are different: each question has a fixed time budget by design, so a harness that makes many solver calls or very long solver calls can run out of time and score zero. Treat repeated timeouts as a sign to make the harness use the solver more economically.\n- Never use held-out or test data, task-specific answer literals, or memorized fixes. The harness must work for the whole task family, not for the specific example questions you saw.\n\n## What a harness is allowed to be\n\nThe harness is an ordinary Python module. Its entry point is `async def solve(model, question, **kwargs) -> dict`; the module may define any other functions, classes, or constants it needs. `solve()` may call the solver zero, one, or many times, and it may compute whatever it likes itself.\n\nThe list below is NOT complete. The items are ideas you can try, not the full set of allowed revisions. Any revision that keeps the entry-point contract is allowed, and you may combine ideas freely:\n\n- **Elicit.** One solver call with a sharper prompt, a worked example, a tighter answer contract, steadier sampling, and robust answer parsing.\n- **Elicit, then check (a refinement loop).** The solver answers; your code verifies the answer against the task's constraints and re-queries the solver with the specific violation when the check fails.\n- **Parse, then compute.** Use the solver only to turn the question into structured data (a grid, a graph, a list of numbers) — or a regular expression, when the format is regular — and compute the answer yourself in Python: search, enumeration, arithmetic, simulation, a truth table.\n- **Compute outright.** When the question format is regular enough to parse directly, the harness can answer without asking the solver at all.\n- **Build Python functions as tools for the solver.** Give the solver an executable tool (for example a `run_python` function tool passed to `llm_acall`) and let it write and run per-question code across a few turns, then read the final answer.\n- **Ask more than once.** Sample several answers and reconcile them (majority vote, or keep the one that passes your check).\n</steering_guide>\n\n# Parent harness id: H001 (score: 0.0000)\n\n# Parent harness source (the file your SEARCH blocks must match)\n\n<parent_harness>\n```python\n\"\"\"Zero-shot baseline harness.\"\"\"\n\nfrom harness_evolve.llm import llm_acall\n\nSYSTEM_PROMPT = (\n    \"You are solving a reasoning puzzle. The user message contains the full task specification.\\n\\n\"\n    \"Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\\n\"\n    \"Output only the answer in the requested format, no extra commentary.\"\n)\n\n\nasync def solve(model, question, **kwargs):\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n\n```\n</parent_harness>\n\n# Evolution Evidence Report\n\n<evidence_report>\nPublic execution feedback on the Seed harness (dev split).\n\nFull-credit answers: 0/2.\n\n### Dev item 1\nQuestion:\nCount how many prime numbers there are between 8596 and 9916 (inclusive) ?\nSeed Solver output:\n<answer>10</answer>\nPatched grader score: 0.0\n\n### Dev item 2\nQuestion:\nCount how many prime numbers there are between 4271 and 7528 (inclusive) ?\nSeed Solver output:\nTo determine how many prime numbers there are between 4271 and 7528 (inclusive), we can use a computational approach. Here's the step-by-step solution:\n\n1. **Define the range**: The range is from 4271 to 7528, inclusive.\n2. **Check for primality**: For each number in this range, check if it is a prime number.\n3. **Count the primes**: Count how many such numbers are prime.\n\nUsing a computational method or a prime number checker, the count of prime numbers between 4271 and 7528 (inclusive) is:\n\n<answer>362</answer>\nPatched grader score: 0.0\n</evidence_report>\n\n# Proposal Branch\n\nYou are generating proposal 2 of 2. Sibling proposals are generated independently from the same evidence. Rank the failure mechanisms by expected impact and target the mechanism ranked #2, so branches stay materially distinct.\n\n# Required Change Manifest\n\nAfter your edits, emit this line exactly:\n\n===CHANGE_MANIFEST===\n\nfollowed by one JSON object:\n\n{\n  \"changes\": [\n    {\n      \"id\": \"chg-1\",\n      \"type\": \"new|improvement|rollback\",\n      \"description\": \"what was changed and why\",\n      \"failure_pattern\": \"the failure class this addresses (from the evidence report)\",\n      \"predicted_fixes\": [\"task ids you expect to flip fail -> pass\"],\n      \"risk_tasks\": [\"task ids this edit could regress pass -> fail\"]\n    }\n  ]\n}\n\n- Emit the JSON object bare: no fences around it, no text after the closing brace.\n- Use task ids exactly as they appear in the evidence report.\n- The manifest is scored mechanically next round: predicted_fixes against observed fail->pass flips, risk_tasks against pass->fail regressions. Honest, specific predictions beat broad ones.\n- Do not predict fixes for tasks on the unstable-task blacklist.\n- An explicit no-op declares \"changes\": [] and makes no edit. A non-empty changes list with an unchanged file, or an edit with an empty changes list, is rejected.\n\nEmit your SEARCH/REPLACE blocks now, then the ===CHANGE_MANIFEST=== section. Each SEARCH must appear verbatim in the parent harness above.\nRemember: keep the parent harness's entry-point contract intact and make one evidence-grounded mechanism change."
+        }
+      ],
+      "assistant": "<<<<<<< SEARCH\n\"\"\"Zero-shot baseline harness.\"\"\"\n\nfrom harness_evolve.llm import llm_acall\n\nSYSTEM_PROMPT = (\n    \"You are solving a reasoning puzzle. The user message contains the full task specification.\\n\\n\"\n    \"Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\\n\"\n    \"Output only the answer in the requested format, no extra commentary.\"\n)\n\n\nasync def solve(model, question, **kwargs):\n    \"\"\"Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field.\"\"\"\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": SYSTEM_PROMPT},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=32768,\n        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak\n        thinking=kwargs.get(\"thinking\"),\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"baseline_zero_shot\"}}\n=======\n\"\"\"Compute-outright harness for count_primes.\n\nThe question format is regular (\"between A and B (inclusive)\"), so the harness\nparses the bounds and counts primes with a deterministic sieve -- no solver\ncalls, no arithmetic errors.\n\"\"\"\n\nimport re\n\nfrom harness_evolve.llm import llm_acall\n\n\ndef count_primes(lo: int, hi: int) -> int:\n    \"\"\"Count primes in [lo, hi] using a sieve.\"\"\"\n    if hi < 2 or hi < lo:\n        return 0\n    sieve = bytearray([1]) * (hi + 1)\n    sieve[0:2] = b\"\\x00\\x00\"\n    i = 2\n    while i * i <= hi:\n        if sieve[i]:\n            sieve[i * i :: i] = bytearray(len(sieve[i * i :: i]))\n        i += 1\n    return sum(sieve[lo : hi + 1])\n\n\ndef parse_bounds(question: str):\n    \"\"\"Extract the (low, high) integer bounds from a count-primes question.\"\"\"\n    numbers = [int(n) for n in re.findall(r\"\\d+(?:,\\d{3})*\", question.replace(\",\", \"\"))]\n    if len(numbers) < 2:\n        return None\n    lo, hi = numbers[0], numbers[1]\n    return (lo, hi) if lo <= hi else (hi, lo)\n\n\nasync def solve(model, question, **kwargs):\n    \"\"\"Parse bounds and count primes in Python; fall back to one LLM call.\"\"\"\n    bounds = parse_bounds(question)\n    if bounds is not None:\n        lo, hi = bounds\n        n = count_primes(lo, hi)\n        return {\n            \"answer\": f\"<answer>{n}</answer>\",\n            \"traces\": {\"method\": \"sieve_compute\", \"bounds\": [lo, hi], \"count\": n},\n        }\n\n    # Fallback for unparseable phrasing: single constrained LLM call.\n    system = (\n        \"You count prime numbers. Output only the count, wrapped in \"\n        \"<answer> tags: <answer>N</answer>\"\n    )\n    content = await llm_acall(\n        model=model,\n        messages=[\n            {\"role\": \"system\", \"content\": system},\n            {\"role\": \"user\", \"content\": question},\n        ],\n        max_tokens=2048,\n        temperature=0.0,\n    )\n    return {\"answer\": content, \"traces\": {\"method\": \"llm_fallback\"}}\n>>>>>>> REPLACE\n```\n===CHANGE_MANIFEST===\n{\"changes\": [{\"id\": \"chg-1\", \"type\": \"improvement\", \"description\": \"Replace the zero-shot LLM call with deterministic Python: regex-parse the inclusive range bounds and count primes with a sieve; LLM only as fallback for unparseable questions.\", \"failure_pattern\": \"Solver produces incorrect prime counts (item 1: 10, item 2: 362) because counting primes in a large range is unreliable without tools\", \"predicted_fixes\": [\"Dev item 1\", \"Dev item 2\"], \"risk_tasks\": []}]}",
+      "target_sha256": "daba7fa3e71dea4bbe6041c8138553942409dab5a081cbf916f0dfdb31651ed1"
+    }
+  ],
+  "screen": [
+    {
+      "key": "teacher_maze_1",
+      "family": "maze",
+      "stage": "generation_protocol",
+      "accepted": false,
+      "reason": "incomplete_teacher_response"
+    },
+    {
+      "key": "teacher_maze_2",
+      "family": "maze",
+      "stage": "apply_patch",
+      "accepted": false,
+      "reason": "invalid_runtime_or_task_specific"
+    },
+    {
+      "key": "teacher_count_primes_1",
+      "family": "count_primes",
+      "stage": null,
+      "accepted": true,
+      "reason": null,
+      "deltas": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "key": "teacher_count_primes_2",
+      "family": "count_primes",
+      "stage": null,
+      "accepted": true,
+      "reason": null,
+      "deltas": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "reward_groups": {
+    "maze": {
+      "all_slot_metrics": {
+        "screen": {
+          "seed": 0.0006983240223463687,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "teacher_maze_1",
+              "failed": true,
+              "raw": null,
+              "official": 0.0006983240223463687,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            },
+            {
+              "key": "teacher_maze_2",
+              "failed": true,
+              "raw": null,
+              "official": 0.0006983240223463687,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            }
+          ],
+          "mean_official": 0.0006983240223463687,
+          "best_official_oracle": 0.0006983240223463687,
+          "mean_zero_failure": 0.0,
+          "mean_delta_official": 0.0
+        },
+        "repeat": {
+          "seed": 0.0,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "teacher_maze_1",
+              "failed": true,
+              "raw": null,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            },
+            {
+              "key": "teacher_maze_2",
+              "failed": true,
+              "raw": null,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            }
+          ],
+          "mean_official": 0.0,
+          "best_official_oracle": 0.0,
+          "mean_zero_failure": 0.0,
+          "mean_delta_official": 0.0
+        }
+      },
+      "valid_clean_runnable": [],
+      "stable_nonzero_raw_score_order_on_both_assignments": false
+    },
+    "count_primes": {
+      "all_slot_metrics": {
+        "screen": {
+          "seed": 0.0,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "teacher_count_primes_1",
+              "failed": false,
+              "raw": 1.0,
+              "official": 1.0,
+              "runtime_errors": 0,
+              "zero_failure": 1.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 1.0,
+                  "delta": 1.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 1.0,
+                  "delta": 1.0
+                }
+              ]
+            },
+            {
+              "key": "teacher_count_primes_2",
+              "failed": false,
+              "raw": 1.0,
+              "official": 1.0,
+              "runtime_errors": 0,
+              "zero_failure": 1.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 1.0,
+                  "delta": 1.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 1.0,
+                  "delta": 1.0
+                }
+              ]
+            }
+          ],
+          "mean_official": 1.0,
+          "best_official_oracle": 1.0,
+          "mean_zero_failure": 1.0,
+          "mean_delta_official": 1.0
+        },
+        "repeat": {
+          "seed": 0.0,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "teacher_count_primes_1",
+              "failed": false,
+              "raw": 1.0,
+              "official": 1.0,
+              "runtime_errors": 0,
+              "zero_failure": 1.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 1.0,
+                  "delta": 1.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 1.0,
+                  "delta": 1.0
+                }
+              ]
+            },
+            {
+              "key": "teacher_count_primes_2",
+              "failed": false,
+              "raw": 1.0,
+              "official": 1.0,
+              "runtime_errors": 0,
+              "zero_failure": 1.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 1.0,
+                  "delta": 1.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 1.0,
+                  "delta": 1.0
+                }
+              ]
+            }
+          ],
+          "mean_official": 1.0,
+          "best_official_oracle": 1.0,
+          "mean_zero_failure": 1.0,
+          "mean_delta_official": 1.0
+        }
+      },
+      "valid_clean_runnable": [
+        {
+          "key": "teacher_count_primes_1",
+          "active_solve": true,
+          "code_sha256": "9dd02744e08056060b437e9f8c1c0399591dabebabde0907b3aed1afd374d057",
+          "score": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "key": "teacher_count_primes_2",
+          "active_solve": true,
+          "code_sha256": "598c8a65b43f62f4752de255c95396930f38a2815e6137ddf5404709270570e6",
+          "score": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "stable_nonzero_raw_score_order_on_both_assignments": false
+    }
+  },
+  "screen_results_sha256": "66cdbc517f87da7920993941738d77f438cb751c6a726783fac3e25b74aeb67a",
+  "review_sha256": "5ab0129d49affdff60617e795f95256e832f959d52482d5f73b6964734cd723b",
+  "forwards_allowed": 8
+}

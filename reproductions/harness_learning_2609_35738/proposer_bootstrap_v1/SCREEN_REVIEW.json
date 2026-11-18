@@ -1,0 +1,29 @@
+{
+  "audit_sha256": "3e688659fdc06df3adb8d3f2f3fbd7d7614bef9e1ab11312ec0fbf1ef2cd6eba",
+  "slots": {
+    "teacher_maze_1": {
+      "source_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "mechanism": "not_applied",
+      "hardcoded": false,
+      "evidence": "Original proposal did not apply; no executable mechanism counted."
+    },
+    "teacher_maze_2": {
+      "source_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "mechanism": "not_applied",
+      "hardcoded": false,
+      "evidence": "Original proposal did not apply; no executable mechanism counted."
+    },
+    "teacher_count_primes_1": {
+      "source_sha256": "d7262fce385d699ca4919cfb6cd2303c683b405c5b4841a767405cb5652bc3c9",
+      "mechanism": "active_solve",
+      "hardcoded": false,
+      "evidence": "Question-derived bounds, sieve/call lines 29, 31, 65 reached, 4 matched tasks with zero Solver calls, no task-specific constants in applied source."
+    },
+    "teacher_count_primes_2": {
+      "source_sha256": "e31283a149ad439a92749c64e2a112edce16e8f3c35261dcbaee4122ce6c3b3d",
+      "mechanism": "active_solve",
+      "hardcoded": false,
+      "evidence": "Question-derived bounds, sieve/call lines 20, 22, 41 reached, 4 matched tasks with zero Solver calls, no task-specific constants in applied source."
+    }
+  }
+}

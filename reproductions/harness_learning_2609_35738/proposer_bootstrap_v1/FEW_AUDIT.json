@@ -1,0 +1,340 @@
+{
+  "slots": {
+    "base_maze_1": {
+      "key": "base_maze_1",
+      "family": "maze",
+      "source_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "response_and_protocol": {
+        "present": true,
+        "parsed": false,
+        "status": "parse_err",
+        "truncated": false,
+        "errors": [
+          "change manifest JSON invalid: Extra data: line 14 column 1 (char 420)"
+        ]
+      },
+      "patch": {
+        "applied": false,
+        "noop": false,
+        "changed_ast": false
+      },
+      "earliest_failure": "generation_protocol",
+      "tasks": {},
+      "answers": {},
+      "task_literal_candidates_for_review": []
+    },
+    "base_maze_2": {
+      "key": "base_maze_2",
+      "family": "maze",
+      "source_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "response_and_protocol": {
+        "present": true,
+        "parsed": false,
+        "status": "parse_err",
+        "truncated": false,
+        "errors": [
+          "change manifest JSON invalid: Extra data: line 14 column 1 (char 352)"
+        ]
+      },
+      "patch": {
+        "applied": false,
+        "noop": false,
+        "changed_ast": false
+      },
+      "earliest_failure": "generation_protocol",
+      "tasks": {},
+      "answers": {},
+      "task_literal_candidates_for_review": []
+    },
+    "base_count_primes_1": {
+      "key": "base_count_primes_1",
+      "family": "count_primes",
+      "source_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "response_and_protocol": {
+        "present": true,
+        "parsed": false,
+        "status": "parse_err",
+        "truncated": false,
+        "errors": [
+          "change manifest JSON invalid: Extra data: line 14 column 1 (char 450)"
+        ]
+      },
+      "patch": {
+        "applied": false,
+        "noop": false,
+        "changed_ast": false
+      },
+      "earliest_failure": "generation_protocol",
+      "tasks": {},
+      "answers": {},
+      "task_literal_candidates_for_review": []
+    },
+    "base_count_primes_2": {
+      "key": "base_count_primes_2",
+      "family": "count_primes",
+      "source_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "response_and_protocol": {
+        "present": true,
+        "parsed": false,
+        "status": "parse_err",
+        "truncated": false,
+        "errors": [
+          "change manifest JSON invalid: Extra data: line 14 column 1 (char 376)"
+        ]
+      },
+      "patch": {
+        "applied": false,
+        "noop": false,
+        "changed_ast": false
+      },
+      "earliest_failure": "generation_protocol",
+      "tasks": {},
+      "answers": {},
+      "task_literal_candidates_for_review": []
+    },
+    "few_shot_maze_1": {
+      "key": "few_shot_maze_1",
+      "family": "maze",
+      "source_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "response_and_protocol": {
+        "present": true,
+        "parsed": false,
+        "status": "parse_err",
+        "truncated": true,
+        "errors": [
+          "change manifest JSON invalid: Extra data: line 2 column 1 (char 464)"
+        ]
+      },
+      "patch": {
+        "applied": false,
+        "noop": false,
+        "changed_ast": false
+      },
+      "earliest_failure": "generation_protocol",
+      "tasks": {},
+      "answers": {},
+      "task_literal_candidates_for_review": []
+    },
+    "few_shot_maze_2": {
+      "key": "few_shot_maze_2",
+      "family": "maze",
+      "source_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "response_and_protocol": {
+        "present": true,
+        "parsed": false,
+        "status": "parse_err",
+        "truncated": true,
+        "errors": [
+          "change manifest JSON invalid: Extra data: line 2 column 1 (char 409)"
+        ]
+      },
+      "patch": {
+        "applied": false,
+        "noop": false,
+        "changed_ast": false
+      },
+      "earliest_failure": "generation_protocol",
+      "tasks": {},
+      "answers": {},
+      "task_literal_candidates_for_review": []
+    },
+    "few_shot_count_primes_1": {
+      "key": "few_shot_count_primes_1",
+      "family": "count_primes",
+      "source_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "response_and_protocol": {
+        "present": true,
+        "parsed": false,
+        "status": "parse_err",
+        "truncated": false,
+        "errors": [
+          "change manifest JSON invalid: Extra data: line 2 column 1 (char 525)"
+        ]
+      },
+      "patch": {
+        "applied": false,
+        "noop": false,
+        "changed_ast": false
+      },
+      "earliest_failure": "generation_protocol",
+      "tasks": {},
+      "answers": {},
+      "task_literal_candidates_for_review": []
+    },
+    "few_shot_count_primes_2": {
+      "key": "few_shot_count_primes_2",
+      "family": "count_primes",
+      "source_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "response_and_protocol": {
+        "present": true,
+        "parsed": false,
+        "status": "parse_err",
+        "truncated": false,
+        "errors": [
+          "change manifest JSON invalid: Extra data: line 2 column 1 (char 525)"
+        ]
+      },
+      "patch": {
+        "applied": false,
+        "noop": false,
+        "changed_ast": false
+      },
+      "earliest_failure": "generation_protocol",
+      "tasks": {},
+      "answers": {},
+      "task_literal_candidates_for_review": []
+    }
+  },
+  "arms": {
+    "base": {
+      "maze": {
+        "sampled": 2,
+        "applied": 0,
+        "metrics": {
+          "seed": 0.25,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "base_maze_1",
+              "failed": true,
+              "raw": null,
+              "official": 0.25,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            },
+            {
+              "key": "base_maze_2",
+              "failed": true,
+              "raw": null,
+              "official": 0.25,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            }
+          ],
+          "mean_official": 0.25,
+          "best_official_oracle": 0.25,
+          "mean_zero_failure": 0.0,
+          "mean_delta_official": 0.0
+        },
+        "slots": [
+          "base_maze_1",
+          "base_maze_2"
+        ]
+      },
+      "count_primes": {
+        "sampled": 2,
+        "applied": 0,
+        "metrics": {
+          "seed": 0.0,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "base_count_primes_1",
+              "failed": true,
+              "raw": null,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            },
+            {
+              "key": "base_count_primes_2",
+              "failed": true,
+              "raw": null,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            }
+          ],
+          "mean_official": 0.0,
+          "best_official_oracle": 0.0,
+          "mean_zero_failure": 0.0,
+          "mean_delta_official": 0.0
+        },
+        "slots": [
+          "base_count_primes_1",
+          "base_count_primes_2"
+        ]
+      }
+    },
+    "few_shot": {
+      "maze": {
+        "sampled": 2,
+        "applied": 0,
+        "metrics": {
+          "seed": 0.25,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "few_shot_maze_1",
+              "failed": true,
+              "raw": null,
+              "official": 0.25,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            },
+            {
+              "key": "few_shot_maze_2",
+              "failed": true,
+              "raw": null,
+              "official": 0.25,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            }
+          ],
+          "mean_official": 0.25,
+          "best_official_oracle": 0.25,
+          "mean_zero_failure": 0.0,
+          "mean_delta_official": 0.0
+        },
+        "slots": [
+          "few_shot_maze_1",
+          "few_shot_maze_2"
+        ]
+      },
+      "count_primes": {
+        "sampled": 2,
+        "applied": 0,
+        "metrics": {
+          "seed": 0.0,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "few_shot_count_primes_1",
+              "failed": true,
+              "raw": null,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            },
+            {
+              "key": "few_shot_count_primes_2",
+              "failed": true,
+              "raw": null,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            }
+          ],
+          "mean_official": 0.0,
+          "best_official_oracle": 0.0,
+          "mean_zero_failure": 0.0,
+          "mean_delta_official": 0.0
+        },
+        "slots": [
+          "few_shot_count_primes_1",
+          "few_shot_count_primes_2"
+        ]
+      }
+    }
+  },
+  "results_sha256": "a33cd59c325d0cb86da65262d49f9faa15676f435935c5f923fed653aefafd43",
+  "additional_model_requests": 0
+}

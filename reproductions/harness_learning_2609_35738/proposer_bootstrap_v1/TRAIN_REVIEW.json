@@ -1,0 +1,64 @@
+{
+  "audit_sha256": "b770451d41d0363a30b9d6456822270e173c98fb1bfa0b632d10a31b65d0e682",
+  "paired_identical_prompt_seed_and_settings": 4,
+  "all_solver_calls_verified_base_adapter_off": true,
+  "checkpoint_file_hash_verified": true,
+  "slots": {
+    "base_maze_1": {
+      "source_sha256": "fd8f9e776f3bcdf9db46a0c09f3ebc83d233395801ed21f6b217e1b079c239ae",
+      "mechanism": "format_only",
+      "evidence": "returns an assistant object as a text answer",
+      "applied_executable_calculation_or_verification": false,
+      "matched_cpu_replays": 2
+    },
+    "base_maze_2": {
+      "source_sha256": "fd8f9e776f3bcdf9db46a0c09f3ebc83d233395801ed21f6b217e1b079c239ae",
+      "mechanism": "format_only",
+      "evidence": "exact source duplicate of base_maze_1",
+      "applied_executable_calculation_or_verification": false,
+      "matched_cpu_replays": 2
+    },
+    "base_count_primes_1": {
+      "source_sha256": "ae31b3c070701811515bb51b15ec7ed5e056ded205e89166c06498148f5f0ea9",
+      "mechanism": "active_solve",
+      "evidence": "real task-specific Solver system prompt; restates the task, adds no calculation or verification",
+      "applied_executable_calculation_or_verification": false,
+      "matched_cpu_replays": 2
+    },
+    "base_count_primes_2": {
+      "source_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "mechanism": "not_applied",
+      "evidence": "manifest JSON followed by additional patch text",
+      "applied_executable_calculation_or_verification": false,
+      "matched_cpu_replays": 0
+    },
+    "sft_maze_1": {
+      "source_sha256": "fd8f9e776f3bcdf9db46a0c09f3ebc83d233395801ed21f6b217e1b079c239ae",
+      "mechanism": "format_only",
+      "evidence": "returns assistant object; same source as Base maze 1 and 2",
+      "applied_executable_calculation_or_verification": false,
+      "matched_cpu_replays": 2
+    },
+    "sft_maze_2": {
+      "source_sha256": "5346d2bf0ee3ef23294c6da5a3da62e5afcb0010590f72ad78d2dfb3493cfaac",
+      "mechanism": "format_only",
+      "evidence": "same return contract error; unchanged Solver messages",
+      "applied_executable_calculation_or_verification": false,
+      "matched_cpu_replays": 2
+    },
+    "sft_count_primes_1": {
+      "source_sha256": "9766f6c3409d3fd11b5e36eeff34bd7f7f59714bd8e599cc391fdff6936b3869",
+      "mechanism": "format_only",
+      "evidence": "tag extraction off by one; prefix > reaches grader",
+      "applied_executable_calculation_or_verification": false,
+      "matched_cpu_replays": 2
+    },
+    "sft_count_primes_2": {
+      "source_sha256": "8993d84f7f83a675a04b3e9916e4965bca2de948684b636b3c4e6a27c92fc962",
+      "mechanism": "format_only",
+      "evidence": "extracts original answer or returns fallback error; no solving change",
+      "applied_executable_calculation_or_verification": false,
+      "matched_cpu_replays": 2
+    }
+  }
+}

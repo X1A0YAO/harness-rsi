@@ -1,0 +1,119 @@
+{
+  "status": "PASS",
+  "data_counts": {
+    "few": 8,
+    "train": 8,
+    "final": 8
+  },
+  "archived_data_lists_checked": 5,
+  "prescore_overlap_seed_rejections": [
+    {
+      "phase": "final",
+      "family": "count_primes",
+      "split": "feedback",
+      "seed": 20261121101
+    }
+  ],
+  "budgets": {
+    "few": {
+      "wall_seconds": 1500,
+      "task_executions": 24,
+      "solver_requests": 40,
+      "proposer_requests": 8,
+      "new_tokens": 18432
+    },
+    "teacher": {
+      "wall_seconds": 600,
+      "task_executions": 12,
+      "solver_requests": 12,
+      "proposer_requests": 0,
+      "new_tokens": 3072
+    },
+    "screen": {
+      "wall_seconds": 900,
+      "task_executions": 16,
+      "solver_requests": 32,
+      "proposer_requests": 0,
+      "new_tokens": 8192
+    },
+    "train": {
+      "wall_seconds": 2100,
+      "task_executions": 24,
+      "solver_requests": 40,
+      "proposer_requests": 8,
+      "new_tokens": 18432,
+      "teacher_forwards": 16,
+      "updates": 16,
+      "backwards": 16
+    }
+  },
+  "seeds": {
+    "few": {
+      "maze": [
+        4301,
+        4302
+      ],
+      "count_primes": [
+        4311,
+        4312
+      ]
+    },
+    "teacher": {
+      "maze": [
+        null,
+        null
+      ],
+      "count_primes": [
+        null,
+        null
+      ]
+    },
+    "final": {
+      "maze": [
+        4401,
+        4402
+      ],
+      "count_primes": [
+        4411,
+        4412
+      ]
+    }
+  },
+  "identity": {
+    "base_and_quant_sha256": "a4d6ef64108b5bf79c216bc91b1ad73b94fa77eed152626e88bef1aac14f86bb",
+    "roles": "same frozen base; no adapter loaded",
+    "native_eos_ids": [
+      151643,
+      151645
+    ],
+    "model_manifest": {
+      "model_id": "Qwen/Qwen3-4B",
+      "artifact": "unsloth/Qwen3-4B-bnb-4bit",
+      "revision": "cad0bedfdd862093a12af478cb974ab2addd0e0a",
+      "native_path": "/home/lxy/harness-rsi-models/Qwen3-4B-bnb-4bit/cad0bedfdd862093a12af478cb974ab2addd0e0a",
+      "tokenizer_path": "/home/lxy/harness-rsi-models/Qwen3-4B/1cfa9a7208912126459214e8b04321603b3df60c",
+      "quantization": "4-bit NF4 double-quant BF16 SDPA",
+      "runtime": "deployments/qwen3_4b_bnb_v1/load_qwen4b.py",
+      "verification": "deployments/qwen3_4b_bnb_v1/SMOKE.json"
+    }
+  },
+  "sha256": {
+    "PLAN.md": "68e010917721e1aac5b930f96afdd29c2126ee7e1e45d0557fc1d4a27efef89a",
+    "launch.py": "06426a2cca4856ddac53ed5d96ed415a4fcf737edfecea955d30062d2ddc43e6",
+    "experiment_bootstrap.py": "35116b3b4d07c12b4506293d0ea4db3dc7e2a129bb9aa51f5a8841de2b74e0ce",
+    "FEW_DATA.json": "1c439f1d936dbcfd84bc3a8c9fc75c933cdfb588833914c9e1d003f753aa0073",
+    "TRAIN_DATA.json": "2d9a47726a13f9131f822b8114822c30c46666f6419665800a013be96da9dd38",
+    "FINAL_DATA.json": "77f1a79bb9fb4478068455140a0e42a81209f801473de4aae7472687bcb6c701",
+    "DEMOS.json": "08046b65ced0758236d32386267823319b681e33e54c72297cc930a1cdedc880"
+  },
+  "glm_requests": 4,
+  "glm_output_tokens_per_call": 1536,
+  "SFT": {
+    "epochs": 4,
+    "lr": 0.0001,
+    "r": 8,
+    "alpha": 16,
+    "max_completion_tokens": 1536,
+    "max_updates": 16
+  }
+}

@@ -1,0 +1,846 @@
+{
+  "slots": {
+    "base_maze_1": {
+      "key": "base_maze_1",
+      "family": "maze",
+      "source_sha256": "fd8f9e776f3bcdf9db46a0c09f3ebc83d233395801ed21f6b217e1b079c239ae",
+      "response_and_protocol": {
+        "present": true,
+        "parsed": true,
+        "status": "ok",
+        "truncated": false,
+        "errors": []
+      },
+      "patch": {
+        "applied": true,
+        "noop": false,
+        "changed_ast": true
+      },
+      "earliest_failure": "answer",
+      "tasks": {
+        "score": [
+          {
+            "task": "maze_score_base_maze_1_0",
+            "seed_score": 0.0,
+            "candidate_score": 0.0,
+            "solver_seed": 620100,
+            "solver_calls": 1,
+            "baseline_calls": 1,
+            "new_solver_messages": false,
+            "grade_status": "grader_type_error",
+            "grader_input": null,
+            "trace_status": "MATCH",
+            "line_hits": {
+              "14": 2,
+              "15": 1,
+              "17": 1,
+              "18": 1,
+              "16": 1,
+              "20": 1,
+              "21": 1,
+              "22": 1,
+              "24": 1
+            },
+            "dynamic_line_hits": {}
+          },
+          {
+            "task": "maze_score_base_maze_1_1",
+            "seed_score": 0.0015698587127158557,
+            "candidate_score": 0.0,
+            "solver_seed": 620120,
+            "solver_calls": 1,
+            "baseline_calls": 1,
+            "new_solver_messages": false,
+            "grade_status": "grader_type_error",
+            "grader_input": null,
+            "trace_status": "MATCH",
+            "line_hits": {
+              "14": 2,
+              "15": 1,
+              "17": 1,
+              "18": 1,
+              "16": 1,
+              "20": 1,
+              "21": 1,
+              "22": 1,
+              "24": 1
+            },
+            "dynamic_line_hits": {}
+          }
+        ]
+      },
+      "answers": {
+        "score": {
+          "success": 0,
+          "n": 2,
+          "mean": 0.0,
+          "rescue": 0,
+          "regression": 0
+        }
+      },
+      "task_literal_candidates_for_review": []
+    },
+    "base_maze_2": {
+      "key": "base_maze_2",
+      "family": "maze",
+      "source_sha256": "fd8f9e776f3bcdf9db46a0c09f3ebc83d233395801ed21f6b217e1b079c239ae",
+      "response_and_protocol": {
+        "present": true,
+        "parsed": true,
+        "status": "ok",
+        "truncated": false,
+        "errors": []
+      },
+      "patch": {
+        "applied": true,
+        "noop": false,
+        "changed_ast": true
+      },
+      "earliest_failure": "answer",
+      "tasks": {
+        "score": [
+          {
+            "task": "maze_score_base_maze_2_0",
+            "seed_score": 0.0,
+            "candidate_score": 0.0,
+            "solver_seed": 620100,
+            "solver_calls": 1,
+            "baseline_calls": 1,
+            "new_solver_messages": false,
+            "grade_status": "grader_type_error",
+            "grader_input": null,
+            "trace_status": "MATCH",
+            "line_hits": {
+              "14": 2,
+              "15": 1,
+              "17": 1,
+              "18": 1,
+              "16": 1,
+              "20": 1,
+              "21": 1,
+              "22": 1,
+              "24": 1
+            },
+            "dynamic_line_hits": {}
+          },
+          {
+            "task": "maze_score_base_maze_2_1",
+            "seed_score": 0.0015698587127158557,
+            "candidate_score": 0.0,
+            "solver_seed": 620120,
+            "solver_calls": 1,
+            "baseline_calls": 1,
+            "new_solver_messages": false,
+            "grade_status": "grader_type_error",
+            "grader_input": null,
+            "trace_status": "MATCH",
+            "line_hits": {
+              "14": 2,
+              "15": 1,
+              "17": 1,
+              "18": 1,
+              "16": 1,
+              "20": 1,
+              "21": 1,
+              "22": 1,
+              "24": 1
+            },
+            "dynamic_line_hits": {}
+          }
+        ]
+      },
+      "answers": {
+        "score": {
+          "success": 0,
+          "n": 2,
+          "mean": 0.0,
+          "rescue": 0,
+          "regression": 0
+        }
+      },
+      "task_literal_candidates_for_review": []
+    },
+    "base_count_primes_1": {
+      "key": "base_count_primes_1",
+      "family": "count_primes",
+      "source_sha256": "ae31b3c070701811515bb51b15ec7ed5e056ded205e89166c06498148f5f0ea9",
+      "response_and_protocol": {
+        "present": true,
+        "parsed": true,
+        "status": "ok",
+        "truncated": false,
+        "errors": []
+      },
+      "patch": {
+        "applied": true,
+        "noop": false,
+        "changed_ast": true
+      },
+      "earliest_failure": "answer",
+      "tasks": {
+        "score": [
+          {
+            "task": "count_primes_score_base_count_primes_1_0",
+            "seed_score": 0.0,
+            "candidate_score": 0.0,
+            "solver_seed": 621100,
+            "solver_calls": 1,
+            "baseline_calls": 1,
+            "new_solver_messages": true,
+            "grade_status": "ok",
+            "grader_input": "678",
+            "trace_status": "MATCH",
+            "line_hits": {
+              "14": 2,
+              "15": 1,
+              "17": 1,
+              "18": 1,
+              "16": 1,
+              "20": 1,
+              "21": 1,
+              "22": 1,
+              "24": 1
+            },
+            "dynamic_line_hits": {}
+          },
+          {
+            "task": "count_primes_score_base_count_primes_1_1",
+            "seed_score": 0.0,
+            "candidate_score": 0.0,
+            "solver_seed": 621120,
+            "solver_calls": 1,
+            "baseline_calls": 1,
+            "new_solver_messages": true,
+            "grade_status": "ok",
+            "grader_input": "406",
+            "trace_status": "MATCH",
+            "line_hits": {
+              "14": 2,
+              "15": 1,
+              "17": 1,
+              "18": 1,
+              "16": 1,
+              "20": 1,
+              "21": 1,
+              "22": 1,
+              "24": 1
+            },
+            "dynamic_line_hits": {}
+          }
+        ]
+      },
+      "answers": {
+        "score": {
+          "success": 0,
+          "n": 2,
+          "mean": 0.0,
+          "rescue": 0,
+          "regression": 0
+        }
+      },
+      "task_literal_candidates_for_review": []
+    },
+    "base_count_primes_2": {
+      "key": "base_count_primes_2",
+      "family": "count_primes",
+      "source_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "response_and_protocol": {
+        "present": true,
+        "parsed": false,
+        "status": "parse_err",
+        "truncated": false,
+        "errors": [
+          "change manifest JSON invalid: Extra data: line 14 column 1 (char 418)"
+        ]
+      },
+      "patch": {
+        "applied": false,
+        "noop": false,
+        "changed_ast": false
+      },
+      "earliest_failure": "generation_protocol",
+      "tasks": {},
+      "answers": {},
+      "task_literal_candidates_for_review": []
+    },
+    "sft_maze_1": {
+      "key": "sft_maze_1",
+      "family": "maze",
+      "source_sha256": "fd8f9e776f3bcdf9db46a0c09f3ebc83d233395801ed21f6b217e1b079c239ae",
+      "response_and_protocol": {
+        "present": true,
+        "parsed": true,
+        "status": "ok",
+        "truncated": false,
+        "errors": []
+      },
+      "patch": {
+        "applied": true,
+        "noop": false,
+        "changed_ast": true
+      },
+      "earliest_failure": "answer",
+      "tasks": {
+        "score": [
+          {
+            "task": "maze_score_sft_maze_1_0",
+            "seed_score": 0.0,
+            "candidate_score": 0.0,
+            "solver_seed": 620100,
+            "solver_calls": 1,
+            "baseline_calls": 1,
+            "new_solver_messages": false,
+            "grade_status": "grader_type_error",
+            "grader_input": null,
+            "trace_status": "MATCH",
+            "line_hits": {
+              "14": 2,
+              "15": 1,
+              "17": 1,
+              "18": 1,
+              "16": 1,
+              "20": 1,
+              "21": 1,
+              "22": 1,
+              "24": 1
+            },
+            "dynamic_line_hits": {}
+          },
+          {
+            "task": "maze_score_sft_maze_1_1",
+            "seed_score": 0.0015698587127158557,
+            "candidate_score": 0.0,
+            "solver_seed": 620120,
+            "solver_calls": 1,
+            "baseline_calls": 1,
+            "new_solver_messages": false,
+            "grade_status": "grader_type_error",
+            "grader_input": null,
+            "trace_status": "MATCH",
+            "line_hits": {
+              "14": 2,
+              "15": 1,
+              "17": 1,
+              "18": 1,
+              "16": 1,
+              "20": 1,
+              "21": 1,
+              "22": 1,
+              "24": 1
+            },
+            "dynamic_line_hits": {}
+          }
+        ]
+      },
+      "answers": {
+        "score": {
+          "success": 0,
+          "n": 2,
+          "mean": 0.0,
+          "rescue": 0,
+          "regression": 0
+        }
+      },
+      "task_literal_candidates_for_review": []
+    },
+    "sft_maze_2": {
+      "key": "sft_maze_2",
+      "family": "maze",
+      "source_sha256": "5346d2bf0ee3ef23294c6da5a3da62e5afcb0010590f72ad78d2dfb3493cfaac",
+      "response_and_protocol": {
+        "present": true,
+        "parsed": true,
+        "status": "ok",
+        "truncated": false,
+        "errors": []
+      },
+      "patch": {
+        "applied": true,
+        "noop": false,
+        "changed_ast": true
+      },
+      "earliest_failure": "answer",
+      "tasks": {
+        "score": [
+          {
+            "task": "maze_score_sft_maze_2_0",
+            "seed_score": 0.0,
+            "candidate_score": 0.0,
+            "solver_seed": 620100,
+            "solver_calls": 1,
+            "baseline_calls": 1,
+            "new_solver_messages": false,
+            "grade_status": "grader_type_error",
+            "grader_input": null,
+            "trace_status": "MATCH",
+            "line_hits": {
+              "14": 2,
+              "15": 1,
+              "17": 1,
+              "18": 1,
+              "16": 1,
+              "20": 1,
+              "21": 1,
+              "22": 1,
+              "23": 1,
+              "25": 1
+            },
+            "dynamic_line_hits": {}
+          },
+          {
+            "task": "maze_score_sft_maze_2_1",
+            "seed_score": 0.0015698587127158557,
+            "candidate_score": 0.0,
+            "solver_seed": 620120,
+            "solver_calls": 1,
+            "baseline_calls": 1,
+            "new_solver_messages": false,
+            "grade_status": "grader_type_error",
+            "grader_input": null,
+            "trace_status": "MATCH",
+            "line_hits": {
+              "14": 2,
+              "15": 1,
+              "17": 1,
+              "18": 1,
+              "16": 1,
+              "20": 1,
+              "21": 1,
+              "22": 1,
+              "23": 1,
+              "25": 1
+            },
+            "dynamic_line_hits": {}
+          }
+        ]
+      },
+      "answers": {
+        "score": {
+          "success": 0,
+          "n": 2,
+          "mean": 0.0,
+          "rescue": 0,
+          "regression": 0
+        }
+      },
+      "task_literal_candidates_for_review": []
+    },
+    "sft_count_primes_1": {
+      "key": "sft_count_primes_1",
+      "family": "count_primes",
+      "source_sha256": "9766f6c3409d3fd11b5e36eeff34bd7f7f59714bd8e599cc391fdff6936b3869",
+      "response_and_protocol": {
+        "present": true,
+        "parsed": true,
+        "status": "ok",
+        "truncated": false,
+        "errors": []
+      },
+      "patch": {
+        "applied": true,
+        "noop": false,
+        "changed_ast": true
+      },
+      "earliest_failure": "answer",
+      "tasks": {
+        "score": [
+          {
+            "task": "count_primes_score_sft_count_primes_1_0",
+            "seed_score": 0.0,
+            "candidate_score": 0.0,
+            "solver_seed": 621100,
+            "solver_calls": 1,
+            "baseline_calls": 1,
+            "new_solver_messages": false,
+            "grade_status": "ok",
+            "grader_input": ">105",
+            "trace_status": "MATCH",
+            "line_hits": {
+              "14": 2,
+              "15": 1,
+              "17": 1,
+              "18": 1,
+              "16": 1,
+              "20": 1,
+              "21": 1,
+              "22": 1,
+              "25": 1,
+              "26": 1,
+              "27": 1,
+              "28": 1,
+              "29": 1,
+              "30": 1
+            },
+            "dynamic_line_hits": {}
+          },
+          {
+            "task": "count_primes_score_sft_count_primes_1_1",
+            "seed_score": 0.0,
+            "candidate_score": 0.0,
+            "solver_seed": 621120,
+            "solver_calls": 1,
+            "baseline_calls": 1,
+            "new_solver_messages": false,
+            "grade_status": "ok",
+            "grader_input": "",
+            "trace_status": "MATCH",
+            "line_hits": {
+              "14": 2,
+              "15": 1,
+              "17": 1,
+              "18": 1,
+              "16": 1,
+              "20": 1,
+              "21": 1,
+              "22": 1,
+              "25": 1,
+              "26": 1,
+              "31": 1
+            },
+            "dynamic_line_hits": {}
+          }
+        ]
+      },
+      "answers": {
+        "score": {
+          "success": 0,
+          "n": 2,
+          "mean": 0.0,
+          "rescue": 0,
+          "regression": 0
+        }
+      },
+      "task_literal_candidates_for_review": []
+    },
+    "sft_count_primes_2": {
+      "key": "sft_count_primes_2",
+      "family": "count_primes",
+      "source_sha256": "8993d84f7f83a675a04b3e9916e4965bca2de948684b636b3c4e6a27c92fc962",
+      "response_and_protocol": {
+        "present": true,
+        "parsed": true,
+        "status": "ok",
+        "truncated": false,
+        "errors": []
+      },
+      "patch": {
+        "applied": true,
+        "noop": false,
+        "changed_ast": true
+      },
+      "earliest_failure": "answer",
+      "tasks": {
+        "score": [
+          {
+            "task": "count_primes_score_sft_count_primes_2_0",
+            "seed_score": 0.0,
+            "candidate_score": 0.0,
+            "solver_seed": 621100,
+            "solver_calls": 1,
+            "baseline_calls": 1,
+            "new_solver_messages": false,
+            "grade_status": "ok",
+            "grader_input": "105",
+            "trace_status": "MATCH",
+            "line_hits": {
+              "14": 2,
+              "15": 1,
+              "17": 1,
+              "18": 1,
+              "16": 1,
+              "20": 1,
+              "21": 1,
+              "22": 1,
+              "25": 1,
+              "26": 1,
+              "27": 1,
+              "28": 1,
+              "29": 1,
+              "30": 1
+            },
+            "dynamic_line_hits": {}
+          },
+          {
+            "task": "count_primes_score_sft_count_primes_2_1",
+            "seed_score": 0.0,
+            "candidate_score": 0.0,
+            "solver_seed": 621120,
+            "solver_calls": 1,
+            "baseline_calls": 1,
+            "new_solver_messages": false,
+            "grade_status": "ok",
+            "grader_input": "Unable to parse answer from the response",
+            "trace_status": "MATCH",
+            "line_hits": {
+              "14": 2,
+              "15": 1,
+              "17": 1,
+              "18": 1,
+              "16": 1,
+              "20": 1,
+              "21": 1,
+              "22": 1,
+              "25": 1,
+              "26": 1,
+              "31": 1
+            },
+            "dynamic_line_hits": {}
+          }
+        ]
+      },
+      "answers": {
+        "score": {
+          "success": 0,
+          "n": 2,
+          "mean": 0.0,
+          "rescue": 0,
+          "regression": 0
+        }
+      },
+      "task_literal_candidates_for_review": []
+    }
+  },
+  "arms": {
+    "base": {
+      "maze": {
+        "sampled": 2,
+        "applied": 2,
+        "metrics": {
+          "seed": 0.0007849293563579278,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "base_maze_1",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 2,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0015698587127158557,
+                  "candidate_score": 0.0,
+                  "delta": -0.0015698587127158557
+                }
+              ]
+            },
+            {
+              "key": "base_maze_2",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 2,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0015698587127158557,
+                  "candidate_score": 0.0,
+                  "delta": -0.0015698587127158557
+                }
+              ]
+            }
+          ],
+          "mean_official": 0.0,
+          "best_official_oracle": 0.0,
+          "mean_zero_failure": 0.0,
+          "mean_delta_official": -0.0007849293563579278
+        },
+        "slots": [
+          "base_maze_1",
+          "base_maze_2"
+        ]
+      },
+      "count_primes": {
+        "sampled": 2,
+        "applied": 1,
+        "metrics": {
+          "seed": 0.0,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "base_count_primes_1",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                }
+              ]
+            },
+            {
+              "key": "base_count_primes_2",
+              "failed": true,
+              "raw": null,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            }
+          ],
+          "mean_official": 0.0,
+          "best_official_oracle": 0.0,
+          "mean_zero_failure": 0.0,
+          "mean_delta_official": 0.0
+        },
+        "slots": [
+          "base_count_primes_1",
+          "base_count_primes_2"
+        ]
+      }
+    },
+    "sft": {
+      "maze": {
+        "sampled": 2,
+        "applied": 2,
+        "metrics": {
+          "seed": 0.0007849293563579278,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "sft_maze_1",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 2,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0015698587127158557,
+                  "candidate_score": 0.0,
+                  "delta": -0.0015698587127158557
+                }
+              ]
+            },
+            {
+              "key": "sft_maze_2",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 2,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0015698587127158557,
+                  "candidate_score": 0.0,
+                  "delta": -0.0015698587127158557
+                }
+              ]
+            }
+          ],
+          "mean_official": 0.0,
+          "best_official_oracle": 0.0,
+          "mean_zero_failure": 0.0,
+          "mean_delta_official": -0.0007849293563579278
+        },
+        "slots": [
+          "sft_maze_1",
+          "sft_maze_2"
+        ]
+      },
+      "count_primes": {
+        "sampled": 2,
+        "applied": 2,
+        "metrics": {
+          "seed": 0.0,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "sft_count_primes_1",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                }
+              ]
+            },
+            {
+              "key": "sft_count_primes_2",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                }
+              ]
+            }
+          ],
+          "mean_official": 0.0,
+          "best_official_oracle": 0.0,
+          "mean_zero_failure": 0.0,
+          "mean_delta_official": 0.0
+        },
+        "slots": [
+          "sft_count_primes_1",
+          "sft_count_primes_2"
+        ]
+      }
+    }
+  },
+  "results_sha256": "912c64a3f30967a345e827b545e26187c1c0686f15d8837fd038621b968198bd",
+  "additional_model_requests": 0
+}

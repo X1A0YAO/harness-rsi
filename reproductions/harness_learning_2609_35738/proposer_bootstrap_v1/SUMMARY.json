@@ -1,0 +1,811 @@
+{
+  "stages": {
+    "few": {
+      "arms": {
+        "base": {
+          "maze": {
+            "sampled": 2,
+            "applied": 0,
+            "seed_full_credit": 0,
+            "seed_mean": 0.25,
+            "independent_questions": 2,
+            "active_solving_edits": 0,
+            "unreviewed_applied": 0,
+            "full_credit_candidate_question_pairs": 0,
+            "actual_candidate_question_pairs": 0,
+            "rescued": 0,
+            "regressed": 0,
+            "official_mean": 0.25,
+            "zero_failure_mean": 0.0,
+            "slots": [
+              {
+                "key": "base_maze_1",
+                "raw_exact_duplicate": false,
+                "earliest_failure": "generation_protocol",
+                "status": "parse_err",
+                "mechanism": "not_applied",
+                "answers": {},
+                "truncated": false,
+                "earliest_failed_solving_milestone": "generation_protocol"
+              },
+              {
+                "key": "base_maze_2",
+                "raw_exact_duplicate": false,
+                "earliest_failure": "generation_protocol",
+                "status": "parse_err",
+                "mechanism": "not_applied",
+                "answers": {},
+                "truncated": false,
+                "earliest_failed_solving_milestone": "generation_protocol"
+              }
+            ]
+          },
+          "count_primes": {
+            "sampled": 2,
+            "applied": 0,
+            "seed_full_credit": 0,
+            "seed_mean": 0.0,
+            "independent_questions": 2,
+            "active_solving_edits": 0,
+            "unreviewed_applied": 0,
+            "full_credit_candidate_question_pairs": 0,
+            "actual_candidate_question_pairs": 0,
+            "rescued": 0,
+            "regressed": 0,
+            "official_mean": 0.0,
+            "zero_failure_mean": 0.0,
+            "slots": [
+              {
+                "key": "base_count_primes_1",
+                "raw_exact_duplicate": false,
+                "earliest_failure": "generation_protocol",
+                "status": "parse_err",
+                "mechanism": "not_applied",
+                "answers": {},
+                "truncated": false,
+                "earliest_failed_solving_milestone": "generation_protocol"
+              },
+              {
+                "key": "base_count_primes_2",
+                "raw_exact_duplicate": false,
+                "earliest_failure": "generation_protocol",
+                "status": "parse_err",
+                "mechanism": "not_applied",
+                "answers": {},
+                "truncated": false,
+                "earliest_failed_solving_milestone": "generation_protocol"
+              }
+            ]
+          }
+        },
+        "few_shot": {
+          "maze": {
+            "sampled": 2,
+            "applied": 0,
+            "seed_full_credit": 0,
+            "seed_mean": 0.25,
+            "independent_questions": 2,
+            "active_solving_edits": 0,
+            "unreviewed_applied": 0,
+            "full_credit_candidate_question_pairs": 0,
+            "actual_candidate_question_pairs": 0,
+            "rescued": 0,
+            "regressed": 0,
+            "official_mean": 0.25,
+            "zero_failure_mean": 0.0,
+            "slots": [
+              {
+                "key": "few_shot_maze_1",
+                "raw_exact_duplicate": false,
+                "earliest_failure": "generation_protocol",
+                "status": "parse_err",
+                "mechanism": "not_applied",
+                "answers": {},
+                "truncated": true,
+                "earliest_failed_solving_milestone": "generation_protocol"
+              },
+              {
+                "key": "few_shot_maze_2",
+                "raw_exact_duplicate": false,
+                "earliest_failure": "generation_protocol",
+                "status": "parse_err",
+                "mechanism": "not_applied",
+                "answers": {},
+                "truncated": true,
+                "earliest_failed_solving_milestone": "generation_protocol"
+              }
+            ]
+          },
+          "count_primes": {
+            "sampled": 2,
+            "applied": 0,
+            "seed_full_credit": 0,
+            "seed_mean": 0.0,
+            "independent_questions": 2,
+            "active_solving_edits": 0,
+            "unreviewed_applied": 0,
+            "full_credit_candidate_question_pairs": 0,
+            "actual_candidate_question_pairs": 0,
+            "rescued": 0,
+            "regressed": 0,
+            "official_mean": 0.0,
+            "zero_failure_mean": 0.0,
+            "slots": [
+              {
+                "key": "few_shot_count_primes_1",
+                "raw_exact_duplicate": false,
+                "earliest_failure": "generation_protocol",
+                "status": "parse_err",
+                "mechanism": "not_applied",
+                "answers": {},
+                "truncated": false,
+                "earliest_failed_solving_milestone": "generation_protocol"
+              },
+              {
+                "key": "few_shot_count_primes_2",
+                "raw_exact_duplicate": true,
+                "earliest_failure": "generation_protocol",
+                "status": "parse_err",
+                "mechanism": "not_applied",
+                "answers": {},
+                "truncated": false,
+                "earliest_failed_solving_milestone": "generation_protocol"
+              }
+            ]
+          }
+        }
+      },
+      "telemetry": {
+        "counts": {
+          "model_loads": 1,
+          "proposer_requests": 8,
+          "solver_requests": 8,
+          "task_executions": 8,
+          "new_tokens": 6083,
+          "root_forwards": 6083,
+          "backwards": 0,
+          "updates": 0,
+          "external_api_calls": 0
+        },
+        "base_sha256_before": "a4d6ef64108b5bf79c216bc91b1ad73b94fa77eed152626e88bef1aac14f86bb",
+        "base_sha256_after": "a4d6ef64108b5bf79c216bc91b1ad73b94fa77eed152626e88bef1aac14f86bb",
+        "peak_allocated_mib": 3519.85302734375,
+        "peak_reserved_mib": 3804.0
+      },
+      "exit": {
+        "exit_code": 0,
+        "elapsed_seconds": 765.7043740669999,
+        "model_process_exited": true
+      }
+    },
+    "screen": {
+      "arms": {
+        "teacher": {
+          "maze": {
+            "sampled": 2,
+            "applied": 0,
+            "seed_full_credit": 0,
+            "seed_mean": 0.0006983240223463687,
+            "independent_questions": 2,
+            "active_solving_edits": 0,
+            "unreviewed_applied": 0,
+            "full_credit_candidate_question_pairs": 0,
+            "actual_candidate_question_pairs": 0,
+            "rescued": 0,
+            "regressed": 0,
+            "official_mean": 0.0006983240223463687,
+            "zero_failure_mean": 0.0,
+            "slots": [
+              {
+                "key": "teacher_maze_1",
+                "raw_exact_duplicate": false,
+                "earliest_failure": "generation_protocol",
+                "status": "parse_err",
+                "mechanism": "not_applied",
+                "answers": {},
+                "truncated": true,
+                "earliest_failed_solving_milestone": "generation_protocol"
+              },
+              {
+                "key": "teacher_maze_2",
+                "raw_exact_duplicate": false,
+                "earliest_failure": "apply_patch",
+                "status": "patch_err",
+                "mechanism": "not_applied",
+                "answers": {},
+                "truncated": false,
+                "earliest_failed_solving_milestone": "apply_patch"
+              }
+            ]
+          },
+          "count_primes": {
+            "sampled": 2,
+            "applied": 2,
+            "seed_full_credit": 0,
+            "seed_mean": 0.0,
+            "independent_questions": 2,
+            "active_solving_edits": 2,
+            "unreviewed_applied": 0,
+            "full_credit_candidate_question_pairs": 4,
+            "actual_candidate_question_pairs": 4,
+            "rescued": 4,
+            "regressed": 0,
+            "official_mean": 1.0,
+            "zero_failure_mean": 1.0,
+            "slots": [
+              {
+                "key": "teacher_count_primes_1",
+                "raw_exact_duplicate": false,
+                "earliest_failure": null,
+                "status": "ok",
+                "mechanism": "active_solve",
+                "answers": {
+                  "screen": {
+                    "success": 2,
+                    "n": 2,
+                    "mean": 1.0,
+                    "rescue": 2,
+                    "regression": 0
+                  },
+                  "repeat": {
+                    "success": 2,
+                    "n": 2,
+                    "mean": 1.0,
+                    "rescue": 2,
+                    "regression": 0
+                  }
+                },
+                "truncated": false,
+                "earliest_failed_solving_milestone": null
+              },
+              {
+                "key": "teacher_count_primes_2",
+                "raw_exact_duplicate": false,
+                "earliest_failure": null,
+                "status": "ok",
+                "mechanism": "active_solve",
+                "answers": {
+                  "screen": {
+                    "success": 2,
+                    "n": 2,
+                    "mean": 1.0,
+                    "rescue": 2,
+                    "regression": 0
+                  },
+                  "repeat": {
+                    "success": 2,
+                    "n": 2,
+                    "mean": 1.0,
+                    "rescue": 2,
+                    "regression": 0
+                  }
+                },
+                "truncated": false,
+                "earliest_failed_solving_milestone": null
+              }
+            ]
+          }
+        }
+      },
+      "telemetry": {
+        "counts": {
+          "model_loads": 1,
+          "proposer_requests": 0,
+          "solver_requests": 0,
+          "task_executions": 8,
+          "new_tokens": 0,
+          "root_forwards": 0,
+          "backwards": 0,
+          "updates": 0,
+          "external_api_calls": 0
+        },
+        "base_sha256_before": "a4d6ef64108b5bf79c216bc91b1ad73b94fa77eed152626e88bef1aac14f86bb",
+        "base_sha256_after": "a4d6ef64108b5bf79c216bc91b1ad73b94fa77eed152626e88bef1aac14f86bb",
+        "peak_allocated_mib": 2918.0,
+        "peak_reserved_mib": 2976.0
+      },
+      "exit": {
+        "exit_code": 0,
+        "elapsed_seconds": 90.804096545,
+        "model_process_exited": true
+      }
+    },
+    "train": {
+      "arms": {
+        "base": {
+          "maze": {
+            "sampled": 2,
+            "applied": 2,
+            "seed_full_credit": 0,
+            "seed_mean": 0.0007849293563579278,
+            "independent_questions": 2,
+            "active_solving_edits": 0,
+            "unreviewed_applied": 0,
+            "full_credit_candidate_question_pairs": 0,
+            "actual_candidate_question_pairs": 4,
+            "rescued": 0,
+            "regressed": 0,
+            "official_mean": 0.0,
+            "zero_failure_mean": 0.0,
+            "slots": [
+              {
+                "key": "base_maze_1",
+                "raw_exact_duplicate": false,
+                "earliest_failure": "answer",
+                "status": "ok",
+                "mechanism": "format_only",
+                "answers": {
+                  "score": {
+                    "success": 0,
+                    "n": 2,
+                    "mean": 0.0,
+                    "rescue": 0,
+                    "regression": 0
+                  }
+                },
+                "truncated": false,
+                "earliest_failed_solving_milestone": "execute_new_solve"
+              },
+              {
+                "key": "base_maze_2",
+                "raw_exact_duplicate": false,
+                "earliest_failure": "answer",
+                "status": "ok",
+                "mechanism": "format_only",
+                "answers": {
+                  "score": {
+                    "success": 0,
+                    "n": 2,
+                    "mean": 0.0,
+                    "rescue": 0,
+                    "regression": 0
+                  }
+                },
+                "truncated": false,
+                "earliest_failed_solving_milestone": "execute_new_solve"
+              }
+            ]
+          },
+          "count_primes": {
+            "sampled": 2,
+            "applied": 1,
+            "seed_full_credit": 0,
+            "seed_mean": 0.0,
+            "independent_questions": 2,
+            "active_solving_edits": 1,
+            "unreviewed_applied": 0,
+            "full_credit_candidate_question_pairs": 0,
+            "actual_candidate_question_pairs": 2,
+            "rescued": 0,
+            "regressed": 0,
+            "official_mean": 0.0,
+            "zero_failure_mean": 0.0,
+            "slots": [
+              {
+                "key": "base_count_primes_1",
+                "raw_exact_duplicate": false,
+                "earliest_failure": "answer",
+                "status": "ok",
+                "mechanism": "active_solve",
+                "answers": {
+                  "score": {
+                    "success": 0,
+                    "n": 2,
+                    "mean": 0.0,
+                    "rescue": 0,
+                    "regression": 0
+                  }
+                },
+                "truncated": false,
+                "earliest_failed_solving_milestone": "answer"
+              },
+              {
+                "key": "base_count_primes_2",
+                "raw_exact_duplicate": false,
+                "earliest_failure": "generation_protocol",
+                "status": "parse_err",
+                "mechanism": "not_applied",
+                "answers": {},
+                "truncated": false,
+                "earliest_failed_solving_milestone": "generation_protocol"
+              }
+            ]
+          }
+        },
+        "sft": {
+          "maze": {
+            "sampled": 2,
+            "applied": 2,
+            "seed_full_credit": 0,
+            "seed_mean": 0.0007849293563579278,
+            "independent_questions": 2,
+            "active_solving_edits": 0,
+            "unreviewed_applied": 0,
+            "full_credit_candidate_question_pairs": 0,
+            "actual_candidate_question_pairs": 4,
+            "rescued": 0,
+            "regressed": 0,
+            "official_mean": 0.0,
+            "zero_failure_mean": 0.0,
+            "slots": [
+              {
+                "key": "sft_maze_1",
+                "raw_exact_duplicate": false,
+                "earliest_failure": "answer",
+                "status": "ok",
+                "mechanism": "format_only",
+                "answers": {
+                  "score": {
+                    "success": 0,
+                    "n": 2,
+                    "mean": 0.0,
+                    "rescue": 0,
+                    "regression": 0
+                  }
+                },
+                "truncated": false,
+                "earliest_failed_solving_milestone": "execute_new_solve"
+              },
+              {
+                "key": "sft_maze_2",
+                "raw_exact_duplicate": false,
+                "earliest_failure": "answer",
+                "status": "ok",
+                "mechanism": "format_only",
+                "answers": {
+                  "score": {
+                    "success": 0,
+                    "n": 2,
+                    "mean": 0.0,
+                    "rescue": 0,
+                    "regression": 0
+                  }
+                },
+                "truncated": false,
+                "earliest_failed_solving_milestone": "execute_new_solve"
+              }
+            ]
+          },
+          "count_primes": {
+            "sampled": 2,
+            "applied": 2,
+            "seed_full_credit": 0,
+            "seed_mean": 0.0,
+            "independent_questions": 2,
+            "active_solving_edits": 0,
+            "unreviewed_applied": 0,
+            "full_credit_candidate_question_pairs": 0,
+            "actual_candidate_question_pairs": 4,
+            "rescued": 0,
+            "regressed": 0,
+            "official_mean": 0.0,
+            "zero_failure_mean": 0.0,
+            "slots": [
+              {
+                "key": "sft_count_primes_1",
+                "raw_exact_duplicate": false,
+                "earliest_failure": "answer",
+                "status": "ok",
+                "mechanism": "format_only",
+                "answers": {
+                  "score": {
+                    "success": 0,
+                    "n": 2,
+                    "mean": 0.0,
+                    "rescue": 0,
+                    "regression": 0
+                  }
+                },
+                "truncated": false,
+                "earliest_failed_solving_milestone": "execute_new_solve"
+              },
+              {
+                "key": "sft_count_primes_2",
+                "raw_exact_duplicate": false,
+                "earliest_failure": "answer",
+                "status": "ok",
+                "mechanism": "format_only",
+                "answers": {
+                  "score": {
+                    "success": 0,
+                    "n": 2,
+                    "mean": 0.0,
+                    "rescue": 0,
+                    "regression": 0
+                  }
+                },
+                "truncated": false,
+                "earliest_failed_solving_milestone": "execute_new_solve"
+              }
+            ]
+          }
+        }
+      },
+      "telemetry": {
+        "counts": {
+          "model_loads": 1,
+          "proposer_requests": 8,
+          "solver_requests": 22,
+          "task_executions": 22,
+          "new_tokens": 7181,
+          "root_forwards": 7181,
+          "backwards": 8,
+          "updates": 8,
+          "external_api_calls": 0,
+          "teacher_forwards": 8
+        },
+        "frozen_backbone_sha256": "8b25afbf6b2cd22a22309b158a5b57e86e838861f177c9bd32423aac29380587",
+        "adapter_sha256": "026a17d254c677643b3dece1f8cb0db8cb795ca4b328668437fb5b48c11e1816",
+        "peak_allocated_mib": 3910.9189453125,
+        "peak_reserved_mib": 4212.0
+      },
+      "exit": {
+        "exit_code": 0,
+        "elapsed_seconds": 976.023101904,
+        "model_process_exited": true
+      }
+    }
+  },
+  "selection": {
+    "accepted": 2,
+    "slots": [
+      {
+        "key": "teacher_maze_1",
+        "family": "maze",
+        "stage": "generation_protocol",
+        "accepted": false,
+        "reason": "incomplete_teacher_response"
+      },
+      {
+        "key": "teacher_maze_2",
+        "family": "maze",
+        "stage": "apply_patch",
+        "accepted": false,
+        "reason": "invalid_runtime_or_task_specific"
+      },
+      {
+        "key": "teacher_count_primes_1",
+        "family": "count_primes",
+        "stage": null,
+        "accepted": true,
+        "reason": null,
+        "deltas": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "key": "teacher_count_primes_2",
+        "family": "count_primes",
+        "stage": null,
+        "accepted": true,
+        "reason": null,
+        "deltas": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    "reward_groups": {
+      "maze": {
+        "all_slot_metrics": {
+          "screen": {
+            "seed": 0.0006983240223463687,
+            "seed_perfect": 0,
+            "slots": [
+              {
+                "key": "teacher_maze_1",
+                "failed": true,
+                "raw": null,
+                "official": 0.0006983240223463687,
+                "runtime_errors": 0,
+                "zero_failure": 0.0,
+                "paired": []
+              },
+              {
+                "key": "teacher_maze_2",
+                "failed": true,
+                "raw": null,
+                "official": 0.0006983240223463687,
+                "runtime_errors": 0,
+                "zero_failure": 0.0,
+                "paired": []
+              }
+            ],
+            "mean_official": 0.0006983240223463687,
+            "best_official_oracle": 0.0006983240223463687,
+            "mean_zero_failure": 0.0,
+            "mean_delta_official": 0.0
+          },
+          "repeat": {
+            "seed": 0.0,
+            "seed_perfect": 0,
+            "slots": [
+              {
+                "key": "teacher_maze_1",
+                "failed": true,
+                "raw": null,
+                "official": 0.0,
+                "runtime_errors": 0,
+                "zero_failure": 0.0,
+                "paired": []
+              },
+              {
+                "key": "teacher_maze_2",
+                "failed": true,
+                "raw": null,
+                "official": 0.0,
+                "runtime_errors": 0,
+                "zero_failure": 0.0,
+                "paired": []
+              }
+            ],
+            "mean_official": 0.0,
+            "best_official_oracle": 0.0,
+            "mean_zero_failure": 0.0,
+            "mean_delta_official": 0.0
+          }
+        },
+        "valid_clean_runnable": [],
+        "stable_nonzero_raw_score_order_on_both_assignments": false
+      },
+      "count_primes": {
+        "all_slot_metrics": {
+          "screen": {
+            "seed": 0.0,
+            "seed_perfect": 0,
+            "slots": [
+              {
+                "key": "teacher_count_primes_1",
+                "failed": false,
+                "raw": 1.0,
+                "official": 1.0,
+                "runtime_errors": 0,
+                "zero_failure": 1.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 1.0,
+                    "delta": 1.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 1.0,
+                    "delta": 1.0
+                  }
+                ]
+              },
+              {
+                "key": "teacher_count_primes_2",
+                "failed": false,
+                "raw": 1.0,
+                "official": 1.0,
+                "runtime_errors": 0,
+                "zero_failure": 1.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 1.0,
+                    "delta": 1.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 1.0,
+                    "delta": 1.0
+                  }
+                ]
+              }
+            ],
+            "mean_official": 1.0,
+            "best_official_oracle": 1.0,
+            "mean_zero_failure": 1.0,
+            "mean_delta_official": 1.0
+          },
+          "repeat": {
+            "seed": 0.0,
+            "seed_perfect": 0,
+            "slots": [
+              {
+                "key": "teacher_count_primes_1",
+                "failed": false,
+                "raw": 1.0,
+                "official": 1.0,
+                "runtime_errors": 0,
+                "zero_failure": 1.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 1.0,
+                    "delta": 1.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 1.0,
+                    "delta": 1.0
+                  }
+                ]
+              },
+              {
+                "key": "teacher_count_primes_2",
+                "failed": false,
+                "raw": 1.0,
+                "official": 1.0,
+                "runtime_errors": 0,
+                "zero_failure": 1.0,
+                "paired": [
+                  {
+                    "item": 0,
+                    "seed_score": 0.0,
+                    "candidate_score": 1.0,
+                    "delta": 1.0
+                  },
+                  {
+                    "item": 1,
+                    "seed_score": 0.0,
+                    "candidate_score": 1.0,
+                    "delta": 1.0
+                  }
+                ]
+              }
+            ],
+            "mean_official": 1.0,
+            "best_official_oracle": 1.0,
+            "mean_zero_failure": 1.0,
+            "mean_delta_official": 1.0
+          }
+        },
+        "valid_clean_runnable": [
+          {
+            "key": "teacher_count_primes_1",
+            "active_solve": true,
+            "code_sha256": "9dd02744e08056060b437e9f8c1c0399591dabebabde0907b3aed1afd374d057",
+            "score": [
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "key": "teacher_count_primes_2",
+            "active_solve": true,
+            "code_sha256": "598c8a65b43f62f4752de255c95396930f38a2815e6137ddf5404709270570e6",
+            "score": [
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "stable_nonzero_raw_score_order_on_both_assignments": false
+      }
+    }
+  },
+  "training": {
+    "initial_adapter_sha256": "b6969962e5dd83245d873cfc5de71b0399238748bb920335d7e06a0626483cd8",
+    "checkpoint": {
+      "sha256": {
+        "adapter_config.json": "c7a645f8138722f872d0e4fa5a4706a4e9f755285c8f3e6d09591f786b8f39c5",
+        "adapter_model.safetensors": "0f74665ae87a6ee8082586d3a791b8d79319e8b64cecc49b28363ee7c446e86c",
+        "README.md": "567b69b0e9bc0610f921e73ad1b520694802273268021fde624fe166ce4934cb"
+      },
+      "parameter_sha256": "026a17d254c677643b3dece1f8cb0db8cb795ca4b328668437fb5b48c11e1816"
+    },
+    "samples": 2,
+    "updates": 8,
+    "score_data_sha256": "77f1a79bb9fb4478068455140a0e42a81209f801473de4aae7472687bcb6c701"
+  },
+  "teacher_costs": {
+    "requests": 4,
+    "statuses": {
+      "capped_with_text": 1,
+      "completed": 3
+    },
+    "input": 9962,
+    "output": 4698,
+    "slots_with_usage": 4
+  }
+}
