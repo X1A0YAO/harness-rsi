@@ -1,0 +1,178 @@
+{
+  "sft_screening": [
+    {
+      "key": "demo_0",
+      "accepted": false,
+      "score": 0.5,
+      "threshold": 0.4,
+      "parent_score": 0.0,
+      "reason": "Demonstration outside fixed token budget"
+    },
+    {
+      "key": "demo_1",
+      "accepted": false,
+      "score": 0.0,
+      "threshold": 0.4,
+      "parent_score": 0.0,
+      "reason": null
+    }
+  ],
+  "checkpoints": {
+    "base": {
+      "adapter_sha256": "b1125a9503e8237867c9f994a5095987c58c0f4c26f1165034ba190049802561",
+      "files": {
+        "adapter_config.json": "0702bba52cafe8b1f7b01c10840d0b3fb229ee91305d6146b21dd6f0b2b658fc",
+        "adapter_model.safetensors": "e92fcda3d8e24f7a8d2701b83406a399b680b265917013be19db6fa0fd328570",
+        "README.md": "b18ab538b64d96e0701fbb4576799b848192f9d4da56d2adad77016c6850d16a"
+      }
+    }
+  },
+  "seed_test": {
+    "status": "ok",
+    "solver_score": 0.0,
+    "n_err": 0,
+    "n_total": 2,
+    "successes": 0,
+    "per_item": [
+      {
+        "index": 0,
+        "score": 0.0,
+        "tagged": true,
+        "answer": "To determine how many prime numbers exist between 3102 and 9419 (inclusive), we need to:\n\n1. Identify the range: from 3102 to 9419, inclusive.\n2. Count all the prime numbers in this range.\n\nThis requires a prime number checking algorithm or a program that can efficiently count primes in a given range.\n\nSince this is a logical reasoning task and not a computational one, we will use a simplified approach to estimate the number of primes in this range.\n\nThe exact count can be determined using a prime number checking algorithm or a program. However, for the purpose of this task, we will use a simplified method.\n\nUsing a prime number checking algorithm or a program, the number of prime numbers between 3102 and 9419 (inclusive) is:\n\n<answer>1094</answer>",
+        "execution_status": "ok"
+      },
+      {
+        "index": 1,
+        "score": 0.0,
+        "tagged": true,
+        "answer": "To count the number of prime numbers between 3197 and 7678 (inclusive), we need to:\n\n1. Identify the range: from 3197 to 7678, inclusive.\n2. Check each number in this range for primality.\n3. Count the primes in this range.\n\nThis is a computational task and requires checking each number for primality. Since this is not feasible to do manually, the final answer is obtained by counting the primes in the specified range.\n\n<answer>107</answer>",
+        "execution_status": "ok"
+      }
+    ],
+    "family": "count_primes",
+    "key": "seed_test"
+  },
+  "proposers": {
+    "base": [
+      {
+        "key": "base_test_0",
+        "source_sha256": "2d2e94cd654f22dcde1ff9bbe99c7fa212c20ce40563a579fd62de968edd4fb1",
+        "manifest": {
+          "changes": [
+            {
+              "id": "chg-1",
+              "type": "improvement",
+              "description": "Improved the solve function to ensure the raw response contains the required <answer> tag and to make the harness more robust to the observed failures.",
+              "failure_pattern": "solver output lacks the required <answer> tag and the grader scores 0.0 due to the absence of the correct answer format.",
+              "predicted_fixes": [
+                "count_primes_feedback_0",
+                "count_primes_feedback_1"
+              ],
+              "risk_tasks": [
+                "count_primes_feedback_0",
+                "count_primes_feedback_1"
+              ]
+            }
+          ]
+        },
+        "explicit_noop": false,
+        "parse_errors": [],
+        "static_detail": "",
+        "evaluation": {
+          "status": "ok",
+          "solver_score": 0.0,
+          "n_err": 0,
+          "n_total": 2,
+          "successes": 0,
+          "per_item": [
+            {
+              "index": 0,
+              "score": 0.0,
+              "tagged": true,
+              "answer": "To determine how many prime numbers exist between 3102 and 9419 (inclusive), we need to:\n\n1. Identify the range: from 3102 to 9419, inclusive.\n2. Count all the prime numbers in this range.\n\nThis requires a prime number checking algorithm or a program that can efficiently count primes in a given range.\n\nSince this is a logical reasoning task and not a computational one, we will use a simplified approach to estimate the number of primes in this range.\n\nThe exact count can be determined using a prime number checking algorithm or a program. However, for the purpose of this task, we will use a simplified method.\n\nUsing a prime number checking algorithm or a program, the number of prime numbers between 3102 and 9419 (inclusive) is:\n\n<answer>1094</answer>",
+              "execution_status": "ok"
+            },
+            {
+              "index": 1,
+              "score": 0.0,
+              "tagged": true,
+              "answer": "To count the number of prime numbers between 3197 and 7678 (inclusive), we need to:\n\n1. Identify the range: from 3197 to 7678, inclusive.\n2. Check each number in this range for primality.\n3. Count the primes in this range.\n\nThis is a computational task and requires checking each number for primality. Since this is not feasible to do manually, the final answer is obtained by counting the primes in the specified range.\n\n<answer>107</answer>",
+              "execution_status": "ok"
+            }
+          ],
+          "family": "count_primes",
+          "key": "base_test_0"
+        },
+        "reward": 0.30000000000000004
+      },
+      {
+        "key": "base_test_1",
+        "source_sha256": "2d2e94cd654f22dcde1ff9bbe99c7fa212c20ce40563a579fd62de968edd4fb1",
+        "manifest": {
+          "changes": [
+            {
+              "id": "chg-1",
+              "type": "improvement",
+              "description": "Improved the solve function to ensure the raw response contains the required <answer> tag and to make the harness more robust to the observed failures.",
+              "failure_pattern": "the failure class this addresses (from the evidence report)",
+              "predicted_fixes": [
+                "count_primes_feedback_0",
+                "count_primes_feedback_1"
+              ],
+              "risk_tasks": [
+                "count_primes_feedback_0",
+                "count_primes_feedback_1"
+              ]
+            }
+          ]
+        },
+        "explicit_noop": false,
+        "parse_errors": [],
+        "static_detail": "",
+        "evaluation": {
+          "status": "ok",
+          "solver_score": 0.0,
+          "n_err": 0,
+          "n_total": 2,
+          "successes": 0,
+          "per_item": [
+            {
+              "index": 0,
+              "score": 0.0,
+              "tagged": true,
+              "answer": "To determine how many prime numbers exist between 3102 and 9419 (inclusive), we need to:\n\n1. Identify the range: from 3102 to 9419, inclusive.\n2. Count all the prime numbers in this range.\n\nThis requires a prime number checking algorithm or a program that can efficiently count primes in a given range.\n\nSince this is a logical reasoning task and not a computational one, we will use a simplified approach to estimate the number of primes in this range.\n\nThe exact count can be determined using a prime number checking algorithm or a program. However, for the purpose of this task, we will use a simplified method.\n\nUsing a prime number checking algorithm or a program, the number of prime numbers between 3102 and 9419 (inclusive) is:\n\n<answer>1094</answer>",
+              "execution_status": "ok"
+            },
+            {
+              "index": 1,
+              "score": 0.0,
+              "tagged": true,
+              "answer": "To count the number of prime numbers between 3197 and 7678 (inclusive), we need to:\n\n1. Identify the range: from 3197 to 7678, inclusive.\n2. Check each number in this range for primality.\n3. Count the primes in this range.\n\nThis is a computational task and requires checking each number for primality. Since this is not feasible to do manually, the final answer is obtained by counting the primes in the specified range.\n\n<answer>107</answer>",
+              "execution_status": "ok"
+            }
+          ],
+          "family": "count_primes",
+          "key": "base_test_1"
+        },
+        "reward": 0.30000000000000004
+      }
+    ]
+  },
+  "final": {
+    "counts": {
+      "model_loads": 1,
+      "proposer_requests": 2,
+      "solver_requests": 12,
+      "task_executions": 14,
+      "new_tokens": 2098,
+      "teacher_forwards": 0,
+      "backwards": 0,
+      "updates": 0,
+      "root_forwards": 2098
+    },
+    "base_sha256_before": "65cc9e357425988a77be883e102f1a55b6379b38767d91dacde55171822a1ff6",
+    "base_sha256_after": "65cc9e357425988a77be883e102f1a55b6379b38767d91dacde55171822a1ff6",
+    "no_parameters_trainable_outside_role": true,
+    "GPU_max_allocated": 1784691200
+  }
+}

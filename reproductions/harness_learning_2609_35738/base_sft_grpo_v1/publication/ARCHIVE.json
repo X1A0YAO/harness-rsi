@@ -1,0 +1,13 @@
+{
+  "parts": [
+    {
+      "name": "evidence.tar.gz.part000",
+      "sha256": "615c62a286ca8f84282ab90c75cf45d36efb60e8f0ac138c2a9c4b9f1a36f64a",
+      "bytes": 115923
+    }
+  ],
+  "members": 111,
+  "archive_sha256": "615c62a286ca8f84282ab90c75cf45d36efb60e8f0ac138c2a9c4b9f1a36f64a",
+  "reassembly": "Concatenate parts in listed order in binary mode, verify archive_sha256, then open as tar.gz.",
+  "weights": "Local adapter and optimizer checkpoint hashes are in OBSERVATIONS.json."
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "key": "demo_0",
+    "accepted": false,
+    "score": 0.5,
+    "threshold": 0.4,
+    "parent_score": 0.0,
+    "reason": "Demonstration outside fixed token budget"
+  },
+  {
+    "key": "demo_1",
+    "accepted": false,
+    "score": 0.0,
+    "threshold": 0.4,
+    "parent_score": 0.0,
+    "reason": null
+  }
+]

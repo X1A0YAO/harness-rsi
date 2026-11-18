@@ -1,0 +1,129 @@
+{
+  "teacher_requests": 2,
+  "teacher_usage": [
+    {
+      "input_tokens": 2366,
+      "input_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 2366
+      },
+      "output_tokens": 2907,
+      "output_tokens_details": {
+        "reasoning_tokens": 1673,
+        "text_tokens": 1234
+      },
+      "total_tokens": 5273,
+      "cost": null
+    },
+    {
+      "input_tokens": 2366,
+      "input_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "text_tokens": 2366
+      },
+      "output_tokens": 2464,
+      "output_tokens_details": {
+        "reasoning_tokens": 1319,
+        "text_tokens": 1145
+      },
+      "total_tokens": 4830,
+      "cost": null
+    }
+  ],
+  "counters": {
+    "model_loads": 1,
+    "task_executions": 14,
+    "solver_requests": 12,
+    "new_tokens": 2098,
+    "proposer_requests": 2
+  },
+  "teacher_response_tokens_including_eos": {
+    "demo_0": 1237,
+    "demo_1": 1146
+  },
+  "checkpoints": [
+    {
+      "path": "execution/base/adapter_model.safetensors",
+      "bytes": 6437272,
+      "sha256": "e92fcda3d8e24f7a8d2701b83406a399b680b265917013be19db6fa0fd328570",
+      "local_only": true
+    },
+    {
+      "path": "execution/initial_fresh_adapter.pt",
+      "bytes": 6454611,
+      "sha256": "780eb0d63958e194a1077c702bccf9346d36b5ff1209db4f637c8a3234f24fb8",
+      "local_only": true
+    }
+  ],
+  "training_steps_sft": [],
+  "training_grpo": null,
+  "candidate_effects": [
+    {
+      "key": "base_test_0",
+      "status": "ok",
+      "score": 0.0,
+      "explicit_noop": false,
+      "reachable_ast_equal_seed": true,
+      "parse_errors": [],
+      "static_detail": "",
+      "paired_traces": [
+        {
+          "index": 0,
+          "same_solver_request": true,
+          "same_answer": true
+        },
+        {
+          "index": 1,
+          "same_solver_request": true,
+          "same_answer": true
+        }
+      ]
+    },
+    {
+      "key": "base_test_1",
+      "status": "ok",
+      "score": 0.0,
+      "explicit_noop": false,
+      "reachable_ast_equal_seed": true,
+      "parse_errors": [],
+      "static_detail": "",
+      "paired_traces": [
+        {
+          "index": 0,
+          "same_solver_request": true,
+          "same_answer": true
+        },
+        {
+          "index": 1,
+          "same_solver_request": true,
+          "same_answer": true
+        }
+      ]
+    },
+    {
+      "key": "demo_0",
+      "status": "ok",
+      "score": 0.5,
+      "explicit_noop": false,
+      "reachable_ast_equal_seed": false,
+      "parse_errors": [],
+      "static_detail": ""
+    },
+    {
+      "key": "demo_1",
+      "status": "ok",
+      "score": 0.0,
+      "explicit_noop": false,
+      "reachable_ast_equal_seed": false,
+      "parse_errors": [],
+      "static_detail": ""
+    }
+  ],
+  "exit": {
+    "code": 0,
+    "elapsed_seconds": 301.99071056599996,
+    "model_process_exited": true
+  }
+}

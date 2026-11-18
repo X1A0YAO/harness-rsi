@@ -1,0 +1,6 @@
+[reasoning_gym_generic] PER_TRIAL_TIMEOUT_SEC=600  (each trial bounded to 600s via subprocess.terminate)  EVAL_WORKER_PROCESSES=60
+CPU demo 0: 2305 prompt tokens, 615 completion tokens, official parser and separate executor passed on CPU fixtures.
+CPU demo 1: 2305 prompt tokens, 560 completion tokens, official parser and separate executor passed on CPU fixtures.
+/mnt/d/Proj/harness-rsi/.venv-round1/lib/python3.10/site-packages/peft/utils/save_and_load.py:286: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+PASS: official patch execution, actual tokenizer, masked CE value and gradients, PEFT round-trip.

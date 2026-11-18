@@ -1,0 +1,10 @@
+{
+  "base": {
+    "adapter_sha256": "b1125a9503e8237867c9f994a5095987c58c0f4c26f1165034ba190049802561",
+    "files": {
+      "adapter_config.json": "0702bba52cafe8b1f7b01c10840d0b3fb229ee91305d6146b21dd6f0b2b658fc",
+      "adapter_model.safetensors": "e92fcda3d8e24f7a8d2701b83406a399b680b265917013be19db6fa0fd328570",
+      "README.md": "b18ab538b64d96e0701fbb4576799b848192f9d4da56d2adad77016c6850d16a"
+    }
+  }
+}

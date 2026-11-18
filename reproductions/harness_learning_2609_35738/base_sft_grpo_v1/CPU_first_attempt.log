@@ -1,0 +1,9 @@
+[reasoning_gym_generic] PER_TRIAL_TIMEOUT_SEC=600  (each trial bounded to 600s via subprocess.terminate)  EVAL_WORKER_PROCESSES=60
+Traceback (most recent call last):
+  File "/mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/base_sft_grpo_v1/check_cpu.py", line 84, in <module>
+    main()
+  File "/mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/base_sft_grpo_v1/check_cpu.py", line 50, in main
+    prefix, completion = encode(tok, prompt, draft, 6144, 768)
+  File "/mnt/d/Proj/harness-rsi/reproductions/harness_learning_2609_35738/base_sft_grpo_v1/sft.py", line 10, in encode
+    raise ValueError("Demonstration outside fixed token budget")
+ValueError: Demonstration outside fixed token budget

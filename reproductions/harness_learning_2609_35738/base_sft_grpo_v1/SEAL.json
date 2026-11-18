@@ -1,0 +1,21 @@
+{
+  "files": {
+    "check_cpu.py": "e664011cf850c57278b736339224565a0829b314b6035fc98cbcb8380720008d",
+    "demonstrations.py": "acc795187aabb1796a4a7016a6f1c23f3ca52149031b2871acdb547e003637b2",
+    "launch.py": "5dba1bd2ce9fe4f1f05f85547b0e9cf57d88cc9bcc3c12b9c4cfe80fccda7190",
+    "prepare.py": "51b39f1b252caecb320141f1537244eea5aef2eb0646de323115caf53a76b618",
+    "run.py": "de031d45150fd79024d1193bad9c2600866b449b8050c39a3bc5ea4195a466fd",
+    "sft.py": "19c30d0bb108bbbbc1624eda9e96ec04f033a03125b0e5751dd6145f2339399c",
+    "teacher_prompt.py": "5f43d6822924b7bfd130bcda40ec0e51240d7a8925a86d6cc9aa598a7771ddea",
+    "PLAN.md": "fc66fa2a53ab7cc1254f651b5eb85acf0c024c4dd3da2247319992883763826d",
+    "TRAIN_DATA.json": "df2dd81bb208c741e295eaac393c9d85d516d40ac20a567eaa9c7b85f3f96cff",
+    "TEST_DATA.json": "cc1aa07b1558f487776ffa166e6ae7c85f53ced413cdd1a1e4dcbbf9f5efd790",
+    "CONFIG.json": "f676e6ae7f4a7c077466e507febc0840ec6d9cd55a9db243658b3cb99875df93",
+    "CPU.log": "95df2a9de3fbd418f0281f08c25e52eb69f8831a1a8453b9629ce8417d409143",
+    "TEACHER_PROMPT.json": "c1916ba35d8ff6153ccb1065d8e37bdf0fd7ae9126601e0b142887e6269dec3d",
+    "collect_teacher.mjs": "d0a614a6272006b13613dffbfcfcc47d4ab33bee6df2f1c79644c91e6f9f74c4"
+  },
+  "previous_seal_sha256": "2c8f927e57dc3380289cb2f8a519396a97bdd0228699c4ae3a97f8e89631ae7f",
+  "sft_feedback_trace_sha256": "f1f4869f498edf852305e8818d87473a8cd26d64871d38b2c8b2cdd422c958b7",
+  "independent_test_opened_by_training": false
+}
