@@ -1,0 +1,8 @@
+<<<<<<< SEARCH
+    "Output only the answer in the requested format, no extra commentary."
+=======
+    "Your entire response must be just the final answer wrapped in <answer> tags (for example <answer>42</answer>) with no other text before or after it."
+>>>>>>> REPLACE
+
+===CHANGE_MANIFEST===
+{"changes": [{"id": "chg-1", "type": "improvement", "description": "Rephrased the SYSTEM_PROMPT output-contract line to demand the entire response be only the final answer inside <answer> tags, discouraging the extraneous reasoning preamble seen in the failing traces where the solver talked through the method but produced a wrong guess.", "failure_pattern": "Solver emits lengthy non-computational reasoning and then a wrong numeric guess (e.g. 1345, 167) instead of computing the prime count; loose answer-format instruction.", "predicted_fixes": ["count_primes_feedback_0", "count_primes_feedback_1"], "risk_tasks": ["count_primes_feedback_0", "count_primes_feedback_1"]}]}

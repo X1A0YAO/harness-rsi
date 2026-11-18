@@ -1,0 +1,2 @@
+[reasoning_gym_generic] PER_TRIAL_TIMEOUT_SEC=600  (each trial bounded to 600s via subprocess.terminate)  EVAL_WORKER_PROCESSES=60
+CPU screening [('glm_1', 'completed', 'ok', 294), ('glm_2', 'completed', 'ok', 223), ('glm_3', 'completed', 'ok', 251), ('glm_4', 'completed', 'ok', 229)]

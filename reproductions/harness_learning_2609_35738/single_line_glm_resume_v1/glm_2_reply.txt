@@ -1,0 +1,19 @@
+<<<<<<< SEARCH
+    "Output only the answer in the requested format, no extra commentary."
+=======
+    "Respond with a single <answer>...</answer> tag containing only the final numeric answer — nothing else."
+>>>>>>> REPLACE
+
+===CHANGE_MANIFEST===
+{
+  "changes": [
+    {
+      "id": "chg-1",
+      "type": "improvement",
+      "description": "Rewrote the SYSTEM_PROMPT answer-contract line to explicitly require a single <answer>...</answer> tag containing only the final number. The evidence shows the solver emitting a reasoning preamble before the tag and a guessed numeric answer; a stricter, unambiguous output instruction targets the format-compliance component of those failures. Scope limited to the prompt line per diagnostic instructions; all other code unchanged.",
+      "failure_pattern": "Solver produced unstructured reasoning text followed by a guessed (incorrect) count; weak adherence to the answer-only output contract.",
+      "predicted_fixes": ["count_primes_feedback_0", "count_primes_feedback_1"],
+      "risk_tasks": []
+    }
+  ]
+}

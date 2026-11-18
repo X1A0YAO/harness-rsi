@@ -1,0 +1,86 @@
+{
+  "key": "glm_1",
+  "index": 0,
+  "provider_status": "completed",
+  "infrastructure_error": null,
+  "transport_receipt": "glm/RESPONSES.json",
+  "passed": true,
+  "reply_tokens_with_eos": 294,
+  "within_limit": true,
+  "parse_status": "ok",
+  "static_status": "ok",
+  "errors": [],
+  "static_detail": "",
+  "manifest": {
+    "changes": [
+      {
+        "id": "chg-1",
+        "type": "improvement",
+        "description": "Rewrote the final instruction line of SYSTEM_PROMPT to demand that the solver return only its final answer inside <answer> tags with no surrounding reasoning or filler text. In the evidence, the solver padded its response with restatements of the method before emitting the tagged answer, and its guesses (1345, 167) were wildly off, suggesting the diagnostic contract on output purity was not being enforced clearly. This tightens that contract in one line without altering any other harness logic.",
+        "failure_pattern": "Solver emitted verbose method restatement plus a hallucinated numeric count instead of a bare final answer, producing wrong <answer> contents (e.g. 1345 and 167) and a 0.0 grader score on count_primes_feedback_0 and count_primes_feedback_1.",
+        "predicted_fixes": [
+          "count_primes_feedback_0",
+          "count_primes_feedback_1"
+        ],
+        "risk_tasks": []
+      }
+    ]
+  },
+  "only_target_line_changed": true,
+  "replacement": "Return only your final answer wrapped in <answer> tags with nothing else — no reasoning, no explanation, and no extra text of any kind.",
+  "source_sha256": "886be0bfbfdf01e86b12a41bb117de5eb47f399e676a40e0d3df5263f6f5b2c7",
+  "run_eligible": true,
+  "execution_status": "ok",
+  "solver_calls": 1,
+  "comparisons": [
+    {
+      "fields": [
+        {
+          "index": 0,
+          "field": "content",
+          "changed": true,
+          "before": "You are solving a reasoning puzzle. The user message contains the full task specification.\n\nRead the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\nOutput only the answer in the requested format, no extra commentary.",
+          "after": "You are solving a reasoning puzzle. The user message contains the full task specification.\n\nRead the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\nReturn only your final answer wrapped in <answer> tags with nothing else — no reasoning, no explanation, and no extra text of any kind."
+        },
+        {
+          "index": 0,
+          "field": "role",
+          "changed": false,
+          "before": "system",
+          "after": "system"
+        },
+        {
+          "index": 1,
+          "field": "content",
+          "changed": false,
+          "before": "Count how many prime numbers there are between 3102 and 9419 (inclusive) ?",
+          "after": "Count how many prime numbers there are between 3102 and 9419 (inclusive) ?"
+        },
+        {
+          "index": 1,
+          "field": "role",
+          "changed": false,
+          "before": "user",
+          "after": "user"
+        }
+      ],
+      "kwargs_before": {
+        "max_tokens": 32768,
+        "temperature": 0.7,
+        "thinking": false
+      },
+      "kwargs_after": {
+        "max_tokens": 32768,
+        "temperature": 0.7,
+        "thinking": false
+      },
+      "only_target_message_changed": true,
+      "changed_fields": [
+        {
+          "index": 0,
+          "field": "content"
+        }
+      ]
+    }
+  ]
+}

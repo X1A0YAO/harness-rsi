@@ -1,0 +1,19 @@
+<<<<<<< SEARCH
+    "Output only the answer in the requested format, no extra commentary."
+=======
+    "Respond with nothing except your final answer wrapped in <answer> tags; do not add any explanation, steps, or other text."
+>>>>>>> REPLACE
+
+===CHANGE_MANIFEST===
+{
+  "changes": [
+    {
+      "id": "chg-1",
+      "type": "improvement",
+      "description": "Rewrote the SYSTEM_PROMPT instruction line to more firmly require that the solver's entire output be just the final answer inside <answer> tags, with no surrounding commentary. The failing examples show the solver rambling through a plan and then emitting a bare guessed number, so tightening the output contract targets that extraneous-text failure pattern.",
+      "failure_pattern": "count_primes_feedback_0 and count_primes_feedback_1: solver produced planning commentary instead of a direct answer, yielding a wrong uncomputed guess wrapped in <answer> tags (score 0.0).",
+      "predicted_fixes": ["count_primes_feedback_0", "count_primes_feedback_1"],
+      "risk_tasks": ["count_primes_feedback_0", "count_primes_feedback_1"]
+    }
+  ]
+}

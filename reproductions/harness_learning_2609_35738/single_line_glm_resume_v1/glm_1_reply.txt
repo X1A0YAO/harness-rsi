@@ -1,0 +1,19 @@
+<<<<<<< SEARCH
+    "Output only the answer in the requested format, no extra commentary."
+=======
+    "Return only your final answer wrapped in <answer> tags with nothing else — no reasoning, no explanation, and no extra text of any kind."
+>>>>>>> REPLACE
+
+===CHANGE_MANIFEST===
+{
+  "changes": [
+    {
+      "id": "chg-1",
+      "type": "improvement",
+      "description": "Rewrote the final instruction line of SYSTEM_PROMPT to demand that the solver return only its final answer inside <answer> tags with no surrounding reasoning or filler text. In the evidence, the solver padded its response with restatements of the method before emitting the tagged answer, and its guesses (1345, 167) were wildly off, suggesting the diagnostic contract on output purity was not being enforced clearly. This tightens that contract in one line without altering any other harness logic.",
+      "failure_pattern": "Solver emitted verbose method restatement plus a hallucinated numeric count instead of a bare final answer, producing wrong <answer> contents (e.g. 1345 and 167) and a 0.0 grader score on count_primes_feedback_0 and count_primes_feedback_1.",
+      "predicted_fixes": ["count_primes_feedback_0", "count_primes_feedback_1"],
+      "risk_tasks": []
+    }
+  ]
+}

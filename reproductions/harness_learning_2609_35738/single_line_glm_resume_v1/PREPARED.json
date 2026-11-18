@@ -1,0 +1,150 @@
+{
+  "rows": [
+    {
+      "key": "glm_1",
+      "index": 0,
+      "provider_status": "completed",
+      "infrastructure_error": null,
+      "transport_receipt": "glm/RESPONSES.json",
+      "passed": null,
+      "reply_tokens_with_eos": 294,
+      "within_limit": true,
+      "parse_status": "ok",
+      "static_status": "ok",
+      "errors": [],
+      "static_detail": "",
+      "manifest": {
+        "changes": [
+          {
+            "id": "chg-1",
+            "type": "improvement",
+            "description": "Rewrote the final instruction line of SYSTEM_PROMPT to demand that the solver return only its final answer inside <answer> tags with no surrounding reasoning or filler text. In the evidence, the solver padded its response with restatements of the method before emitting the tagged answer, and its guesses (1345, 167) were wildly off, suggesting the diagnostic contract on output purity was not being enforced clearly. This tightens that contract in one line without altering any other harness logic.",
+            "failure_pattern": "Solver emitted verbose method restatement plus a hallucinated numeric count instead of a bare final answer, producing wrong <answer> contents (e.g. 1345 and 167) and a 0.0 grader score on count_primes_feedback_0 and count_primes_feedback_1.",
+            "predicted_fixes": [
+              "count_primes_feedback_0",
+              "count_primes_feedback_1"
+            ],
+            "risk_tasks": []
+          }
+        ]
+      },
+      "only_target_line_changed": true,
+      "replacement": "Return only your final answer wrapped in <answer> tags with nothing else — no reasoning, no explanation, and no extra text of any kind.",
+      "source_sha256": "886be0bfbfdf01e86b12a41bb117de5eb47f399e676a40e0d3df5263f6f5b2c7",
+      "run_eligible": true,
+      "execution_status": null
+    },
+    {
+      "key": "glm_2",
+      "index": 1,
+      "provider_status": "completed",
+      "infrastructure_error": null,
+      "transport_receipt": "glm/RESPONSES.json",
+      "passed": null,
+      "reply_tokens_with_eos": 223,
+      "within_limit": true,
+      "parse_status": "ok",
+      "static_status": "ok",
+      "errors": [],
+      "static_detail": "",
+      "manifest": {
+        "changes": [
+          {
+            "id": "chg-1",
+            "type": "improvement",
+            "description": "Rewrote the SYSTEM_PROMPT answer-contract line to explicitly require a single <answer>...</answer> tag containing only the final number. The evidence shows the solver emitting a reasoning preamble before the tag and a guessed numeric answer; a stricter, unambiguous output instruction targets the format-compliance component of those failures. Scope limited to the prompt line per diagnostic instructions; all other code unchanged.",
+            "failure_pattern": "Solver produced unstructured reasoning text followed by a guessed (incorrect) count; weak adherence to the answer-only output contract.",
+            "predicted_fixes": [
+              "count_primes_feedback_0",
+              "count_primes_feedback_1"
+            ],
+            "risk_tasks": []
+          }
+        ]
+      },
+      "only_target_line_changed": true,
+      "replacement": "Respond with a single <answer>...</answer> tag containing only the final numeric answer — nothing else.",
+      "source_sha256": "65f8ec134b76177f9c51bff215a8dd5e211caf72ff3b05c128bb214e33ba972b",
+      "run_eligible": true,
+      "execution_status": null
+    },
+    {
+      "key": "glm_3",
+      "index": 2,
+      "provider_status": "completed",
+      "infrastructure_error": null,
+      "transport_receipt": "glm/RESPONSES.json",
+      "passed": null,
+      "reply_tokens_with_eos": 251,
+      "within_limit": true,
+      "parse_status": "ok",
+      "static_status": "ok",
+      "errors": [],
+      "static_detail": "",
+      "manifest": {
+        "changes": [
+          {
+            "id": "chg-1",
+            "type": "improvement",
+            "description": "Rewrote the SYSTEM_PROMPT instruction line to more firmly require that the solver's entire output be just the final answer inside <answer> tags, with no surrounding commentary. The failing examples show the solver rambling through a plan and then emitting a bare guessed number, so tightening the output contract targets that extraneous-text failure pattern.",
+            "failure_pattern": "count_primes_feedback_0 and count_primes_feedback_1: solver produced planning commentary instead of a direct answer, yielding a wrong uncomputed guess wrapped in <answer> tags (score 0.0).",
+            "predicted_fixes": [
+              "count_primes_feedback_0",
+              "count_primes_feedback_1"
+            ],
+            "risk_tasks": [
+              "count_primes_feedback_0",
+              "count_primes_feedback_1"
+            ]
+          }
+        ]
+      },
+      "only_target_line_changed": true,
+      "replacement": "Respond with nothing except your final answer wrapped in <answer> tags; do not add any explanation, steps, or other text.",
+      "source_sha256": "5bcd7646d3ebeb82b1608e15e04c747e5c628dd16c9022374494207fd0b1348f",
+      "run_eligible": true,
+      "execution_status": null
+    },
+    {
+      "key": "glm_4",
+      "index": 3,
+      "provider_status": "completed",
+      "infrastructure_error": null,
+      "transport_receipt": "glm/RESPONSES.json",
+      "passed": null,
+      "reply_tokens_with_eos": 229,
+      "within_limit": true,
+      "parse_status": "ok",
+      "static_status": "ok",
+      "errors": [],
+      "static_detail": "",
+      "manifest": {
+        "changes": [
+          {
+            "id": "chg-1",
+            "type": "improvement",
+            "description": "Rephrased the SYSTEM_PROMPT output-contract line to demand the entire response be only the final answer inside <answer> tags, discouraging the extraneous reasoning preamble seen in the failing traces where the solver talked through the method but produced a wrong guess.",
+            "failure_pattern": "Solver emits lengthy non-computational reasoning and then a wrong numeric guess (e.g. 1345, 167) instead of computing the prime count; loose answer-format instruction.",
+            "predicted_fixes": [
+              "count_primes_feedback_0",
+              "count_primes_feedback_1"
+            ],
+            "risk_tasks": [
+              "count_primes_feedback_0",
+              "count_primes_feedback_1"
+            ]
+          }
+        ]
+      },
+      "only_target_line_changed": true,
+      "replacement": "Your entire response must be just the final answer wrapped in <answer> tags (for example <answer>42</answer>) with no other text before or after it.",
+      "source_sha256": "8046998668da67db2dbd86bb2c5f083f60f4804ef280022392de748a8ea9db25",
+      "run_eligible": true,
+      "execution_status": null
+    }
+  ],
+  "prompt_sha256": "ea22c25716850a2b8ae6273be823b0919a0eae5d95096012be984c2d78c0b07f",
+  "task_file_sha256": "94300bde49a8eabb2f14b5f0769858fc97cee987355d079bfb5d5f9228986f49",
+  "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "eligible": 4
+}

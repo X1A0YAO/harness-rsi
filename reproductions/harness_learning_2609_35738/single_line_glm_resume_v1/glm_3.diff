@@ -1,0 +1,11 @@
+--- seed.py
++++ glm_3.py
+@@ -5,7 +5,7 @@
+ SYSTEM_PROMPT = (
+     "You are solving a reasoning puzzle. The user message contains the full task specification.\n\n"
+     "Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\n"
+-    "Output only the answer in the requested format, no extra commentary."
++    "Respond with nothing except your final answer wrapped in <answer> tags; do not add any explanation, steps, or other text."
+ )
+ 
+ 
