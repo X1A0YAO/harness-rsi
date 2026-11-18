@@ -1,0 +1,138 @@
+--- count_primes/Seed
++++ GLM_count_primes_branch_2
+@@ -1,24 +1,27 @@
+-"""Zero-shot baseline harness."""
++"""count_primes harness: parse the range directly and compute with a sieve — no LLM calls needed."""
+ 
+-from harness_evolve.llm import llm_acall
++import re
+ 
+-SYSTEM_PROMPT = (
+-    "You are solving a reasoning puzzle. The user message contains the full task specification.\n\n"
+-    "Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\n"
+-    "Output only the answer in the requested format, no extra commentary."
+-)
++
++def _is_prime(n):
++    if n < 2:
++        return False
++    if n < 4:
++        return True
++    if n % 2 == 0:
++        return False
++    i = 3
++    while i * i <= n:
++        if n % i == 0:
++            return False
++        i += 2
++    return True
+ 
+ 
+ async def solve(model, question, **kwargs):
+-    """Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field."""
+-    content = await llm_acall(
+-        model=model,
+-        messages=[
+-            {"role": "system", "content": SYSTEM_PROMPT},
+-            {"role": "user", "content": question},
+-        ],
+-        max_tokens=32768,
+-        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak
+-        thinking=kwargs.get("thinking"),
+-    )
+-    return {"answer": content, "traces": {"method": "baseline_zero_shot"}}
++    """Parse 'between A and B (inclusive)' from the question, count primes in Python."""
++    nums = [int(x) for x in re.findall(r"\d+", question.replace(",", ""))]
++    lo, hi = min(nums), max(nums)
++    count = sum(1 for n in range(lo, hi + 1) if _is_prime(n))
++    answer = f"<answer>{count}</answer>"
++    return {"answer": answer, "traces": {"method": "python_direct_compute", "range": [lo, hi]}}
+--- count_primes/Seed
++++ GLM_count_primes_branch_3
+@@ -1,24 +1,67 @@
+-"""Zero-shot baseline harness."""
++"""Compute-outright harness for the count_primes task family.
+ 
+-from harness_evolve.llm import llm_acall
++The question format is regular ("Count how many prime numbers there are
++between A and B (inclusive)"), so the harness parses the two endpoints
++and counts primes itself with a sieve. No solver call is needed, which
++removes arithmetic errors entirely and can never time out.
++"""
+ 
+-SYSTEM_PROMPT = (
+-    "You are solving a reasoning puzzle. The user message contains the full task specification.\n\n"
+-    "Read the instructions carefully and follow them exactly. Wrap your final answer in <answer> tags: <answer>your answer here</answer>\n"
+-    "Output only the answer in the requested format, no extra commentary."
+-)
++import re
++
++from harness_evolve.llm import llm_acall  # noqa: F401  (kept for harness contract)
++
++NUM_RE = re.compile(r"\d+")
++
++
++def count_primes(lo: int, hi: int) -> int:
++    """Count primes in [lo, hi] using a sieve of Eratosthenes."""
++    if hi < 2 or hi < lo:
++        return 0
++    lo = max(lo, 2)
++    sieve = bytearray([1]) * (hi + 1)
++    sieve[0:2] = b"\x00\x00"
++    i = 2
++    while i * i <= hi:
++        if sieve[i]:
++            sieve[i * i :: i] = bytearray(len(sieve[i * i :: i]))
++        i += 1
++    return sum(sieve[lo : hi + 1])
++
++
++def parse_bounds(question: str):
++    """Extract the two integer endpoints from the question text."""
++    nums = [int(n) for n in NUM_RE.findall(question)]
++    if len(nums) < 2:
++        return None
++    return min(nums[-2], nums[-1]), max(nums[-2], nums[-1])
+ 
+ 
+ async def solve(model, question, **kwargs):
+-    """Single LLM call. Returns the raw response (which should contain one <answer>...</answer> tag) as the answer field."""
+-    content = await llm_acall(
+-        model=model,
+-        messages=[
+-            {"role": "system", "content": SYSTEM_PROMPT},
+-            {"role": "user", "content": question},
+-        ],
+-        max_tokens=32768,
+-        temperature=0.7,  # Qwen3.5 nothink contract; matches strong RG seed for controlled strong-vs-weak
+-        thinking=kwargs.get("thinking"),
+-    )
+-    return {"answer": content, "traces": {"method": "baseline_zero_shot"}}
++    """Parse endpoints and count primes deterministically in Python."""
++    parsed = parse_bounds(question)
++    if parsed is None:
++        # Fallback: ask the solver with a strict numeric answer contract.
++        content = await llm_acall(
++            model=model,
++            messages=[
++                {
++                    "role": "system",
++                    "content": (
++                        "You count primes. Reply with exactly one line: "
++                        "<answer>N</answer> where N is the integer count. "
++                        "Carefully test each candidate for divisibility. "
++                        "Do not guess."
++                    ),
++                },
++                {"role": "user", "content": question},
++            ],
++            max_tokens=4096,
++            temperature=0.0,
++        )
++        return {"answer": content, "traces": {"method": "solver_fallback"}}
++    lo, hi = parsed
++    count = count_primes(lo, hi)
++    return {
++        "answer": f"<answer>{count}</answer>",
++        "traces": {"method": "sieve_compute", "lo": lo, "hi": hi, "count": count},
++    }

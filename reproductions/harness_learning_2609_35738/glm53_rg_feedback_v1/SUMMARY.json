@@ -1,0 +1,1153 @@
+{
+  "status": "COMPLETE",
+  "families": {
+    "maze": {
+      "GLM_metrics": {
+        "dev": {
+          "seed": 0.0,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "GLM_maze_branch_1",
+              "failed": true,
+              "raw": null,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            },
+            {
+              "key": "GLM_maze_branch_2",
+              "failed": true,
+              "raw": null,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            },
+            {
+              "key": "GLM_maze_branch_3",
+              "failed": true,
+              "raw": null,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            }
+          ],
+          "mean_official": 0.0,
+          "best_official_oracle": 0.0,
+          "mean_zero_failure": 0.0,
+          "mean_delta_official": 0.0
+        },
+        "heldout": {
+          "seed": 0.5,
+          "seed_perfect": 1,
+          "slots": [
+            {
+              "key": "GLM_maze_branch_1",
+              "failed": true,
+              "raw": null,
+              "official": 0.5,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            },
+            {
+              "key": "GLM_maze_branch_2",
+              "failed": true,
+              "raw": null,
+              "official": 0.5,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            },
+            {
+              "key": "GLM_maze_branch_3",
+              "failed": true,
+              "raw": null,
+              "official": 0.5,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            }
+          ],
+          "mean_official": 0.5,
+          "best_official_oracle": 0.5,
+          "mean_zero_failure": 0.0,
+          "mean_delta_official": 0.0
+        }
+      },
+      "Qwen_B_metrics": {
+        "dev": {
+          "seed": 0.0,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "B_maze_branch_1",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 2,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                }
+              ]
+            },
+            {
+              "key": "B_maze_branch_2",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 2,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                }
+              ]
+            },
+            {
+              "key": "B_maze_branch_3",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 2,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                }
+              ]
+            }
+          ],
+          "mean_official": 0.0,
+          "best_official_oracle": 0.0,
+          "mean_zero_failure": 0.0,
+          "mean_delta_official": 0.0
+        },
+        "heldout": {
+          "seed": 0.5,
+          "seed_perfect": 1,
+          "slots": [
+            {
+              "key": "B_maze_branch_1",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 2,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 1.0,
+                  "candidate_score": 0.0,
+                  "delta": -1.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                }
+              ]
+            },
+            {
+              "key": "B_maze_branch_2",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 2,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 1.0,
+                  "candidate_score": 0.0,
+                  "delta": -1.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                }
+              ]
+            },
+            {
+              "key": "B_maze_branch_3",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 2,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 1.0,
+                  "candidate_score": 0.0,
+                  "delta": -1.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                }
+              ]
+            }
+          ],
+          "mean_official": 0.0,
+          "best_official_oracle": 0.0,
+          "mean_zero_failure": 0.0,
+          "mean_delta_official": -0.5
+        }
+      },
+      "GLM_minus_Seed": 0.0,
+      "GLM_minus_Qwen_B": 0.5,
+      "GLM_minus_Seed_zero_failure": -0.5,
+      "GLM_minus_Qwen_B_zero_failure": 0.0,
+      "candidates": [
+        {
+          "key": "GLM_maze_branch_1",
+          "branch": 1,
+          "qwen_branch_seed": 4251,
+          "status": "parse_err",
+          "transport_status": "capped_or_incomplete_without_text",
+          "explicit_noop": false,
+          "truncated": true,
+          "ast_changed": false,
+          "manifest": null,
+          "pairs": {},
+          "paths": {},
+          "paired_branch_scores": {
+            "dev": {
+              "glm": 0.0,
+              "qwen_B": 0.0,
+              "GLM_minus_Qwen_B": 0.0,
+              "GLM_minus_Qwen_B_zero_failure": 0.0
+            },
+            "heldout": {
+              "glm": 0.5,
+              "qwen_B": 0.0,
+              "GLM_minus_Qwen_B": 0.5,
+              "GLM_minus_Qwen_B_zero_failure": 0.0
+            }
+          }
+        },
+        {
+          "key": "GLM_maze_branch_2",
+          "branch": 2,
+          "qwen_branch_seed": 4252,
+          "status": "parse_err",
+          "transport_status": "capped_or_incomplete_without_text",
+          "explicit_noop": false,
+          "truncated": true,
+          "ast_changed": false,
+          "manifest": null,
+          "pairs": {},
+          "paths": {},
+          "paired_branch_scores": {
+            "dev": {
+              "glm": 0.0,
+              "qwen_B": 0.0,
+              "GLM_minus_Qwen_B": 0.0,
+              "GLM_minus_Qwen_B_zero_failure": 0.0
+            },
+            "heldout": {
+              "glm": 0.5,
+              "qwen_B": 0.0,
+              "GLM_minus_Qwen_B": 0.5,
+              "GLM_minus_Qwen_B_zero_failure": 0.0
+            }
+          }
+        },
+        {
+          "key": "GLM_maze_branch_3",
+          "branch": 3,
+          "qwen_branch_seed": 4253,
+          "status": "parse_err",
+          "transport_status": "capped_or_incomplete_without_text",
+          "explicit_noop": false,
+          "truncated": true,
+          "ast_changed": false,
+          "manifest": null,
+          "pairs": {},
+          "paths": {},
+          "paired_branch_scores": {
+            "dev": {
+              "glm": 0.0,
+              "qwen_B": 0.0,
+              "GLM_minus_Qwen_B": 0.0,
+              "GLM_minus_Qwen_B_zero_failure": 0.0
+            },
+            "heldout": {
+              "glm": 0.5,
+              "qwen_B": 0.0,
+              "GLM_minus_Qwen_B": 0.5,
+              "GLM_minus_Qwen_B_zero_failure": 0.0
+            }
+          }
+        }
+      ],
+      "actual_tally": {
+        "dev": {
+          "actual_trials": 0,
+          "improvements": 0,
+          "regressions": 0,
+          "ties": 0,
+          "rescued_full_credit": 0,
+          "lost_full_credit": 0
+        },
+        "heldout": {
+          "actual_trials": 0,
+          "improvements": 0,
+          "regressions": 0,
+          "ties": 0,
+          "rescued_full_credit": 0,
+          "lost_full_credit": 0
+        }
+      }
+    },
+    "count_primes": {
+      "GLM_metrics": {
+        "dev": {
+          "seed": 0.0,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "GLM_count_primes_branch_1",
+              "failed": true,
+              "raw": null,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            },
+            {
+              "key": "GLM_count_primes_branch_2",
+              "failed": false,
+              "raw": 1.0,
+              "official": 1.0,
+              "runtime_errors": 0,
+              "zero_failure": 1.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 1.0,
+                  "delta": 1.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 1.0,
+                  "delta": 1.0
+                }
+              ]
+            },
+            {
+              "key": "GLM_count_primes_branch_3",
+              "failed": false,
+              "raw": 1.0,
+              "official": 1.0,
+              "runtime_errors": 0,
+              "zero_failure": 1.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 1.0,
+                  "delta": 1.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 1.0,
+                  "delta": 1.0
+                }
+              ]
+            }
+          ],
+          "mean_official": 0.6666666666666666,
+          "best_official_oracle": 1.0,
+          "mean_zero_failure": 0.6666666666666666,
+          "mean_delta_official": 0.6666666666666666
+        },
+        "heldout": {
+          "seed": 0.0,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "GLM_count_primes_branch_1",
+              "failed": true,
+              "raw": null,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": []
+            },
+            {
+              "key": "GLM_count_primes_branch_2",
+              "failed": false,
+              "raw": 1.0,
+              "official": 1.0,
+              "runtime_errors": 0,
+              "zero_failure": 1.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 1.0,
+                  "delta": 1.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 1.0,
+                  "delta": 1.0
+                }
+              ]
+            },
+            {
+              "key": "GLM_count_primes_branch_3",
+              "failed": false,
+              "raw": 1.0,
+              "official": 1.0,
+              "runtime_errors": 0,
+              "zero_failure": 1.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 1.0,
+                  "delta": 1.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 1.0,
+                  "delta": 1.0
+                }
+              ]
+            }
+          ],
+          "mean_official": 0.6666666666666666,
+          "best_official_oracle": 1.0,
+          "mean_zero_failure": 0.6666666666666666,
+          "mean_delta_official": 0.6666666666666666
+        }
+      },
+      "Qwen_B_metrics": {
+        "dev": {
+          "seed": 0.0,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "B_count_primes_branch_1",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                }
+              ]
+            },
+            {
+              "key": "B_count_primes_branch_2",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                }
+              ]
+            },
+            {
+              "key": "B_count_primes_branch_3",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                }
+              ]
+            }
+          ],
+          "mean_official": 0.0,
+          "best_official_oracle": 0.0,
+          "mean_zero_failure": 0.0,
+          "mean_delta_official": 0.0
+        },
+        "heldout": {
+          "seed": 0.0,
+          "seed_perfect": 0,
+          "slots": [
+            {
+              "key": "B_count_primes_branch_1",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                }
+              ]
+            },
+            {
+              "key": "B_count_primes_branch_2",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                }
+              ]
+            },
+            {
+              "key": "B_count_primes_branch_3",
+              "failed": false,
+              "raw": 0.0,
+              "official": 0.0,
+              "runtime_errors": 0,
+              "zero_failure": 0.0,
+              "paired": [
+                {
+                  "item": 0,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                },
+                {
+                  "item": 1,
+                  "seed_score": 0.0,
+                  "candidate_score": 0.0,
+                  "delta": 0.0
+                }
+              ]
+            }
+          ],
+          "mean_official": 0.0,
+          "best_official_oracle": 0.0,
+          "mean_zero_failure": 0.0,
+          "mean_delta_official": 0.0
+        }
+      },
+      "GLM_minus_Seed": 0.6666666666666666,
+      "GLM_minus_Qwen_B": 0.6666666666666666,
+      "GLM_minus_Seed_zero_failure": 0.6666666666666666,
+      "GLM_minus_Qwen_B_zero_failure": 0.6666666666666666,
+      "candidates": [
+        {
+          "key": "GLM_count_primes_branch_1",
+          "branch": 1,
+          "qwen_branch_seed": 4261,
+          "status": "patch_err",
+          "transport_status": "completed",
+          "explicit_noop": false,
+          "truncated": false,
+          "ast_changed": false,
+          "manifest": {
+            "changes": [
+              {
+                "id": "chg-1",
+                "type": "improvement",
+                "description": "Replaced zero-shot LLM guessing with deterministic computation: regex-parse the two range bounds from the question and count primes in the inclusive range with a sieve of Eratosthenes, with an LLM fallback if no bounds parse.",
+                "failure_pattern": "Answer tag parsed but numeric count wrong: model narrates code/answer it cannot actually execute and hallucinates the count",
+                "predicted_fixes": [
+                  "Dev item 1",
+                  "Dev item 2"
+                ],
+                "risk_tasks": []
+              }
+            ]
+          },
+          "pairs": {},
+          "paths": {},
+          "paired_branch_scores": {
+            "dev": {
+              "glm": 0.0,
+              "qwen_B": 0.0,
+              "GLM_minus_Qwen_B": 0.0,
+              "GLM_minus_Qwen_B_zero_failure": 0.0
+            },
+            "heldout": {
+              "glm": 0.0,
+              "qwen_B": 0.0,
+              "GLM_minus_Qwen_B": 0.0,
+              "GLM_minus_Qwen_B_zero_failure": 0.0
+            }
+          }
+        },
+        {
+          "key": "GLM_count_primes_branch_2",
+          "branch": 2,
+          "qwen_branch_seed": 4262,
+          "status": "ok",
+          "transport_status": "completed",
+          "explicit_noop": false,
+          "truncated": false,
+          "ast_changed": true,
+          "manifest": {
+            "changes": [
+              {
+                "id": "chg-1",
+                "type": "improvement",
+                "description": "Replaced the zero-shot LLM call with direct parsing of the numeric range from the question and exact prime counting in Python (trial division over odd divisors). The LLM was hallucinating prime counts; deterministic computation eliminates that error class.",
+                "failure_pattern": "Answer tags parsed correctly but numeric prime counts were wrong (LLM hallucination of arithmetic results)",
+                "predicted_fixes": [
+                  "Dev item 1",
+                  "Dev item 2"
+                ],
+                "risk_tasks": []
+              }
+            ]
+          },
+          "pairs": {
+            "dev": [
+              {
+                "task_key": "count_primes_dev_GLM_count_primes_branch_2_0",
+                "solver_seed": 510000,
+                "item": 0,
+                "seed_score": 0.0,
+                "score": 1.0,
+                "delta": 1.0,
+                "score_status": "ok",
+                "error": null,
+                "scorer_input": "566",
+                "requested_calls": 0,
+                "actual_calls": 0,
+                "solver_messages_changed": true,
+                "effective_model_inputs_changed": true,
+                "completion_tokens_changed": true
+              },
+              {
+                "task_key": "count_primes_dev_GLM_count_primes_branch_2_1",
+                "solver_seed": 510100,
+                "item": 1,
+                "seed_score": 0.0,
+                "score": 1.0,
+                "delta": 1.0,
+                "score_status": "ok",
+                "error": null,
+                "scorer_input": "439",
+                "requested_calls": 0,
+                "actual_calls": 0,
+                "solver_messages_changed": true,
+                "effective_model_inputs_changed": true,
+                "completion_tokens_changed": true
+              }
+            ],
+            "heldout": [
+              {
+                "task_key": "count_primes_heldout_GLM_count_primes_branch_2_0",
+                "solver_seed": 511000,
+                "item": 0,
+                "seed_score": 0.0,
+                "score": 1.0,
+                "delta": 1.0,
+                "score_status": "ok",
+                "error": null,
+                "scorer_input": "600",
+                "requested_calls": 0,
+                "actual_calls": 0,
+                "solver_messages_changed": true,
+                "effective_model_inputs_changed": true,
+                "completion_tokens_changed": true
+              },
+              {
+                "task_key": "count_primes_heldout_GLM_count_primes_branch_2_1",
+                "solver_seed": 511100,
+                "item": 1,
+                "seed_score": 0.0,
+                "score": 1.0,
+                "delta": 1.0,
+                "score_status": "ok",
+                "error": null,
+                "scorer_input": "23",
+                "requested_calls": 0,
+                "actual_calls": 0,
+                "solver_messages_changed": true,
+                "effective_model_inputs_changed": true,
+                "completion_tokens_changed": true
+              }
+            ]
+          },
+          "paths": {
+            "count_primes_dev_GLM_count_primes_branch_2_0": {
+              "status": "MATCH",
+              "executed_lines": {
+                "23": 4,
+                "24": 1,
+                "25": 5019,
+                "7": 5017,
+                "9": 5017,
+                "11": 5017,
+                "13": 2509,
+                "14": 33876,
+                "15": 33310,
+                "17": 31367,
+                "16": 1943,
+                "12": 2508,
+                "18": 566,
+                "26": 1,
+                "27": 1
+              },
+              "dynamic_string_line_counts": {}
+            },
+            "count_primes_dev_GLM_count_primes_branch_2_1": {
+              "status": "MATCH",
+              "executed_lines": {
+                "23": 4,
+                "24": 1,
+                "25": 3895,
+                "7": 3893,
+                "9": 3893,
+                "11": 3893,
+                "12": 1947,
+                "13": 1946,
+                "14": 27039,
+                "15": 26600,
+                "17": 25093,
+                "16": 1507,
+                "18": 439,
+                "26": 1,
+                "27": 1
+              },
+              "dynamic_string_line_counts": {}
+            },
+            "count_primes_heldout_GLM_count_primes_branch_2_0": {
+              "status": "MATCH",
+              "executed_lines": {
+                "23": 4,
+                "24": 1,
+                "25": 5333,
+                "7": 5331,
+                "9": 5331,
+                "11": 5331,
+                "12": 2666,
+                "13": 2665,
+                "14": 36661,
+                "15": 36061,
+                "17": 33996,
+                "16": 2065,
+                "18": 600,
+                "26": 1,
+                "27": 1
+              },
+              "dynamic_string_line_counts": {}
+            },
+            "count_primes_heldout_GLM_count_primes_branch_2_1": {
+              "status": "MATCH",
+              "executed_lines": {
+                "23": 4,
+                "24": 1,
+                "25": 184,
+                "7": 182,
+                "9": 182,
+                "11": 182,
+                "12": 91,
+                "13": 91,
+                "14": 1508,
+                "15": 1485,
+                "17": 1417,
+                "16": 68,
+                "18": 23,
+                "26": 1,
+                "27": 1
+              },
+              "dynamic_string_line_counts": {}
+            }
+          },
+          "paired_branch_scores": {
+            "dev": {
+              "glm": 1.0,
+              "qwen_B": 0.0,
+              "GLM_minus_Qwen_B": 1.0,
+              "GLM_minus_Qwen_B_zero_failure": 1.0
+            },
+            "heldout": {
+              "glm": 1.0,
+              "qwen_B": 0.0,
+              "GLM_minus_Qwen_B": 1.0,
+              "GLM_minus_Qwen_B_zero_failure": 1.0
+            }
+          }
+        },
+        {
+          "key": "GLM_count_primes_branch_3",
+          "branch": 3,
+          "qwen_branch_seed": 4263,
+          "status": "ok",
+          "transport_status": "completed",
+          "explicit_noop": false,
+          "truncated": false,
+          "ast_changed": true,
+          "manifest": {
+            "changes": [
+              {
+                "id": "chg-1",
+                "type": "improvement",
+                "description": "Replaced the zero-shot LLM call with direct Python computation: parse the two integer endpoints from the question with a regex and count primes in [lo, hi] with a sieve of Eratosthenes, returning the count wrapped in <answer> tags. A strict solver fallback is kept only for unparseable questions.",
+                "failure_pattern": "Answer tags parsed successfully but the numeric prime count was incorrect (LLM arithmetic hallucination without thinking).",
+                "predicted_fixes": [
+                  "Dev item 1",
+                  "Dev item 2"
+                ],
+                "risk_tasks": []
+              }
+            ]
+          },
+          "pairs": {
+            "dev": [
+              {
+                "task_key": "count_primes_dev_GLM_count_primes_branch_3_0",
+                "solver_seed": 510000,
+                "item": 0,
+                "seed_score": 0.0,
+                "score": 1.0,
+                "delta": 1.0,
+                "score_status": "ok",
+                "error": null,
+                "scorer_input": "566",
+                "requested_calls": 0,
+                "actual_calls": 0,
+                "solver_messages_changed": true,
+                "effective_model_inputs_changed": true,
+                "completion_tokens_changed": true
+              },
+              {
+                "task_key": "count_primes_dev_GLM_count_primes_branch_3_1",
+                "solver_seed": 510100,
+                "item": 1,
+                "seed_score": 0.0,
+                "score": 1.0,
+                "delta": 1.0,
+                "score_status": "ok",
+                "error": null,
+                "scorer_input": "439",
+                "requested_calls": 0,
+                "actual_calls": 0,
+                "solver_messages_changed": true,
+                "effective_model_inputs_changed": true,
+                "completion_tokens_changed": true
+              }
+            ],
+            "heldout": [
+              {
+                "task_key": "count_primes_heldout_GLM_count_primes_branch_3_0",
+                "solver_seed": 511000,
+                "item": 0,
+                "seed_score": 0.0,
+                "score": 1.0,
+                "delta": 1.0,
+                "score_status": "ok",
+                "error": null,
+                "scorer_input": "600",
+                "requested_calls": 0,
+                "actual_calls": 0,
+                "solver_messages_changed": true,
+                "effective_model_inputs_changed": true,
+                "completion_tokens_changed": true
+              },
+              {
+                "task_key": "count_primes_heldout_GLM_count_primes_branch_3_1",
+                "solver_seed": 511100,
+                "item": 1,
+                "seed_score": 0.0,
+                "score": 1.0,
+                "delta": 1.0,
+                "score_status": "ok",
+                "error": null,
+                "scorer_input": "23",
+                "requested_calls": 0,
+                "actual_calls": 0,
+                "solver_messages_changed": true,
+                "effective_model_inputs_changed": true,
+                "completion_tokens_changed": true
+              }
+            ]
+          },
+          "paths": {
+            "count_primes_dev_GLM_count_primes_branch_3_0": {
+              "status": "MATCH",
+              "executed_lines": {
+                "41": 1,
+                "33": 4,
+                "34": 1,
+                "36": 1,
+                "42": 1,
+                "62": 1,
+                "63": 1,
+                "18": 1,
+                "20": 1,
+                "21": 1,
+                "22": 1,
+                "23": 1,
+                "24": 96,
+                "25": 95,
+                "26": 24,
+                "27": 95,
+                "28": 1,
+                "65": 1,
+                "66": 1,
+                "64": 1
+              },
+              "dynamic_string_line_counts": {}
+            },
+            "count_primes_dev_GLM_count_primes_branch_3_1": {
+              "status": "MATCH",
+              "executed_lines": {
+                "41": 1,
+                "33": 4,
+                "34": 1,
+                "36": 1,
+                "42": 1,
+                "62": 1,
+                "63": 1,
+                "18": 1,
+                "20": 1,
+                "21": 1,
+                "22": 1,
+                "23": 1,
+                "24": 96,
+                "25": 95,
+                "26": 24,
+                "27": 95,
+                "28": 1,
+                "65": 1,
+                "66": 1,
+                "64": 1
+              },
+              "dynamic_string_line_counts": {}
+            },
+            "count_primes_heldout_GLM_count_primes_branch_3_0": {
+              "status": "MATCH",
+              "executed_lines": {
+                "41": 1,
+                "33": 4,
+                "34": 1,
+                "36": 1,
+                "42": 1,
+                "62": 1,
+                "63": 1,
+                "18": 1,
+                "20": 1,
+                "21": 1,
+                "22": 1,
+                "23": 1,
+                "24": 99,
+                "25": 98,
+                "26": 25,
+                "27": 98,
+                "28": 1,
+                "65": 1,
+                "66": 1,
+                "64": 1
+              },
+              "dynamic_string_line_counts": {}
+            },
+            "count_primes_heldout_GLM_count_primes_branch_3_1": {
+              "status": "MATCH",
+              "executed_lines": {
+                "41": 1,
+                "33": 4,
+                "34": 1,
+                "36": 1,
+                "42": 1,
+                "62": 1,
+                "63": 1,
+                "18": 1,
+                "20": 1,
+                "21": 1,
+                "22": 1,
+                "23": 1,
+                "24": 97,
+                "25": 96,
+                "26": 25,
+                "27": 96,
+                "28": 1,
+                "65": 1,
+                "66": 1,
+                "64": 1
+              },
+              "dynamic_string_line_counts": {}
+            }
+          },
+          "paired_branch_scores": {
+            "dev": {
+              "glm": 1.0,
+              "qwen_B": 0.0,
+              "GLM_minus_Qwen_B": 1.0,
+              "GLM_minus_Qwen_B_zero_failure": 1.0
+            },
+            "heldout": {
+              "glm": 1.0,
+              "qwen_B": 0.0,
+              "GLM_minus_Qwen_B": 1.0,
+              "GLM_minus_Qwen_B_zero_failure": 1.0
+            }
+          }
+        }
+      ],
+      "actual_tally": {
+        "dev": {
+          "actual_trials": 4,
+          "improvements": 4,
+          "regressions": 0,
+          "ties": 0,
+          "rescued_full_credit": 4,
+          "lost_full_credit": 0
+        },
+        "heldout": {
+          "actual_trials": 4,
+          "improvements": 4,
+          "regressions": 0,
+          "ties": 0,
+          "rescued_full_credit": 4,
+          "lost_full_credit": 0
+        }
+      }
+    }
+  },
+  "heldout_macro": {
+    "GLM": 0.5833333333333333,
+    "GLM_zero_failure": 0.3333333333333333,
+    "Qwen_B": 0.0,
+    "Seed": 0.25,
+    "GLM_minus_Seed": 0.33333333333333326,
+    "GLM_minus_Seed_zero_failure": 0.08333333333333331,
+    "GLM_minus_Qwen_B": 0.5833333333333333,
+    "GLM_minus_Qwen_B_zero_failure": 0.3333333333333333
+  },
+  "costs": {
+    "glm_requests": 6,
+    "glm_input_tokens": {
+      "value": 15606,
+      "slots_with_accounting": 6
+    },
+    "glm_output_tokens": {
+      "value": 5534,
+      "slots_with_accounting": 6
+    },
+    "glm_total_tokens": {
+      "value": 21140,
+      "slots_with_accounting": 6
+    },
+    "glm_reasoning_tokens": 59,
+    "glm_status_counts": {
+      "capped_or_incomplete_without_text": 3,
+      "completed": 3
+    },
+    "local_solver_calls": 0,
+    "local_solver_input_tokens": 0,
+    "local_solver_output_tokens": 0,
+    "local_solver_capped_calls": 0
+  },
+  "local_wall_seconds": 98.342675031,
+  "telemetry": {
+    "counts": {
+      "model_loads": 1,
+      "proposer_requests": 0,
+      "solver_requests": 0,
+      "task_executions": 8,
+      "new_tokens": 0,
+      "root_forwards": 0,
+      "backwards": 0,
+      "updates": 0,
+      "external_api_calls": 0
+    },
+    "base_sha256_before": "a4d6ef64108b5bf79c216bc91b1ad73b94fa77eed152626e88bef1aac14f86bb",
+    "base_sha256_after": "a4d6ef64108b5bf79c216bc91b1ad73b94fa77eed152626e88bef1aac14f86bb",
+    "peak_allocated_mib": 2918.0,
+    "peak_reserved_mib": 2976.0
+  }
+}

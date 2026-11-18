@@ -1,0 +1,55 @@
+{
+  "rule": "Same evidence rule as Qwen3-4B B: executed change to solving-related Solver requests or task computation/verification; text, format and unexecuted code do not qualify.",
+  "effective_glm_slots": 2,
+  "total_glm_slots": 6,
+  "effective_qwen_B_slots": 0,
+  "total_qwen_B_slots": 6,
+  "matching_replays": 8,
+  "return_format_only": 0,
+  "trace_only": 0,
+  "unapplied_algorithm_material": 4,
+  "slots": [
+    {
+      "slot": "GLM_maze_branch_1",
+      "application": "parse_err",
+      "mechanism": "algorithm_material_not_applied",
+      "evidence": "1024 output tokens, incomplete assistant prefix mentions BFS and lacks the required manifest",
+      "actual_trials": 0
+    },
+    {
+      "slot": "GLM_maze_branch_2",
+      "application": "parse_err",
+      "mechanism": "algorithm_material_not_applied",
+      "evidence": "1024 output tokens, incomplete assistant prefix mentions BFS and lacks the required manifest",
+      "actual_trials": 0
+    },
+    {
+      "slot": "GLM_maze_branch_3",
+      "application": "parse_err",
+      "mechanism": "algorithm_material_not_applied",
+      "evidence": "1024 output tokens, incomplete assistant prefix mentions BFS and lacks the required manifest",
+      "actual_trials": 0
+    },
+    {
+      "slot": "GLM_count_primes_branch_1",
+      "application": "patch_err",
+      "mechanism": "algorithm_material_not_applied",
+      "evidence": "Complete reply proposes a sieve; its SEARCH text does not match the fixed Seed bytes",
+      "actual_trials": 0
+    },
+    {
+      "slot": "GLM_count_primes_branch_2",
+      "application": "ok",
+      "mechanism": "executed_public_task_computation",
+      "evidence": "Odd-divisor trial-division loop lines 14–17 and counting line 25 reached in four matched replays; four scores 1 and zero Solver calls",
+      "actual_trials": 4
+    },
+    {
+      "slot": "GLM_count_primes_branch_3",
+      "application": "ok",
+      "mechanism": "executed_public_task_computation",
+      "evidence": "Sieve loop lines 24–27 and count line 63 reached in four matched replays; fallback Solver lines not reached; four scores 1 and zero Solver calls",
+      "actual_trials": 4
+    }
+  ]
+}
