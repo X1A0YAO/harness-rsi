@@ -1,0 +1,88 @@
+{
+  "study": "adapted Base single-step Reasoning Gym",
+  "seed": 42,
+  "upstream_commit": "13946cdeb24057cb3fcdb95c62c6faec642679c7",
+  "reasoning_gym_commit": "21e6d2a9a581b3e11aafe711abfd37402f8482d5",
+  "grader_sha16": "f953b6aa3fcc3a63",
+  "deployment": {
+    "model_id": "Qwen/Qwen3-4B",
+    "artifact": "unsloth/Qwen3-4B-bnb-4bit",
+    "revision": "cad0bedfdd862093a12af478cb974ab2addd0e0a",
+    "native_path": "/home/lxy/harness-rsi-models/Qwen3-4B-bnb-4bit/cad0bedfdd862093a12af478cb974ab2addd0e0a",
+    "tokenizer_path": "/home/lxy/harness-rsi-models/Qwen3-4B/1cfa9a7208912126459214e8b04321603b3df60c",
+    "quantization": "4-bit NF4 double-quant BF16 SDPA",
+    "runtime": "deployments/qwen3_4b_bnb_v1/load_qwen4b.py",
+    "verification": "deployments/qwen3_4b_bnb_v1/SMOKE.json"
+  },
+  "branches": 3,
+  "proposer_seeds": {
+    "maze": [
+      4251,
+      4252,
+      4253
+    ],
+    "count_primes": [
+      4261,
+      4262,
+      4263
+    ]
+  },
+  "prompt_environment": {
+    "HARNESS_CONTEXT_V3": "1",
+    "HARNESS_PROMPT_PROFILE": "pinned_v1",
+    "HARNESS_EVIDENCE_INCLUDE_QUESTIONS": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "HF_HUB_DISABLE_IMPLICIT_TOKEN": "1",
+    "HARNESS_EDIT_STRIP_THINK": "0",
+    "HARNESS_EDIT_DEDUP_BLOCKS": "0"
+  },
+  "solver_seed_increment_per_subcall": 1,
+  "solver_calls_per_task": 2,
+  "sampling_defaults": {
+    "solver": {
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "presence_penalty": 1.5,
+      "max_new_tokens": 256
+    },
+    "proposer": {
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20,
+      "presence_penalty": 0.0,
+      "max_new_tokens": 1024
+    }
+  },
+  "sha256": {
+    "deployments/ACTIVE_MODEL.json": "451b0a5dd7779f8b5c4f04c223364ca47e99a0010ada4200b6b11f5bde708102",
+    "reproductions/harness_learning_2609_35738/qwen4b_rg_single_step_v1/DATA.json": "4c33a741ab71297ef46667bf9a06a20f38d354c19f6812656aa901f9b56689a5",
+    "reproductions/harness_learning_2609_35738/qwen4b_rg_single_step_v1/CPU_CHECKS_v4.json": "aca6b656c0a0362a8155a31173ede5e82398fca73cd2124d3c1cb3266d6e1f1a",
+    "reproductions/harness_learning_2609_35738/qwen4b_rg_single_step_v1/PLAN.md": "b51ee52e6574daeaf91528095e7c4eec7a058e177d54ae751cfe9961270ccbd5",
+    "reproductions/harness_learning_2609_35738/upstream/harness_evolve/seeds/reasoning_gym_baseline.py": "0907a66cdb0ad3e5af56428a5da7b7ea56acb1ce5253513f1cb7ab61c7af0eed",
+    "reproductions/harness_learning_2609_35738/qwen4b_rg_single_step_v1/harness_child.py": "d362384d1eb55fe58bbba02da2d5b5d7caf9c32c789e88d9ff4c2822163becb2",
+    "reproductions/harness_learning_2609_35738/qwen4b_rg_single_step_v1/launch.py": "b96140cb5206af17991af1877a01d20d72a2fc42cfd32cedb215bb808c589f14",
+    "reproductions/harness_learning_2609_35738/qwen4b_rg_single_step_v1/local_model.py": "93a1bfe38dabd896ee14b784d2d918b86b789d8ad5bec8e9f3322e14dab870ce",
+    "reproductions/harness_learning_2609_35738/qwen4b_rg_single_step_v1/prepare.py": "79fa07a4554f6e5cb52eeafeb930bdeca4bde1c7db6b0979704eb5b6cba1703b",
+    "reproductions/harness_learning_2609_35738/qwen4b_rg_single_step_v1/run.py": "7f29c94054f27a5d34793a58790d377ecb1fab3c5ac3d1eafc279a95383ef92b",
+    "reproductions/harness_learning_2609_35738/qwen4b_rg_single_step_v1/task_executor.py": "a2575d08af6ce7306e52677aaed8ca0335bad53343c7d79a40bad0f3691349b4",
+    "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/common.py": "06eb2af8c3203e9979e32606d3d27409df9841c8bc6fed1b0ed93012bfe35932",
+    "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/roles.py": "be54f08009e798e4b99bd14e32a8af53715a492e10085a61132bcbce995b95ed",
+    "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/objectives.py": "fac2f09108d3e5e3c5692eeaf549b5164926ff43fcc44c15bc1bbd6079d1276e",
+    "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/semantic_audit.py": "529ce05f12a470be1d39a78e03bbb3d09869818734c8b32f9ed4f003f6783c07",
+    "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/experiment.py": "aa5fa7f1f46b555234870c85eef604809c9fd396e23dd451f5a694d202c3a92a"
+  },
+  "caps": {
+    "wall_seconds": 1500,
+    "model_loads": 1,
+    "proposer_requests": 6,
+    "task_executions": 32,
+    "solver_requests": 56,
+    "new_tokens": 20480,
+    "prompt_tokens": 6144,
+    "backwards": 0,
+    "updates": 0,
+    "external_api_calls": 0
+  }
+}

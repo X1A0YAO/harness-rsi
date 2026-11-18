@@ -1,0 +1,290 @@
+{
+  "families": {
+    "maze": {
+      "dev": {
+        "seed": 0.0,
+        "seed_perfect": 0,
+        "slots": [
+          {
+            "key": "maze_branch_1",
+            "failed": false,
+            "raw": 0.0,
+            "official": 0.0,
+            "runtime_errors": 2,
+            "zero_failure": 0.0,
+            "paired": [
+              {
+                "item": 0,
+                "seed_score": 0.0,
+                "candidate_score": 0.0,
+                "delta": 0.0
+              },
+              {
+                "item": 1,
+                "seed_score": 0.0,
+                "candidate_score": 0.0,
+                "delta": 0.0
+              }
+            ]
+          },
+          {
+            "key": "maze_branch_2",
+            "failed": false,
+            "raw": 0.0,
+            "official": 0.0,
+            "runtime_errors": 2,
+            "zero_failure": 0.0,
+            "paired": [
+              {
+                "item": 0,
+                "seed_score": 0.0,
+                "candidate_score": 0.0,
+                "delta": 0.0
+              },
+              {
+                "item": 1,
+                "seed_score": 0.0,
+                "candidate_score": 0.0,
+                "delta": 0.0
+              }
+            ]
+          },
+          {
+            "key": "maze_branch_3",
+            "failed": false,
+            "raw": 0.0,
+            "official": 0.0,
+            "runtime_errors": 2,
+            "zero_failure": 0.0,
+            "paired": [
+              {
+                "item": 0,
+                "seed_score": 0.0,
+                "candidate_score": 0.0,
+                "delta": 0.0
+              },
+              {
+                "item": 1,
+                "seed_score": 0.0,
+                "candidate_score": 0.0,
+                "delta": 0.0
+              }
+            ]
+          }
+        ],
+        "mean_official": 0.0,
+        "best_official_oracle": 0.0,
+        "mean_zero_failure": 0.0,
+        "mean_delta_official": 0.0
+      },
+      "heldout": {
+        "seed": 0.5,
+        "seed_perfect": 1,
+        "slots": [
+          {
+            "key": "maze_branch_1",
+            "failed": false,
+            "raw": 0.0,
+            "official": 0.0,
+            "runtime_errors": 2,
+            "zero_failure": 0.0,
+            "paired": [
+              {
+                "item": 0,
+                "seed_score": 1.0,
+                "candidate_score": 0.0,
+                "delta": -1.0
+              },
+              {
+                "item": 1,
+                "seed_score": 0.0,
+                "candidate_score": 0.0,
+                "delta": 0.0
+              }
+            ]
+          },
+          {
+            "key": "maze_branch_2",
+            "failed": false,
+            "raw": 0.0,
+            "official": 0.0,
+            "runtime_errors": 2,
+            "zero_failure": 0.0,
+            "paired": [
+              {
+                "item": 0,
+                "seed_score": 1.0,
+                "candidate_score": 0.0,
+                "delta": -1.0
+              },
+              {
+                "item": 1,
+                "seed_score": 0.0,
+                "candidate_score": 0.0,
+                "delta": 0.0
+              }
+            ]
+          },
+          {
+            "key": "maze_branch_3",
+            "failed": false,
+            "raw": 0.0,
+            "official": 0.0,
+            "runtime_errors": 2,
+            "zero_failure": 0.0,
+            "paired": [
+              {
+                "item": 0,
+                "seed_score": 1.0,
+                "candidate_score": 0.0,
+                "delta": -1.0
+              },
+              {
+                "item": 1,
+                "seed_score": 0.0,
+                "candidate_score": 0.0,
+                "delta": 0.0
+              }
+            ]
+          }
+        ],
+        "mean_official": 0.0,
+        "best_official_oracle": 0.0,
+        "mean_zero_failure": 0.0,
+        "mean_delta_official": -0.5
+      }
+    },
+    "count_primes": {
+      "dev": {
+        "seed": 0.0,
+        "seed_perfect": 0,
+        "slots": [
+          {
+            "key": "count_primes_branch_1",
+            "failed": true,
+            "raw": null,
+            "official": 0.0,
+            "runtime_errors": 0,
+            "zero_failure": 0.0,
+            "paired": []
+          },
+          {
+            "key": "count_primes_branch_2",
+            "failed": false,
+            "raw": 0.0,
+            "official": 0.0,
+            "runtime_errors": 0,
+            "zero_failure": 0.0,
+            "paired": [
+              {
+                "item": 0,
+                "seed_score": 0.0,
+                "candidate_score": 0.0,
+                "delta": 0.0
+              },
+              {
+                "item": 1,
+                "seed_score": 0.0,
+                "candidate_score": 0.0,
+                "delta": 0.0
+              }
+            ]
+          },
+          {
+            "key": "count_primes_branch_3",
+            "failed": false,
+            "raw": 0.0,
+            "official": 0.0,
+            "runtime_errors": 0,
+            "zero_failure": 0.0,
+            "paired": [
+              {
+                "item": 0,
+                "seed_score": 0.0,
+                "candidate_score": 0.0,
+                "delta": 0.0
+              },
+              {
+                "item": 1,
+                "seed_score": 0.0,
+                "candidate_score": 0.0,
+                "delta": 0.0
+              }
+            ]
+          }
+        ],
+        "mean_official": 0.0,
+        "best_official_oracle": 0.0,
+        "mean_zero_failure": 0.0,
+        "mean_delta_official": 0.0
+      },
+      "heldout": {
+        "seed": 0.0,
+        "seed_perfect": 0,
+        "slots": [
+          {
+            "key": "count_primes_branch_1",
+            "failed": true,
+            "raw": null,
+            "official": 0.0,
+            "runtime_errors": 0,
+            "zero_failure": 0.0,
+            "paired": []
+          },
+          {
+            "key": "count_primes_branch_2",
+            "failed": false,
+            "raw": 0.0,
+            "official": 0.0,
+            "runtime_errors": 0,
+            "zero_failure": 0.0,
+            "paired": [
+              {
+                "item": 0,
+                "seed_score": 0.0,
+                "candidate_score": 0.0,
+                "delta": 0.0
+              },
+              {
+                "item": 1,
+                "seed_score": 0.0,
+                "candidate_score": 0.0,
+                "delta": 0.0
+              }
+            ]
+          },
+          {
+            "key": "count_primes_branch_3",
+            "failed": false,
+            "raw": 0.0,
+            "official": 0.0,
+            "runtime_errors": 0,
+            "zero_failure": 0.0,
+            "paired": [
+              {
+                "item": 0,
+                "seed_score": 0.0,
+                "candidate_score": 0.0,
+                "delta": 0.0
+              },
+              {
+                "item": 1,
+                "seed_score": 0.0,
+                "candidate_score": 0.0,
+                "delta": 0.0
+              }
+            ]
+          }
+        ],
+        "mean_official": 0.0,
+        "best_official_oracle": 0.0,
+        "mean_zero_failure": 0.0,
+        "mean_delta_official": 0.0
+      }
+    }
+  },
+  "model_loads": 0,
+  "new_requests": 0,
+  "updates": 0,
+  "scope": "Saved text replay for content, return_message and return_reasoning; no new Solver output."
+}

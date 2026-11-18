@@ -1,0 +1,10 @@
+{
+  "model_id": "Qwen/Qwen3-4B",
+  "artifact": "unsloth/Qwen3-4B-bnb-4bit",
+  "revision": "cad0bedfdd862093a12af478cb974ab2addd0e0a",
+  "native_path": "/home/lxy/harness-rsi-models/Qwen3-4B-bnb-4bit/cad0bedfdd862093a12af478cb974ab2addd0e0a",
+  "tokenizer_path": "/home/lxy/harness-rsi-models/Qwen3-4B/1cfa9a7208912126459214e8b04321603b3df60c",
+  "quantization": "4-bit NF4 double-quant BF16 SDPA",
+  "runtime": "deployments/qwen3_4b_bnb_v1/load_qwen4b.py",
+  "verification": "deployments/qwen3_4b_bnb_v1/SMOKE.json"
+}

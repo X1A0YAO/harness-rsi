@@ -1,0 +1,122 @@
+{
+  "status": "PASS",
+  "partition_unique_items": 8,
+  "official_grader_sha16": "f953b6aa3fcc3a63",
+  "families": {
+    "maze": {
+      "seed": 1.0,
+      "seed_perfect": 2,
+      "slots": [
+        {
+          "key": "fixture",
+          "failed": false,
+          "raw": 1.0,
+          "official": 1.0,
+          "runtime_errors": 0,
+          "zero_failure": 1.0,
+          "paired": [
+            {
+              "item": 0,
+              "seed_score": 1.0,
+              "candidate_score": 1.0,
+              "delta": 0.0
+            },
+            {
+              "item": 1,
+              "seed_score": 1.0,
+              "candidate_score": 1.0,
+              "delta": 0.0
+            }
+          ]
+        },
+        {
+          "key": "fixture",
+          "failed": false,
+          "raw": null,
+          "official": 1.0,
+          "runtime_errors": 0,
+          "zero_failure": 1.0,
+          "paired": []
+        },
+        {
+          "key": "fixture",
+          "failed": true,
+          "raw": null,
+          "official": 1.0,
+          "runtime_errors": 0,
+          "zero_failure": 0.0,
+          "paired": []
+        }
+      ],
+      "mean_official": 1.0,
+      "best_official_oracle": 1.0,
+      "mean_zero_failure": 0.6666666666666666,
+      "mean_delta_official": 0.0
+    },
+    "count_primes": {
+      "seed": 1.0,
+      "seed_perfect": 2,
+      "slots": [
+        {
+          "key": "fixture",
+          "failed": false,
+          "raw": 1.0,
+          "official": 1.0,
+          "runtime_errors": 0,
+          "zero_failure": 1.0,
+          "paired": [
+            {
+              "item": 0,
+              "seed_score": 1.0,
+              "candidate_score": 1.0,
+              "delta": 0.0
+            },
+            {
+              "item": 1,
+              "seed_score": 1.0,
+              "candidate_score": 1.0,
+              "delta": 0.0
+            }
+          ]
+        },
+        {
+          "key": "fixture",
+          "failed": false,
+          "raw": null,
+          "official": 1.0,
+          "runtime_errors": 0,
+          "zero_failure": 1.0,
+          "paired": []
+        },
+        {
+          "key": "fixture",
+          "failed": true,
+          "raw": null,
+          "official": 1.0,
+          "runtime_errors": 0,
+          "zero_failure": 0.0,
+          "paired": []
+        }
+      ],
+      "mean_official": 1.0,
+      "best_official_oracle": 1.0,
+      "mean_zero_failure": 0.6666666666666666,
+      "mean_delta_official": 0.0
+    }
+  },
+  "passing_checks": [
+    "syntax",
+    "upstream identity",
+    "partition disjointness",
+    "official branch prompt",
+    "SEARCH/REPLACE",
+    "manifest/no-op/invalid",
+    "sandbox GPU/network/secret isolation",
+    "two graders and paired seeds",
+    "failure-slot summary and runtime error score",
+    "sampling defaults and presence penalty"
+  ],
+  "model_loads": 0,
+  "external_api_calls": 0,
+  "updates": 0
+}
