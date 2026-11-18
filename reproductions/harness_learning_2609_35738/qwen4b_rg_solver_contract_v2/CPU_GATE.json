@@ -1,0 +1,262 @@
+{
+  "status": "PASS",
+  "contract": {
+    "ordinary_text": {
+      "score": 1.0,
+      "status": "ok",
+      "tagged": true,
+      "answer": "<answer>6</answer>",
+      "scorer_input": "6",
+      "error": null,
+      "solver_calls": 1
+    },
+    "assistant_object": {
+      "score": 1.0,
+      "status": "ok",
+      "tagged": true,
+      "answer": "<answer>6</answer>",
+      "scorer_input": "6",
+      "error": null,
+      "solver_calls": 1
+    },
+    "maze_object_as_answer": {
+      "score": 0.0,
+      "status": "grader_type_error",
+      "tagged": false,
+      "answer": {
+        "role": "assistant",
+        "content": "<answer>6</answer>",
+        "usage": {
+          "prompt_tokens": 2,
+          "completion_tokens": 3,
+          "total_tokens": 5
+        },
+        "finish_reason": "stop"
+      },
+      "scorer_input": null,
+      "error": "expected string or bytes-like object",
+      "solver_calls": 1
+    },
+    "maze_nonexistent_nesting": {
+      "score": 0.0,
+      "status": "runtime_err",
+      "tagged": false,
+      "answer": null,
+      "scorer_input": null,
+      "error": "KeyError('message')",
+      "solver_calls": 1
+    }
+  },
+  "positive_controls": {
+    "maze": {
+      "dev": {
+        "rows": [
+          {
+            "score": 1.0,
+            "status": "ok",
+            "tagged": true,
+            "answer": "<answer>6</answer>",
+            "scorer_input": "6",
+            "error": null,
+            "solver_calls": 0,
+            "task_key": "maze_dev_positive_0",
+            "item": 0,
+            "solver_seed": 500000,
+            "family": "maze",
+            "split": "dev",
+            "condition": "positive"
+          },
+          {
+            "score": 1.0,
+            "status": "ok",
+            "tagged": true,
+            "answer": "<answer>6</answer>",
+            "scorer_input": "6",
+            "error": null,
+            "solver_calls": 0,
+            "task_key": "maze_dev_positive_1",
+            "item": 1,
+            "solver_seed": 500100,
+            "family": "maze",
+            "split": "dev",
+            "condition": "positive"
+          }
+        ],
+        "mean": 1.0,
+        "perfect": 2,
+        "runtime_ok": true
+      },
+      "heldout": {
+        "rows": [
+          {
+            "score": 1.0,
+            "status": "ok",
+            "tagged": true,
+            "answer": "<answer>5</answer>",
+            "scorer_input": "5",
+            "error": null,
+            "solver_calls": 0,
+            "task_key": "maze_heldout_positive_0",
+            "item": 0,
+            "solver_seed": 501000,
+            "family": "maze",
+            "split": "heldout",
+            "condition": "positive"
+          },
+          {
+            "score": 1.0,
+            "status": "ok",
+            "tagged": true,
+            "answer": "<answer>8</answer>",
+            "scorer_input": "8",
+            "error": null,
+            "solver_calls": 0,
+            "task_key": "maze_heldout_positive_1",
+            "item": 1,
+            "solver_seed": 501100,
+            "family": "maze",
+            "split": "heldout",
+            "condition": "positive"
+          }
+        ],
+        "mean": 1.0,
+        "perfect": 2,
+        "runtime_ok": true
+      }
+    },
+    "count_primes": {
+      "dev": {
+        "rows": [
+          {
+            "score": 1.0,
+            "status": "ok",
+            "tagged": true,
+            "answer": "<answer>566</answer>",
+            "scorer_input": "566",
+            "error": null,
+            "solver_calls": 0,
+            "task_key": "count_primes_dev_positive_0",
+            "item": 0,
+            "solver_seed": 510000,
+            "family": "count_primes",
+            "split": "dev",
+            "condition": "positive"
+          },
+          {
+            "score": 1.0,
+            "status": "ok",
+            "tagged": true,
+            "answer": "<answer>439</answer>",
+            "scorer_input": "439",
+            "error": null,
+            "solver_calls": 0,
+            "task_key": "count_primes_dev_positive_1",
+            "item": 1,
+            "solver_seed": 510100,
+            "family": "count_primes",
+            "split": "dev",
+            "condition": "positive"
+          }
+        ],
+        "mean": 1.0,
+        "perfect": 2,
+        "runtime_ok": true
+      },
+      "heldout": {
+        "rows": [
+          {
+            "score": 1.0,
+            "status": "ok",
+            "tagged": true,
+            "answer": "<answer>600</answer>",
+            "scorer_input": "600",
+            "error": null,
+            "solver_calls": 0,
+            "task_key": "count_primes_heldout_positive_0",
+            "item": 0,
+            "solver_seed": 511000,
+            "family": "count_primes",
+            "split": "heldout",
+            "condition": "positive"
+          },
+          {
+            "score": 1.0,
+            "status": "ok",
+            "tagged": true,
+            "answer": "<answer>23</answer>",
+            "scorer_input": "23",
+            "error": null,
+            "solver_calls": 0,
+            "task_key": "count_primes_heldout_positive_1",
+            "item": 1,
+            "solver_seed": 511100,
+            "family": "count_primes",
+            "split": "heldout",
+            "condition": "positive"
+          }
+        ],
+        "mean": 1.0,
+        "perfect": 2,
+        "runtime_ok": true
+      }
+    }
+  },
+  "positive_control_task_executions": 8,
+  "positive_control_solver_calls": 0,
+  "actual_cpu_chain_mock_requests": 4,
+  "model_loads": 0,
+  "updates": 0,
+  "inputs_sha256": {
+    "reproductions/harness_learning_2609_35738/qwen4b_rg_solver_contract_v2/harness_child.py": "b62a0d16f9a67c24dd4bf4813fc4b8b258012f4034bf20b14f926c624d5785e6",
+    "reproductions/harness_learning_2609_35738/qwen4b_rg_solver_contract_v2/launch.py": "11a996587e18b20a7afb44c2325b4c6dd117e4fe7d1fff54b1926d429cb3657d",
+    "reproductions/harness_learning_2609_35738/qwen4b_rg_solver_contract_v2/recheck.py": "0a88ff1b0ae3546db00b3ee2cf65484718e7ad7edd460e265bc543fe7f88b51a",
+    "reproductions/harness_learning_2609_35738/qwen4b_rg_solver_contract_v2/solver_contract.py": "9c38e648e627347c9ee0800013642dac926bb27911bd72d11b632a7aaccfd00a",
+    "reproductions/harness_learning_2609_35738/qwen4b_rg_solver_contract_v2/trial.py": "90a5689be225b4b821077667638b85b85534242c414e003f7bd0fa8eefd1362b",
+    "reproductions/harness_learning_2609_35738/qwen4b_rg_solver_contract_v2/PLAN.md": "d3f50bf44ee7fdb596e71993e1771e0d580338df0e6fc3e6da1f604df8dea7cd",
+    "reproductions/harness_learning_2609_35738/adapted_grpo_rloo_v1/fixed_tools.py": "51e1cfc48d21c577a37382111d739d8d2424848aeaf3fe207a351c5be9dca037",
+    "reproductions/harness_learning_2609_35738/qwen4b_rg_single_step_v1/CONFIG_v4.json": "58af8b6178af8bce3b26bb49fdf348a8c2cdc7134a0dfc473bf09442337aaf22",
+    "reproductions/harness_learning_2609_35738/qwen4b_rg_single_step_v1/publication/EVIDENCE_MANIFEST.json": "8d8f283a50a6bbe1d4defa0b0489362f3cea742d9829f007da3582f10af30375"
+  },
+  "caps": {
+    "wall_seconds": 1500,
+    "model_loads": 1,
+    "proposer_requests": 0,
+    "task_executions": 32,
+    "solver_requests": 56,
+    "new_tokens": 20480,
+    "prompt_tokens": 6144,
+    "backwards": 0,
+    "updates": 0,
+    "external_api_calls": 0
+  },
+  "source_candidates": {
+    "maze": [
+      [
+        "maze_branch_1",
+        "ok"
+      ],
+      [
+        "maze_branch_2",
+        "ok"
+      ],
+      [
+        "maze_branch_3",
+        "ok"
+      ]
+    ],
+    "count_primes": [
+      [
+        "count_primes_branch_1",
+        "mismatch"
+      ],
+      [
+        "count_primes_branch_2",
+        "ok"
+      ],
+      [
+        "count_primes_branch_3",
+        "ok"
+      ]
+    ]
+  }
+}

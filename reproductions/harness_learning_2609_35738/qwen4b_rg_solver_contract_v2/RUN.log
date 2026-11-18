@@ -1,0 +1,18 @@
+[reasoning_gym_generic] PER_TRIAL_TIMEOUT_SEC=600  (each trial bounded to 600s via subprocess.terminate)  EVAL_WORKER_PROCESSES=60
+{"admission": {"host": {"observed_utc": "2026-11-18T11:38:06.9134299Z", "committed_bytes": 66867707904, "commit_limit_bytes": 85241937920, "available_physical_mib": 9576, "headroom_gib": 17.112335205078125}, "gpu_name": "NVIDIA GeForce RTX 4060 Ti", "total_mib": 8188, "free_mib": 5447, "versions": {"torch": "2.9.1+cu128", "transformers": "4.57.1", "safetensors": "0.8.0", "peft": "0.17.1", "bitsandbytes": "0.48.2", "accelerate": "1.11.0"}, "model_files_verified": 11}}
+`torch_dtype` is deprecated! Use `dtype` instead!
+maze dev: Seed
+maze_branch_1 dev: 0.000
+maze_branch_2 dev: 0.000
+maze_branch_3 dev: 0.000
+count_primes dev: Seed
+count_primes_branch_2 dev: 0.000
+count_primes_branch_3 dev: 0.000
+maze heldout: Seed
+maze_branch_1 heldout: 0.000
+maze_branch_2 heldout: 0.000
+maze_branch_3 heldout: 0.000
+count_primes heldout: Seed
+count_primes_branch_2 heldout: 0.000
+count_primes_branch_3 heldout: 0.000
+{"counts": {"model_loads": 1, "proposer_requests": 0, "solver_requests": 28, "task_executions": 28, "new_tokens": 5827, "root_forwards": 5827, "backwards": 0, "updates": 0, "external_api_calls": 0}, "base_sha256_before": "a4d6ef64108b5bf79c216bc91b1ad73b94fa77eed152626e88bef1aac14f86bb", "base_sha256_after": "a4d6ef64108b5bf79c216bc91b1ad73b94fa77eed152626e88bef1aac14f86bb", "peak_allocated_mib": 2918.0, "peak_reserved_mib": 3052.0}
