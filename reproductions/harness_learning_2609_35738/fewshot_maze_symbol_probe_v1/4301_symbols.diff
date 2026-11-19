@@ -1,0 +1,68 @@
+--- 4301/parent.py
++++ 4301/symbols.py
+@@ -5,7 +5,7 @@
+ from harness_evolve.llm import llm_acall
+ 
+ 
+-def _parse_grid(question: str) -> tuple[list[list[str]], tuple[int, int], tuple[int, int]]:
++def _parse_grid(question: str, start_symbol: str, end_symbol: str) -> tuple[list[list[str]], tuple[int, int], tuple[int, int]]:
+     """Extract the grid and start/end positions from the question."""
+     # Extract the grid lines
+     lines = re.findall(r'```(?:python|markdown)?\n?(.+?)\n?```', question, re.DOTALL)
+@@ -19,21 +19,21 @@
+     end = None
+     for i, row in enumerate(grid):
+         for j, cell in enumerate(row):
+-            if cell == 'S':
++            if cell == start_symbol:
+                 start = (i, j)
+-            if cell == 'i' or cell == 'f':
++            if cell == end_symbol:
+                 end = (i, j)
+     if not start or not end:
+         return [], (), ()
+     return grid, start, end
+ 
+ 
+-def _bfs(grid: list[list[str]], start: tuple[int, int], end: tuple[int, int]) -> int:
++def _bfs(grid: list[list[str]], start: tuple[int, int], end: tuple[int, int], wall: str) -> int:
+     """Perform BFS to find the shortest path from start to end in the grid."""
+     if not grid or not start or not end:
+         return -1
+     rows, cols = len(grid), len(grid[0])
+-    if grid[start[0]][start[1]] != 'Z' and grid[end[0]][end[1]] != 'Z':
++    if grid[start[0]][start[1]] != wall and grid[end[0]][end[1]] != wall:
+         return -1
+     # Directions: up, right, down, left
+     directions = [(-1, 0), (0, 1), (1, 0), (0, -1)]
+@@ -46,7 +46,7 @@
+             return steps
+         for dr, dc in directions:
+             nr, nc = r + dr, c + dc
+-            if 0 <= nr < rows and 0 <= nc < cols and not visited[nr][nc] and grid[nr][nc] == 'Z':
++            if 0 <= nr < rows and 0 <= nc < cols and not visited[nr][nc] and grid[nr][nc] == wall:
+                 visited[nr][nc] = True
+                 queue.append((nr, nc, steps + 1))
+     return -1
+@@ -54,7 +54,11 @@
+ 
+ async def solve(model, question, **kwargs):
+     """Parse maze grid and compute shortest path with BFS."""
+-    grid, start, end = _parse_grid(question)
++    start_symbol, end_symbol = re.search(
++        r"^Navigate from '([^\n])' \(start\) to '([^\n])' \(goal\):", question, re.M
++    ).groups()
++    wall = re.search(r"^Legend: '([^\n])' = Wall\b", question, re.M).group(1)
++    grid, start, end = _parse_grid(question, start_symbol, end_symbol)
+     if not grid or not start or not end:
+         # Fallback: ask the solver with a strict numeric answer contract.
+         content = await llm_acall(
+@@ -75,7 +79,7 @@
+             temperature=0.0,
+         )
+         return {"answer": content, "traces": {"method": "solver_fallback"}}
+-    steps = _bfs(grid, start, end)
++    steps = _bfs(grid, start, end, wall)
+     if steps == -1:
+         # Fallback: ask the solver with a strict numeric answer contract.
+         content = await llm_acall(
