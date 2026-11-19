@@ -1,0 +1,121 @@
+{
+  "slots": [
+    {
+      "key": "few_shot_maze_1_2048",
+      "branch": 1,
+      "proposer_seed": 4301,
+      "new_tokens": 1307,
+      "stop": "eos",
+      "last_token": 151645,
+      "prefix_1024_equal": true,
+      "first_divergence_1_based": null,
+      "bfs_text": true,
+      "manifest_marker_present": true,
+      "status": "parse_err",
+      "parse_errors": [
+        "change manifest JSON invalid: Extra data: line 2 column 1 (char 464)"
+      ],
+      "audit": {
+        "key": "few_shot_maze_1_2048",
+        "family": "maze",
+        "source_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "response_and_protocol": {
+          "present": true,
+          "parsed": false,
+          "status": "parse_err",
+          "truncated": false,
+          "errors": [
+            "change manifest JSON invalid: Extra data: line 2 column 1 (char 464)"
+          ]
+        },
+        "patch": {
+          "applied": false,
+          "noop": false,
+          "changed_ast": false
+        },
+        "earliest_failure": "generation_protocol",
+        "tasks": {},
+        "answers": {},
+        "task_literal_candidates_for_review": []
+      },
+      "actual_scores": [],
+      "score_statuses": [],
+      "correct": null,
+      "rescued": [],
+      "regressed": [],
+      "entered_execution": false
+    },
+    {
+      "key": "few_shot_maze_2_2048",
+      "branch": 2,
+      "proposer_seed": 4302,
+      "new_tokens": 1224,
+      "stop": "eos",
+      "last_token": 151645,
+      "prefix_1024_equal": true,
+      "first_divergence_1_based": null,
+      "bfs_text": true,
+      "manifest_marker_present": true,
+      "status": "parse_err",
+      "parse_errors": [
+        "change manifest JSON invalid: Extra data: line 2 column 1 (char 409)"
+      ],
+      "audit": {
+        "key": "few_shot_maze_2_2048",
+        "family": "maze",
+        "source_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "response_and_protocol": {
+          "present": true,
+          "parsed": false,
+          "status": "parse_err",
+          "truncated": false,
+          "errors": [
+            "change manifest JSON invalid: Extra data: line 2 column 1 (char 409)"
+          ]
+        },
+        "patch": {
+          "applied": false,
+          "noop": false,
+          "changed_ast": false
+        },
+        "earliest_failure": "generation_protocol",
+        "tasks": {},
+        "answers": {},
+        "task_literal_candidates_for_review": []
+      },
+      "actual_scores": [],
+      "score_statuses": [],
+      "correct": null,
+      "rescued": [],
+      "regressed": [],
+      "entered_execution": false
+    }
+  ],
+  "seed_scores": {
+    "maze_score_seed_0": 0.5,
+    "maze_score_seed_1": 0.0
+  },
+  "seed_full_credit": 0,
+  "rescued_question_ids": [],
+  "unique_rescued": 0,
+  "entered_execution": 0,
+  "raw_results_sha256": "0d5e31380d104504511c9cdcdde1d97dc1f225196a8d9fdded32b7b5cc008747",
+  "telemetry": {
+    "counts": {
+      "model_loads": 1,
+      "proposer_requests": 2,
+      "solver_requests": 0,
+      "task_executions": 0,
+      "new_tokens": 2531,
+      "root_forwards": 2531,
+      "backwards": 0,
+      "updates": 0,
+      "external_api_calls": 0
+    },
+    "base_sha256_before": "a4d6ef64108b5bf79c216bc91b1ad73b94fa77eed152626e88bef1aac14f86bb",
+    "base_sha256_after": "a4d6ef64108b5bf79c216bc91b1ad73b94fa77eed152626e88bef1aac14f86bb",
+    "peak_allocated_mib": 3518.43115234375,
+    "peak_reserved_mib": 3816.0
+  },
+  "wall_seconds": 432.608580879
+}
