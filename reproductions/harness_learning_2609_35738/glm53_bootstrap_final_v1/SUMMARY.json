@@ -1,0 +1,349 @@
+{
+  "seed": {
+    "maze": {
+      "correct_ids": [],
+      "full_credit": 0,
+      "questions": 2,
+      "mean": 0.0007849293563579278
+    },
+    "count_primes": {
+      "correct_ids": [],
+      "full_credit": 0,
+      "questions": 2,
+      "mean": 0.0
+    }
+  },
+  "arms": {
+    "base": {
+      "families": {
+        "maze": {
+          "sampled": 2,
+          "entered_execution": 2,
+          "actual_new_calculation": 0,
+          "task_prompt_only": 0,
+          "unique_rescued_ids": [],
+          "unique_rescues": 0,
+          "candidates": [
+            {
+              "key": "base_maze_1",
+              "apply_status": "ok",
+              "truncated": false,
+              "first_failure": "answer",
+              "mechanism": "format_only",
+              "real_task_count": 2,
+              "correct": 0,
+              "scores": [
+                0.0,
+                0.0
+              ],
+              "statuses": [
+                "grader_type_error",
+                "grader_type_error"
+              ],
+              "rescued_ids": [],
+              "execution_failures": 2
+            },
+            {
+              "key": "base_maze_2",
+              "apply_status": "ok",
+              "truncated": false,
+              "first_failure": "answer",
+              "mechanism": "format_only",
+              "real_task_count": 2,
+              "correct": 0,
+              "scores": [
+                0.0,
+                0.0
+              ],
+              "statuses": [
+                "grader_type_error",
+                "grader_type_error"
+              ],
+              "rescued_ids": [],
+              "execution_failures": 2
+            }
+          ],
+          "official_mean": 0.0,
+          "zero_failure_mean": 0.0
+        },
+        "count_primes": {
+          "sampled": 2,
+          "entered_execution": 1,
+          "actual_new_calculation": 0,
+          "task_prompt_only": 1,
+          "unique_rescued_ids": [],
+          "unique_rescues": 0,
+          "candidates": [
+            {
+              "key": "base_count_primes_1",
+              "apply_status": "ok",
+              "truncated": false,
+              "first_failure": "answer",
+              "mechanism": "active_solve",
+              "real_task_count": 2,
+              "correct": 0,
+              "scores": [
+                0.0,
+                0.0
+              ],
+              "statuses": [
+                "ok",
+                "ok"
+              ],
+              "rescued_ids": [],
+              "execution_failures": 0
+            },
+            {
+              "key": "base_count_primes_2",
+              "apply_status": "parse_err",
+              "truncated": false,
+              "first_failure": "generation_protocol",
+              "mechanism": "not_applied",
+              "real_task_count": 0,
+              "correct": null,
+              "scores": [],
+              "statuses": [],
+              "rescued_ids": [],
+              "execution_failures": 0
+            }
+          ],
+          "official_mean": 0.0,
+          "zero_failure_mean": 0.0
+        }
+      },
+      "total_unique_rescues": 0,
+      "macro": 0.0,
+      "macro_zero_failure": 0.0
+    },
+    "sft": {
+      "families": {
+        "maze": {
+          "sampled": 2,
+          "entered_execution": 2,
+          "actual_new_calculation": 0,
+          "task_prompt_only": 0,
+          "unique_rescued_ids": [],
+          "unique_rescues": 0,
+          "candidates": [
+            {
+              "key": "sft_maze_1",
+              "apply_status": "ok",
+              "truncated": false,
+              "first_failure": "answer",
+              "mechanism": "format_only",
+              "real_task_count": 2,
+              "correct": 0,
+              "scores": [
+                0.0,
+                0.0
+              ],
+              "statuses": [
+                "grader_type_error",
+                "grader_type_error"
+              ],
+              "rescued_ids": [],
+              "execution_failures": 2
+            },
+            {
+              "key": "sft_maze_2",
+              "apply_status": "ok",
+              "truncated": false,
+              "first_failure": "answer",
+              "mechanism": "format_only",
+              "real_task_count": 2,
+              "correct": 0,
+              "scores": [
+                0.0,
+                0.0
+              ],
+              "statuses": [
+                "grader_type_error",
+                "grader_type_error"
+              ],
+              "rescued_ids": [],
+              "execution_failures": 2
+            }
+          ],
+          "official_mean": 0.0,
+          "zero_failure_mean": 0.0
+        },
+        "count_primes": {
+          "sampled": 2,
+          "entered_execution": 2,
+          "actual_new_calculation": 0,
+          "task_prompt_only": 0,
+          "unique_rescued_ids": [],
+          "unique_rescues": 0,
+          "candidates": [
+            {
+              "key": "sft_count_primes_1",
+              "apply_status": "ok",
+              "truncated": false,
+              "first_failure": "answer",
+              "mechanism": "format_only",
+              "real_task_count": 2,
+              "correct": 0,
+              "scores": [
+                0.0,
+                0.0
+              ],
+              "statuses": [
+                "ok",
+                "ok"
+              ],
+              "rescued_ids": [],
+              "execution_failures": 0
+            },
+            {
+              "key": "sft_count_primes_2",
+              "apply_status": "ok",
+              "truncated": false,
+              "first_failure": "answer",
+              "mechanism": "format_only",
+              "real_task_count": 2,
+              "correct": 0,
+              "scores": [
+                0.0,
+                0.0
+              ],
+              "statuses": [
+                "ok",
+                "ok"
+              ],
+              "rescued_ids": [],
+              "execution_failures": 0
+            }
+          ],
+          "official_mean": 0.0,
+          "zero_failure_mean": 0.0
+        }
+      },
+      "total_unique_rescues": 0,
+      "macro": 0.0,
+      "macro_zero_failure": 0.0
+    },
+    "glm": {
+      "families": {
+        "maze": {
+          "sampled": 2,
+          "entered_execution": 0,
+          "actual_new_calculation": 0,
+          "task_prompt_only": 0,
+          "unique_rescued_ids": [],
+          "unique_rescues": 0,
+          "candidates": [
+            {
+              "key": "glm_maze_1",
+              "apply_status": "parse_err",
+              "truncated": true,
+              "first_failure": "generation_protocol",
+              "mechanism": "not_applied",
+              "real_task_count": 0,
+              "correct": null,
+              "scores": [],
+              "statuses": [],
+              "rescued_ids": [],
+              "execution_failures": 0
+            },
+            {
+              "key": "glm_maze_2",
+              "apply_status": "parse_err",
+              "truncated": true,
+              "first_failure": "generation_protocol",
+              "mechanism": "not_applied",
+              "real_task_count": 0,
+              "correct": null,
+              "scores": [],
+              "statuses": [],
+              "rescued_ids": [],
+              "execution_failures": 0
+            }
+          ],
+          "official_mean": 0.0007849293563579278,
+          "zero_failure_mean": 0.0
+        },
+        "count_primes": {
+          "sampled": 2,
+          "entered_execution": 2,
+          "actual_new_calculation": 2,
+          "task_prompt_only": 0,
+          "unique_rescued_ids": [
+            "count_primes_score_seed_0",
+            "count_primes_score_seed_1"
+          ],
+          "unique_rescues": 2,
+          "candidates": [
+            {
+              "key": "glm_count_primes_1",
+              "apply_status": "ok",
+              "truncated": false,
+              "first_failure": null,
+              "mechanism": "active_calculation",
+              "real_task_count": 2,
+              "correct": 2,
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "statuses": [
+                "ok",
+                "ok"
+              ],
+              "rescued_ids": [
+                "count_primes_score_seed_0",
+                "count_primes_score_seed_1"
+              ],
+              "execution_failures": 0
+            },
+            {
+              "key": "glm_count_primes_2",
+              "apply_status": "ok",
+              "truncated": false,
+              "first_failure": null,
+              "mechanism": "active_calculation",
+              "real_task_count": 2,
+              "correct": 2,
+              "scores": [
+                1.0,
+                1.0
+              ],
+              "statuses": [
+                "ok",
+                "ok"
+              ],
+              "rescued_ids": [
+                "count_primes_score_seed_0",
+                "count_primes_score_seed_1"
+              ],
+              "execution_failures": 0
+            }
+          ],
+          "official_mean": 1.0,
+          "zero_failure_mean": 1.0
+        }
+      },
+      "total_unique_rescues": 2,
+      "macro": 0.500392464678179,
+      "macro_zero_failure": 0.5
+    }
+  },
+  "local_telemetry": {
+    "counts": {
+      "task_executions": 4,
+      "solver_requests": 0,
+      "model_loads": 0,
+      "updates": 0
+    },
+    "solver_forbidden_during_new_trials": true
+  },
+  "transport_status": {
+    "capped_or_incomplete_without_text": 2,
+    "completed": 2
+  },
+  "provider_usage": {
+    "input_tokens": 10356,
+    "output_tokens": 3709,
+    "total_tokens": 14065
+  },
+  "requests_with_usage": 4
+}
