@@ -1,0 +1,57 @@
+{
+  "cost": {
+    "model_loads": 2,
+    "all_requests": 1825,
+    "solver_requests": 1722,
+    "engineer_requests": 88,
+    "mentor_requests": 15,
+    "task_executions": 721,
+    "sql_actions": 1060,
+    "input_tokens": 1470301,
+    "new_tokens": 199798,
+    "root_forwards": 218837,
+    "teacher_forwards": 37,
+    "backwards": 37,
+    "updates": 9,
+    "external_api_calls": 0
+  },
+  "seconds": 71720.229711497,
+  "stages": {
+    "paired5": {
+      "solver": 298,
+      "tokens": 38433,
+      "input": 237048,
+      "engineer": 20,
+      "db": 136
+    },
+    "adaptive15": {
+      "mentor": 15,
+      "tokens": 129090,
+      "input": 999112,
+      "solver": 1102,
+      "engineer": 60,
+      "db": 457
+    },
+    "final": {
+      "solver": 126,
+      "tokens": 7917,
+      "input": 89581,
+      "db": 48
+    },
+    "new": {
+      "solver": 136,
+      "tokens": 7831,
+      "input": 96383,
+      "db": 54
+    },
+    "common": {
+      "solver": 60,
+      "tokens": 16527,
+      "input": 48177,
+      "db": 26,
+      "engineer": 8
+    }
+  },
+  "optimizer_loop_seconds": 3355.7616508389992,
+  "peak_mib": 6420.3271484375
+}

@@ -1,0 +1,1671 @@
+{
+  "completed": 20,
+  "updates": 9,
+  "versions": 3,
+  "rounds": [
+    {
+      "round": 1,
+      "family": "SELECT",
+      "course": "fixed",
+      "version": 0,
+      "source": "b29525d08e3d2d42bc76e51774ccf35d468fe2c940326d3ce7264e082501bc53",
+      "rescue": [],
+      "loss": [],
+      "parent_correct": 0,
+      "kept_correct": 0,
+      "loaded": 2,
+      "clean": 2,
+      "changed": 1,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "update": {
+        "advantage": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero": 0,
+        "parity": [],
+        "gradient_norm": 0.0,
+        "delta": 0.0,
+        "before": "93564e3d817eca67f5cf4668ee52874d3d6008ca30ed8bfa651b87d851567a2e",
+        "after": "93564e3d817eca67f5cf4668ee52874d3d6008ca30ed8bfa651b87d851567a2e",
+        "updated": false,
+        "seconds": 0.06253121800000372,
+        "skip": "constant rewards"
+      },
+      "chosen": null,
+      "history": [],
+      "S": 1,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 70,
+          "solver_requests": 66,
+          "engineer_requests": 4,
+          "mentor_requests": 0,
+          "task_executions": 27,
+          "sql_actions": 45,
+          "input_tokens": 50544,
+          "new_tokens": 9755,
+          "root_forwards": 10774,
+          "teacher_forwards": 1,
+          "backwards": 1,
+          "updates": 0,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 3085.431049175,
+        "training_started": true
+      }
+    },
+    {
+      "round": 2,
+      "family": "SELECT",
+      "course": "fixed",
+      "version": 1,
+      "source": "a07943de40d736bb3564c3345a13461c8e1d7397dd75dd215d7f212c3d3ac25e",
+      "rescue": [
+        189
+      ],
+      "loss": [],
+      "parent_correct": 0,
+      "kept_correct": 1,
+      "loaded": 3,
+      "clean": 3,
+      "changed": 1,
+      "rewards": [
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantages": [
+        0.25,
+        -0.08333333333333333,
+        -0.08333333333333333,
+        -0.08333333333333333
+      ],
+      "update": {
+        "advantage": [
+          0.25,
+          -0.08333333333333333,
+          -0.08333333333333333,
+          -0.08333333333333333
+        ],
+        "nonzero": 4,
+        "parity": [
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 693
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 613
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 626
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 591
+          }
+        ],
+        "gradient_norm": 14.80033016204834,
+        "delta": 0.07677596165974955,
+        "before": "93564e3d817eca67f5cf4668ee52874d3d6008ca30ed8bfa651b87d851567a2e",
+        "after": "545586ba216f7daa33170f62d2aeffb739aacec60212c806587ee1779f32f4dc",
+        "updated": true,
+        "seconds": 144.55222186799983,
+        "skip": null
+      },
+      "chosen": 0,
+      "history": [],
+      "S": 1,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 134,
+          "solver_requests": 126,
+          "engineer_requests": 8,
+          "mentor_requests": 0,
+          "task_executions": 55,
+          "sql_actions": 82,
+          "input_tokens": 93015,
+          "new_tokens": 16247,
+          "root_forwards": 17784,
+          "teacher_forwards": 5,
+          "backwards": 5,
+          "updates": 1,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 4989.8840328139995,
+        "training_started": true
+      }
+    },
+    {
+      "round": 3,
+      "family": "SELECT",
+      "course": "fixed",
+      "version": 1,
+      "source": "a07943de40d736bb3564c3345a13461c8e1d7397dd75dd215d7f212c3d3ac25e",
+      "rescue": [],
+      "loss": [],
+      "parent_correct": 1,
+      "kept_correct": 1,
+      "loaded": 3,
+      "clean": 3,
+      "changed": 0,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        -0.25
+      ],
+      "advantages": [
+        0.08333333333333333,
+        0.08333333333333333,
+        0.08333333333333333,
+        -0.25
+      ],
+      "update": {
+        "advantage": [
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          -0.25
+        ],
+        "nonzero": 4,
+        "parity": [
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 625
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 591
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 593
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 2048
+          }
+        ],
+        "gradient_norm": 36.0988655090332,
+        "delta": 0.06873484748353141,
+        "before": "545586ba216f7daa33170f62d2aeffb739aacec60212c806587ee1779f32f4dc",
+        "after": "9e49975840a675cfa1a609285ee981ace1d860ac8cc0f75c6c55eb20f2103e27",
+        "updated": true,
+        "seconds": 314.78021962,
+        "skip": null
+      },
+      "chosen": null,
+      "history": [],
+      "S": 0,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 177,
+          "solver_requests": 165,
+          "engineer_requests": 12,
+          "mentor_requests": 0,
+          "task_executions": 74,
+          "sql_actions": 104,
+          "input_tokens": 127944,
+          "new_tokens": 22862,
+          "root_forwards": 25124,
+          "teacher_forwards": 9,
+          "backwards": 9,
+          "updates": 2,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 7685.243056447,
+        "training_started": true
+      }
+    },
+    {
+      "round": 4,
+      "family": "SELECT",
+      "course": "fixed",
+      "version": 1,
+      "source": "a07943de40d736bb3564c3345a13461c8e1d7397dd75dd215d7f212c3d3ac25e",
+      "rescue": [],
+      "loss": [],
+      "parent_correct": 1,
+      "kept_correct": 1,
+      "loaded": 4,
+      "clean": 4,
+      "changed": 1,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "update": {
+        "advantage": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero": 0,
+        "parity": [],
+        "gradient_norm": 0.0,
+        "delta": 0.0,
+        "before": "9e49975840a675cfa1a609285ee981ace1d860ac8cc0f75c6c55eb20f2103e27",
+        "after": "9e49975840a675cfa1a609285ee981ace1d860ac8cc0f75c6c55eb20f2103e27",
+        "updated": false,
+        "seconds": 0.06151514900011534,
+        "skip": "constant rewards"
+      },
+      "chosen": null,
+      "history": [],
+      "S": 0,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 250,
+          "solver_requests": 234,
+          "engineer_requests": 16,
+          "mentor_requests": 0,
+          "task_executions": 105,
+          "sql_actions": 142,
+          "input_tokens": 183089,
+          "new_tokens": 30122,
+          "root_forwards": 32897,
+          "teacher_forwards": 9,
+          "backwards": 9,
+          "updates": 2,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 9721.213045769,
+        "training_started": true
+      }
+    },
+    {
+      "round": 5,
+      "family": "INSERT",
+      "course": "fixed",
+      "version": 1,
+      "source": "a07943de40d736bb3564c3345a13461c8e1d7397dd75dd215d7f212c3d3ac25e",
+      "rescue": [],
+      "loss": [],
+      "parent_correct": 2,
+      "kept_correct": 2,
+      "loaded": 3,
+      "clean": 2,
+      "changed": 1,
+      "rewards": [
+        -0.5,
+        0.0,
+        -0.5,
+        0.0
+      ],
+      "advantages": [
+        -0.3333333333333333,
+        0.3333333333333333,
+        -0.3333333333333333,
+        0.3333333333333333
+      ],
+      "update": {
+        "advantage": [
+          -0.33333333333333337,
+          0.3333333333333333,
+          -0.33333333333333337,
+          0.3333333333333333
+        ],
+        "nonzero": 4,
+        "parity": [
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 681
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 647
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 2048
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 717
+          }
+        ],
+        "gradient_norm": 39.46338653564453,
+        "delta": 0.05696566714393639,
+        "before": "9e49975840a675cfa1a609285ee981ace1d860ac8cc0f75c6c55eb20f2103e27",
+        "after": "962727e7b334f1ac555c3d78a36066b0c8b4cb436d2695931ce35fa411ea6335",
+        "updated": true,
+        "seconds": 226.12515210600031,
+        "skip": null
+      },
+      "chosen": null,
+      "history": [],
+      "S": 1,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 318,
+          "solver_requests": 298,
+          "engineer_requests": 20,
+          "mentor_requests": 0,
+          "task_executions": 136,
+          "sql_actions": 165,
+          "input_tokens": 237048,
+          "new_tokens": 38433,
+          "root_forwards": 41924,
+          "teacher_forwards": 13,
+          "backwards": 13,
+          "updates": 3,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 12622.698613714,
+        "training_started": true
+      }
+    },
+    {
+      "round": 6,
+      "family": "SELECT",
+      "course": "active",
+      "version": 1,
+      "source": "a07943de40d736bb3564c3345a13461c8e1d7397dd75dd215d7f212c3d3ac25e",
+      "rescue": [],
+      "loss": [],
+      "parent_correct": 1,
+      "kept_correct": 1,
+      "loaded": 4,
+      "clean": 4,
+      "changed": 0,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "update": {
+        "advantage": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero": 0,
+        "parity": [],
+        "gradient_norm": 0.0,
+        "delta": 0.0,
+        "before": "962727e7b334f1ac555c3d78a36066b0c8b4cb436d2695931ce35fa411ea6335",
+        "after": "962727e7b334f1ac555c3d78a36066b0c8b4cb436d2695931ce35fa411ea6335",
+        "updated": false,
+        "seconds": 0.0549450499984232,
+        "skip": "constant rewards"
+      },
+      "chosen": null,
+      "history": [],
+      "S": 1,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 392,
+          "solver_requests": 367,
+          "engineer_requests": 24,
+          "mentor_requests": 1,
+          "task_executions": 166,
+          "sql_actions": 205,
+          "input_tokens": 292550,
+          "new_tokens": 45561,
+          "root_forwards": 49745,
+          "teacher_forwards": 13,
+          "backwards": 13,
+          "updates": 3,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 14712.503791105,
+        "training_started": true
+      }
+    },
+    {
+      "round": 7,
+      "family": "UPDATE",
+      "course": "active",
+      "version": 1,
+      "source": "a07943de40d736bb3564c3345a13461c8e1d7397dd75dd215d7f212c3d3ac25e",
+      "rescue": [],
+      "loss": [],
+      "parent_correct": 3,
+      "kept_correct": 3,
+      "loaded": 4,
+      "clean": 4,
+      "changed": 2,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "update": {
+        "advantage": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero": 0,
+        "parity": [],
+        "gradient_norm": 0.0,
+        "delta": 0.0,
+        "before": "962727e7b334f1ac555c3d78a36066b0c8b4cb436d2695931ce35fa411ea6335",
+        "after": "962727e7b334f1ac555c3d78a36066b0c8b4cb436d2695931ce35fa411ea6335",
+        "updated": false,
+        "seconds": 0.06237092100127484,
+        "skip": "constant rewards"
+      },
+      "chosen": null,
+      "history": [],
+      "S": 0,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 476,
+          "solver_requests": 446,
+          "engineer_requests": 28,
+          "mentor_requests": 2,
+          "task_executions": 196,
+          "sql_actions": 260,
+          "input_tokens": 356894,
+          "new_tokens": 54492,
+          "root_forwards": 59504,
+          "teacher_forwards": 13,
+          "backwards": 13,
+          "updates": 3,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 17149.203930197,
+        "training_started": true
+      }
+    },
+    {
+      "round": 8,
+      "family": "UPDATE",
+      "course": "protocol fallback",
+      "version": 1,
+      "source": "a07943de40d736bb3564c3345a13461c8e1d7397dd75dd215d7f212c3d3ac25e",
+      "rescue": [],
+      "loss": [],
+      "parent_correct": 3,
+      "kept_correct": 3,
+      "loaded": 3,
+      "clean": 3,
+      "changed": 2,
+      "rewards": [
+        -0.75,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantages": [
+        -0.75,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "update": {
+        "advantage": [
+          -0.75,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "nonzero": 4,
+        "parity": [
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 2048
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 1238
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 655
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 819
+          }
+        ],
+        "gradient_norm": 118.94203186035156,
+        "delta": 0.04907078864563915,
+        "before": "962727e7b334f1ac555c3d78a36066b0c8b4cb436d2695931ce35fa411ea6335",
+        "after": "ee31d09b9100e7853e0458f11eed1bebf5c93f4761d31a3929c09dee2a870356",
+        "updated": true,
+        "seconds": 234.03767478499867,
+        "skip": null
+      },
+      "chosen": null,
+      "history": [],
+      "S": 0,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 547,
+          "solver_requests": 512,
+          "engineer_requests": 32,
+          "mentor_requests": 3,
+          "task_executions": 226,
+          "sql_actions": 299,
+          "input_tokens": 409694,
+          "new_tokens": 62455,
+          "root_forwards": 68452,
+          "teacher_forwards": 17,
+          "backwards": 17,
+          "updates": 4,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 20223.013811748,
+        "training_started": true
+      }
+    },
+    {
+      "round": 9,
+      "family": "UPDATE",
+      "course": "protocol fallback",
+      "version": 1,
+      "source": "a07943de40d736bb3564c3345a13461c8e1d7397dd75dd215d7f212c3d3ac25e",
+      "rescue": [],
+      "loss": [],
+      "parent_correct": 2,
+      "kept_correct": 2,
+      "loaded": 4,
+      "clean": 4,
+      "changed": 2,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        -0.25
+      ],
+      "advantages": [
+        0.08333333333333333,
+        0.08333333333333333,
+        0.08333333333333333,
+        -0.25
+      ],
+      "update": {
+        "advantage": [
+          0.08333333333333333,
+          0.08333333333333333,
+          0.08333333333333333,
+          -0.25
+        ],
+        "nonzero": 4,
+        "parity": [
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 737
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 1102
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 705
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 778
+          }
+        ],
+        "gradient_norm": 22.379941940307617,
+        "delta": 0.04479386044528974,
+        "before": "ee31d09b9100e7853e0458f11eed1bebf5c93f4761d31a3929c09dee2a870356",
+        "after": "1d0549077b4a2b61765a47a7b6f589ba2fd6611a56c5c71a50b68601e925196e",
+        "updated": true,
+        "seconds": 187.4605418200008,
+        "skip": null
+      },
+      "chosen": null,
+      "history": [],
+      "S": 0,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 638,
+          "solver_requests": 598,
+          "engineer_requests": 36,
+          "mentor_requests": 4,
+          "task_executions": 260,
+          "sql_actions": 359,
+          "input_tokens": 476626,
+          "new_tokens": 70609,
+          "root_forwards": 77652,
+          "teacher_forwards": 21,
+          "backwards": 21,
+          "updates": 5,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 22878.605162443,
+        "training_started": true
+      }
+    },
+    {
+      "round": 10,
+      "family": "UPDATE",
+      "course": "active",
+      "version": 2,
+      "source": "1244c819904c9dbc8bb7f6dd72cce8a5d465542aaa36b90a12c5db946a166958",
+      "rescue": [
+        4138
+      ],
+      "loss": [],
+      "parent_correct": 1,
+      "kept_correct": 2,
+      "loaded": 4,
+      "clean": 4,
+      "changed": 2,
+      "rewards": [
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "advantages": [
+        -0.08333333333333333,
+        -0.08333333333333333,
+        0.25,
+        -0.08333333333333333
+      ],
+      "update": {
+        "advantage": [
+          -0.08333333333333333,
+          -0.08333333333333333,
+          0.25,
+          -0.08333333333333333
+        ],
+        "nonzero": 4,
+        "parity": [
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 677
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 722
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 745
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 701
+          }
+        ],
+        "gradient_norm": 18.375398635864258,
+        "delta": 0.0416325232180809,
+        "before": "1d0549077b4a2b61765a47a7b6f589ba2fd6611a56c5c71a50b68601e925196e",
+        "after": "e4b02605c25096ada06f72bebace8befb499267218c542ebe286638735e75a70",
+        "updated": true,
+        "seconds": 184.82055443499848,
+        "skip": null
+      },
+      "chosen": 2,
+      "history": [
+        [
+          189,
+          1
+        ]
+      ],
+      "S": 1,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 742,
+          "solver_requests": 697,
+          "engineer_requests": 40,
+          "mentor_requests": 5,
+          "task_executions": 295,
+          "sql_actions": 428,
+          "input_tokens": 565418,
+          "new_tokens": 79523,
+          "root_forwards": 87304,
+          "teacher_forwards": 25,
+          "backwards": 25,
+          "updates": 6,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 25599.914803538,
+        "training_started": true
+      }
+    },
+    {
+      "round": 11,
+      "family": "UPDATE",
+      "course": "active",
+      "version": 2,
+      "source": "1244c819904c9dbc8bb7f6dd72cce8a5d465542aaa36b90a12c5db946a166958",
+      "rescue": [],
+      "loss": [],
+      "parent_correct": 3,
+      "kept_correct": 3,
+      "loaded": 4,
+      "clean": 4,
+      "changed": 4,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        -0.75
+      ],
+      "advantages": [
+        0.25,
+        0.25,
+        0.25,
+        -0.75
+      ],
+      "update": {
+        "advantage": [
+          0.25,
+          0.25,
+          0.25,
+          -0.75
+        ],
+        "nonzero": 4,
+        "parity": [
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 806
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 1116
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 804
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 753
+          }
+        ],
+        "gradient_norm": 51.15758514404297,
+        "delta": 0.039209215013399766,
+        "before": "e4b02605c25096ada06f72bebace8befb499267218c542ebe286638735e75a70",
+        "after": "2061a65e26db96edc4eddc6624ec3e0f3a869effdb1d4d8cd3b470ed42812555",
+        "updated": true,
+        "seconds": 206.57107854199785,
+        "skip": null
+      },
+      "chosen": null,
+      "history": [],
+      "S": 0,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 828,
+          "solver_requests": 778,
+          "engineer_requests": 44,
+          "mentor_requests": 6,
+          "task_executions": 329,
+          "sql_actions": 479,
+          "input_tokens": 634115,
+          "new_tokens": 87134,
+          "root_forwards": 95599,
+          "teacher_forwards": 29,
+          "backwards": 29,
+          "updates": 7,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 28174.885595683998,
+        "training_started": true
+      }
+    },
+    {
+      "round": 12,
+      "family": "SELECT",
+      "course": "capacity fallback",
+      "version": 3,
+      "source": "814721afefedeb6a3bba15a488c8746283dee453a1625abe3122ae778384c9d4",
+      "rescue": [
+        955
+      ],
+      "loss": [],
+      "parent_correct": 0,
+      "kept_correct": 1,
+      "loaded": 4,
+      "clean": 4,
+      "changed": 4,
+      "rewards": [
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "advantages": [
+        -0.08333333333333333,
+        0.25,
+        -0.08333333333333333,
+        -0.08333333333333333
+      ],
+      "update": {
+        "advantage": [
+          -0.08333333333333333,
+          0.25,
+          -0.08333333333333333,
+          -0.08333333333333333
+        ],
+        "nonzero": 4,
+        "parity": [
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 926
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 744
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 674
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 783
+          }
+        ],
+        "gradient_norm": 19.005794525146484,
+        "delta": 0.03775186627244172,
+        "before": "2061a65e26db96edc4eddc6624ec3e0f3a869effdb1d4d8cd3b470ed42812555",
+        "after": "967a7b29a551cfeb079cb672b9e5335ef3c7f1f00722ddfaf55133e1c289ba80",
+        "updated": true,
+        "seconds": 922.4241222069977,
+        "skip": null
+      },
+      "chosen": 1,
+      "history": [
+        [
+          189,
+          1
+        ],
+        [
+          4138,
+          0
+        ]
+      ],
+      "S": 2,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 934,
+          "solver_requests": 879,
+          "engineer_requests": 48,
+          "mentor_requests": 7,
+          "task_executions": 365,
+          "sql_actions": 542,
+          "input_tokens": 725972,
+          "new_tokens": 99055,
+          "root_forwards": 108418,
+          "teacher_forwards": 33,
+          "backwards": 33,
+          "updates": 8,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 32410.827552726,
+        "training_started": true
+      }
+    },
+    {
+      "round": 13,
+      "family": "SELECT",
+      "course": "capacity fallback",
+      "version": 3,
+      "source": "814721afefedeb6a3bba15a488c8746283dee453a1625abe3122ae778384c9d4",
+      "rescue": [],
+      "loss": [],
+      "parent_correct": 0,
+      "kept_correct": 0,
+      "loaded": 4,
+      "clean": 4,
+      "changed": 3,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "update": {
+        "advantage": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero": 0,
+        "parity": [],
+        "gradient_norm": 0.0,
+        "delta": 0.0,
+        "before": "967a7b29a551cfeb079cb672b9e5335ef3c7f1f00722ddfaf55133e1c289ba80",
+        "after": "967a7b29a551cfeb079cb672b9e5335ef3c7f1f00722ddfaf55133e1c289ba80",
+        "updated": false,
+        "seconds": 0.05610043300112011,
+        "skip": "constant rewards"
+      },
+      "chosen": null,
+      "history": [],
+      "S": 0,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 1005,
+          "solver_requests": 945,
+          "engineer_requests": 52,
+          "mentor_requests": 8,
+          "task_executions": 395,
+          "sql_actions": 581,
+          "input_tokens": 794783,
+          "new_tokens": 108492,
+          "root_forwards": 118692,
+          "teacher_forwards": 33,
+          "backwards": 33,
+          "updates": 8,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 36661.065763194,
+        "training_started": true
+      }
+    },
+    {
+      "round": 14,
+      "family": "SELECT",
+      "course": "active",
+      "version": 3,
+      "source": "814721afefedeb6a3bba15a488c8746283dee453a1625abe3122ae778384c9d4",
+      "rescue": [],
+      "loss": [],
+      "parent_correct": 1,
+      "kept_correct": 1,
+      "loaded": 4,
+      "clean": 4,
+      "changed": 3,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "update": {
+        "advantage": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero": 0,
+        "parity": [],
+        "gradient_norm": 0.0,
+        "delta": 0.0,
+        "before": "967a7b29a551cfeb079cb672b9e5335ef3c7f1f00722ddfaf55133e1c289ba80",
+        "after": "967a7b29a551cfeb079cb672b9e5335ef3c7f1f00722ddfaf55133e1c289ba80",
+        "updated": false,
+        "seconds": 0.061761156997818034,
+        "skip": "constant rewards"
+      },
+      "chosen": null,
+      "history": [],
+      "S": 0,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 1072,
+          "solver_requests": 1007,
+          "engineer_requests": 56,
+          "mentor_requests": 9,
+          "task_executions": 425,
+          "sql_actions": 612,
+          "input_tokens": 852143,
+          "new_tokens": 117172,
+          "root_forwards": 127947,
+          "teacher_forwards": 33,
+          "backwards": 33,
+          "updates": 8,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 39098.088313307,
+        "training_started": true
+      }
+    },
+    {
+      "round": 15,
+      "family": "SELECT",
+      "course": "active",
+      "version": 3,
+      "source": "814721afefedeb6a3bba15a488c8746283dee453a1625abe3122ae778384c9d4",
+      "rescue": [],
+      "loss": [],
+      "parent_correct": 1,
+      "kept_correct": 1,
+      "loaded": 4,
+      "clean": 4,
+      "changed": 3,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "update": {
+        "advantage": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero": 0,
+        "parity": [],
+        "gradient_norm": 0.0,
+        "delta": 0.0,
+        "before": "967a7b29a551cfeb079cb672b9e5335ef3c7f1f00722ddfaf55133e1c289ba80",
+        "after": "967a7b29a551cfeb079cb672b9e5335ef3c7f1f00722ddfaf55133e1c289ba80",
+        "updated": false,
+        "seconds": 0.05818809499760391,
+        "skip": "constant rewards"
+      },
+      "chosen": null,
+      "history": [],
+      "S": 0,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 1139,
+          "solver_requests": 1069,
+          "engineer_requests": 60,
+          "mentor_requests": 10,
+          "task_executions": 455,
+          "sql_actions": 645,
+          "input_tokens": 909463,
+          "new_tokens": 124792,
+          "root_forwards": 136396,
+          "teacher_forwards": 33,
+          "backwards": 33,
+          "updates": 8,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 41522.731354732,
+        "training_started": true
+      }
+    },
+    {
+      "round": 16,
+      "family": "SELECT",
+      "course": "active",
+      "version": 3,
+      "source": "814721afefedeb6a3bba15a488c8746283dee453a1625abe3122ae778384c9d4",
+      "rescue": [],
+      "loss": [],
+      "parent_correct": 0,
+      "kept_correct": 0,
+      "loaded": 4,
+      "clean": 4,
+      "changed": 3,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "update": {
+        "advantage": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero": 0,
+        "parity": [],
+        "gradient_norm": 0.0,
+        "delta": 0.0,
+        "before": "967a7b29a551cfeb079cb672b9e5335ef3c7f1f00722ddfaf55133e1c289ba80",
+        "after": "967a7b29a551cfeb079cb672b9e5335ef3c7f1f00722ddfaf55133e1c289ba80",
+        "updated": false,
+        "seconds": 0.05664221000188263,
+        "skip": "constant rewards"
+      },
+      "chosen": null,
+      "history": [],
+      "S": 0,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 1227,
+          "solver_requests": 1152,
+          "engineer_requests": 64,
+          "mentor_requests": 11,
+          "task_executions": 485,
+          "sql_actions": 706,
+          "input_tokens": 988889,
+          "new_tokens": 134876,
+          "root_forwards": 147402,
+          "teacher_forwards": 33,
+          "backwards": 33,
+          "updates": 8,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 44502.710147698,
+        "training_started": true
+      }
+    },
+    {
+      "round": 17,
+      "family": "SELECT",
+      "course": "active",
+      "version": 3,
+      "source": "814721afefedeb6a3bba15a488c8746283dee453a1625abe3122ae778384c9d4",
+      "rescue": [],
+      "loss": [],
+      "parent_correct": 0,
+      "kept_correct": 0,
+      "loaded": 3,
+      "clean": 3,
+      "changed": 1,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "update": {
+        "advantage": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero": 0,
+        "parity": [],
+        "gradient_norm": 0.0,
+        "delta": 0.0,
+        "before": "967a7b29a551cfeb079cb672b9e5335ef3c7f1f00722ddfaf55133e1c289ba80",
+        "after": "967a7b29a551cfeb079cb672b9e5335ef3c7f1f00722ddfaf55133e1c289ba80",
+        "updated": false,
+        "seconds": 0.06627742600539932,
+        "skip": "constant rewards"
+      },
+      "chosen": null,
+      "history": [],
+      "S": 1,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 1296,
+          "solver_requests": 1216,
+          "engineer_requests": 68,
+          "mentor_requests": 12,
+          "task_executions": 511,
+          "sql_actions": 745,
+          "input_tokens": 1048890,
+          "new_tokens": 143902,
+          "root_forwards": 157378,
+          "teacher_forwards": 33,
+          "backwards": 33,
+          "updates": 8,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 47390.796218119,
+        "training_started": true
+      }
+    },
+    {
+      "round": 18,
+      "family": "SELECT",
+      "course": "active",
+      "version": 3,
+      "source": "814721afefedeb6a3bba15a488c8746283dee453a1625abe3122ae778384c9d4",
+      "rescue": [],
+      "loss": [],
+      "parent_correct": 2,
+      "kept_correct": 2,
+      "loaded": 3,
+      "clean": 3,
+      "changed": 3,
+      "rewards": [
+        -0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantages": [
+        -0.5,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666
+      ],
+      "update": {
+        "advantage": [
+          -0.5,
+          0.16666666666666666,
+          0.16666666666666666,
+          0.16666666666666666
+        ],
+        "nonzero": 4,
+        "parity": [
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 2048
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 820
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 1186
+          },
+          {
+            "max_abs": 0.0,
+            "mean_abs": 0.0,
+            "support_matches": 749
+          }
+        ],
+        "gradient_norm": 61.028045654296875,
+        "delta": 0.03575184582241569,
+        "before": "967a7b29a551cfeb079cb672b9e5335ef3c7f1f00722ddfaf55133e1c289ba80",
+        "after": "0a2d810cfd60257ed871c3ecbdd465fbb35d0b0e00c1983812fe27e9cd83a784",
+        "updated": true,
+        "seconds": 934.3343721100027,
+        "skip": null
+      },
+      "chosen": null,
+      "history": [],
+      "S": 0,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 1356,
+          "solver_requests": 1271,
+          "engineer_requests": 72,
+          "mentor_requests": 13,
+          "task_executions": 541,
+          "sql_actions": 771,
+          "input_tokens": 1103080,
+          "new_tokens": 151681,
+          "root_forwards": 165985,
+          "teacher_forwards": 37,
+          "backwards": 37,
+          "updates": 9,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 54041.102761478,
+        "training_started": true
+      }
+    },
+    {
+      "round": 19,
+      "family": "INSERT",
+      "course": "capacity fallback",
+      "version": 3,
+      "source": "814721afefedeb6a3bba15a488c8746283dee453a1625abe3122ae778384c9d4",
+      "rescue": [],
+      "loss": [],
+      "parent_correct": 4,
+      "kept_correct": 4,
+      "loaded": 4,
+      "clean": 4,
+      "changed": 1,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "update": {
+        "advantage": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero": 0,
+        "parity": [],
+        "gradient_norm": 0.0,
+        "delta": 0.0,
+        "before": "0a2d810cfd60257ed871c3ecbdd465fbb35d0b0e00c1983812fe27e9cd83a784",
+        "after": "0a2d810cfd60257ed871c3ecbdd465fbb35d0b0e00c1983812fe27e9cd83a784",
+        "updated": false,
+        "seconds": 0.05510866599797737,
+        "skip": "constant rewards"
+      },
+      "chosen": null,
+      "history": [],
+      "S": 2,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 1416,
+          "solver_requests": 1326,
+          "engineer_requests": 76,
+          "mentor_requests": 14,
+          "task_executions": 563,
+          "sql_actions": 807,
+          "input_tokens": 1162104,
+          "new_tokens": 160045,
+          "root_forwards": 175364,
+          "teacher_forwards": 37,
+          "backwards": 37,
+          "updates": 9,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 58691.203048777,
+        "training_started": true
+      }
+    },
+    {
+      "round": 20,
+      "family": "INSERT",
+      "course": "active",
+      "version": 3,
+      "source": "814721afefedeb6a3bba15a488c8746283dee453a1625abe3122ae778384c9d4",
+      "rescue": [],
+      "loss": [],
+      "parent_correct": 2,
+      "kept_correct": 2,
+      "loaded": 4,
+      "clean": 4,
+      "changed": 2,
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "update": {
+        "advantage": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero": 0,
+        "parity": [],
+        "gradient_norm": 0.0,
+        "delta": 0.0,
+        "before": "0a2d810cfd60257ed871c3ecbdd465fbb35d0b0e00c1983812fe27e9cd83a784",
+        "after": "0a2d810cfd60257ed871c3ecbdd465fbb35d0b0e00c1983812fe27e9cd83a784",
+        "updated": false,
+        "seconds": 0.06027302100119414,
+        "skip": "constant rewards"
+      },
+      "chosen": null,
+      "history": [],
+      "S": 2,
+      "cost": {
+        "counts": {
+          "model_loads": 1,
+          "all_requests": 1495,
+          "solver_requests": 1400,
+          "engineer_requests": 80,
+          "mentor_requests": 15,
+          "task_executions": 593,
+          "sql_actions": 845,
+          "input_tokens": 1236160,
+          "new_tokens": 167523,
+          "root_forwards": 183511,
+          "teacher_forwards": 37,
+          "backwards": 37,
+          "updates": 9,
+          "external_api_calls": 0
+        },
+        "elapsed_seconds": 62190.444941499,
+        "training_started": true
+      }
+    }
+  ],
+  "common": {
+    "initial": {
+      "chosen": null,
+      "rewards": [
+        -0.25,
+        -0.25,
+        0.0,
+        0.0
+      ],
+      "loaded": 2,
+      "clean": 2,
+      "changed": 1,
+      "positive": 0,
+      "selection_union": {
+        "1": [],
+        "-1": []
+      },
+      "confirmation_union": {
+        "1": [],
+        "-1": []
+      },
+      "confirmation_by_slot": [
+        {
+          "n": 0,
+          "parent": 0,
+          "child": 0,
+          "rescue": 0,
+          "regression": 0
+        },
+        {
+          "n": 0,
+          "parent": 0,
+          "child": 0,
+          "rescue": 0,
+          "regression": 0
+        },
+        {
+          "n": 8,
+          "parent": 4,
+          "child": 4,
+          "rescue": 0,
+          "regression": 0
+        },
+        {
+          "n": 8,
+          "parent": 4,
+          "child": 4,
+          "rescue": 0,
+          "regression": 0
+        }
+      ],
+      "final": {
+        "n": 8,
+        "parent": 4,
+        "child": 4,
+        "rescue": 0,
+        "regression": 0
+      }
+    },
+    "trained": {
+      "chosen": null,
+      "rewards": [
+        0.0,
+        -0.25,
+        0.0,
+        -0.25
+      ],
+      "loaded": 2,
+      "clean": 2,
+      "changed": 0,
+      "positive": 0,
+      "selection_union": {
+        "1": [],
+        "-1": []
+      },
+      "confirmation_union": {
+        "1": [],
+        "-1": []
+      },
+      "confirmation_by_slot": [
+        {
+          "n": 8,
+          "parent": 4,
+          "child": 4,
+          "rescue": 0,
+          "regression": 0
+        },
+        {
+          "n": 0,
+          "parent": 0,
+          "child": 0,
+          "rescue": 0,
+          "regression": 0
+        },
+        {
+          "n": 8,
+          "parent": 4,
+          "child": 4,
+          "rescue": 0,
+          "regression": 0
+        },
+        {
+          "n": 0,
+          "parent": 0,
+          "child": 0,
+          "rescue": 0,
+          "regression": 0
+        }
+      ],
+      "final": {
+        "n": 8,
+        "parent": 4,
+        "child": 4,
+        "rescue": 0,
+        "regression": 0
+      }
+    }
+  },
+  "revisits": [
+    [
+      "r02",
+      189,
+      1
+    ],
+    [
+      "r10",
+      4138,
+      0
+    ],
+    [
+      "r12",
+      955,
+      1
+    ]
+  ]
+}

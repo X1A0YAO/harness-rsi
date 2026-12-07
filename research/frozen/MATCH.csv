@@ -1,0 +1,12 @@
+﻿round,family,same_parent,same_prompt,same_retained,frozen_slot,trained_slot,frozen_version,trained_version,frozen_parent,trained_parent,n,frozen,trained,wins,ties,losses
+1,SELECT,True,True,True,,,0,0,0,0,4,0,0,0,4,0
+2,SELECT,True,True,True,0,0,1,1,0,0,4,1,1,0,4,0
+3,SELECT,True,True,True,,,1,1,1,1,4,1,1,0,4,0
+4,SELECT,True,False,True,,,1,1,1,1,4,1,1,0,4,0
+5,INSERT,True,False,True,,,1,1,2,2,4,2,2,0,4,0
+6,SELECT,True,False,True,,,1,1,1,1,4,1,1,0,4,0
+7,UPDATE,True,False,True,,,1,1,3,3,4,3,3,0,4,0
+8,UPDATE,True,False,True,,,1,1,3,3,4,3,3,0,4,0
+9,UPDATE,True,False,True,,,1,1,2,2,4,2,2,0,4,0
+10,UPDATE,True,False,False,,2,1,2,1,1,4,1,2,1,3,0
+11,UPDATE,False,False,False,,,1,2,3,3,4,3,3,0,4,0

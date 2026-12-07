@@ -1,0 +1,32 @@
+{
+  "completed": 11,
+  "versions": [
+    1,
+    2
+  ],
+  "selected": {
+    "n": 44,
+    "frozen": 18,
+    "trained": 19,
+    "wins": 1,
+    "ties": 43,
+    "losses": 0
+  },
+  "same_parent": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "same_input": [
+    1,
+    2,
+    3
+  ]
+}

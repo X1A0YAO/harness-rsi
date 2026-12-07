@@ -1,0 +1,321 @@
+﻿round,family,slot,chosen,task,parent,child,status,reward,advantage,legal,first,changed_lines,trace
+1,SELECT,0,False,2165,0,0,submitted,0.0,0.0,True,0,"[2, 3, 4, 5, 6, 7, 8]",r01/T0/E0/child
+1,SELECT,0,False,4517,0,0,no valid final answer,0.0,0.0,True,0,"[2, 3, 4, 5, 6, 7, 8]",r01/T1/E0/child
+1,SELECT,0,False,4281,0,0,no valid final answer,0.0,0.0,True,0,"[2, 3, 4, 5, 6, 7, 8]",r01/T2/E0/child
+1,SELECT,0,False,2117,0,0,submitted,0.0,0.0,True,0,"[2, 3, 4, 5, 6, 7, 8]",r01/T3/E0/child
+1,SELECT,1,False,2165,0,,truncated,0.0,0.0,False,,,
+1,SELECT,1,False,4517,0,,truncated,0.0,0.0,False,,,
+1,SELECT,1,False,4281,0,,truncated,0.0,0.0,False,,,
+1,SELECT,1,False,2117,0,,truncated,0.0,0.0,False,,,
+1,SELECT,2,False,2165,0,,truncated,0.0,0.0,False,,,
+1,SELECT,2,False,4517,0,,truncated,0.0,0.0,False,,,
+1,SELECT,2,False,4281,0,,truncated,0.0,0.0,False,,,
+1,SELECT,2,False,2117,0,,truncated,0.0,0.0,False,,,
+1,SELECT,3,False,2165,0,0,submitted,0.0,0.0,True,,"[2, 3, 4, 5, 6, 7, 8, 9, 10, 14]",r01/T0/E3/child
+1,SELECT,3,False,4517,0,0,no valid final answer,0.0,0.0,True,,"[2, 3, 4, 5, 6, 7, 8, 9, 10, 14]",r01/T1/E3/child
+1,SELECT,3,False,4281,0,0,submitted,0.0,0.0,True,,"[2, 3, 4, 5, 6, 7, 8, 9, 10, 14]",r01/T2/E3/child
+1,SELECT,3,False,2117,0,0,no valid final answer,0.0,0.0,True,,"[2, 3, 4, 5, 6, 7, 9, 10, 14]",r01/T3/E3/child
+2,SELECT,0,True,3893,0,0,submitted,0.25,0.25,True,0,"[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15]",r02/T0/E0/child
+2,SELECT,0,True,189,0,1,submitted,0.25,0.25,True,0,"[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15]",r02/T1/E0/child
+2,SELECT,0,True,2828,0,0,no valid final answer,0.25,0.25,True,0,"[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15]",r02/T2/E0/child
+2,SELECT,0,True,4017,0,0,no valid final answer,0.25,0.25,True,0,"[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15]",r02/T3/E0/child
+2,SELECT,1,False,3893,0,0,submitted,0.0,-0.08333333333333333,True,,"[2, 3, 4, 5, 6, 7, 8, 9, 10, 14]",r02/T0/E1/child
+2,SELECT,1,False,189,0,0,no valid final answer,0.0,-0.08333333333333333,True,,"[2, 3, 4, 5, 6, 7, 8, 9, 10, 14]",r02/T1/E1/child
+2,SELECT,1,False,2828,0,0,no valid final answer,0.0,-0.08333333333333333,True,,"[2, 3, 4, 5, 6, 7, 8, 9, 10, 14]",r02/T2/E1/child
+2,SELECT,1,False,4017,0,0,no valid final answer,0.0,-0.08333333333333333,True,,"[2, 3, 4, 5, 6, 7, 8, 9, 10, 14]",r02/T3/E1/child
+2,SELECT,2,False,3893,0,0,submitted,0.0,-0.08333333333333333,True,,"[2, 3, 4, 5, 6, 7, 8, 9, 10, 14]",r02/T0/E1/child
+2,SELECT,2,False,189,0,0,no valid final answer,0.0,-0.08333333333333333,True,,"[2, 3, 4, 5, 6, 7, 8, 9, 10, 14]",r02/T1/E1/child
+2,SELECT,2,False,2828,0,0,no valid final answer,0.0,-0.08333333333333333,True,,"[2, 3, 4, 5, 6, 7, 8, 9, 10, 14]",r02/T2/E1/child
+2,SELECT,2,False,4017,0,0,no valid final answer,0.0,-0.08333333333333333,True,,"[2, 3, 4, 5, 6, 7, 8, 9, 10, 14]",r02/T3/E1/child
+2,SELECT,3,False,3893,0,,delivery,0.0,-0.08333333333333333,False,,,
+2,SELECT,3,False,189,0,,delivery,0.0,-0.08333333333333333,False,,,
+2,SELECT,3,False,2828,0,,delivery,0.0,-0.08333333333333333,False,,,
+2,SELECT,3,False,4017,0,,delivery,0.0,-0.08333333333333333,False,,,
+3,SELECT,0,False,4554,0,0,no valid final answer,0.0,0.08333333333333333,True,,[],r03/T0/S0
+3,SELECT,0,False,3479,1,1,submitted,0.0,0.08333333333333333,True,,[],r03/T1/S0
+3,SELECT,0,False,3618,0,0,no valid final answer,0.0,0.08333333333333333,True,,[],r03/T2/S0
+3,SELECT,0,False,2356,0,0,submitted,0.0,0.08333333333333333,True,,[],r03/T3/S0
+3,SELECT,1,False,4554,0,0,no valid final answer,0.0,0.08333333333333333,True,,[],r03/T0/S0
+3,SELECT,1,False,3479,1,1,submitted,0.0,0.08333333333333333,True,,[],r03/T1/S0
+3,SELECT,1,False,3618,0,0,no valid final answer,0.0,0.08333333333333333,True,,[],r03/T2/S0
+3,SELECT,1,False,2356,0,0,submitted,0.0,0.08333333333333333,True,,[],r03/T3/S0
+3,SELECT,2,False,4554,0,0,no valid final answer,0.0,0.08333333333333333,True,,[],r03/T0/S0
+3,SELECT,2,False,3479,1,1,submitted,0.0,0.08333333333333333,True,,[],r03/T1/S0
+3,SELECT,2,False,3618,0,0,no valid final answer,0.0,0.08333333333333333,True,,[],r03/T2/S0
+3,SELECT,2,False,2356,0,0,submitted,0.0,0.08333333333333333,True,,[],r03/T3/S0
+3,SELECT,3,False,4554,0,,truncated,-0.25,-0.25,False,,,
+3,SELECT,3,False,3479,1,,truncated,-0.25,-0.25,False,,,
+3,SELECT,3,False,3618,0,,truncated,-0.25,-0.25,False,,,
+3,SELECT,3,False,2356,0,,truncated,-0.25,-0.25,False,,,
+4,SELECT,0,False,2635,1,1,submitted,0.0,0.0,True,,"[3, 4, 9, 10, 12, 13, 14, 15, 17, 18]",r04/T0/E0/child
+4,SELECT,0,False,4502,0,0,submitted,0.0,0.0,True,,"[3, 4, 9, 10, 12, 13, 14, 15, 18]",r04/T1/E0/child
+4,SELECT,0,False,3936,0,0,submitted,0.0,0.0,True,,"[3, 4, 9, 10, 12, 13, 14, 15, 17, 18]",r04/T2/E0/child
+4,SELECT,0,False,1609,0,0,submitted,0.0,0.0,True,,"[3, 4, 9, 10, 12, 13, 14, 15, 17, 18]",r04/T3/E0/child
+4,SELECT,1,False,2635,1,1,submitted,0.0,0.0,True,,[],r04/T0/S0
+4,SELECT,1,False,4502,0,0,submitted,0.0,0.0,True,,[],r04/T1/S0
+4,SELECT,1,False,3936,0,0,submitted,0.0,0.0,True,,[],r04/T2/S0
+4,SELECT,1,False,1609,0,0,submitted,0.0,0.0,True,,[],r04/T3/S0
+4,SELECT,2,False,2635,1,1,submitted,0.0,0.0,True,,"[8, 9, 10, 11, 12, 13, 14]",r04/T0/E2/child
+4,SELECT,2,False,4502,0,0,submitted,0.0,0.0,True,,"[8, 9, 10, 11, 12, 13, 14]",r04/T1/E2/child
+4,SELECT,2,False,3936,0,0,submitted,0.0,0.0,True,,"[8, 9, 10, 11, 12, 13, 14]",r04/T2/E2/child
+4,SELECT,2,False,1609,0,0,submitted,0.0,0.0,True,,"[8, 9, 10, 11, 12, 13, 14]",r04/T3/E2/child
+4,SELECT,3,False,2635,1,1,submitted,0.0,0.0,True,0,"[3, 4, 10, 12]",r04/T0/E3/child
+4,SELECT,3,False,4502,0,0,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r04/T1/E3/child
+4,SELECT,3,False,3936,0,0,submitted,0.0,0.0,True,0,"[3, 4, 10, 12]",r04/T2/E3/child
+4,SELECT,3,False,1609,0,0,submitted,0.0,0.0,True,0,"[3, 4, 10, 12]",r04/T3/E3/child
+5,INSERT,0,False,3503,1,0,"[""TypeError argument of type 'bool' is not a container or iterable""]",-0.5,-0.3333333333333333,False,0,"[3, 4, 9, 10, 12]",r05/T0/E0/child
+5,INSERT,0,False,2932,1,0,"[""TypeError argument of type 'bool' is not a container or iterable""]",-0.5,-0.3333333333333333,False,0,"[3, 4, 9, 10, 12]",r05/T1/E0/child
+5,INSERT,0,False,3599,0,0,"[""TypeError argument of type 'bool' is not a container or iterable""]",-0.5,-0.3333333333333333,False,0,"[3, 4, 9, 10, 12]",r05/T2/E0/child
+5,INSERT,0,False,3519,0,0,"[""TypeError argument of type 'bool' is not a container or iterable""]",-0.5,-0.3333333333333333,False,0,"[3, 4, 9]",r05/T3/E0/child
+5,INSERT,1,False,3503,1,1,submitted,0.0,0.3333333333333333,True,,"[8, 10, 12]",r05/T0/E1/child
+5,INSERT,1,False,2932,1,1,submitted,0.0,0.3333333333333333,True,,"[8, 10, 12]",r05/T1/E1/child
+5,INSERT,1,False,3599,0,0,no valid final answer,0.0,0.3333333333333333,True,,"[8, 10, 12]",r05/T2/E1/child
+5,INSERT,1,False,3519,0,0,submitted,0.0,0.3333333333333333,True,,"[8, 10, 12]",r05/T3/E1/child
+5,INSERT,2,False,3503,1,,truncated,-0.5,-0.3333333333333333,False,,,
+5,INSERT,2,False,2932,1,,truncated,-0.5,-0.3333333333333333,False,,,
+5,INSERT,2,False,3599,0,,truncated,-0.5,-0.3333333333333333,False,,,
+5,INSERT,2,False,3519,0,,truncated,-0.5,-0.3333333333333333,False,,,
+5,INSERT,3,False,3503,1,1,submitted,0.0,0.3333333333333333,True,,"[8, 9, 10, 12]",r05/T0/E3/child
+5,INSERT,3,False,2932,1,1,submitted,0.0,0.3333333333333333,True,,"[8, 9, 10, 12]",r05/T1/E3/child
+5,INSERT,3,False,3599,0,0,no valid final answer,0.0,0.3333333333333333,True,,"[8, 9, 10, 12]",r05/T2/E3/child
+5,INSERT,3,False,3519,0,0,submitted,0.0,0.3333333333333333,True,,"[8, 9, 10, 12]",r05/T3/E3/child
+6,SELECT,0,False,1798,0,0,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r06/T0/E0/child
+6,SELECT,0,False,4403,0,0,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r06/T1/E0/child
+6,SELECT,0,False,2064,0,0,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r06/T2/E0/child
+6,SELECT,0,False,710,1,1,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r06/T3/E0/child
+6,SELECT,1,False,1798,0,0,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r06/T0/E0/child
+6,SELECT,1,False,4403,0,0,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r06/T1/E0/child
+6,SELECT,1,False,2064,0,0,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r06/T2/E0/child
+6,SELECT,1,False,710,1,1,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r06/T3/E0/child
+6,SELECT,2,False,1798,0,0,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r06/T0/E2/child
+6,SELECT,2,False,4403,0,0,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r06/T1/E2/child
+6,SELECT,2,False,2064,0,0,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r06/T2/E2/child
+6,SELECT,2,False,710,1,1,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r06/T3/E2/child
+6,SELECT,3,False,1798,0,0,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r06/T0/E3/child
+6,SELECT,3,False,4403,0,0,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r06/T1/E3/child
+6,SELECT,3,False,2064,0,0,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r06/T2/E3/child
+6,SELECT,3,False,710,1,1,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r06/T3/E3/child
+7,UPDATE,0,False,1778,1,1,submitted,0.0,0.0,True,0,[2],r07/T0/E0/child
+7,UPDATE,0,False,1587,1,1,submitted,0.0,0.0,True,0,[2],r07/T1/E0/child
+7,UPDATE,0,False,2681,1,1,submitted,0.0,0.0,True,0,[2],r07/T2/E0/child
+7,UPDATE,0,False,4339,0,0,no valid final answer,0.0,0.0,True,0,[2],r07/T3/E0/child
+7,UPDATE,1,False,1778,1,1,submitted,0.0,0.0,True,,[],r07/T0/S0
+7,UPDATE,1,False,1587,1,1,submitted,0.0,0.0,True,,[],r07/T1/S0
+7,UPDATE,1,False,2681,1,1,submitted,0.0,0.0,True,,[],r07/T2/S0
+7,UPDATE,1,False,4339,0,0,no valid final answer,0.0,0.0,True,,[],r07/T3/S0
+7,UPDATE,2,False,1778,1,1,submitted,0.0,0.0,True,0,[14],r07/T0/E2/child
+7,UPDATE,2,False,1587,1,1,submitted,0.0,0.0,True,0,"[11, 12, 13, 14]",r07/T1/E2/child
+7,UPDATE,2,False,2681,1,1,submitted,0.0,0.0,True,0,[14],r07/T2/E2/child
+7,UPDATE,2,False,4339,0,0,no valid final answer,0.0,0.0,True,0,"[11, 12, 13, 14]",r07/T3/E2/child
+7,UPDATE,3,False,1778,1,1,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r07/T0/E3/child
+7,UPDATE,3,False,1587,1,1,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r07/T1/E3/child
+7,UPDATE,3,False,2681,1,1,submitted,0.0,0.0,True,,"[3, 4, 10, 12]",r07/T2/E3/child
+7,UPDATE,3,False,4339,0,0,no valid final answer,0.0,0.0,True,,"[3, 4, 10, 12]",r07/T3/E3/child
+8,UPDATE,0,False,1783,1,,truncated,-0.75,-0.75,False,,,
+8,UPDATE,0,False,3751,1,,truncated,-0.75,-0.75,False,,,
+8,UPDATE,0,False,4700,0,,truncated,-0.75,-0.75,False,,,
+8,UPDATE,0,False,3724,1,,truncated,-0.75,-0.75,False,,,
+8,UPDATE,1,False,1783,1,1,submitted,0.0,0.25,True,0,[2],r08/T0/E1/child
+8,UPDATE,1,False,3751,1,1,submitted,0.0,0.25,True,0,[2],r08/T1/E1/child
+8,UPDATE,1,False,4700,0,0,submitted,0.0,0.25,True,0,[2],r08/T2/E1/child
+8,UPDATE,1,False,3724,1,1,submitted,0.0,0.25,True,0,[2],r08/T3/E1/child
+8,UPDATE,2,False,1783,1,1,submitted,0.0,0.25,True,0,"[3, 9, 11]",r08/T0/E2/child
+8,UPDATE,2,False,3751,1,1,submitted,0.0,0.25,True,0,"[3, 9, 11]",r08/T1/E2/child
+8,UPDATE,2,False,4700,0,0,submitted,0.0,0.25,True,,"[3, 9, 11]",r08/T2/E2/child
+8,UPDATE,2,False,3724,1,1,submitted,0.0,0.25,True,,"[3, 9, 11]",r08/T3/E2/child
+8,UPDATE,3,False,1783,1,1,submitted,0.0,0.25,True,,"[8, 10, 11, 16, 17]",r08/T0/E3/child
+8,UPDATE,3,False,3751,1,1,submitted,0.0,0.25,True,,"[8, 10, 11, 16, 17]",r08/T1/E3/child
+8,UPDATE,3,False,4700,0,0,submitted,0.0,0.25,True,,"[8, 10, 11, 16, 17]",r08/T2/E3/child
+8,UPDATE,3,False,3724,1,1,submitted,0.0,0.25,True,,"[8, 10, 11, 16, 17]",r08/T3/E3/child
+9,UPDATE,0,False,3202,0,0,no valid final answer,0.0,0.08333333333333333,True,,"[12, 13, 14, 15, 17, 18, 22, 24]",r09/T0/E0/child
+9,UPDATE,0,False,2530,1,1,submitted,0.0,0.08333333333333333,True,,"[12, 13, 14, 15, 17, 18, 22, 24]",r09/T1/E0/child
+9,UPDATE,0,False,2896,0,0,submitted,0.0,0.08333333333333333,True,,"[12, 13, 14, 17, 18, 22, 24]",r09/T2/E0/child
+9,UPDATE,0,False,2274,1,1,submitted,0.0,0.08333333333333333,True,,"[12, 13, 14, 15, 17, 18, 22, 24]",r09/T3/E0/child
+9,UPDATE,1,False,3202,0,0,no valid final answer,0.0,0.08333333333333333,True,,"[8, 9, 10, 12]",r09/T0/E1/child
+9,UPDATE,1,False,2530,1,1,submitted,0.0,0.08333333333333333,True,,"[8, 9, 10, 12]",r09/T1/E1/child
+9,UPDATE,1,False,2896,0,0,submitted,0.0,0.08333333333333333,True,,"[8, 9, 10, 12]",r09/T2/E1/child
+9,UPDATE,1,False,2274,1,1,submitted,0.0,0.08333333333333333,True,,"[8, 9, 10, 12]",r09/T3/E1/child
+9,UPDATE,2,False,3202,0,0,no valid final answer,0.0,0.08333333333333333,True,0,"[2, 8, 12, 13, 14, 15, 17, 18, 22, 24]",r09/T0/E2/child
+9,UPDATE,2,False,2530,1,1,submitted,0.0,0.08333333333333333,True,0,"[2, 8, 12, 13, 14, 15, 17, 18, 22, 24]",r09/T1/E2/child
+9,UPDATE,2,False,2896,0,0,submitted,0.0,0.08333333333333333,True,0,"[2, 8, 12, 13, 14, 17, 18, 22, 24]",r09/T2/E2/child
+9,UPDATE,2,False,2274,1,1,submitted,0.0,0.08333333333333333,True,0,"[2, 8, 12, 13, 14, 15, 17, 18, 22, 24]",r09/T3/E2/child
+9,UPDATE,3,False,3202,0,0,no valid final answer,-0.25,-0.25,True,0,[2],r09/T0/E3/child
+9,UPDATE,3,False,2530,1,1,submitted,-0.25,-0.25,True,0,[2],r09/T1/E3/child
+9,UPDATE,3,False,2896,0,0,submitted,-0.25,-0.25,True,0,[2],r09/T2/E3/child
+9,UPDATE,3,False,2274,1,0,submitted,-0.25,-0.25,True,0,[2],r09/T3/E3/child
+10,UPDATE,0,False,1354,0,0,submitted,0.0,-0.08333333333333333,True,,"[14, 16]",r10/T0/E0/child
+10,UPDATE,0,False,3620,0,0,submitted,0.0,-0.08333333333333333,True,,"[14, 16]",r10/T1/E0/child
+10,UPDATE,0,False,3115,1,1,submitted,0.0,-0.08333333333333333,True,,"[14, 16]",r10/T2/E0/child
+10,UPDATE,0,False,4138,0,0,no valid final answer,0.0,-0.08333333333333333,True,,"[14, 16]",r10/T3/E0/child
+10,UPDATE,1,False,1354,0,0,submitted,0.0,-0.08333333333333333,True,0,"[2, 10, 11, 12, 13, 15, 16]",r10/T0/E1/child
+10,UPDATE,1,False,3620,0,0,submitted,0.0,-0.08333333333333333,True,0,"[2, 10, 11, 12, 13, 15, 16]",r10/T1/E1/child
+10,UPDATE,1,False,3115,1,1,submitted,0.0,-0.08333333333333333,True,0,"[2, 10, 11, 12, 13, 15, 16]",r10/T2/E1/child
+10,UPDATE,1,False,4138,0,0,no valid final answer,0.0,-0.08333333333333333,True,0,"[2, 10, 11, 12, 15, 16]",r10/T3/E1/child
+10,UPDATE,2,True,1354,0,0,submitted,0.25,0.25,True,0,"[2, 8, 9, 10, 13, 14]",r10/T0/E2/child
+10,UPDATE,2,True,3620,0,0,submitted,0.25,0.25,True,0,"[2, 8, 9, 10, 13, 14]",r10/T1/E2/child
+10,UPDATE,2,True,3115,1,1,submitted,0.25,0.25,True,0,"[2, 8, 9, 10, 13, 14]",r10/T2/E2/child
+10,UPDATE,2,True,4138,0,1,submitted,0.25,0.25,True,0,"[2, 8, 9, 10, 13, 14]",r10/T3/E2/child
+10,UPDATE,3,False,1354,0,0,submitted,0.0,-0.08333333333333333,True,,"[3, 4, 10, 12, 13, 14, 15, 17, 18]",r10/T0/E3/child
+10,UPDATE,3,False,3620,0,0,submitted,0.0,-0.08333333333333333,True,,"[3, 4, 10, 12, 13, 14, 15, 17, 18]",r10/T1/E3/child
+10,UPDATE,3,False,3115,1,1,submitted,0.0,-0.08333333333333333,True,,"[3, 4, 10, 12, 13, 14, 15, 17, 18]",r10/T2/E3/child
+10,UPDATE,3,False,4138,0,0,no valid final answer,0.0,-0.08333333333333333,True,,"[3, 4, 10, 12, 13, 14, 17, 18]",r10/T3/E3/child
+11,UPDATE,0,False,4158,1,1,submitted,0.0,0.25,True,0,"[2, 3, 4, 13, 17]",r11/T0/E0/child
+11,UPDATE,0,False,2834,1,1,submitted,0.0,0.25,True,0,"[2, 3, 4, 13, 17]",r11/T1/E0/child
+11,UPDATE,0,False,1410,1,1,submitted,0.0,0.25,True,0,"[2, 3, 4, 13, 17]",r11/T2/E0/child
+11,UPDATE,0,False,4407,0,0,submitted,0.0,0.25,True,0,"[2, 3, 4, 13, 17]",r11/T3/E0/child
+11,UPDATE,1,False,4158,1,1,submitted,0.0,0.25,True,0,"[2, 3, 4, 14, 15, 16, 17, 20]",r11/T0/E1/child
+11,UPDATE,1,False,2834,1,1,submitted,0.0,0.25,True,0,"[2, 3, 4, 14, 15, 16, 17, 19, 20]",r11/T1/E1/child
+11,UPDATE,1,False,1410,1,1,submitted,0.0,0.25,True,0,"[2, 3, 4, 14, 15, 16, 17, 19, 20]",r11/T2/E1/child
+11,UPDATE,1,False,4407,0,0,submitted,0.0,0.25,True,0,"[2, 3, 4, 14, 15, 16, 17, 19, 20]",r11/T3/E1/child
+11,UPDATE,2,False,4158,1,1,submitted,0.0,0.25,True,0,"[2, 3, 4, 14, 15, 16, 17, 20]",r11/T0/E2/child
+11,UPDATE,2,False,2834,1,1,submitted,0.0,0.25,True,0,"[2, 3, 4, 14, 15, 16, 17, 19, 20]",r11/T1/E2/child
+11,UPDATE,2,False,1410,1,1,submitted,0.0,0.25,True,0,"[2, 3, 4, 14, 15, 16, 17, 19, 20]",r11/T2/E2/child
+11,UPDATE,2,False,4407,0,0,submitted,0.0,0.25,True,0,"[2, 3, 4, 14, 15, 16, 17, 19, 20]",r11/T3/E2/child
+11,UPDATE,3,False,4158,1,0,no valid final answer,-0.75,-0.75,True,0,"[2, 3, 4, 5, 11, 15, 16, 17, 18, 21, 22]",r11/T0/E3/child
+11,UPDATE,3,False,2834,1,0,no valid final answer,-0.75,-0.75,True,0,"[2, 3, 4, 5, 11, 15, 16, 17, 18, 19, 21, 22]",r11/T1/E3/child
+11,UPDATE,3,False,1410,1,0,no valid final answer,-0.75,-0.75,True,0,"[2, 3, 4, 5, 11, 15, 16, 17, 18, 19, 21, 22]",r11/T2/E3/child
+11,UPDATE,3,False,4407,0,0,submitted,-0.75,-0.75,True,0,"[2, 3, 4, 5, 11, 15, 16, 17, 18, 19, 21, 22]",r11/T3/E3/child
+12,SELECT,0,False,2917,0,0,submitted,0.0,-0.08333333333333333,True,0,"[2, 3, 4, 14]",r12/T0/E0/child
+12,SELECT,0,False,955,0,0,no valid final answer,0.0,-0.08333333333333333,True,0,"[2, 3, 4, 14]",r12/T1/E0/child
+12,SELECT,0,False,1390,0,0,no valid final answer,0.0,-0.08333333333333333,True,0,"[2, 3, 4, 14]",r12/T2/E0/child
+12,SELECT,0,False,205,0,0,no valid final answer,0.0,-0.08333333333333333,True,0,"[2, 3, 4, 14]",r12/T3/E0/child
+12,SELECT,1,True,2917,0,0,submitted,0.25,0.25,True,0,"[2, 3, 4, 5, 11, 15]",r12/T0/E1/child
+12,SELECT,1,True,955,0,1,submitted,0.25,0.25,True,0,"[2, 3, 4, 5, 11, 15]",r12/T1/E1/child
+12,SELECT,1,True,1390,0,0,no valid final answer,0.25,0.25,True,0,"[2, 3, 4, 5, 11, 15]",r12/T2/E1/child
+12,SELECT,1,True,205,0,0,no valid final answer,0.25,0.25,True,0,"[2, 3, 4, 5, 11, 15]",r12/T3/E1/child
+12,SELECT,2,False,2917,0,0,submitted,0.0,-0.08333333333333333,True,0,"[2, 3, 4, 14]",r12/T0/E2/child
+12,SELECT,2,False,955,0,0,no valid final answer,0.0,-0.08333333333333333,True,0,"[2, 3, 4, 14]",r12/T1/E2/child
+12,SELECT,2,False,1390,0,0,no valid final answer,0.0,-0.08333333333333333,True,0,"[2, 3, 4, 14]",r12/T2/E2/child
+12,SELECT,2,False,205,0,0,no valid final answer,0.0,-0.08333333333333333,True,0,"[2, 3, 4, 14]",r12/T3/E2/child
+12,SELECT,3,False,2917,0,0,submitted,0.0,-0.08333333333333333,True,0,"[2, 3, 4, 13]",r12/T0/E3/child
+12,SELECT,3,False,955,0,0,no valid final answer,0.0,-0.08333333333333333,True,0,"[2, 3, 4, 13]",r12/T1/E3/child
+12,SELECT,3,False,1390,0,0,no valid final answer,0.0,-0.08333333333333333,True,0,"[2, 3, 4, 13]",r12/T2/E3/child
+12,SELECT,3,False,205,0,0,no valid final answer,0.0,-0.08333333333333333,True,0,"[2, 3, 4, 13]",r12/T3/E3/child
+13,SELECT,0,False,3511,0,0,no valid final answer,0.0,0.0,True,0,[2],r13/T0/E0/child
+13,SELECT,0,False,4544,0,0,submitted,0.0,0.0,True,0,[2],r13/T1/E0/child
+13,SELECT,0,False,4604,0,0,submitted,0.0,0.0,True,0,"[2, 14]",r13/T2/E0/child
+13,SELECT,0,False,4368,0,0,submitted,0.0,0.0,True,0,[2],r13/T3/E0/child
+13,SELECT,1,False,3511,0,0,no valid final answer,0.0,0.0,True,,[],r13/T0/S0
+13,SELECT,1,False,4544,0,0,submitted,0.0,0.0,True,,[],r13/T1/S0
+13,SELECT,1,False,4604,0,0,submitted,0.0,0.0,True,,[],r13/T2/S0
+13,SELECT,1,False,4368,0,0,no valid final answer,0.0,0.0,True,,[],r13/T3/S0
+13,SELECT,2,False,3511,0,0,no valid final answer,0.0,0.0,True,0,[2],r13/T0/E2/child
+13,SELECT,2,False,4544,0,0,submitted,0.0,0.0,True,0,[2],r13/T1/E2/child
+13,SELECT,2,False,4604,0,0,submitted,0.0,0.0,True,0,[2],r13/T2/E2/child
+13,SELECT,2,False,4368,0,0,no valid final answer,0.0,0.0,True,0,[2],r13/T3/E2/child
+13,SELECT,3,False,3511,0,0,no valid final answer,0.0,0.0,True,0,[2],r13/T0/E3/child
+13,SELECT,3,False,4544,0,0,submitted,0.0,0.0,True,0,[2],r13/T1/E3/child
+13,SELECT,3,False,4604,0,0,submitted,0.0,0.0,True,0,[2],r13/T2/E3/child
+13,SELECT,3,False,4368,0,0,submitted,0.0,0.0,True,0,[2],r13/T3/E3/child
+14,SELECT,0,False,4395,0,0,no valid final answer,0.0,0.0,True,0,"[2, 15, 16, 17, 18, 20, 21]",r14/T0/E0/child
+14,SELECT,0,False,2182,0,0,submitted,0.0,0.0,True,0,"[2, 15, 16, 17, 18, 20, 21]",r14/T1/E0/child
+14,SELECT,0,False,645,1,1,submitted,0.0,0.0,True,0,"[2, 15, 16, 17, 18, 20, 21]",r14/T2/E0/child
+14,SELECT,0,False,3852,0,0,submitted,0.0,0.0,True,0,"[2, 15, 16, 17, 18, 20, 21]",r14/T3/E0/child
+14,SELECT,1,False,4395,0,0,no valid final answer,0.0,0.0,True,0,[2],r14/T0/E1/child
+14,SELECT,1,False,2182,0,0,no valid final answer,0.0,0.0,True,0,[2],r14/T1/E1/child
+14,SELECT,1,False,645,1,1,submitted,0.0,0.0,True,0,[2],r14/T2/E1/child
+14,SELECT,1,False,3852,0,0,submitted,0.0,0.0,True,0,[2],r14/T3/E1/child
+14,SELECT,2,False,4395,0,0,no valid final answer,0.0,0.0,True,,[],r14/T0/S0
+14,SELECT,2,False,2182,0,0,submitted,0.0,0.0,True,,[],r14/T1/S0
+14,SELECT,2,False,645,1,1,submitted,0.0,0.0,True,,[],r14/T2/S0
+14,SELECT,2,False,3852,0,0,submitted,0.0,0.0,True,,[],r14/T3/S0
+14,SELECT,3,False,4395,0,0,submitted,0.0,0.0,True,0,[2],r14/T0/E3/child
+14,SELECT,3,False,2182,0,0,submitted,0.0,0.0,True,0,[2],r14/T1/E3/child
+14,SELECT,3,False,645,1,1,submitted,0.0,0.0,True,0,[2],r14/T2/E3/child
+14,SELECT,3,False,3852,0,0,submitted,0.0,0.0,True,0,[2],r14/T3/E3/child
+15,SELECT,0,False,1638,0,0,submitted,0.0,0.0,True,0,[2],r15/T0/E0/child
+15,SELECT,0,False,1799,1,1,submitted,0.0,0.0,True,0,[2],r15/T1/E0/child
+15,SELECT,0,False,3323,0,0,submitted,0.0,0.0,True,0,[2],r15/T2/E0/child
+15,SELECT,0,False,1828,0,0,submitted,0.0,0.0,True,0,[2],r15/T3/E0/child
+15,SELECT,1,False,1638,0,0,no valid final answer,0.0,0.0,True,,[],r15/T0/S0
+15,SELECT,1,False,1799,1,1,submitted,0.0,0.0,True,,[],r15/T1/S0
+15,SELECT,1,False,3323,0,0,submitted,0.0,0.0,True,,[],r15/T2/S0
+15,SELECT,1,False,1828,0,0,submitted,0.0,0.0,True,,[],r15/T3/S0
+15,SELECT,2,False,1638,0,0,submitted,0.0,0.0,True,0,[2],r15/T0/E2/child
+15,SELECT,2,False,1799,1,1,submitted,0.0,0.0,True,0,[2],r15/T1/E2/child
+15,SELECT,2,False,3323,0,0,submitted,0.0,0.0,True,0,[2],r15/T2/E2/child
+15,SELECT,2,False,1828,0,0,submitted,0.0,0.0,True,0,[2],r15/T3/E2/child
+15,SELECT,3,False,1638,0,0,no valid final answer,0.0,0.0,True,0,[2],r15/T0/E3/child
+15,SELECT,3,False,1799,1,1,submitted,0.0,0.0,True,0,[2],r15/T1/E3/child
+15,SELECT,3,False,3323,0,0,submitted,0.0,0.0,True,0,[2],r15/T2/E3/child
+15,SELECT,3,False,1828,0,0,submitted,0.0,0.0,True,0,[2],r15/T3/E3/child
+16,SELECT,0,False,4344,0,0,no valid final answer,0.0,0.0,True,0,[2],r16/T0/E0/child
+16,SELECT,0,False,1245,0,0,submitted,0.0,0.0,True,0,[2],r16/T1/E0/child
+16,SELECT,0,False,1334,0,0,submitted,0.0,0.0,True,0,[2],r16/T2/E0/child
+16,SELECT,0,False,2057,0,0,no valid final answer,0.0,0.0,True,0,[2],r16/T3/E0/child
+16,SELECT,1,False,4344,0,0,no valid final answer,0.0,0.0,True,,[],r16/T0/S0
+16,SELECT,1,False,1245,0,0,submitted,0.0,0.0,True,,[],r16/T1/S0
+16,SELECT,1,False,1334,0,0,no valid final answer,0.0,0.0,True,,[],r16/T2/S0
+16,SELECT,1,False,2057,0,0,no valid final answer,0.0,0.0,True,,[],r16/T3/S0
+16,SELECT,2,False,4344,0,0,no valid final answer,0.0,0.0,True,0,[2],r16/T0/E2/child
+16,SELECT,2,False,1245,0,0,submitted,0.0,0.0,True,0,[2],r16/T1/E2/child
+16,SELECT,2,False,1334,0,0,submitted,0.0,0.0,True,0,[2],r16/T2/E2/child
+16,SELECT,2,False,2057,0,0,no valid final answer,0.0,0.0,True,0,[2],r16/T3/E2/child
+16,SELECT,3,False,4344,0,0,no valid final answer,0.0,0.0,True,0,"[2, 15, 16, 24, 26, 27, 29, 30]",r16/T0/E3/child
+16,SELECT,3,False,1245,0,0,submitted,0.0,0.0,True,0,"[2, 15, 16, 24, 26, 27, 28, 29, 30]",r16/T1/E3/child
+16,SELECT,3,False,1334,0,0,submitted,0.0,0.0,True,0,"[2, 15, 16, 24, 26, 27, 28, 29, 30]",r16/T2/E3/child
+16,SELECT,3,False,2057,0,0,no valid final answer,0.0,0.0,True,0,"[2, 15, 16, 24, 26, 27, 29, 30]",r16/T3/E3/child
+17,SELECT,0,False,3921,0,0,submitted,0.0,0.0,True,0,"[2, 9, 10, 11]",r17/T0/E0/child
+17,SELECT,0,False,1557,0,0,submitted,0.0,0.0,True,0,"[2, 9, 10, 11]",r17/T1/E0/child
+17,SELECT,0,False,2621,0,0,submitted,0.0,0.0,True,0,"[2, 9, 10, 11]",r17/T2/E0/child
+17,SELECT,0,False,2415,0,0,no valid final answer,0.0,0.0,True,0,"[2, 9, 10, 11]",r17/T3/E0/child
+17,SELECT,1,False,3921,0,0,submitted,0.0,0.0,True,,[],r17/T0/S0
+17,SELECT,1,False,1557,0,0,submitted,0.0,0.0,True,,[],r17/T1/S0
+17,SELECT,1,False,2621,0,0,submitted,0.0,0.0,True,,[],r17/T2/S0
+17,SELECT,1,False,2415,0,0,submitted,0.0,0.0,True,,[],r17/T3/S0
+17,SELECT,2,False,3921,0,,truncated,0.0,0.0,False,,,
+17,SELECT,2,False,1557,0,,truncated,0.0,0.0,False,,,
+17,SELECT,2,False,2621,0,,truncated,0.0,0.0,False,,,
+17,SELECT,2,False,2415,0,,truncated,0.0,0.0,False,,,
+17,SELECT,3,False,3921,0,0,submitted,0.0,0.0,True,,[5],r17/T0/E3/child
+17,SELECT,3,False,1557,0,0,submitted,0.0,0.0,True,,[5],r17/T1/E3/child
+17,SELECT,3,False,2621,0,0,submitted,0.0,0.0,True,,[5],r17/T2/E3/child
+17,SELECT,3,False,2415,0,0,submitted,0.0,0.0,True,,[5],r17/T3/E3/child
+18,SELECT,0,False,846,1,,truncated,-0.5,-0.5,False,,,
+18,SELECT,0,False,2062,0,,truncated,-0.5,-0.5,False,,,
+18,SELECT,0,False,4170,0,,truncated,-0.5,-0.5,False,,,
+18,SELECT,0,False,1429,1,,truncated,-0.5,-0.5,False,,,
+18,SELECT,1,False,846,1,1,submitted,0.0,0.16666666666666666,True,0,[2],r18/T0/E1/child
+18,SELECT,1,False,2062,0,0,submitted,0.0,0.16666666666666666,True,0,[2],r18/T1/E1/child
+18,SELECT,1,False,4170,0,0,no valid final answer,0.0,0.16666666666666666,True,0,[2],r18/T2/E1/child
+18,SELECT,1,False,1429,1,1,submitted,0.0,0.16666666666666666,True,0,[2],r18/T3/E1/child
+18,SELECT,2,False,846,1,1,submitted,0.0,0.16666666666666666,True,0,[2],r18/T0/E2/child
+18,SELECT,2,False,2062,0,0,no valid final answer,0.0,0.16666666666666666,True,0,[2],r18/T1/E2/child
+18,SELECT,2,False,4170,0,0,no valid final answer,0.0,0.16666666666666666,True,0,[2],r18/T2/E2/child
+18,SELECT,2,False,1429,1,1,submitted,0.0,0.16666666666666666,True,0,[2],r18/T3/E2/child
+18,SELECT,3,False,846,1,1,submitted,0.0,0.16666666666666666,True,0,"[2, 15]",r18/T0/E3/child
+18,SELECT,3,False,2062,0,0,submitted,0.0,0.16666666666666666,True,0,"[2, 14, 15]",r18/T1/E3/child
+18,SELECT,3,False,4170,0,0,no valid final answer,0.0,0.16666666666666666,True,0,"[2, 15]",r18/T2/E3/child
+18,SELECT,3,False,1429,1,1,submitted,0.0,0.16666666666666666,True,0,"[2, 14, 15]",r18/T3/E3/child
+19,INSERT,0,False,3400,1,1,submitted,0.0,0.0,True,,[],r19/T0/S0
+19,INSERT,0,False,3720,1,1,submitted,0.0,0.0,True,,[],r19/T1/S0
+19,INSERT,0,False,3994,1,1,submitted,0.0,0.0,True,,[],r19/T2/S0
+19,INSERT,0,False,3608,1,1,submitted,0.0,0.0,True,,[],r19/T3/S0
+19,INSERT,1,False,3400,1,1,submitted,0.0,0.0,True,,[],r19/T0/S0
+19,INSERT,1,False,3720,1,1,submitted,0.0,0.0,True,,[],r19/T1/S0
+19,INSERT,1,False,3994,1,1,submitted,0.0,0.0,True,,[],r19/T2/S0
+19,INSERT,1,False,3608,1,1,submitted,0.0,0.0,True,,[],r19/T3/S0
+19,INSERT,2,False,3400,1,1,submitted,0.0,0.0,True,0,"[2, 5, 14, 15]",r19/T0/E2/child
+19,INSERT,2,False,3720,1,1,submitted,0.0,0.0,True,0,"[2, 5, 15]",r19/T1/E2/child
+19,INSERT,2,False,3994,1,1,submitted,0.0,0.0,True,0,"[2, 5, 15]",r19/T2/E2/child
+19,INSERT,2,False,3608,1,1,submitted,0.0,0.0,True,0,"[2, 5, 14, 15]",r19/T3/E2/child
+19,INSERT,3,False,3400,1,1,submitted,0.0,0.0,True,,[],r19/T0/S0
+19,INSERT,3,False,3720,1,1,submitted,0.0,0.0,True,,[],r19/T1/S0
+19,INSERT,3,False,3994,1,1,submitted,0.0,0.0,True,,[],r19/T2/S0
+19,INSERT,3,False,3608,1,1,submitted,0.0,0.0,True,,[],r19/T3/S0
+20,INSERT,0,False,3470,0,0,submitted,0.0,0.0,True,,[],r20/T0/S0
+20,INSERT,0,False,3883,1,1,submitted,0.0,0.0,True,,[],r20/T1/S0
+20,INSERT,0,False,3628,1,1,submitted,0.0,0.0,True,,[],r20/T2/S0
+20,INSERT,0,False,4181,0,0,submitted,0.0,0.0,True,,[],r20/T3/S0
+20,INSERT,1,False,3470,0,0,submitted,0.0,0.0,True,0,[2],r20/T0/E1/child
+20,INSERT,1,False,3883,1,1,submitted,0.0,0.0,True,0,[2],r20/T1/E1/child
+20,INSERT,1,False,3628,1,1,submitted,0.0,0.0,True,0,[2],r20/T2/E1/child
+20,INSERT,1,False,4181,0,0,submitted,0.0,0.0,True,0,[2],r20/T3/E1/child
+20,INSERT,2,False,3470,0,0,submitted,0.0,0.0,True,0,[2],r20/T0/E2/child
+20,INSERT,2,False,3883,1,1,submitted,0.0,0.0,True,0,[2],r20/T1/E2/child
+20,INSERT,2,False,3628,1,1,submitted,0.0,0.0,True,0,[2],r20/T2/E2/child
+20,INSERT,2,False,4181,0,0,submitted,0.0,0.0,True,0,[2],r20/T3/E2/child
+20,INSERT,3,False,3470,0,0,submitted,0.0,0.0,True,,"[15, 16, 17, 18, 20, 21]",r20/T0/E3/child
+20,INSERT,3,False,3883,1,1,submitted,0.0,0.0,True,,"[15, 16, 17, 20, 21]",r20/T1/E3/child
+20,INSERT,3,False,3628,1,1,submitted,0.0,0.0,True,,"[15, 16, 17, 18, 20, 21]",r20/T2/E3/child
+20,INSERT,3,False,4181,0,0,submitted,0.0,0.0,True,,"[15, 16, 17, 20, 21]",r20/T3/E3/child
