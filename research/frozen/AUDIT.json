@@ -1,15 +1,15 @@
 {
-  "completed": 11,
+  "completed": 20,
   "versions": [
-    1,
-    2
+    2,
+    3
   ],
   "selected": {
-    "n": 44,
-    "frozen": 18,
-    "trained": 19,
+    "n": 80,
+    "frozen": 29,
+    "trained": 30,
     "wins": 1,
-    "ties": 43,
+    "ties": 79,
     "losses": 0
   },
   "same_parent": [
@@ -28,5 +28,102 @@
     1,
     2,
     3
-  ]
+  ],
+  "evaluation": {
+    "final5": {
+      "n": 16,
+      "frozen": 3,
+      "trained": 3,
+      "wins": 0,
+      "ties": 16,
+      "losses": 0,
+      "won": [],
+      "lost": []
+    },
+    "final20": {
+      "n": 16,
+      "frozen": 3,
+      "trained": 3,
+      "wins": 0,
+      "ties": 16,
+      "losses": 0,
+      "won": [],
+      "lost": []
+    },
+    "new5": {
+      "n": 18,
+      "frozen": 9,
+      "trained": 9,
+      "wins": 0,
+      "ties": 18,
+      "losses": 0,
+      "won": [],
+      "lost": []
+    },
+    "new10": {
+      "n": 18,
+      "frozen": 9,
+      "trained": 10,
+      "wins": 1,
+      "ties": 17,
+      "losses": 0,
+      "won": [
+        4132
+      ],
+      "lost": []
+    },
+    "new12": {
+      "n": 18,
+      "frozen": 9,
+      "trained": 10,
+      "wins": 1,
+      "ties": 17,
+      "losses": 0,
+      "won": [
+        4132
+      ],
+      "lost": []
+    },
+    "new20": {
+      "n": 18,
+      "frozen": 8,
+      "trained": 10,
+      "wins": 2,
+      "ties": 16,
+      "losses": 0,
+      "won": [
+        3254,
+        4132
+      ],
+      "lost": []
+    }
+  },
+  "exit": {
+    "status": "complete",
+    "completed": 20,
+    "retained": "8239b338d3e1e92fbe3ddf56c25f990e73cc1e19de15894c74b3366bf1685ca3",
+    "engineer": "93564e3d817eca67f5cf4668ee52874d3d6008ca30ed8bfa651b87d851567a2e",
+    "frozen_base": "dc76991d141f87adc5c6099ad8a723c3f40e05d0f8358a7003fe2fb2f7f99017",
+    "cost": {
+      "counts": {
+        "model_loads": 1,
+        "all_requests": 1015,
+        "solver_requests": 955,
+        "engineer_requests": 60,
+        "mentor_requests": 0,
+        "task_executions": 401,
+        "sql_actions": 596,
+        "input_tokens": 806929,
+        "new_tokens": 118180,
+        "root_forwards": 130459,
+        "teacher_forwards": 0,
+        "backwards": 0,
+        "updates": 0,
+        "external_api_calls": 0
+      },
+      "elapsed_seconds": 35398.996311041,
+      "training_started": false
+    },
+    "peak_mib": 4065.53125
+  }
 }

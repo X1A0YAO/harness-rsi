@@ -1,0 +1,22 @@
+{
+  "raw": "{\"family\":\"SELECT\",\"evidence\":[\"SELECT.visits=0\",\"SELECT.remaining_blocks=12\",\"UPDATE.correct=2\"],\"reason\":\"SELECT has zero visits and remaining blocks (12) indicating high exploration value and no saturation, while UPDATE has correct=2 but low remaining blocks (5), making SELECT the optimal target for improvement and variation injection.\",\"prediction\":\"SELECT_visits will increase from 0 to 1 and SELECT_remaining_blocks will decrease from 12 to 11 in the next round\"}",
+  "truncated": false,
+  "decision": {
+    "family": "SELECT",
+    "evidence": [
+      "SELECT.visits=0",
+      "SELECT.remaining_blocks=12",
+      "UPDATE.correct=2"
+    ],
+    "reason": "SELECT has zero visits and remaining blocks (12) indicating high exploration value and no saturation, while UPDATE has correct=2 but low remaining blocks (5), making SELECT the optimal target for improvement and variation injection.",
+    "prediction": "SELECT_visits will increase from 0 to 1 and SELECT_remaining_blocks will decrease from 12 to 11 in the next round",
+    "requested": "SELECT",
+    "protocol_fallback": false,
+    "capacity_fallback": false,
+    "available": {
+      "SELECT": 12,
+      "INSERT": 6,
+      "UPDATE": 5
+    }
+  }
+}
