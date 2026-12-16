@@ -2,7 +2,7 @@
 
 **能不能只靠继承代码，让下一轮比上一轮多做对几道题？** 本轮允许 Engineer 改 Pi 的执行循环，所有模型权重固定。十轮都已完成。观察到两次源码继承，没有观察到正收益。完整配对太少，还不能判断这套方法在任务可解时的效果。
 
-[研究设计](../../discussion_docs/HARNESS_RSI_WORKING_DRAFT_v0.6.md) · [运行配置](frozen10/config.example.json) · [下一项预算对照](BUDGET_PROBE.md) · [复核程序](verify.py)
+[Mentor 选题策略](../../README.md#mentor-如何选题) · [运行配置](frozen10/config.example.json) · [下一项预算对照](BUDGET_PROBE.md) · [复核程序](verify.py)
 
 ## 从哪里开始
 
