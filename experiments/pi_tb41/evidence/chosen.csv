@@ -1,0 +1,11 @@
+i,key,q,same_first_payload,parent_score,after,p_calls,c_calls,p_tokens,c_tokens
+4,A4,glycan-ms2-elucidation,True,0,0,8,8,1478,1452
+4,A4,vpp-loss-divergence,True,0,0,8,8,1645,1936
+4,A4,ctr-optimization,True,0,0,8,8,6152,3194
+4,A4,nextjs-performance,True,0,0,8,8,7264,1035
+4,A4,foodstuff-beta-activity,True,0,0,7,8,8192,5561
+7,A3,coq-block-bound,True,0,0,2,2,8192,8192
+7,A3,ks-solver-cpp,True,0,0,1,2,8192,8192
+7,A3,biped-contact-dynamics,True,0,0,7,7,8192,8192
+7,A3,ontology-kg-querying,True,0,0,8,8,356,782
+7,A3,risk-scorer-replay,True,0,0,8,8,1326,1108

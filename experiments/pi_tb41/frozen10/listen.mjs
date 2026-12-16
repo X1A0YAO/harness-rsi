@@ -1,0 +1,21 @@
+import http from "node:http";
+import {spawn} from "node:child_process";
+import fs from "node:fs";
+import readline from "node:readline";
+const input=readline.createInterface({input:process.stdin})[Symbol.asyncIterator]();
+const base='/tmp/pirsi-check',home=base+'/home',dir=home+'/.pi/agent';
+fs.mkdirSync(dir,{recursive:true});
+const question=JSON.parse((await input.next()).value);
+const server=http.createServer(async(req,res)=>{
+ let chunks=[]; for await(const x of req) chunks.push(x);
+ process.stdout.write(JSON.stringify({req:JSON.parse(Buffer.concat(chunks))})+'\n');
+ const {code,body}=JSON.parse((await input.next()).value);
+ res.writeHead(code,{'Content-Type':code===200?'text/event-stream':'application/json'});res.end(Buffer.from(body,'base64'));
+});
+await new Promise(done=>server.listen(0,'127.0.0.1',done));
+const provider={baseUrl:'http://127.0.0.1:'+server.address().port+'/v1',api:'openai-completions',apiKey:'dummy',models:[{id:'glm-5.4',name:'glm-5.4',contextWindow:131072,maxTokens:8192}]};
+fs.writeFileSync(dir+'/models.json',JSON.stringify({providers:{locked:provider}}));
+fs.writeFileSync(dir+'/settings.json',JSON.stringify({retry:{enabled:false},compaction:{enabled:false}}));
+const p=spawn(process.execPath,['--import',base+'/hook.mjs',base+'/pi/node_modules/@earendil-works/pi-coding-agent/dist/cli.js','--no-session','--mode','json','--provider','locked','--model','glm-5.4','--print',question],{env:{HOME:home,PATH:base+'/node/bin:/usr/local/bin:/usr/bin:/bin',PI_OFFLINE:'1'},stdio:['ignore','pipe','pipe']});
+let err='',out='';p.stderr.on('data',x=>err+=x);p.stdout.on('data',x=>out+=x);
+p.on('close',code=>{process.stdout.write(JSON.stringify({code,err,out})+'\n',()=>process.exit(0))});

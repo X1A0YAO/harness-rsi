@@ -1,0 +1,81 @@
+advantage,changed,delta,error,key,regressed,rescued,reward,source,i,tested,correct,loaded,parsed,modified,truncated
+-0.6666666666666667,False,,unknown file or empty context,A1,[],[],-1.0,,1,0,,0,True,False,False
+-0.6666666666666667,False,,unknown file or empty context,A2,[],[],-1.0,,1,0,,0,True,False,False
+-0.6666666666666667,False,,"Expecting ',' delimiter: line 1 column 5415 (char 5414)",A3,[],[],-1.0,,1,0,,0,False,False,False
+0.5,False,0.0,,A4,[],[],0.0,8480069003c9a4de71430cbc414997cf5e3056c852e99849ac739970746f7bf7,1,5,0,0,True,False,False
+0.16666666666666666,False,0.0,,B1,[],[],0.0,8480069003c9a4de71430cbc414997cf5e3056c852e99849ac739970746f7bf7,1,5,0,0,True,False,False
+-1.0,False,,unknown file or empty context,B2,[],[],-1.0,,1,0,,0,True,False,False
+0.16666666666666666,False,0.0,,B3,[],[],0.0,8480069003c9a4de71430cbc414997cf5e3056c852e99849ac739970746f7bf7,1,5,0,0,True,False,False
+0.16666666666666666,False,0.0,,B4,[],[],0.0,8480069003c9a4de71430cbc414997cf5e3056c852e99849ac739970746f7bf7,1,5,0,0,True,False,False
+,False,,unknown file or empty context,A1,[],[],-1.0,,2,0,,0,True,False,False
+,False,,unknown file or empty context,A2,[],[],-1.0,,2,0,,0,True,False,False
+,True,,infrastructure_missing,A3,[],[],,0f5e2aa7f33a71824b4354ec025b2a1ee6445219bdd1375e5c19a149da9c8d4c,2,4,0,4,True,True,False
+,False,,invalid delivery,A4,[],[],-1.0,,2,0,,0,True,False,False
+-0.6666666666666667,False,,unknown file or empty context,B1,[],[],-1.0,,2,0,,0,True,False,False
+-0.6666666666666667,False,,unknown file or empty context,B2,[],[],-1.0,,2,0,,0,True,False,False
+-0.6666666666666667,False,,invalid_program,B3,[],[],-1.0,458c213a34ce90ae02e323ca08dc2e2ec14b1485967991da6415ff4b46093186,2,0,,0,True,True,False
+0.5,False,0.0,,B4,[],[],0.0,8480069003c9a4de71430cbc414997cf5e3056c852e99849ac739970746f7bf7,2,5,0,0,True,False,False
+-0.5,False,,invalid edit,A1,[],[],-1.0,,3,0,,0,True,False,False
+-0.5,False,,unknown file or empty context,A2,[],[],-1.0,,3,0,,0,True,False,False
+-0.5,False,,unknown file or empty context,A3,[],[],-1.0,,3,0,,0,True,False,False
+-0.5,False,,unknown file or empty context,A4,[],[],-1.0,,3,0,,0,True,False,False
+0.3333333333333333,False,0.0,,B1,[],[],0.0,8480069003c9a4de71430cbc414997cf5e3056c852e99849ac739970746f7bf7,3,4,0,0,True,False,False
+0.3333333333333333,False,0.0,,B2,[],[],0.0,8480069003c9a4de71430cbc414997cf5e3056c852e99849ac739970746f7bf7,3,4,0,0,True,False,False
+-0.8333333333333334,False,,unknown file or empty context,B3,[],[],-1.0,,3,0,,0,True,False,False
+-0.8333333333333334,False,,unknown file or empty context,B4,[],[],-1.0,,3,0,,0,True,False,False
+-0.8333333333333334,False,,unknown file or empty context,A1,[],[],-1.0,,4,0,,0,True,False,False
+0.3333333333333333,True,0.0,,A2,[],[],0.0,ae7bd2c5b536b789e082d400a3b1f330c71ba63662949ab16293d46bf2a94b6d,4,5,0,5,True,True,False
+-0.8333333333333334,False,,unknown file or empty context,A3,[],[],-1.0,,4,0,,0,True,False,False
+0.3333333333333333,True,0.0,,A4,[],[],0.0,105c75d0d3462026dced5a58c1d8f2b9af275f951c4e3a4c43c26ba2eb60af5b,4,5,0,5,True,True,False
+,False,,unknown file or empty context,B1,[],[],-1.0,,4,0,,0,True,False,False
+,False,,"Expecting ',' delimiter: line 1 column 1926 (char 1925)",B2,[],[],-1.0,,4,0,,0,False,False,False
+,False,,duplicate JSON key,B3,[],[],-1.0,,4,0,,0,False,False,False
+,True,,infrastructure_missing,B4,[],[],,7966c8d60f5ab80b99a82312d2f2611db4e38604760667cb1e63bf272c10a785,4,3,0,3,True,True,False
+,False,,unknown file or empty context,A1,[],[],-1.0,,5,0,,0,True,False,False
+,True,,infrastructure_missing,A2,[],[],,620c45dc7a32fedccd111906aeed5a9cbe54c6f0cd73c09b63838ad92298c186,5,4,0,4,True,True,False
+,False,,unknown file or empty context,A3,[],[],-1.0,,5,0,,0,True,False,False
+,True,,infrastructure_missing,A4,[],[],,035eebd4ebd944fb5cf58c2262bd38d63d6c02f9573d7c02953b0a92e570801e,5,3,0,3,True,True,False
+,True,,infrastructure_missing,B1,[],[],,c024c1476a51ce747350a6f65a1d66ff8e7fd2990df813ebb6ac1586751625cf,5,3,0,3,True,True,False
+,True,,infrastructure_missing,B2,[],[],,192d2f798f74a284a8b0b8e09ccdc2d9b41899372fd48b707323952f008d1966,5,2,0,2,True,True,False
+,False,,missing context,B3,[],[],-1.0,,5,0,,0,True,False,False
+,True,,infrastructure_missing,B4,[],[],,bcbe15adfc8dfddf5f94185bdf7f743fe3cda2583b31d9fed769b92eb39af03e,5,1,0,1,True,True,False
+,False,,infrastructure_missing,A1,[],[],,2718de5c4a682071d7f4a9540b524e0723fa41066989f3bf22f3e9a102e0868a,6,0,,0,True,True,False
+,True,,infrastructure_missing,A2,[],[],,f797b1332e7bf439fca9df50d9422f96bb0050db476e6e0e29206aba17427f7d,6,2,0,2,True,True,False
+,False,,infrastructure_missing,A3,[],[],,c3de996272b508e9f76ff48c71189afaada4c22e8df6ae19190344bb12c7a023,6,1,0,1,True,True,False
+,False,,"Expecting ',' delimiter: line 1 column 1038 (char 1037)",A4,[],[],-1.0,,6,0,,0,False,False,False
+,False,,missing context,B1,[],[],-1.0,,6,0,,0,True,False,False
+,False,,unknown file or empty context,B2,[],[],-1.0,,6,0,,0,True,False,False
+,False,,infrastructure_missing,B3,[],[],,957405ef7653ce0b6b474210e5d8320bd1444f562cd240234af193b672964574,6,1,0,1,True,True,False
+,True,,infrastructure_missing,B4,[],[],,0ad21b8ada8d1456320fe21654cf738ff0ecbf7e7913be89583b4e6cfda5af41,6,2,0,2,True,True,False
+,True,,infrastructure_missing,A1,[],[],,c467082f907af06292d7ca12f8781e8451acdb34e1b4609fc0fb9a62d05a5799,7,4,0,4,True,True,False
+,False,,missing context,A2,[],[],-1.0,,7,0,,0,True,False,False
+,True,0.0,,A3,[],[],0.0,1c1359493a9eade218081ee0526fe082caec4659036156b867a423bbce2069f1,7,5,0,5,True,True,False
+,False,0.0,,A4,[],[],0.0,105c75d0d3462026dced5a58c1d8f2b9af275f951c4e3a4c43c26ba2eb60af5b,7,5,0,0,True,False,False
+,False,,missing context,B1,[],[],-1.0,,7,0,,0,True,False,False
+,True,,infrastructure_missing,B2,[],[],,2022b90e4a58a8d26588c143cc5c586fd2ec4e1ee031bbac29f1186bd9805677,7,3,0,3,True,True,False
+,True,,infrastructure_missing,B3,[],[],,754eed8520c6d7c8ac24a0e48159e08925772e843558af77d97ecf7706dee655,7,3,0,3,True,True,False
+,True,,infrastructure_missing,B4,[],[],,ba45049e38f5a2d140def980405e2fc650490312418efacd42b7370955e91f10,7,3,0,3,True,True,False
+,False,,invalid_program,A1,[],[],-1.0,0853d514685f36ada850c456527d5a22075a9c3d01ce80415033a3a82c59137c,8,0,,0,True,True,False
+,True,,infrastructure_missing,A2,[],[],,105c75d0d3462026dced5a58c1d8f2b9af275f951c4e3a4c43c26ba2eb60af5b,8,4,0,4,True,True,False
+,False,,missing context,A3,[],[],-1.0,,8,0,,0,True,False,False
+,True,,infrastructure_missing,A4,[],[],,ee92d27f117ea3d74401695cd3b5e272713cf8450e3346c84ae091e5b7fb7604,8,3,0,3,True,True,False
+,True,,infrastructure_missing,B1,[],[],,105c75d0d3462026dced5a58c1d8f2b9af275f951c4e3a4c43c26ba2eb60af5b,8,2,0,2,True,True,False
+,False,,missing context,B2,[],[],-1.0,,8,0,,0,True,False,False
+,True,,infrastructure_missing,B3,[],[],,105c75d0d3462026dced5a58c1d8f2b9af275f951c4e3a4c43c26ba2eb60af5b,8,2,0,2,True,True,False
+,True,,infrastructure_missing,B4,[],[],,02b1f1482751d9e88a9be112bc05bc6ae08295ac8e64bbfe6886b28bb9d88844,8,2,0,2,True,True,False
+,False,,missing context,A1,[],[],-1.0,,9,0,,0,True,False,False
+,False,,missing context,A2,[],[],-1.0,,9,0,,0,True,False,False
+,False,,infrastructure_missing,A3,[],[],,105c75d0d3462026dced5a58c1d8f2b9af275f951c4e3a4c43c26ba2eb60af5b,9,0,,0,True,True,False
+,True,,infrastructure_missing,A4,[],[],,face02befb08b5a458e77abd4b2c658755f428fc7fcb44cf3bccb1e425bb81c1,9,1,0,1,True,True,False
+,True,,infrastructure_missing,B1,[],[],,0df733e2b5baddff47c86cbfe56fe734a43679f5bf46d25605268924270279cc,9,2,0,2,True,True,False
+,True,,infrastructure_missing,B2,[],[],,02b1f1482751d9e88a9be112bc05bc6ae08295ac8e64bbfe6886b28bb9d88844,9,1,0,1,True,True,False
+,True,,infrastructure_missing,B3,[],[],,913d29e99adecb313d23c76bd54b8d7e705668001e1e4c5ca2c6f63928fb5cd9,9,2,0,2,True,True,False
+,True,,infrastructure_missing,B4,[],[],,d360514531716f9d6747cdcafbb55cc3271dd4c1a92e22cbfe69396c9bb97eda,9,1,0,1,True,True,False
+,False,,"Expecting ',' delimiter: line 1 column 608 (char 607)",A1,[],[],-1.0,,10,0,,0,False,False,False
+,False,,unknown file or empty context,A2,[],[],-1.0,,10,0,,0,True,False,False
+,False,,unknown file or empty context,A3,[],[],-1.0,,10,0,,0,True,False,False
+,False,,infrastructure_missing,A4,[],[],,5f882460ead4a82545fc1beb5a8d5828b2d36a6f85a2db611e85c6ecf28c8519,10,0,,0,True,True,False
+,False,,infrastructure_missing,B1,[],[],,5c1cceae2436f79d67682c443d521552761d38dff61d307d33bd470e151c0df5,10,0,,0,True,True,False
+,False,,unknown file or empty context,B2,[],[],-1.0,,10,0,,0,True,False,False
+,False,,missing context,B3,[],[],-1.0,,10,0,,0,True,False,False
+,True,,infrastructure_missing,B4,[],[],,faa42d89bec802202def0023c7303fb3dfa31160894e1bf7bf64a90ab871bec0,10,2,0,2,True,True,False

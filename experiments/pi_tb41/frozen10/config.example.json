@@ -1,0 +1,51 @@
+{
+  "engineer": {
+    "candidates": 4,
+    "input_tokens": 16384,
+    "invalid_penalty": 1.0,
+    "lr": 0.0001,
+    "model": "local/models/Qwen3.5-4B",
+    "output_tokens": 4096,
+    "penalty": 0.5,
+    "rank": 8,
+    "rho": 0.5,
+    "temperature": 0.8,
+    "trainable": false
+  },
+  "feedback": 5,
+  "harness": {
+    "mode": "recursive",
+    "revision": "pi-v1.10.0-lock-2f250ebb39c2aeaff2e9bca4f448ef20b9f12bb15e823d62b73b327661584e2e",
+    "source": "local/pi/tb41/H0.json"
+  },
+  "hidden_scoring": false,
+  "mentor": {
+    "alpha": 0.5,
+    "epsilon": 0.1,
+    "history": 5,
+    "level": "L1",
+    "lr": 0.0001,
+    "mlp_lr": 0.01,
+    "neighbors": 8,
+    "window": 5
+  },
+  "rounds": 10,
+  "scoring": 5,
+  "seed": 42,
+  "solver": {
+    "calls": 8,
+    "command": [
+      "python3",
+      "experiments/pi_tb41/frozen10/worker.py"
+    ],
+    "snapshot": "glm-5.4",
+    "timeout": 3200,
+    "tokens": 8192
+  },
+  "task_pool": {
+    "capacity": 32,
+    "check_size": 4,
+    "mode": "P2"
+  },
+  "tasks": "local/pi/tb41/split.json"
+}

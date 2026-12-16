@@ -1,0 +1,8 @@
+{
+  "id": "pi-tb41-h0-call-budget-v1",
+  "before": "recursive-frozen10-v1 closed, H0 only",
+  "handshakes": "up to 24 standalone authorized endpoint TLS-only checks, verified chain + server name, no credential read",
+  "stability": "8 sequential single attempts 64 completion tokens max each, require 8/8 complete SSE, model, finish and usage under timeout, zero ambiguous POSTs. Transport fix before testing. No task requests unless pass.",
+  "safety": "Never resubmit an ambiguous request. Maintain server hostname and verified TLS. No training. No Engineer.",
+  "evaluation": "Use earliest complete planned round by schedule index (r001, both groups deduplicated, independent of all outcomes), exactly 6 tasks, rotate order of arms deterministically, 8/16/32, all fresh official Harbor; same H0, Pi, seeds from original r001 and per-step max 8192, new shared 32768 generated per task, 18 tasks, <=336 calls, <=589824 generation. If unstable stop, no comparison on incomplete gate."
+}

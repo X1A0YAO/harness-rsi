@@ -1,0 +1,28 @@
+{
+  "batch": "pi-tb41-recursive-frozen10-v1",
+  "catalog": "5881c1b1c74a96f07baef00a7c869e09802704bc0dc912c870e7acccc11440da",
+  "counts": {
+    "calls": 855,
+    "engineer_in": 1094824,
+    "engineer_out": 27325,
+    "harbor_seconds": 21972.098744630814,
+    "input_tokens": 6176144,
+    "missing": 55,
+    "output_tokens": 733130,
+    "samples": 80,
+    "tasks": 188,
+    "unknown_reserve": 386775,
+    "unknown_usage": 51
+  },
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "first_global_round": 2,
+  "implementation": "498b1c853a9af4876994d3f03858edebdff3f809709b6106ca4a078232ca0761",
+  "independent_test": false,
+  "initial": "8480069003c9a4de71430cbc414997cf5e3056c852e99849ac739970746f7bf7",
+  "pi_revision": "pi-v1.10.0-lock-2f250ebb39c2aeaff2e9bca4f448ef20b9f12bb15e823d62b73b327661584e2e",
+  "plan_hash": "4c8402fbbc83df3090e97a5ed3643111f52094334ab4daba6b84f3930cdaa396",
+  "program": "1c1359493a9eade218081ee0526fe082caec4659036156b867a423bbce2069f1",
+  "rounds": 10,
+  "seed": 42,
+  "weight_updates": 0
+}

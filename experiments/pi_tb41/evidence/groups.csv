@@ -1,0 +1,21 @@
+round,group,tasks,rewards,advantages,defined,nonzero,range,nonzero_from_solve
+1,A,"['freight-dispatch-shift', 'biped-contact-dynamics', 'production-planning', 'intrastat-meldung', 'ontology-kg-querying']","[-1.0, -1.0, -1.0, 0.0]","[-0.6666666666666667, -0.6666666666666667, -0.6666666666666667, 0.5]",True,4,1.0,False
+1,B,"['react-lead-form', 'ontology-kg-querying', 'freight-dispatch-shift', 'biped-contact-dynamics', 'intrastat-meldung']","[0.0, -1.0, 0.0, 0.0]","[0.16666666666666666, -1.0, 0.16666666666666666, 0.16666666666666666]",True,4,1.0,False
+2,A,"['html-js-filter', 'satb-audio-transcription', 'kv-live-surgery', 'freecad-platform-drawing', 'gsea-proteomics']","[-1.0, -1.0, None, -1.0]","[None, None, None, None]",False,,,False
+2,B,"['layout-config-recreation2', 'layout-config-recreation', 'telecom-entity-resolution', 'photonic-waveguide-routing', 'hof-topology-interpenetration']","[-1.0, -1.0, -1.0, 0.0]","[-0.6666666666666667, -0.6666666666666667, -0.6666666666666667, 0.5]",True,4,1.0,False
+3,A,"['sglang-qwen-burst', 'formal-crypto', 'legacy-utility-triage', 'vllm-deepseek-streaming', 'pretrain-shard-corruption']","[-1.0, -1.0, -1.0, -1.0]","[-0.5, -0.5, -0.5, -0.5]",True,4,0.0,False
+3,B,"['shadow-relay', 'session-window-debug', 'rs-archive-clone', 'vba-userform-port', 'fin-saccr-rwa']","[0.0, 0.0, -1.0, -1.0]","[0.3333333333333333, 0.3333333333333333, -0.8333333333333334, -0.8333333333333334]",True,4,1.0,False
+4,A,"['glycan-ms2-elucidation', 'vpp-loss-divergence', 'ctr-optimization', 'nextjs-performance', 'foodstuff-beta-activity']","[-1.0, 0.0, -1.0, 0.0]","[-0.8333333333333334, 0.3333333333333333, -0.8333333333333334, 0.3333333333333333]",True,4,1.0,False
+4,B,"['cad-model', 'cumulative-layout-shift', 'data-anonymization', 'heat-pump-warranty', 'nextjs-performance']","[-1.0, -1.0, -1.0, None]","[None, None, None, None]",False,,,False
+5,A,"['batched-eval-parity', 'bun-sourcemap-leak', 'wal-recovery-ordering', 'lake-temp-glm', 'freecad-spring-clip']","[-1.0, None, -1.0, None]","[None, None, None, None]",False,,,False
+5,B,"['vf2-speedup-networkx', 'wal-recovery-ordering', 'lake-temp-glm', 'batched-eval-parity', 'bun-sourcemap-leak']","[None, None, -1.0, None]","[None, None, None, None]",False,,,False
+6,A,"['protein-autointerp-disulfide', 'roy-polymorph-cn', 'music-harmony', 'retro-console-soc', 'freecad-impeller']","[None, None, None, -1.0]","[None, None, None, None]",False,,,False
+6,B,"['protein-autointerp-disulfide', 'roy-polymorph-cn', 'music-harmony', 'retro-console-soc', 'freecad-impeller']","[-1.0, -1.0, None, None]","[None, None, None, None]",False,,,False
+7,A,"['coq-block-bound', 'ks-solver-cpp', 'biped-contact-dynamics', 'ontology-kg-querying', 'risk-scorer-replay']","[None, -1.0, 0.0, 0.0]","[None, None, None, None]",False,,,False
+7,B,"['coq-block-bound', 'ks-solver-cpp', 'biped-contact-dynamics', 'ontology-kg-querying', 'risk-scorer-replay']","[-1.0, None, None, None]","[None, None, None, None]",False,,,False
+8,A,"['freecad-spring-clip', 'gsea-proteomics', 'photonic-waveguide-routing', 'production-planning', 'freecad-impeller']","[-1.0, None, -1.0, None]","[None, None, None, None]",False,,,False
+8,B,"['lake-temp-glm', 'mp-checkpoint-consolidation', 'cargo-flight-dispatch', 'rs-archive-clone', 'freight-dispatch-shift']","[None, -1.0, None, None]","[None, None, None, None]",False,,,False
+9,A,"['roy-polymorph-cn', 'hof-topology-interpenetration', 'intrastat-meldung', 'satb-audio-transcription', 'kv-live-surgery']","[-1.0, -1.0, None, None]","[None, None, None, None]",False,,,False
+9,B,"['nextjs-performance', 'kv-live-surgery', 'intrastat-meldung', 'satb-audio-transcription', 'session-window-debug']","[None, None, None, None]","[None, None, None, None]",False,,,False
+10,A,"['vpp-loss-divergence', 'mvcc-lsm-compaction', 'fin-saccr-rwa', 'freecad-platform-drawing', 'vba-userform-port']","[-1.0, -1.0, -1.0, None]","[None, None, None, None]",False,,,False
+10,B,"['batched-eval-parity', 'react-lead-form', 'fin-saccr-rwa', 'vba-userform-port', 'interleaved-vigenere']","[None, -1.0, -1.0, None]","[None, None, None, None]",False,,,False

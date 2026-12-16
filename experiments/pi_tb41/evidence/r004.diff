@@ -1,0 +1,14 @@
+--- a/node_modules/@earendil-works/pi-agent-core/dist/agent-loop.js
++++ b/node_modules/@earendil-works/pi-agent-core/dist/agent-loop.js
+@@ -187,7 +187,10 @@
+                 await emit({ type: "agent_end", messages: newMessages });
+                 return;
+             }
+-            explicitContinuation = decision?.action === "continue";
++            let explicitContinuation = decision?.action === "continue";
++            if (!explicitContinuation && newMessages.length === 0 && toolCalls.length === 0) {
++                explicitContinuation = true;
++            }
+             pendingMessages = (await config.getSteeringMessages?.()) || [];
+             if (hasMoreToolCalls || pendingMessages.length > 0) {
+                 explicitContinuation = false;

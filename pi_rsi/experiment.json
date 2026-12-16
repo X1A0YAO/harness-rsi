@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "rounds": 5,
+  "feedback": 5,
+  "hidden_scoring": false,
+  "scoring": 5,
+  "tasks": "local/pi/split.json",
+  "harness": {
+    "mode": "recursive",
+    "revision": "",
+    "source": "local/pi/H0.json"
+  },
+  "engineer": {
+    "model": "local/models/Qwen3.5-4B",
+    "trainable": false,
+    "candidates": 4,
+    "rho": 0.5,
+    "penalty": 0.5,
+    "invalid_penalty": 1.0,
+    "rank": 8,
+    "lr": 0.0001,
+    "temperature": 0.8,
+    "input_tokens": 16384,
+    "output_tokens": 4096
+  },
+  "mentor": {
+    "level": "L1",
+    "alpha": 0.5,
+    "window": 5,
+    "history": 5,
+    "neighbors": 8,
+    "epsilon": 0.1,
+    "mlp_lr": 0.01,
+    "lr": 0.0001
+  },
+  "task_pool": {
+    "mode": "P2",
+    "capacity": 32,
+    "check_size": 4
+  },
+  "solver": {
+    "snapshot": "",
+    "calls": 8,
+    "tokens": 8192,
+    "timeout": 300,
+    "command": []
+  }
+}
