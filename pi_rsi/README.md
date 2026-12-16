@@ -1,6 +1,6 @@
 # Pi-RSI 实验代码 v1
 
-**一条主循环，五个配置开关。** 先看 [实验配置](experiment.json) 和 [研究草稿](../discussion_docs/HARNESS_RSI_WORKING_DRAFT_v0.6.md)。默认在各组原来的 5 道反馈题上算奖励，开启 P2 缺陷池，独立评价只在全部轮次结束后执行。
+**一条主循环，五个配置开关。** 先看 [实验配置](experiment.json) 和 [Mentor 选题策略](../README.md#mentor-如何选题)。默认在各组原来的 5 道反馈题上算奖励，开启 P2 缺陷池，独立评价只在全部轮次结束后执行。
 
 > 这里说明通用实验控制器。Terminal-Bench 4.1 的十轮开发诊断有独立的[运行配置、缺测处理与结果说明](../experiments/pi_tb41/README.md)。该批次关闭独立评价，不能用通用模板直接重放。
 
