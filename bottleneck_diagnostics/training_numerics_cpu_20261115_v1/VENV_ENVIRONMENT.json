@@ -1,7 +1,0 @@
-{
-  "Python": "3.10.22 (main, Oct  9 2026, 15:21:30) [Clang 22.1.3 ]",
-  "executable": "/mnt/d/Proj/harness-rsi/.venv-round1/bin/python",
-  "numpy": "2.2.6",
-  "torch_package_metadata_only": "2.9.1+cu128",
-  "no_torch_import": true
-}

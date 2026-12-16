@@ -103,3 +103,7 @@ python -B -m pi_rsi simulate pi_rsi/experiment.json --out local/pi-demo-01
 在固定 Solver 的对照中，训练组末版多答对两题，逐题为 2 胜、16 平、0 负。两组从同一中间版重新出发时都停在 4/8。联合训练两组同时改变了候选数和基线系数，不能把分差归给其中一个因素。这些都是单种子、重复使用开发题的初步观察。
 
 [冻结与训练对照报告](research/frozen/REPORT.md) · [程序演化记录](research/ROUNDS.md) · [联合训练配对数据](experiments/dbbench_legacy/) · [早期实验归档](research/LOGS-20261208.md)
+
+### 更早的研究资料
+
+[清理前的完整快照](https://github.com/X1A0YAO/harness-rsi/tree/archive/pre-pi-cleanup-20261216)保留了早期研究的原始目录和历史记录。可从那里查阅[文献调研](https://github.com/X1A0YAO/harness-rsi/tree/archive/pre-pi-cleanup-20261216/harness-rsi-survey)、[早期诊断](https://github.com/X1A0YAO/harness-rsi/tree/archive/pre-pi-cleanup-20261216/bottleneck_diagnostics)和 [Harness Learning 复现](https://github.com/X1A0YAO/harness-rsi/tree/archive/pre-pi-cleanup-20261216/reproductions)。
